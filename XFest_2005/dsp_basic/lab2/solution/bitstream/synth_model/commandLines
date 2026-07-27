@@ -1,0 +1,2 @@
+C:\MATLAB704\sys\perl\win32\bin\perl C:\MATLAB704\toolbox\xilinx\sysgen\scripts\xst.pl -p xc3s400-4pq208 -fl hdlFiles -dn waveform_generator_w_transposed_w_analog_clk_wrapper -cw waveform_generator_w_transposed_w_analog_clk_wrapper
+xst -ifn xst_waveform_generator_w_transposed_w_analog_clk_wrapper.scr -ofn waveform_generator_w_transposed_w_analog_clk_wrapper.results

@@ -1,0 +1,30 @@
+run
+-ifn xst_vhdl.prj
+-ifmt VHDL
+-p 2vp7-ff896-6 -ofn temac_top
+-iobuf no
+-opt_mode Speed
+-opt_level 1
+-fsm_extract YES 
+-fsm_encoding Auto
+-ram_extract Yes
+-ram_style Auto
+-rom_extract Yes
+-mux_extract YES
+-mux_style Auto
+-decoder_extract YES
+-priority_extract YES
+-shreg_extract YES
+-shift_extract YES
+-xor_collapse YES
+-resource_sharing NO
+-bufg 4
+-keep_hierarchy NO
+-glob_opt AllClockNets
+-register_duplication YES
+-equivalent_register_removal Yes
+-register_balancing NO
+-move_first_stage Yes
+-move_last_stage Yes
+-slice_packing Yes
+-iob Auto

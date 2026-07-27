@@ -1,0 +1,63 @@
+#-- Synplicity, Inc.
+#-- Version 7.5.1     
+#-- Project file /home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/synplify/checksum_investigation.prj
+#-- Written on Fri Nov 12 23:16:45 2004
+
+
+#add_file options
+add_file -verilog "/tools/packages/synplicity/synplify/7.5.1/i686Linux2.4/lib/xilinx/virtex2p.v"
+add_file -verilog "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_csum_fifo.v"
+add_file -verilog "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_fifo.v"
+add_file -verilog "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/ll_dst_if.v"
+add_file -verilog "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/csum16.v"
+add_file -verilog "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/ll_src_if.v"
+add_file -verilog "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/shifter.v"
+add_file -verilog "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_csum_control.v"
+add_file -verilog "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_csum_gen.v"
+add_file -verilog "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_ctrl.v"
+add_file -verilog "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_descriptor_capture.v"
+add_file -verilog "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_dmac_if.v"
+add_file -verilog "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_emac_if.v"
+add_file -verilog "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_emac_periph.v"
+
+
+#implementation: "rev_1"
+impl -add rev_1
+
+#device options
+set_option -technology VIRTEX2P
+set_option -part XC2VP2
+set_option -package FG256
+set_option -speed_grade -7
+
+#compilation/mapping options
+set_option -default_enum_encoding default
+set_option -symbolic_fsm_compiler 1
+set_option -resource_sharing 1
+set_option -use_fsm_explorer 0
+
+#map options
+set_option -frequency 233.000
+set_option -fanout_limit 10000
+set_option -disable_io_insertion 0
+set_option -pipe 0
+set_option -update_models_cp 0
+set_option -verification_mode 0
+set_option -fixgatedclocks 0
+set_option -modular 0
+set_option -retiming 0
+
+#simulation options
+set_option -write_verilog 0
+set_option -write_vhdl 0
+
+#automatic place and route (vendor) options
+set_option -write_apr_constraint 1
+
+#set result format/file last
+project -result_file "rev_1/tx_emac_periph.edf"
+
+#implementation attributes
+set_option -vlog_std v2001
+set_option -auto_constrain_io 0
+impl -active "rev_1"

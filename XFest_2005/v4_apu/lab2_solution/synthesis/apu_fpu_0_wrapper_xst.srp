@@ -1,0 +1,188 @@
+Release 7.1i - xst H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+--> 
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Compilation
+  3) HDL Analysis
+  4) HDL Synthesis
+  5) Advanced HDL Synthesis
+     5.1) HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Final Report
+     7.1) Device utilization summary
+     7.2) TIMING REPORT
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input Format                       : MIXED
+Input File Name                    : "apu_fpu_0_wrapper_xst.prj"
+
+---- Target Parameters
+Target Device                      : xc4vfx12ff668-10
+Output File Name                   : "../implementation/apu_fpu_0_wrapper/apu_fpu_0_wrapper.ngc"
+
+---- Source Options
+Top Module Name                    : apu_fpu_0_wrapper
+
+---- Target Options
+Add IO Buffers                     : NO
+
+---- General Options
+Optimization Effort                : 2
+Optimization Goal                  : speed
+RTL Output                         : YES
+Hierarchy Separator                : /
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/common_v1_00_a/hdl/vhdl/family.vhd" in Library common_v1_00_a.
+Package <family> compiled.
+Package body <family> compiled.
+Compiling vhdl file "C:/workshops/2005/xfest/v4_apu/lab2_solution/pcores/apu_fpu_v1_00_a/hdl/vhdl/apu_fpu.vhd" in Library apu_fpu_v1_00_a.
+Entity <apu_fpu> compiled.
+Entity <apu_fpu> (Architecture <wrap>) compiled.
+Compiling vhdl file "C:/workshops/2005/xfest/v4_apu/lab2_solution/synthesis/../hdl/apu_fpu_0_wrapper.vhd" in Library work.
+Entity <apu_fpu_0_wrapper> compiled.
+Entity <apu_fpu_0_wrapper> (Architecture <STRUCTURE>) compiled.
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+Analyzing Entity <apu_fpu_0_wrapper> (Architecture <STRUCTURE>).
+    Set user-defined property "X_CORE_INFO =  apu_fpu_v1_00_a" for unit <apu_fpu_0_wrapper>.
+Instantiating component <apu_fpu> from Library <apu_fpu_v1_00_a>.
+Entity <apu_fpu_0_wrapper> analyzed. Unit <apu_fpu_0_wrapper> generated.
+
+Analyzing generic Entity <apu_fpu> (Architecture <wrap>).
+	C_FAMILY = "virtex4"
+	C_FPU_TYPE = "full"
+	C_PRECISION = "single"
+Entity <apu_fpu> analyzed. Unit <apu_fpu> generated.
+
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <apu_fpu>.
+    Related source file is "C:/workshops/2005/xfest/v4_apu/lab2_solution/pcores/apu_fpu_v1_00_a/hdl/vhdl/apu_fpu.vhd".
+Unit <apu_fpu> synthesized.
+
+
+Synthesizing Unit <apu_fpu_0_wrapper>.
+    Related source file is "C:/workshops/2005/xfest/v4_apu/lab2_solution/synthesis/../hdl/apu_fpu_0_wrapper.vhd".
+Unit <apu_fpu_0_wrapper> synthesized.
+
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Advanced RAM inference ...
+MAC inference ...
+Advanced multiplier inference ...
+Advanced Registered AddSub inference ...
+DSP optimizations ...
+Dynamic shift register inference ...
+
+=========================================================================
+HDL Synthesis Report
+
+Found no macro
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+Loading device for application Rf_Device from file '4vfx12.nph' in environment c:/Xilinx_71.
+
+Optimizing unit <apu_fpu_0_wrapper> ...
+
+Mapping all equations...
+Building and optimizing final netlist ...
+
+=========================================================================
+*                            Final Report                               *
+=========================================================================
+Final Results
+RTL Top Level Output File Name     : ../implementation/apu_fpu_0_wrapper/apu_fpu_0_wrapper.ngr
+Top Level Output File Name         : ../implementation/apu_fpu_0_wrapper/apu_fpu_0_wrapper.ngc
+Output Format                      : ngc
+Optimization Goal                  : speed
+Keep Hierarchy                     : no
+
+Design Statistics
+# IOs                              : 217
+
+Cell Usage :
+# Others                           : 1
+#      apu_fpu_sp_full             : 1
+=========================================================================
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 4vfx12ff668-10 
+
+ Number of bonded IOBs:                217  out of    320    67%  
+
+
+=========================================================================
+TIMING REPORT
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+No clock signals found in this design
+
+Timing Summary:
+---------------
+Speed Grade: -10
+
+   Minimum period: No path found
+   Minimum input arrival time before clock: No path found
+   Maximum output required time after clock: No path found
+   Maximum combinational path delay: 0.000ns
+
+Timing Detail:
+--------------
+All values displayed in nanoseconds (ns)
+
+=========================================================================
+Timing constraint: Default path analysis
+  Total number of paths / destination ports: 217 / 217
+-------------------------------------------------------------------------
+Delay:               0.000ns (Levels of Logic = 0)
+  Source:            apu_fpu_0/netlist:FCMAPUDCDLDSTHW (PAD)
+  Destination:       FCMAPUDCDLDSTHW (PAD)
+
+  Data Path: apu_fpu_0/netlist:FCMAPUDCDLDSTHW to FCMAPUDCDLDSTHW
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+    apu_fpu_sp_full:FCMAPUDCDLDSTHW    0   0.000   0.000  apu_fpu_0/netlist (FCMAPUDCDLDSTHW)
+    ----------------------------------------
+    Total                      0.000ns (0.000ns logic, 0.000ns route)
+
+=========================================================================
+CPU : 10.86 / 11.02 s | Elapsed : 11.00 / 11.00 s
+ 
+--> 
+
+Total memory usage is 179348 kilobytes
+
+Number of errors   :    0 (   0 filtered)
+Number of warnings :    0 (   0 filtered)
+Number of infos    :    0 (   0 filtered)
+

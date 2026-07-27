@@ -1,0 +1,3204 @@
+Release 6.3.03i - xst G.38
+Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+--> 
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Compilation
+  3) HDL Analysis
+  4) HDL Synthesis
+  5) Advanced HDL Synthesis
+     5.1) HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Final Report
+     7.1) Device utilization summary
+     7.2) TIMING REPORT
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input File Name                    : xst_waveform_generator_w_transposed_w_analog_clk_wrapper.prj
+Input Format                       : mixed
+Synthesis Constraint File          : waveform_generator_w_transposed_w_analog_clk_wrapper.xcf
+
+---- Target Parameters
+Output File Name                   : waveform_generator_w_transposed_w_analog_clk_wrapper.ngc
+Output Format                      : NGC
+Target Device                      : xc3s400-4pq208
+
+---- Source Options
+Entity Name                        : waveform_generator_w_transposed_w_analog_clk_wrapper
+Top Module Name                    : waveform_generator_w_transposed_w_analog_clk_wrapper
+
+---- Target Options
+Add IO Buffers                     : YES
+
+---- General Options
+Keep Hierarchy                     : NO
+Bus Delimiter                      : ()
+Hierarchy Separator                : /
+Write Timing Constraints           : yes
+
+=========================================================================
+
+WARNING:Xst:29 - Optimization Effort not specified
+The following parameters have been added:
+Optimization Goal                  : SPEED
+Optimization Effort                : 1
+
+=========================================================================
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+Compiling vhdl file C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/conv_pkg.vhd in Library work.
+Compiling vhdl file C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd in Library work.
+Entity <srl17e> (Architecture <structural>) compiled.
+Entity <synth_reg> (Architecture <structural>) compiled.
+Entity <synth_reg_reg> (Architecture <behav>) compiled.
+Entity <single_reg_w_init> (Architecture <structural>) compiled.
+Entity <synth_reg_w_init> (Architecture <structural>) compiled.
+Entity <xlclkprobe> (Architecture <behavior>) compiled.
+Entity <xlsl2slv> (Architecture <behavior>) compiled.
+Entity <xlslv2sl> (Architecture <behavior>) compiled.
+Entity <xlslicer> (Architecture <behavior>) compiled.
+Entity <xlcast> (Architecture <behavior>) compiled.
+Entity <waveform_generator_w_transposed_w_analog_concat> (Architecture <structural>) compiled.
+Entity <xlconstant> (Architecture <behavior>) compiled.
+Entity <convert_func_call> (Architecture <behavior>) compiled.
+Entity <xlconvert> (Architecture <behavior>) compiled.
+Entity <xlinv> (Architecture <dataflow>) compiled.
+Entity <xlregister> (Architecture <behavior>) compiled.
+Entity <xlslice> (Architecture <behavior>) compiled.
+Entity <waveform_generator_w_transposed_w_analog_adc1_p160_analog1> (Architecture <structural>) compiled.
+Entity <waveform_generator_w_transposed_w_analog_phase_accumulator> (Architecture <behavior>) compiled.
+Entity <xlrelational> (Architecture <behavior>) compiled.
+Entity <waveform_generator_w_transposed_w_analog_phase_accumulator_x_0> (Architecture <structural>) compiled.
+Entity <waveform_generator_w_transposed_w_analog_waveform_storage_rom> (Architecture <behavior>) compiled.
+Entity <waveform_generator_w_transposed_w_analog_arbitrary_waveform_gen> (Architecture <structural>) compiled.
+Entity <DAC902_P160> (Architecture <Behavioral>) compiled.
+Entity <waveform_generator_w_transposed_w_analog_dac1_p160_analog_black_box_wrapper> (Architecture <structural>) compiled.
+Entity <xlusamp> (Architecture <struct>) compiled.
+Entity <waveform_generator_w_transposed_w_analog_dac1_p160_analog> (Architecture <structural>) compiled.
+Entity <synth_addsub> (Architecture <behavior>) compiled.
+Entity <waveform_generator_w_transposed_w_analog_addsub> (Architecture <behavior>) compiled.
+Entity <waveform_generator_w_transposed_w_analog_mult> (Architecture <behavior>) compiled.
+Entity <waveform_generator_w_transposed_w_analog_subsystem> (Architecture <structural>) compiled.
+Entity <waveform_generator_w_transposed_w_analog_subsystem1> (Architecture <structural>) compiled.
+Entity <waveform_generator_w_transposed_w_analog_subsystem10> (Architecture <structural>) compiled.
+Entity <waveform_generator_w_transposed_w_analog_subsystem2> (Architecture <structural>) compiled.
+Entity <waveform_generator_w_transposed_w_analog_subsystem3> (Architecture <structural>) compiled.
+Entity <waveform_generator_w_transposed_w_analog_subsystem4> (Architecture <structural>) compiled.
+Entity <waveform_generator_w_transposed_w_analog_subsystem5> (Architecture <structural>) compiled.
+Entity <waveform_generator_w_transposed_w_analog_subsystem6> (Architecture <structural>) compiled.
+Entity <waveform_generator_w_transposed_w_analog_subsystem7> (Architecture <structural>) compiled.
+Entity <waveform_generator_w_transposed_w_analog_subsystem8> (Architecture <structural>) compiled.
+Entity <waveform_generator_w_transposed_w_analog_subsystem9> (Architecture <structural>) compiled.
+Entity <waveform_generator_w_transposed_w_analog_transposed_fir_11> (Architecture <structural>) compiled.
+Entity <waveform_generator_w_transposed_w_analog> (Architecture <structural>) compiled.
+Compiling vhdl file C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_clk_wrapper.vhd in Library work.
+Entity <xlclockdriver> (Architecture <behavior>) compiled.
+Entity <xlclockgenerator> (Architecture <structural>) compiled.
+Entity <waveform_generator_w_transposed_w_analog_clock_driver> (Architecture <structural>) compiled.
+Entity <waveform_generator_w_transposed_w_analog_clk_wrapper> (Architecture <structural>) compiled.
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+Analyzing Entity <waveform_generator_w_transposed_w_analog_clk_wrapper> (Architecture <structural>).
+WARNING:Xst:753 - C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_clk_wrapper.vhd line 789: Unconnected output port 'fakeoutforxst' of component 'xlclkprobe'.
+Entity <waveform_generator_w_transposed_w_analog_clk_wrapper> analyzed. Unit <waveform_generator_w_transposed_w_analog_clk_wrapper> generated.
+
+Analyzing Entity <waveform_generator_w_transposed_w_analog_clock_driver> (Architecture <structural>).
+WARNING:Xst:1542 - C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_clk_wrapper.vhd line 609: No default binding for component: <xlclockdriver>. Generic <pipeline_regs> is not on the component.
+WARNING:Xst:753 - C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_clk_wrapper.vhd line 609: Unconnected output port 'clr' of component 'xlclockdriver'.
+WARNING:Xst:1542 - C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_clk_wrapper.vhd line 622: No default binding for component: <xlclockdriver>. Generic <pipeline_regs> is not on the component.
+WARNING:Xst:753 - C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_clk_wrapper.vhd line 622: Unconnected output port 'clr' of component 'xlclockdriver'.
+Entity <waveform_generator_w_transposed_w_analog_clock_driver> analyzed. Unit <waveform_generator_w_transposed_w_analog_clock_driver> generated.
+
+Analyzing generic Entity <xlclockdriver> (Architecture <behavior>).
+	log_2_period = 1
+	period = 1
+	use_bufg = 0
+Entity <xlclockdriver> analyzed. Unit <xlclockdriver> generated.
+
+Analyzing generic Entity <synth_reg_w_init> (Architecture <structural>).
+	width = 1
+	init_index = 0
+	init_value = <u>0000
+	latency = 1
+Entity <synth_reg_w_init> analyzed. Unit <synth_reg_w_init> generated.
+
+Analyzing generic Entity <single_reg_w_init> (Architecture <structural>).
+	width = 1
+	init_index = 0
+	init_value = <u>0000
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <single_reg_w_init> analyzed. Unit <single_reg_w_init> generated.
+
+Analyzing generic Entity <xlclockdriver> (Architecture <behavior>).
+	log_2_period = 2
+	period = 2
+	use_bufg = 0
+Entity <xlclockdriver> analyzed. Unit <xlclockdriver0> generated.
+
+Analyzing generic Entity <synth_reg_w_init> (Architecture <structural>).
+	width = 1
+	init_index = 1
+	init_value = <u>0000
+	latency = 1
+Entity <synth_reg_w_init> analyzed. Unit <synth_reg_w_init1> generated.
+
+Analyzing generic Entity <single_reg_w_init> (Architecture <structural>).
+	width = 1
+	init_index = 1
+	init_value = <u>0000
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <single_reg_w_init> analyzed. Unit <single_reg_w_init2> generated.
+
+Analyzing Entity <waveform_generator_w_transposed_w_analog> (Architecture <structural>).
+WARNING:Xst:37 - Unknown property "syn_noprune".
+WARNING:Xst:37 - Unknown property "dont_touch".
+WARNING:Xst:766 - C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd line 7968: Generating a Black Box for component <waveform_generator_w_transposed_w_analog_chipscope>.
+Entity <waveform_generator_w_transposed_w_analog> analyzed. Unit <waveform_generator_w_transposed_w_analog> generated.
+
+Analyzing Entity <waveform_generator_w_transposed_w_analog_adc1_p160_analog1> (Architecture <structural>).
+Entity <waveform_generator_w_transposed_w_analog_adc1_p160_analog1> analyzed. Unit <waveform_generator_w_transposed_w_analog_adc1_p160_analog1> generated.
+
+Analyzing generic Entity <waveform_generator_w_transposed_w_analog_concat> (Architecture <structural>).
+	din0_width = 1
+	din0_bin_pt = 0
+	din0_arith = 1
+	din1_width = 11
+	din1_bin_pt = 0
+	din1_arith = 1
+	dout_width = 12
+	dout_bin_pt = 0
+	dout_arith = 1
+Entity <waveform_generator_w_transposed_w_analog_concat> analyzed. Unit <waveform_generator_w_transposed_w_analog_concat> generated.
+
+Analyzing generic Entity <xlconstant> (Architecture <behavior>).
+	const_val = <u>0
+	dout_width = 1
+	dout_bin_pt = 0
+	dout_arith = 1
+Entity <xlconstant> analyzed. Unit <xlconstant> generated.
+
+Analyzing generic Entity <xlconvert> (Architecture <behavior>).
+	din_width = 1
+	din_bin_pt = 0
+	din_arith = 1
+	dout_width = 1
+	dout_bin_pt = 0
+	dout_arith = 1
+	bool_conversion = 0
+	latency = 0
+	quantization = 1
+	overflow = 1
+Entity <xlconvert> analyzed. Unit <xlconvert> generated.
+
+Analyzing generic Entity <convert_func_call> (Architecture <behavior>).
+	din_width = 1
+	din_bin_pt = 0
+	din_arith = 1
+	dout_width = 1
+	dout_bin_pt = 0
+	dout_arith = 1
+	quantization = 1
+	overflow = 1
+Entity <convert_func_call> analyzed. Unit <convert_func_call> generated.
+
+Analyzing generic Entity <xlinv> (Architecture <dataflow>).
+	din_width = 1
+	din_bin_pt = 0
+	din_arith = 1
+	dout_width = 1
+	dout_bin_pt = 0
+	dout_arith = 1
+	en_width = 1
+	en_bin_pt = 0
+	en_arith = 1
+	latency = 0
+Entity <xlinv> analyzed. Unit <xlinv> generated.
+
+Analyzing generic Entity <xlslice> (Architecture <behavior>).
+	new_msb = 10
+	new_lsb = 0
+	din_width = 12
+	din_bin_pt = 0
+	din_arith = 1
+	dout_width = 11
+	dout_bin_pt = 0
+	dout_arith = 1
+Entity <xlslice> analyzed. Unit <xlslice> generated.
+
+Analyzing generic Entity <xlslice> (Architecture <behavior>).
+	new_msb = 11
+	new_lsb = 11
+	din_width = 12
+	din_bin_pt = 0
+	din_arith = 1
+	dout_width = 1
+	dout_bin_pt = 0
+	dout_arith = 1
+Entity <xlslice> analyzed. Unit <xlslice3> generated.
+
+Analyzing generic Entity <xlregister> (Architecture <behavior>).
+	d_width = 1
+	d_bin_pt = 0
+	d_arith = 1
+	rst_width = 1
+	rst_bin_pt = 0
+	en_width = 1
+	en_bin_pt = 0
+	en_arith = 1
+	rst_arith = 1
+	q_width = 1
+	q_bin_pt = 0
+	q_arith = 1
+	init_value = <u>0
+Entity <xlregister> analyzed. Unit <xlregister> generated.
+
+Analyzing generic Entity <synth_reg_w_init> (Architecture <structural>).
+	width = 1
+	init_index = 2
+	init_value = <u>0
+	latency = 1
+Entity <synth_reg_w_init> analyzed. Unit <synth_reg_w_init5> generated.
+
+Analyzing generic Entity <single_reg_w_init> (Architecture <structural>).
+	width = 1
+	init_index = 2
+	init_value = <u>0
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <single_reg_w_init> analyzed. Unit <single_reg_w_init6> generated.
+
+Analyzing generic Entity <xlregister> (Architecture <behavior>).
+	d_width = 12
+	d_bin_pt = 0
+	d_arith = 1
+	rst_width = 1
+	rst_bin_pt = 0
+	en_width = 1
+	en_bin_pt = 0
+	en_arith = 1
+	rst_arith = 1
+	q_width = 12
+	q_bin_pt = 0
+	q_arith = 1
+	init_value = <u>000000000000
+Entity <xlregister> analyzed. Unit <xlregister4> generated.
+
+Analyzing generic Entity <synth_reg_w_init> (Architecture <structural>).
+	width = 12
+	init_index = 2
+	init_value = <u>000000000000
+	latency = 1
+Entity <synth_reg_w_init> analyzed. Unit <synth_reg_w_init7> generated.
+
+Analyzing generic Entity <single_reg_w_init> (Architecture <structural>).
+	width = 12
+	init_index = 2
+	init_value = <u>000000000000
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <single_reg_w_init> analyzed. Unit <single_reg_w_init8> generated.
+
+Analyzing generic Entity <xlcast> (Architecture <behavior>).
+	din_width = 12
+	din_bin_pt = 0
+	din_arith = 1
+	dout_width = 12
+	dout_bin_pt = 12
+	dout_arith = 2
+Entity <xlcast> analyzed. Unit <xlcast> generated.
+
+Analyzing generic Entity <xlsl2slv> (Architecture <behavior>).
+	dout_width = 1
+	dout_bin_pt = 0
+	dout_arith = 1
+Entity <xlsl2slv> analyzed. Unit <xlsl2slv> generated.
+
+Analyzing generic Entity <xlslv2sl> (Architecture <behavior>).
+	din_width = 1
+	din_bin_pt = 0
+	din_arith = 1
+Entity <xlslv2sl> analyzed. Unit <xlslv2sl> generated.
+
+Analyzing Entity <waveform_generator_w_transposed_w_analog_arbitrary_waveform_gen> (Architecture <structural>).
+Entity <waveform_generator_w_transposed_w_analog_arbitrary_waveform_gen> analyzed. Unit <waveform_generator_w_transposed_w_analog_arbitrary_waveform_gen> generated.
+
+Analyzing Entity <waveform_generator_w_transposed_w_analog_phase_accumulator_x_0> (Architecture <structural>).
+Entity <waveform_generator_w_transposed_w_analog_phase_accumulator_x_0> analyzed. Unit <waveform_generator_w_transposed_w_analog_phase_accumulator_x_0> generated.
+
+Analyzing generic Entity <xlconstant> (Architecture <behavior>).
+	const_val = <u>11000110
+	dout_width = 8
+	dout_bin_pt = 0
+	dout_arith = 1
+Entity <xlconstant> analyzed. Unit <xlconstant10> generated.
+
+Analyzing generic Entity <waveform_generator_w_transposed_w_analog_phase_accumulator> (Architecture <behavior>).
+	core_name0 = "accumulator_spartan3_7_0_2c941b68774eb9ea"
+	b_width = 6
+	b_bin_pt = 0
+	b_arith = 1
+	q_width = 8
+	q_bin_pt = 0
+	q_arith = 1
+	en_arith = 1
+	en_bin_pt = 0
+	en_width = 1
+	rst_arith = 1
+	rst_bin_pt = 0
+	rst_width = 1
+	c_b_width = 6
+	c_b_type = 1
+	c_out_width = 8
+	c_add_mode = 0
+	c_scale = 0
+	c_high_bit = 7
+	c_saturate = 0
+	c_has_sclr = 1
+	c_has_bypass = 0
+	c_enable_rlocs = 0
+	latency = 1
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <waveform_generator_w_transposed_w_analog_phase_accumulator> analyzed. Unit <waveform_generator_w_transposed_w_analog_phase_accumulator> generated.
+
+Analyzing generic Entity <xlrelational> (Architecture <behavior>).
+	a_width = 8
+	a_bin_pt = 0
+	a_arith = 1
+	b_width = 8
+	b_bin_pt = 0
+	b_arith = 1
+	dout_width = 1
+	dout_bin_pt = 0
+	dout_arith = 1
+	en_width = 1
+	en_bin_pt = 0
+	en_arith = 1
+	full_width = 9
+	full_arith = 1
+	full_bin_pt = 0
+	latency = 1
+	operator_type = 0
+Entity <xlrelational> analyzed. Unit <xlrelational> generated.
+
+Analyzing generic Entity <synth_reg> (Architecture <structural>).
+	width = 1
+	latency = 1
+Entity <synth_reg> analyzed. Unit <synth_reg> generated.
+
+Analyzing generic Entity <srl17e> (Architecture <structural>).
+	width = 1
+	latency = 1
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <srl17e> analyzed. Unit <srl17e> generated.
+
+Analyzing generic Entity <xlconstant> (Architecture <behavior>).
+	const_val = <u>000001
+	dout_width = 6
+	dout_bin_pt = 0
+	dout_arith = 1
+Entity <xlconstant> analyzed. Unit <xlconstant9> generated.
+
+Analyzing generic Entity <waveform_generator_w_transposed_w_analog_waveform_storage_rom> (Architecture <behavior>).
+	core_name0 = "single_port_block_memory_spartan3_6_1_fb2a50423c3e3c95"
+	latency = 1
+	c_sinit_value = "0"
+	c_has_sinit = 0
+	uid = 0
+	c_width = 12
+	c_address_width = 8
+	c_depth = 200
+	c_pipe_stages = 0
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <waveform_generator_w_transposed_w_analog_waveform_storage_rom> analyzed. Unit <waveform_generator_w_transposed_w_analog_waveform_storage_rom> generated.
+
+Analyzing Entity <waveform_generator_w_transposed_w_analog_dac1_p160_analog> (Architecture <structural>).
+WARNING:Xst:37 - Unknown property "syn_noprune".
+WARNING:Xst:37 - Unknown property "dont_touch".
+Entity <waveform_generator_w_transposed_w_analog_dac1_p160_analog> analyzed. Unit <waveform_generator_w_transposed_w_analog_dac1_p160_analog> generated.
+
+Analyzing Entity <waveform_generator_w_transposed_w_analog_dac1_p160_analog_black_box_wrapper> (Architecture <structural>).
+WARNING:Xst:37 - Unknown property "syn_noprune".
+WARNING:Xst:37 - Unknown property "dont_touch".
+Entity <waveform_generator_w_transposed_w_analog_dac1_p160_analog_black_box_wrapper> analyzed. Unit <waveform_generator_w_transposed_w_analog_dac1_p160_analog_black_box_wrapper> generated.
+
+Analyzing Entity <DAC902_P160> (Architecture <behavioral>).
+Entity <DAC902_P160> analyzed. Unit <DAC902_P160> generated.
+
+Analyzing generic Entity <xlusamp> (Architecture <struct>).
+	d_width = 12
+	d_bin_pt = 11
+	d_arith = 2
+	q_width = 12
+	q_bin_pt = 11
+	q_arith = 2
+	copy_samples = 1
+Entity <xlusamp> analyzed. Unit <xlusamp> generated.
+
+Analyzing Entity <waveform_generator_w_transposed_w_analog_transposed_fir_11> (Architecture <structural>).
+Entity <waveform_generator_w_transposed_w_analog_transposed_fir_11> analyzed. Unit <waveform_generator_w_transposed_w_analog_transposed_fir_11> generated.
+
+Analyzing generic Entity <xlconstant> (Architecture <behavior>).
+	const_val = <u>00
+	dout_width = 2
+	dout_bin_pt = 1
+	dout_arith = 2
+Entity <xlconstant> analyzed. Unit <xlconstant11> generated.
+
+Analyzing generic Entity <xlconvert> (Architecture <behavior>).
+	din_width = 35
+	din_bin_pt = 22
+	din_arith = 2
+	dout_width = 12
+	dout_bin_pt = 11
+	dout_arith = 2
+	bool_conversion = 0
+	latency = 0
+	quantization = 1
+	overflow = 2
+Entity <xlconvert> analyzed. Unit <xlconvert12> generated.
+
+Analyzing generic Entity <convert_func_call> (Architecture <behavior>).
+	din_width = 35
+	din_bin_pt = 22
+	din_arith = 2
+	dout_width = 12
+	dout_bin_pt = 11
+	dout_arith = 2
+	quantization = 1
+	overflow = 2
+Entity <convert_func_call> analyzed. Unit <convert_func_call13> generated.
+
+Analyzing Entity <waveform_generator_w_transposed_w_analog_subsystem> (Architecture <structural>).
+WARNING:Xst:752 - C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd line 4544: Unconnected input port 'c_in' of component 'waveform_generator_w_transposed_w_analog_addsub' is tied to default value.
+WARNING:Xst:753 - C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd line 4544: Unconnected output port 'c_out' of component 'waveform_generator_w_transposed_w_analog_addsub'.
+Entity <waveform_generator_w_transposed_w_analog_subsystem> analyzed. Unit <waveform_generator_w_transposed_w_analog_subsystem> generated.
+
+Analyzing generic Entity <waveform_generator_w_transposed_w_analog_addsub> (Architecture <behavior>).
+	core_name0 = "adder_subtracter_spartan3_7_0_dd300a6a577a9d28"
+	a_width = 24
+	a_bin_pt = 22
+	a_arith = 2
+	c_in_width = 16
+	c_in_bin_pt = 4
+	c_in_arith = 1
+	c_out_width = 16
+	c_out_bin_pt = 4
+	c_out_arith = 1
+	b_width = 2
+	b_bin_pt = 1
+	b_arith = 2
+	s_width = 25
+	s_bin_pt = 22
+	s_arith = 2
+	rst_width = 1
+	rst_bin_pt = 0
+	rst_arith = 1
+	en_width = 1
+	en_bin_pt = 0
+	en_arith = 1
+	full_s_width = 25
+	full_s_arith = 2
+	mode = 1
+	extra_registers = 0
+	latency = 0
+	quantization = 1
+	overflow = 1
+	c_a_width = 25
+	c_b_width = 25
+	c_a_type = 0
+	c_b_type = 0
+	c_add_mode = 0
+	c_has_s = 1
+	c_has_q = 0
+	c_has_sclr = 0
+	c_has_ce = 0
+	c_latency = 0
+	c_output_width = 25
+	c_enable_rlocs = 1
+	c_has_c_in = 0
+	c_has_b_in = 0
+	c_has_c_out = 0
+	c_has_q_c_out = 0
+	c_has_b_out = 0
+	c_has_q_b_out = 0
+	c_has_q_ovfl = 0
+	c_has_ovfl = 0
+	core = <u>1
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <waveform_generator_w_transposed_w_analog_addsub> analyzed. Unit <waveform_generator_w_transposed_w_analog_addsub> generated.
+
+Analyzing generic Entity <xlconstant> (Architecture <behavior>).
+	const_val = <u>000001010001
+	dout_width = 12
+	dout_bin_pt = 11
+	dout_arith = 2
+Entity <xlconstant> analyzed. Unit <xlconstant14> generated.
+
+Analyzing generic Entity <waveform_generator_w_transposed_w_analog_mult> (Architecture <behavior>).
+	core_name0 = "multiplier_spartan3_7_0_5939b28e5fa10f32"
+	a_width = 12
+	a_bin_pt = 11
+	a_arith = 2
+	b_width = 12
+	b_bin_pt = 11
+	b_arith = 2
+	p_width = 24
+	p_bin_pt = 22
+	p_arith = 2
+	rst_width = 1
+	rst_bin_pt = 0
+	rst_arith = 1
+	en_width = 1
+	en_bin_pt = 0
+	en_arith = 1
+	latency = 3
+	quantization = 1
+	overflow = 1
+	extra_registers = 0
+	c_a_width = 12
+	c_b_width = 12
+	c_type = 0
+	c_a_type = 0
+	c_b_type = 0
+	c_pipelined = 1
+	bram_addr_width = 4
+	c_baat = 12
+	c_mult_type = 0
+	c_use_luts = 1
+	c_has_q = 0
+	c_has_nd = 0
+	c_has_o = 1
+	c_has_ce = 1
+	oversample = 1
+	multsign = 2
+	c_enable_rlocs = 1
+	c_reg_inputs = 0
+	c_output_hold = 0
+	c_output_width = 24
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <waveform_generator_w_transposed_w_analog_mult> analyzed. Unit <waveform_generator_w_transposed_w_analog_mult> generated.
+
+Analyzing generic Entity <xlregister> (Architecture <behavior>).
+	d_width = 25
+	d_bin_pt = 22
+	d_arith = 2
+	rst_width = 1
+	rst_bin_pt = 0
+	en_width = 1
+	en_bin_pt = 0
+	en_arith = 1
+	rst_arith = 1
+	q_width = 25
+	q_bin_pt = 22
+	q_arith = 2
+	init_value = <u>0000000000000000000000000
+Entity <xlregister> analyzed. Unit <xlregister15> generated.
+
+Analyzing generic Entity <synth_reg_w_init> (Architecture <structural>).
+	width = 25
+	init_index = 2
+	init_value = <u>0000000000000000000000000
+	latency = 1
+Entity <synth_reg_w_init> analyzed. Unit <synth_reg_w_init16> generated.
+
+Analyzing generic Entity <single_reg_w_init> (Architecture <structural>).
+	width = 25
+	init_index = 2
+	init_value = <u>0000000000000000000000000
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <single_reg_w_init> analyzed. Unit <single_reg_w_init17> generated.
+
+Analyzing Entity <waveform_generator_w_transposed_w_analog_subsystem1> (Architecture <structural>).
+WARNING:Xst:752 - C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd line 4831: Unconnected input port 'c_in' of component 'waveform_generator_w_transposed_w_analog_addsub' is tied to default value.
+WARNING:Xst:753 - C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd line 4831: Unconnected output port 'c_out' of component 'waveform_generator_w_transposed_w_analog_addsub'.
+Entity <waveform_generator_w_transposed_w_analog_subsystem1> analyzed. Unit <waveform_generator_w_transposed_w_analog_subsystem1> generated.
+
+Analyzing generic Entity <waveform_generator_w_transposed_w_analog_addsub> (Architecture <behavior>).
+	core_name0 = "adder_subtracter_spartan3_7_0_b0393b040a7a2239"
+	a_width = 24
+	a_bin_pt = 22
+	a_arith = 2
+	c_in_width = 16
+	c_in_bin_pt = 4
+	c_in_arith = 1
+	c_out_width = 16
+	c_out_bin_pt = 4
+	c_out_arith = 1
+	b_width = 25
+	b_bin_pt = 22
+	b_arith = 2
+	s_width = 26
+	s_bin_pt = 22
+	s_arith = 2
+	rst_width = 1
+	rst_bin_pt = 0
+	rst_arith = 1
+	en_width = 1
+	en_bin_pt = 0
+	en_arith = 1
+	full_s_width = 26
+	full_s_arith = 2
+	mode = 1
+	extra_registers = 0
+	latency = 0
+	quantization = 1
+	overflow = 1
+	c_a_width = 26
+	c_b_width = 26
+	c_a_type = 0
+	c_b_type = 0
+	c_add_mode = 0
+	c_has_s = 1
+	c_has_q = 0
+	c_has_sclr = 0
+	c_has_ce = 0
+	c_latency = 0
+	c_output_width = 26
+	c_enable_rlocs = 1
+	c_has_c_in = 0
+	c_has_b_in = 0
+	c_has_c_out = 0
+	c_has_q_c_out = 0
+	c_has_b_out = 0
+	c_has_q_b_out = 0
+	c_has_q_ovfl = 0
+	c_has_ovfl = 0
+	core = <u>1
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <waveform_generator_w_transposed_w_analog_addsub> analyzed. Unit <waveform_generator_w_transposed_w_analog_addsub18> generated.
+
+Analyzing generic Entity <xlconstant> (Architecture <behavior>).
+	const_val = <u>000100011000
+	dout_width = 12
+	dout_bin_pt = 11
+	dout_arith = 2
+Entity <xlconstant> analyzed. Unit <xlconstant19> generated.
+
+Analyzing generic Entity <xlregister> (Architecture <behavior>).
+	d_width = 26
+	d_bin_pt = 22
+	d_arith = 2
+	rst_width = 1
+	rst_bin_pt = 0
+	en_width = 1
+	en_bin_pt = 0
+	en_arith = 1
+	rst_arith = 1
+	q_width = 26
+	q_bin_pt = 22
+	q_arith = 2
+	init_value = <u>00000000000000000000000000
+Entity <xlregister> analyzed. Unit <xlregister20> generated.
+
+Analyzing generic Entity <synth_reg_w_init> (Architecture <structural>).
+	width = 26
+	init_index = 2
+	init_value = <u>00000000000000000000000000
+	latency = 1
+Entity <synth_reg_w_init> analyzed. Unit <synth_reg_w_init21> generated.
+
+Analyzing generic Entity <single_reg_w_init> (Architecture <structural>).
+	width = 26
+	init_index = 2
+	init_value = <u>00000000000000000000000000
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <single_reg_w_init> analyzed. Unit <single_reg_w_init22> generated.
+
+Analyzing Entity <waveform_generator_w_transposed_w_analog_subsystem10> (Architecture <structural>).
+WARNING:Xst:752 - C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd line 5118: Unconnected input port 'c_in' of component 'waveform_generator_w_transposed_w_analog_addsub' is tied to default value.
+WARNING:Xst:753 - C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd line 5118: Unconnected output port 'c_out' of component 'waveform_generator_w_transposed_w_analog_addsub'.
+Entity <waveform_generator_w_transposed_w_analog_subsystem10> analyzed. Unit <waveform_generator_w_transposed_w_analog_subsystem10> generated.
+
+Analyzing generic Entity <waveform_generator_w_transposed_w_analog_addsub> (Architecture <behavior>).
+	core_name0 = "adder_subtracter_spartan3_7_0_6aefb676aff84104"
+	a_width = 24
+	a_bin_pt = 22
+	a_arith = 2
+	c_in_width = 16
+	c_in_bin_pt = 4
+	c_in_arith = 1
+	c_out_width = 16
+	c_out_bin_pt = 4
+	c_out_arith = 1
+	b_width = 33
+	b_bin_pt = 22
+	b_arith = 2
+	s_width = 34
+	s_bin_pt = 22
+	s_arith = 2
+	rst_width = 1
+	rst_bin_pt = 0
+	rst_arith = 1
+	en_width = 1
+	en_bin_pt = 0
+	en_arith = 1
+	full_s_width = 34
+	full_s_arith = 2
+	mode = 1
+	extra_registers = 0
+	latency = 0
+	quantization = 1
+	overflow = 1
+	c_a_width = 34
+	c_b_width = 34
+	c_a_type = 0
+	c_b_type = 0
+	c_add_mode = 0
+	c_has_s = 1
+	c_has_q = 0
+	c_has_sclr = 0
+	c_has_ce = 0
+	c_latency = 0
+	c_output_width = 34
+	c_enable_rlocs = 1
+	c_has_c_in = 0
+	c_has_b_in = 0
+	c_has_c_out = 0
+	c_has_q_c_out = 0
+	c_has_b_out = 0
+	c_has_q_b_out = 0
+	c_has_q_ovfl = 0
+	c_has_ovfl = 0
+	core = <u>1
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <waveform_generator_w_transposed_w_analog_addsub> analyzed. Unit <waveform_generator_w_transposed_w_analog_addsub23> generated.
+
+Analyzing generic Entity <xlregister> (Architecture <behavior>).
+	d_width = 34
+	d_bin_pt = 22
+	d_arith = 2
+	rst_width = 1
+	rst_bin_pt = 0
+	en_width = 1
+	en_bin_pt = 0
+	en_arith = 1
+	rst_arith = 1
+	q_width = 34
+	q_bin_pt = 22
+	q_arith = 2
+	init_value = <u>0000000000000000000000000000000000
+Entity <xlregister> analyzed. Unit <xlregister24> generated.
+
+Analyzing generic Entity <synth_reg_w_init> (Architecture <structural>).
+	width = 34
+	init_index = 2
+	init_value = <u>0000000000000000000000000000000000
+	latency = 1
+Entity <synth_reg_w_init> analyzed. Unit <synth_reg_w_init25> generated.
+
+Analyzing generic Entity <single_reg_w_init> (Architecture <structural>).
+	width = 34
+	init_index = 2
+	init_value = <u>0000000000000000000000000000000000
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <single_reg_w_init> analyzed. Unit <single_reg_w_init26> generated.
+
+Analyzing Entity <waveform_generator_w_transposed_w_analog_subsystem2> (Architecture <structural>).
+WARNING:Xst:752 - C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd line 5405: Unconnected input port 'c_in' of component 'waveform_generator_w_transposed_w_analog_addsub' is tied to default value.
+WARNING:Xst:753 - C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd line 5405: Unconnected output port 'c_out' of component 'waveform_generator_w_transposed_w_analog_addsub'.
+Entity <waveform_generator_w_transposed_w_analog_subsystem2> analyzed. Unit <waveform_generator_w_transposed_w_analog_subsystem2> generated.
+
+Analyzing generic Entity <waveform_generator_w_transposed_w_analog_addsub> (Architecture <behavior>).
+	core_name0 = "adder_subtracter_spartan3_7_0_286987786e60d22f"
+	a_width = 24
+	a_bin_pt = 22
+	a_arith = 2
+	c_in_width = 16
+	c_in_bin_pt = 4
+	c_in_arith = 1
+	c_out_width = 16
+	c_out_bin_pt = 4
+	c_out_arith = 1
+	b_width = 26
+	b_bin_pt = 22
+	b_arith = 2
+	s_width = 27
+	s_bin_pt = 22
+	s_arith = 2
+	rst_width = 1
+	rst_bin_pt = 0
+	rst_arith = 1
+	en_width = 1
+	en_bin_pt = 0
+	en_arith = 1
+	full_s_width = 27
+	full_s_arith = 2
+	mode = 1
+	extra_registers = 0
+	latency = 0
+	quantization = 1
+	overflow = 1
+	c_a_width = 27
+	c_b_width = 27
+	c_a_type = 0
+	c_b_type = 0
+	c_add_mode = 0
+	c_has_s = 1
+	c_has_q = 0
+	c_has_sclr = 0
+	c_has_ce = 0
+	c_latency = 0
+	c_output_width = 27
+	c_enable_rlocs = 1
+	c_has_c_in = 0
+	c_has_b_in = 0
+	c_has_c_out = 0
+	c_has_q_c_out = 0
+	c_has_b_out = 0
+	c_has_q_b_out = 0
+	c_has_q_ovfl = 0
+	c_has_ovfl = 0
+	core = <u>1
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <waveform_generator_w_transposed_w_analog_addsub> analyzed. Unit <waveform_generator_w_transposed_w_analog_addsub27> generated.
+
+Analyzing generic Entity <xlconstant> (Architecture <behavior>).
+	const_val = <u>000100111101
+	dout_width = 12
+	dout_bin_pt = 11
+	dout_arith = 2
+Entity <xlconstant> analyzed. Unit <xlconstant28> generated.
+
+Analyzing generic Entity <xlregister> (Architecture <behavior>).
+	d_width = 27
+	d_bin_pt = 22
+	d_arith = 2
+	rst_width = 1
+	rst_bin_pt = 0
+	en_width = 1
+	en_bin_pt = 0
+	en_arith = 1
+	rst_arith = 1
+	q_width = 27
+	q_bin_pt = 22
+	q_arith = 2
+	init_value = <u>000000000000000000000000000
+Entity <xlregister> analyzed. Unit <xlregister29> generated.
+
+Analyzing generic Entity <synth_reg_w_init> (Architecture <structural>).
+	width = 27
+	init_index = 2
+	init_value = <u>000000000000000000000000000
+	latency = 1
+Entity <synth_reg_w_init> analyzed. Unit <synth_reg_w_init30> generated.
+
+Analyzing generic Entity <single_reg_w_init> (Architecture <structural>).
+	width = 27
+	init_index = 2
+	init_value = <u>000000000000000000000000000
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <single_reg_w_init> analyzed. Unit <single_reg_w_init31> generated.
+
+Analyzing Entity <waveform_generator_w_transposed_w_analog_subsystem3> (Architecture <structural>).
+WARNING:Xst:752 - C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd line 5692: Unconnected input port 'c_in' of component 'waveform_generator_w_transposed_w_analog_addsub' is tied to default value.
+WARNING:Xst:753 - C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd line 5692: Unconnected output port 'c_out' of component 'waveform_generator_w_transposed_w_analog_addsub'.
+Entity <waveform_generator_w_transposed_w_analog_subsystem3> analyzed. Unit <waveform_generator_w_transposed_w_analog_subsystem3> generated.
+
+Analyzing generic Entity <waveform_generator_w_transposed_w_analog_addsub> (Architecture <behavior>).
+	core_name0 = "adder_subtracter_spartan3_7_0_a797869ef7c4506c"
+	a_width = 24
+	a_bin_pt = 22
+	a_arith = 2
+	c_in_width = 16
+	c_in_bin_pt = 4
+	c_in_arith = 1
+	c_out_width = 16
+	c_out_bin_pt = 4
+	c_out_arith = 1
+	b_width = 27
+	b_bin_pt = 22
+	b_arith = 2
+	s_width = 28
+	s_bin_pt = 22
+	s_arith = 2
+	rst_width = 1
+	rst_bin_pt = 0
+	rst_arith = 1
+	en_width = 1
+	en_bin_pt = 0
+	en_arith = 1
+	full_s_width = 28
+	full_s_arith = 2
+	mode = 1
+	extra_registers = 0
+	latency = 0
+	quantization = 1
+	overflow = 1
+	c_a_width = 28
+	c_b_width = 28
+	c_a_type = 0
+	c_b_type = 0
+	c_add_mode = 0
+	c_has_s = 1
+	c_has_q = 0
+	c_has_sclr = 0
+	c_has_ce = 0
+	c_latency = 0
+	c_output_width = 28
+	c_enable_rlocs = 1
+	c_has_c_in = 0
+	c_has_b_in = 0
+	c_has_c_out = 0
+	c_has_q_c_out = 0
+	c_has_b_out = 0
+	c_has_q_b_out = 0
+	c_has_q_ovfl = 0
+	c_has_ovfl = 0
+	core = <u>1
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <waveform_generator_w_transposed_w_analog_addsub> analyzed. Unit <waveform_generator_w_transposed_w_analog_addsub32> generated.
+
+Analyzing generic Entity <xlconstant> (Architecture <behavior>).
+	const_val = <u>000000010100
+	dout_width = 12
+	dout_bin_pt = 11
+	dout_arith = 2
+Entity <xlconstant> analyzed. Unit <xlconstant33> generated.
+
+Analyzing generic Entity <xlregister> (Architecture <behavior>).
+	d_width = 28
+	d_bin_pt = 22
+	d_arith = 2
+	rst_width = 1
+	rst_bin_pt = 0
+	en_width = 1
+	en_bin_pt = 0
+	en_arith = 1
+	rst_arith = 1
+	q_width = 28
+	q_bin_pt = 22
+	q_arith = 2
+	init_value = <u>0000000000000000000000000000
+Entity <xlregister> analyzed. Unit <xlregister34> generated.
+
+Analyzing generic Entity <synth_reg_w_init> (Architecture <structural>).
+	width = 28
+	init_index = 2
+	init_value = <u>0000000000000000000000000000
+	latency = 1
+Entity <synth_reg_w_init> analyzed. Unit <synth_reg_w_init35> generated.
+
+Analyzing generic Entity <single_reg_w_init> (Architecture <structural>).
+	width = 28
+	init_index = 2
+	init_value = <u>0000000000000000000000000000
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <single_reg_w_init> analyzed. Unit <single_reg_w_init36> generated.
+
+Analyzing Entity <waveform_generator_w_transposed_w_analog_subsystem4> (Architecture <structural>).
+WARNING:Xst:752 - C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd line 5979: Unconnected input port 'c_in' of component 'waveform_generator_w_transposed_w_analog_addsub' is tied to default value.
+WARNING:Xst:753 - C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd line 5979: Unconnected output port 'c_out' of component 'waveform_generator_w_transposed_w_analog_addsub'.
+Entity <waveform_generator_w_transposed_w_analog_subsystem4> analyzed. Unit <waveform_generator_w_transposed_w_analog_subsystem4> generated.
+
+Analyzing generic Entity <waveform_generator_w_transposed_w_analog_addsub> (Architecture <behavior>).
+	core_name0 = "adder_subtracter_spartan3_7_0_bb1e2a0d283bbb20"
+	a_width = 24
+	a_bin_pt = 22
+	a_arith = 2
+	c_in_width = 16
+	c_in_bin_pt = 4
+	c_in_arith = 1
+	c_out_width = 16
+	c_out_bin_pt = 4
+	c_out_arith = 1
+	b_width = 28
+	b_bin_pt = 22
+	b_arith = 2
+	s_width = 29
+	s_bin_pt = 22
+	s_arith = 2
+	rst_width = 1
+	rst_bin_pt = 0
+	rst_arith = 1
+	en_width = 1
+	en_bin_pt = 0
+	en_arith = 1
+	full_s_width = 29
+	full_s_arith = 2
+	mode = 1
+	extra_registers = 0
+	latency = 0
+	quantization = 1
+	overflow = 1
+	c_a_width = 29
+	c_b_width = 29
+	c_a_type = 0
+	c_b_type = 0
+	c_add_mode = 0
+	c_has_s = 1
+	c_has_q = 0
+	c_has_sclr = 0
+	c_has_ce = 0
+	c_latency = 0
+	c_output_width = 29
+	c_enable_rlocs = 1
+	c_has_c_in = 0
+	c_has_b_in = 0
+	c_has_c_out = 0
+	c_has_q_c_out = 0
+	c_has_b_out = 0
+	c_has_q_b_out = 0
+	c_has_q_ovfl = 0
+	c_has_ovfl = 0
+	core = <u>1
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <waveform_generator_w_transposed_w_analog_addsub> analyzed. Unit <waveform_generator_w_transposed_w_analog_addsub37> generated.
+
+Analyzing generic Entity <xlconstant> (Architecture <behavior>).
+	const_val = <u>111001101111
+	dout_width = 12
+	dout_bin_pt = 11
+	dout_arith = 2
+Entity <xlconstant> analyzed. Unit <xlconstant38> generated.
+
+Analyzing generic Entity <xlregister> (Architecture <behavior>).
+	d_width = 29
+	d_bin_pt = 22
+	d_arith = 2
+	rst_width = 1
+	rst_bin_pt = 0
+	en_width = 1
+	en_bin_pt = 0
+	en_arith = 1
+	rst_arith = 1
+	q_width = 29
+	q_bin_pt = 22
+	q_arith = 2
+	init_value = <u>00000000000000000000000000000
+Entity <xlregister> analyzed. Unit <xlregister39> generated.
+
+Analyzing generic Entity <synth_reg_w_init> (Architecture <structural>).
+	width = 29
+	init_index = 2
+	init_value = <u>00000000000000000000000000000
+	latency = 1
+Entity <synth_reg_w_init> analyzed. Unit <synth_reg_w_init40> generated.
+
+Analyzing generic Entity <single_reg_w_init> (Architecture <structural>).
+	width = 29
+	init_index = 2
+	init_value = <u>00000000000000000000000000000
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <single_reg_w_init> analyzed. Unit <single_reg_w_init41> generated.
+
+Analyzing Entity <waveform_generator_w_transposed_w_analog_subsystem5> (Architecture <structural>).
+WARNING:Xst:752 - C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd line 6266: Unconnected input port 'c_in' of component 'waveform_generator_w_transposed_w_analog_addsub' is tied to default value.
+WARNING:Xst:753 - C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd line 6266: Unconnected output port 'c_out' of component 'waveform_generator_w_transposed_w_analog_addsub'.
+Entity <waveform_generator_w_transposed_w_analog_subsystem5> analyzed. Unit <waveform_generator_w_transposed_w_analog_subsystem5> generated.
+
+Analyzing generic Entity <waveform_generator_w_transposed_w_analog_addsub> (Architecture <behavior>).
+	core_name0 = "adder_subtracter_spartan3_7_0_03a79fb3fdd760f2"
+	a_width = 24
+	a_bin_pt = 22
+	a_arith = 2
+	c_in_width = 16
+	c_in_bin_pt = 4
+	c_in_arith = 1
+	c_out_width = 16
+	c_out_bin_pt = 4
+	c_out_arith = 1
+	b_width = 29
+	b_bin_pt = 22
+	b_arith = 2
+	s_width = 30
+	s_bin_pt = 22
+	s_arith = 2
+	rst_width = 1
+	rst_bin_pt = 0
+	rst_arith = 1
+	en_width = 1
+	en_bin_pt = 0
+	en_arith = 1
+	full_s_width = 30
+	full_s_arith = 2
+	mode = 1
+	extra_registers = 0
+	latency = 0
+	quantization = 1
+	overflow = 1
+	c_a_width = 30
+	c_b_width = 30
+	c_a_type = 0
+	c_b_type = 0
+	c_add_mode = 0
+	c_has_s = 1
+	c_has_q = 0
+	c_has_sclr = 0
+	c_has_ce = 0
+	c_latency = 0
+	c_output_width = 30
+	c_enable_rlocs = 1
+	c_has_c_in = 0
+	c_has_b_in = 0
+	c_has_c_out = 0
+	c_has_q_c_out = 0
+	c_has_b_out = 0
+	c_has_q_b_out = 0
+	c_has_q_ovfl = 0
+	c_has_ovfl = 0
+	core = <u>1
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <waveform_generator_w_transposed_w_analog_addsub> analyzed. Unit <waveform_generator_w_transposed_w_analog_addsub42> generated.
+
+Analyzing generic Entity <xlconstant> (Architecture <behavior>).
+	const_val = <u>010110101111
+	dout_width = 12
+	dout_bin_pt = 11
+	dout_arith = 2
+Entity <xlconstant> analyzed. Unit <xlconstant43> generated.
+
+Analyzing generic Entity <xlregister> (Architecture <behavior>).
+	d_width = 30
+	d_bin_pt = 22
+	d_arith = 2
+	rst_width = 1
+	rst_bin_pt = 0
+	en_width = 1
+	en_bin_pt = 0
+	en_arith = 1
+	rst_arith = 1
+	q_width = 30
+	q_bin_pt = 22
+	q_arith = 2
+	init_value = <u>000000000000000000000000000000
+Entity <xlregister> analyzed. Unit <xlregister44> generated.
+
+Analyzing generic Entity <synth_reg_w_init> (Architecture <structural>).
+	width = 30
+	init_index = 2
+	init_value = <u>000000000000000000000000000000
+	latency = 1
+Entity <synth_reg_w_init> analyzed. Unit <synth_reg_w_init45> generated.
+
+Analyzing generic Entity <single_reg_w_init> (Architecture <structural>).
+	width = 30
+	init_index = 2
+	init_value = <u>000000000000000000000000000000
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <single_reg_w_init> analyzed. Unit <single_reg_w_init46> generated.
+
+Analyzing Entity <waveform_generator_w_transposed_w_analog_subsystem6> (Architecture <structural>).
+WARNING:Xst:752 - C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd line 6553: Unconnected input port 'c_in' of component 'waveform_generator_w_transposed_w_analog_addsub' is tied to default value.
+WARNING:Xst:753 - C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd line 6553: Unconnected output port 'c_out' of component 'waveform_generator_w_transposed_w_analog_addsub'.
+Entity <waveform_generator_w_transposed_w_analog_subsystem6> analyzed. Unit <waveform_generator_w_transposed_w_analog_subsystem6> generated.
+
+Analyzing generic Entity <waveform_generator_w_transposed_w_analog_addsub> (Architecture <behavior>).
+	core_name0 = "adder_subtracter_spartan3_7_0_1f0a10888efc3008"
+	a_width = 24
+	a_bin_pt = 22
+	a_arith = 2
+	c_in_width = 16
+	c_in_bin_pt = 4
+	c_in_arith = 1
+	c_out_width = 16
+	c_out_bin_pt = 4
+	c_out_arith = 1
+	b_width = 30
+	b_bin_pt = 22
+	b_arith = 2
+	s_width = 31
+	s_bin_pt = 22
+	s_arith = 2
+	rst_width = 1
+	rst_bin_pt = 0
+	rst_arith = 1
+	en_width = 1
+	en_bin_pt = 0
+	en_arith = 1
+	full_s_width = 31
+	full_s_arith = 2
+	mode = 1
+	extra_registers = 0
+	latency = 0
+	quantization = 1
+	overflow = 1
+	c_a_width = 31
+	c_b_width = 31
+	c_a_type = 0
+	c_b_type = 0
+	c_add_mode = 0
+	c_has_s = 1
+	c_has_q = 0
+	c_has_sclr = 0
+	c_has_ce = 0
+	c_latency = 0
+	c_output_width = 31
+	c_enable_rlocs = 1
+	c_has_c_in = 0
+	c_has_b_in = 0
+	c_has_c_out = 0
+	c_has_q_c_out = 0
+	c_has_b_out = 0
+	c_has_q_b_out = 0
+	c_has_q_ovfl = 0
+	c_has_ovfl = 0
+	core = <u>1
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <waveform_generator_w_transposed_w_analog_addsub> analyzed. Unit <waveform_generator_w_transposed_w_analog_addsub47> generated.
+
+Analyzing generic Entity <xlregister> (Architecture <behavior>).
+	d_width = 31
+	d_bin_pt = 22
+	d_arith = 2
+	rst_width = 1
+	rst_bin_pt = 0
+	en_width = 1
+	en_bin_pt = 0
+	en_arith = 1
+	rst_arith = 1
+	q_width = 31
+	q_bin_pt = 22
+	q_arith = 2
+	init_value = <u>0000000000000000000000000000000
+Entity <xlregister> analyzed. Unit <xlregister48> generated.
+
+Analyzing generic Entity <synth_reg_w_init> (Architecture <structural>).
+	width = 31
+	init_index = 2
+	init_value = <u>0000000000000000000000000000000
+	latency = 1
+Entity <synth_reg_w_init> analyzed. Unit <synth_reg_w_init49> generated.
+
+Analyzing generic Entity <single_reg_w_init> (Architecture <structural>).
+	width = 31
+	init_index = 2
+	init_value = <u>0000000000000000000000000000000
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <single_reg_w_init> analyzed. Unit <single_reg_w_init50> generated.
+
+Analyzing Entity <waveform_generator_w_transposed_w_analog_subsystem7> (Architecture <structural>).
+WARNING:Xst:752 - C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd line 6840: Unconnected input port 'c_in' of component 'waveform_generator_w_transposed_w_analog_addsub' is tied to default value.
+WARNING:Xst:753 - C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd line 6840: Unconnected output port 'c_out' of component 'waveform_generator_w_transposed_w_analog_addsub'.
+Entity <waveform_generator_w_transposed_w_analog_subsystem7> analyzed. Unit <waveform_generator_w_transposed_w_analog_subsystem7> generated.
+
+Analyzing generic Entity <waveform_generator_w_transposed_w_analog_addsub> (Architecture <behavior>).
+	core_name0 = "adder_subtracter_spartan3_7_0_b9ea848f7e94e655"
+	a_width = 24
+	a_bin_pt = 22
+	a_arith = 2
+	c_in_width = 16
+	c_in_bin_pt = 4
+	c_in_arith = 1
+	c_out_width = 16
+	c_out_bin_pt = 4
+	c_out_arith = 1
+	b_width = 31
+	b_bin_pt = 22
+	b_arith = 2
+	s_width = 32
+	s_bin_pt = 22
+	s_arith = 2
+	rst_width = 1
+	rst_bin_pt = 0
+	rst_arith = 1
+	en_width = 1
+	en_bin_pt = 0
+	en_arith = 1
+	full_s_width = 32
+	full_s_arith = 2
+	mode = 1
+	extra_registers = 0
+	latency = 0
+	quantization = 1
+	overflow = 1
+	c_a_width = 32
+	c_b_width = 32
+	c_a_type = 0
+	c_b_type = 0
+	c_add_mode = 0
+	c_has_s = 1
+	c_has_q = 0
+	c_has_sclr = 0
+	c_has_ce = 0
+	c_latency = 0
+	c_output_width = 32
+	c_enable_rlocs = 1
+	c_has_c_in = 0
+	c_has_b_in = 0
+	c_has_c_out = 0
+	c_has_q_c_out = 0
+	c_has_b_out = 0
+	c_has_q_b_out = 0
+	c_has_q_ovfl = 0
+	c_has_ovfl = 0
+	core = <u>1
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <waveform_generator_w_transposed_w_analog_addsub> analyzed. Unit <waveform_generator_w_transposed_w_analog_addsub51> generated.
+
+Analyzing generic Entity <xlregister> (Architecture <behavior>).
+	d_width = 32
+	d_bin_pt = 22
+	d_arith = 2
+	rst_width = 1
+	rst_bin_pt = 0
+	en_width = 1
+	en_bin_pt = 0
+	en_arith = 1
+	rst_arith = 1
+	q_width = 32
+	q_bin_pt = 22
+	q_arith = 2
+	init_value = <u>00000000000000000000000000000000
+Entity <xlregister> analyzed. Unit <xlregister52> generated.
+
+Analyzing generic Entity <synth_reg_w_init> (Architecture <structural>).
+	width = 32
+	init_index = 2
+	init_value = <u>00000000000000000000000000000000
+	latency = 1
+Entity <synth_reg_w_init> analyzed. Unit <synth_reg_w_init53> generated.
+
+Analyzing generic Entity <single_reg_w_init> (Architecture <structural>).
+	width = 32
+	init_index = 2
+	init_value = <u>00000000000000000000000000000000
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <single_reg_w_init> analyzed. Unit <single_reg_w_init54> generated.
+
+Analyzing Entity <waveform_generator_w_transposed_w_analog_subsystem8> (Architecture <structural>).
+WARNING:Xst:752 - C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd line 7127: Unconnected input port 'c_in' of component 'waveform_generator_w_transposed_w_analog_addsub' is tied to default value.
+WARNING:Xst:753 - C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd line 7127: Unconnected output port 'c_out' of component 'waveform_generator_w_transposed_w_analog_addsub'.
+Entity <waveform_generator_w_transposed_w_analog_subsystem8> analyzed. Unit <waveform_generator_w_transposed_w_analog_subsystem8> generated.
+
+Analyzing generic Entity <waveform_generator_w_transposed_w_analog_addsub> (Architecture <behavior>).
+	core_name0 = "adder_subtracter_spartan3_7_0_dc9bb285e32450cf"
+	a_width = 24
+	a_bin_pt = 22
+	a_arith = 2
+	c_in_width = 16
+	c_in_bin_pt = 4
+	c_in_arith = 1
+	c_out_width = 16
+	c_out_bin_pt = 4
+	c_out_arith = 1
+	b_width = 32
+	b_bin_pt = 22
+	b_arith = 2
+	s_width = 33
+	s_bin_pt = 22
+	s_arith = 2
+	rst_width = 1
+	rst_bin_pt = 0
+	rst_arith = 1
+	en_width = 1
+	en_bin_pt = 0
+	en_arith = 1
+	full_s_width = 33
+	full_s_arith = 2
+	mode = 1
+	extra_registers = 0
+	latency = 0
+	quantization = 1
+	overflow = 1
+	c_a_width = 33
+	c_b_width = 33
+	c_a_type = 0
+	c_b_type = 0
+	c_add_mode = 0
+	c_has_s = 1
+	c_has_q = 0
+	c_has_sclr = 0
+	c_has_ce = 0
+	c_latency = 0
+	c_output_width = 33
+	c_enable_rlocs = 1
+	c_has_c_in = 0
+	c_has_b_in = 0
+	c_has_c_out = 0
+	c_has_q_c_out = 0
+	c_has_b_out = 0
+	c_has_q_b_out = 0
+	c_has_q_ovfl = 0
+	c_has_ovfl = 0
+	core = <u>1
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <waveform_generator_w_transposed_w_analog_addsub> analyzed. Unit <waveform_generator_w_transposed_w_analog_addsub55> generated.
+
+Analyzing generic Entity <xlregister> (Architecture <behavior>).
+	d_width = 33
+	d_bin_pt = 22
+	d_arith = 2
+	rst_width = 1
+	rst_bin_pt = 0
+	en_width = 1
+	en_bin_pt = 0
+	en_arith = 1
+	rst_arith = 1
+	q_width = 33
+	q_bin_pt = 22
+	q_arith = 2
+	init_value = <u>000000000000000000000000000000000
+Entity <xlregister> analyzed. Unit <xlregister56> generated.
+
+Analyzing generic Entity <synth_reg_w_init> (Architecture <structural>).
+	width = 33
+	init_index = 2
+	init_value = <u>000000000000000000000000000000000
+	latency = 1
+Entity <synth_reg_w_init> analyzed. Unit <synth_reg_w_init57> generated.
+
+Analyzing generic Entity <single_reg_w_init> (Architecture <structural>).
+	width = 33
+	init_index = 2
+	init_value = <u>000000000000000000000000000000000
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <single_reg_w_init> analyzed. Unit <single_reg_w_init58> generated.
+
+Analyzing Entity <waveform_generator_w_transposed_w_analog_subsystem9> (Architecture <structural>).
+WARNING:Xst:752 - C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd line 7412: Unconnected input port 'c_in' of component 'waveform_generator_w_transposed_w_analog_addsub' is tied to default value.
+WARNING:Xst:753 - C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd line 7412: Unconnected output port 'c_out' of component 'waveform_generator_w_transposed_w_analog_addsub'.
+Entity <waveform_generator_w_transposed_w_analog_subsystem9> analyzed. Unit <waveform_generator_w_transposed_w_analog_subsystem9> generated.
+
+Analyzing generic Entity <waveform_generator_w_transposed_w_analog_addsub> (Architecture <behavior>).
+	core_name0 = "adder_subtracter_spartan3_7_0_df333c257a586c56"
+	a_width = 24
+	a_bin_pt = 22
+	a_arith = 2
+	c_in_width = 16
+	c_in_bin_pt = 4
+	c_in_arith = 1
+	c_out_width = 16
+	c_out_bin_pt = 4
+	c_out_arith = 1
+	b_width = 34
+	b_bin_pt = 22
+	b_arith = 2
+	s_width = 35
+	s_bin_pt = 22
+	s_arith = 2
+	rst_width = 1
+	rst_bin_pt = 0
+	rst_arith = 1
+	en_width = 1
+	en_bin_pt = 0
+	en_arith = 1
+	full_s_width = 35
+	full_s_arith = 2
+	mode = 1
+	extra_registers = 0
+	latency = 0
+	quantization = 1
+	overflow = 1
+	c_a_width = 35
+	c_b_width = 35
+	c_a_type = 0
+	c_b_type = 0
+	c_add_mode = 0
+	c_has_s = 1
+	c_has_q = 0
+	c_has_sclr = 0
+	c_has_ce = 0
+	c_latency = 0
+	c_output_width = 35
+	c_enable_rlocs = 1
+	c_has_c_in = 0
+	c_has_b_in = 0
+	c_has_c_out = 0
+	c_has_q_c_out = 0
+	c_has_b_out = 0
+	c_has_q_b_out = 0
+	c_has_q_ovfl = 0
+	c_has_ovfl = 0
+	core = <u>1
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <waveform_generator_w_transposed_w_analog_addsub> analyzed. Unit <waveform_generator_w_transposed_w_analog_addsub59> generated.
+
+Analyzing generic Entity <xlregister> (Architecture <behavior>).
+	d_width = 35
+	d_bin_pt = 22
+	d_arith = 2
+	rst_width = 1
+	rst_bin_pt = 0
+	en_width = 1
+	en_bin_pt = 0
+	en_arith = 1
+	rst_arith = 1
+	q_width = 35
+	q_bin_pt = 22
+	q_arith = 2
+	init_value = <u>00000000000000000000000000000000000
+Entity <xlregister> analyzed. Unit <xlregister60> generated.
+
+Analyzing generic Entity <synth_reg_w_init> (Architecture <structural>).
+	width = 35
+	init_index = 2
+	init_value = <u>00000000000000000000000000000000000
+	latency = 1
+Entity <synth_reg_w_init> analyzed. Unit <synth_reg_w_init61> generated.
+
+Analyzing generic Entity <single_reg_w_init> (Architecture <structural>).
+	width = 35
+	init_index = 2
+	init_value = <u>00000000000000000000000000000000000
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+WARNING:Xst:37 - Unknown property "fpga_dont_touch".
+Entity <single_reg_w_init> analyzed. Unit <single_reg_w_init62> generated.
+
+Analyzing Entity <xlclkprobe> (Architecture <behavior>).
+Entity <xlclkprobe> analyzed. Unit <xlclkprobe> generated.
+
+
+Reading constraint file waveform_generator_w_transposed_w_analog_clk_wrapper.xcf.
+XCF parsing done.
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <single_reg_w_init62>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <single_reg_w_init62> synthesized.
+
+
+Synthesizing Unit <synth_reg_w_init61>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <synth_reg_w_init61> synthesized.
+
+
+Synthesizing Unit <xlregister60>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <xlregister60> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_addsub59>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+WARNING:Xst:647 - Input <clk> is never used.
+WARNING:Xst:647 - Input <c_in<0>> is never used.
+WARNING:Xst:1780 - Signal <override> is never used or assigned.
+WARNING:Xst:1780 - Signal <full_s> is never used or assigned.
+WARNING:Xst:1780 - Signal <temp_cout> is never used or assigned.
+WARNING:Xst:1780 - Signal <extra_reg_ce> is never used or assigned.
+WARNING:Xst:646 - Signal <logic1<0>> is assigned but never used.
+WARNING:Xst:646 - Signal <internal_clr> is assigned but never used.
+WARNING:Xst:646 - Signal <internal_ce> is assigned but never used.
+Unit <waveform_generator_w_transposed_w_analog_addsub59> synthesized.
+
+
+Synthesizing Unit <single_reg_w_init58>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <single_reg_w_init58> synthesized.
+
+
+Synthesizing Unit <synth_reg_w_init57>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <synth_reg_w_init57> synthesized.
+
+
+Synthesizing Unit <xlregister56>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <xlregister56> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_addsub55>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+WARNING:Xst:647 - Input <clk> is never used.
+WARNING:Xst:647 - Input <c_in<0>> is never used.
+WARNING:Xst:1780 - Signal <override> is never used or assigned.
+WARNING:Xst:1780 - Signal <full_s> is never used or assigned.
+WARNING:Xst:1780 - Signal <temp_cout> is never used or assigned.
+WARNING:Xst:1780 - Signal <extra_reg_ce> is never used or assigned.
+WARNING:Xst:646 - Signal <logic1<0>> is assigned but never used.
+WARNING:Xst:646 - Signal <internal_clr> is assigned but never used.
+WARNING:Xst:646 - Signal <internal_ce> is assigned but never used.
+Unit <waveform_generator_w_transposed_w_analog_addsub55> synthesized.
+
+
+Synthesizing Unit <single_reg_w_init54>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <single_reg_w_init54> synthesized.
+
+
+Synthesizing Unit <synth_reg_w_init53>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <synth_reg_w_init53> synthesized.
+
+
+Synthesizing Unit <xlregister52>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <xlregister52> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_addsub51>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+WARNING:Xst:647 - Input <clk> is never used.
+WARNING:Xst:647 - Input <c_in<0>> is never used.
+WARNING:Xst:1780 - Signal <override> is never used or assigned.
+WARNING:Xst:1780 - Signal <full_s> is never used or assigned.
+WARNING:Xst:1780 - Signal <temp_cout> is never used or assigned.
+WARNING:Xst:1780 - Signal <extra_reg_ce> is never used or assigned.
+WARNING:Xst:646 - Signal <logic1<0>> is assigned but never used.
+WARNING:Xst:646 - Signal <internal_clr> is assigned but never used.
+WARNING:Xst:646 - Signal <internal_ce> is assigned but never used.
+Unit <waveform_generator_w_transposed_w_analog_addsub51> synthesized.
+
+
+Synthesizing Unit <single_reg_w_init50>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <single_reg_w_init50> synthesized.
+
+
+Synthesizing Unit <synth_reg_w_init49>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <synth_reg_w_init49> synthesized.
+
+
+Synthesizing Unit <xlregister48>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <xlregister48> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_addsub47>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+WARNING:Xst:647 - Input <clk> is never used.
+WARNING:Xst:647 - Input <c_in<0>> is never used.
+WARNING:Xst:1780 - Signal <override> is never used or assigned.
+WARNING:Xst:1780 - Signal <full_s> is never used or assigned.
+WARNING:Xst:1780 - Signal <temp_cout> is never used or assigned.
+WARNING:Xst:1780 - Signal <extra_reg_ce> is never used or assigned.
+WARNING:Xst:646 - Signal <logic1<0>> is assigned but never used.
+WARNING:Xst:646 - Signal <internal_clr> is assigned but never used.
+WARNING:Xst:646 - Signal <internal_ce> is assigned but never used.
+Unit <waveform_generator_w_transposed_w_analog_addsub47> synthesized.
+
+
+Synthesizing Unit <single_reg_w_init46>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <single_reg_w_init46> synthesized.
+
+
+Synthesizing Unit <synth_reg_w_init45>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <synth_reg_w_init45> synthesized.
+
+
+Synthesizing Unit <xlregister44>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <xlregister44> synthesized.
+
+
+Synthesizing Unit <xlconstant43>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <xlconstant43> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_addsub42>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+WARNING:Xst:647 - Input <clk> is never used.
+WARNING:Xst:647 - Input <c_in<0>> is never used.
+WARNING:Xst:1780 - Signal <override> is never used or assigned.
+WARNING:Xst:1780 - Signal <full_s> is never used or assigned.
+WARNING:Xst:1780 - Signal <temp_cout> is never used or assigned.
+WARNING:Xst:1780 - Signal <extra_reg_ce> is never used or assigned.
+WARNING:Xst:646 - Signal <logic1<0>> is assigned but never used.
+WARNING:Xst:646 - Signal <internal_clr> is assigned but never used.
+WARNING:Xst:646 - Signal <internal_ce> is assigned but never used.
+Unit <waveform_generator_w_transposed_w_analog_addsub42> synthesized.
+
+
+Synthesizing Unit <single_reg_w_init41>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <single_reg_w_init41> synthesized.
+
+
+Synthesizing Unit <synth_reg_w_init40>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <synth_reg_w_init40> synthesized.
+
+
+Synthesizing Unit <xlregister39>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <xlregister39> synthesized.
+
+
+Synthesizing Unit <xlconstant38>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <xlconstant38> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_addsub37>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+WARNING:Xst:647 - Input <clk> is never used.
+WARNING:Xst:647 - Input <c_in<0>> is never used.
+WARNING:Xst:1780 - Signal <override> is never used or assigned.
+WARNING:Xst:1780 - Signal <full_s> is never used or assigned.
+WARNING:Xst:1780 - Signal <temp_cout> is never used or assigned.
+WARNING:Xst:1780 - Signal <extra_reg_ce> is never used or assigned.
+WARNING:Xst:646 - Signal <logic1<0>> is assigned but never used.
+WARNING:Xst:646 - Signal <internal_clr> is assigned but never used.
+WARNING:Xst:646 - Signal <internal_ce> is assigned but never used.
+Unit <waveform_generator_w_transposed_w_analog_addsub37> synthesized.
+
+
+Synthesizing Unit <single_reg_w_init36>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <single_reg_w_init36> synthesized.
+
+
+Synthesizing Unit <synth_reg_w_init35>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <synth_reg_w_init35> synthesized.
+
+
+Synthesizing Unit <xlregister34>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <xlregister34> synthesized.
+
+
+Synthesizing Unit <xlconstant33>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <xlconstant33> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_addsub32>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+WARNING:Xst:647 - Input <clk> is never used.
+WARNING:Xst:647 - Input <c_in<0>> is never used.
+WARNING:Xst:1780 - Signal <override> is never used or assigned.
+WARNING:Xst:1780 - Signal <full_s> is never used or assigned.
+WARNING:Xst:1780 - Signal <temp_cout> is never used or assigned.
+WARNING:Xst:1780 - Signal <extra_reg_ce> is never used or assigned.
+WARNING:Xst:646 - Signal <logic1<0>> is assigned but never used.
+WARNING:Xst:646 - Signal <internal_clr> is assigned but never used.
+WARNING:Xst:646 - Signal <internal_ce> is assigned but never used.
+Unit <waveform_generator_w_transposed_w_analog_addsub32> synthesized.
+
+
+Synthesizing Unit <single_reg_w_init31>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <single_reg_w_init31> synthesized.
+
+
+Synthesizing Unit <synth_reg_w_init30>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <synth_reg_w_init30> synthesized.
+
+
+Synthesizing Unit <xlregister29>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <xlregister29> synthesized.
+
+
+Synthesizing Unit <xlconstant28>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <xlconstant28> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_addsub27>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+WARNING:Xst:647 - Input <clk> is never used.
+WARNING:Xst:647 - Input <c_in<0>> is never used.
+WARNING:Xst:1780 - Signal <override> is never used or assigned.
+WARNING:Xst:1780 - Signal <full_s> is never used or assigned.
+WARNING:Xst:1780 - Signal <temp_cout> is never used or assigned.
+WARNING:Xst:1780 - Signal <extra_reg_ce> is never used or assigned.
+WARNING:Xst:646 - Signal <logic1<0>> is assigned but never used.
+WARNING:Xst:646 - Signal <internal_clr> is assigned but never used.
+WARNING:Xst:646 - Signal <internal_ce> is assigned but never used.
+Unit <waveform_generator_w_transposed_w_analog_addsub27> synthesized.
+
+
+Synthesizing Unit <single_reg_w_init26>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <single_reg_w_init26> synthesized.
+
+
+Synthesizing Unit <synth_reg_w_init25>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <synth_reg_w_init25> synthesized.
+
+
+Synthesizing Unit <xlregister24>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <xlregister24> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_addsub23>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+WARNING:Xst:647 - Input <clk> is never used.
+WARNING:Xst:647 - Input <c_in<0>> is never used.
+WARNING:Xst:1780 - Signal <override> is never used or assigned.
+WARNING:Xst:1780 - Signal <full_s> is never used or assigned.
+WARNING:Xst:1780 - Signal <temp_cout> is never used or assigned.
+WARNING:Xst:1780 - Signal <extra_reg_ce> is never used or assigned.
+WARNING:Xst:646 - Signal <logic1<0>> is assigned but never used.
+WARNING:Xst:646 - Signal <internal_clr> is assigned but never used.
+WARNING:Xst:646 - Signal <internal_ce> is assigned but never used.
+Unit <waveform_generator_w_transposed_w_analog_addsub23> synthesized.
+
+
+Synthesizing Unit <single_reg_w_init22>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <single_reg_w_init22> synthesized.
+
+
+Synthesizing Unit <synth_reg_w_init21>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <synth_reg_w_init21> synthesized.
+
+
+Synthesizing Unit <xlregister20>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <xlregister20> synthesized.
+
+
+Synthesizing Unit <xlconstant19>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <xlconstant19> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_addsub18>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+WARNING:Xst:647 - Input <clk> is never used.
+WARNING:Xst:647 - Input <c_in<0>> is never used.
+WARNING:Xst:1780 - Signal <override> is never used or assigned.
+WARNING:Xst:1780 - Signal <full_s> is never used or assigned.
+WARNING:Xst:1780 - Signal <temp_cout> is never used or assigned.
+WARNING:Xst:1780 - Signal <extra_reg_ce> is never used or assigned.
+WARNING:Xst:646 - Signal <logic1<0>> is assigned but never used.
+WARNING:Xst:646 - Signal <internal_clr> is assigned but never used.
+WARNING:Xst:646 - Signal <internal_ce> is assigned but never used.
+Unit <waveform_generator_w_transposed_w_analog_addsub18> synthesized.
+
+
+Synthesizing Unit <single_reg_w_init17>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <single_reg_w_init17> synthesized.
+
+
+Synthesizing Unit <synth_reg_w_init16>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <synth_reg_w_init16> synthesized.
+
+
+Synthesizing Unit <xlregister15>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <xlregister15> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_mult>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+WARNING:Xst:647 - Input <core_clk> is never used.
+WARNING:Xst:647 - Input <core_clr> is never used.
+WARNING:Xst:1780 - Signal <conv_a> is never used or assigned.
+WARNING:Xst:1780 - Signal <conv_b> is never used or assigned.
+WARNING:Xst:646 - Signal <nd> is assigned but never used.
+WARNING:Xst:646 - Signal <internal_core_ce> is assigned but never used.
+WARNING:Xst:1780 - Signal <rfd> is never used or assigned.
+WARNING:Xst:1780 - Signal <rdy> is never used or assigned.
+Unit <waveform_generator_w_transposed_w_analog_mult> synthesized.
+
+
+Synthesizing Unit <xlconstant14>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <xlconstant14> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_addsub>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+WARNING:Xst:647 - Input <clk> is never used.
+WARNING:Xst:647 - Input <c_in<0>> is never used.
+WARNING:Xst:1780 - Signal <override> is never used or assigned.
+WARNING:Xst:1780 - Signal <full_s> is never used or assigned.
+WARNING:Xst:1780 - Signal <temp_cout> is never used or assigned.
+WARNING:Xst:1780 - Signal <extra_reg_ce> is never used or assigned.
+WARNING:Xst:646 - Signal <logic1<0>> is assigned but never used.
+WARNING:Xst:646 - Signal <internal_clr> is assigned but never used.
+WARNING:Xst:646 - Signal <internal_ce> is assigned but never used.
+Unit <waveform_generator_w_transposed_w_analog_addsub> synthesized.
+
+
+Synthesizing Unit <convert_func_call13>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+WARNING:Xst:647 - Input <din<10:0>> is never used.
+    Found 1-bit xor2 for signal <$n0021> created at line 356.
+    Found 1-bit xor2 for signal <$n0029> created at line 356.
+    Found 1-bit xor2 for signal <$n0030> created at line 356.
+    Found 1-bit xor2 for signal <$n0031> created at line 356.
+    Found 1-bit xor2 for signal <$n0032> created at line 356.
+    Found 1-bit xor2 for signal <$n0033> created at line 356.
+    Found 1-bit xor2 for signal <$n0034> created at line 356.
+    Found 1-bit xor2 for signal <$n0035> created at line 356.
+    Found 1-bit xor2 for signal <$n0036> created at line 356.
+    Found 1-bit xor2 for signal <$n0037> created at line 356.
+    Found 1-bit xor2 for signal <$n0038> created at line 356.
+    Found 1-bit xor2 for signal <$n0039> created at line 356.
+Unit <convert_func_call13> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_subsystem9>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <waveform_generator_w_transposed_w_analog_subsystem9> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_subsystem8>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <waveform_generator_w_transposed_w_analog_subsystem8> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_subsystem7>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <waveform_generator_w_transposed_w_analog_subsystem7> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_subsystem6>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <waveform_generator_w_transposed_w_analog_subsystem6> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_subsystem5>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <waveform_generator_w_transposed_w_analog_subsystem5> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_subsystem4>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <waveform_generator_w_transposed_w_analog_subsystem4> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_subsystem3>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <waveform_generator_w_transposed_w_analog_subsystem3> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_subsystem2>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <waveform_generator_w_transposed_w_analog_subsystem2> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_subsystem10>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <waveform_generator_w_transposed_w_analog_subsystem10> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_subsystem1>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <waveform_generator_w_transposed_w_analog_subsystem1> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_subsystem>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <waveform_generator_w_transposed_w_analog_subsystem> synthesized.
+
+
+Synthesizing Unit <xlconvert12>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+WARNING:Xst:647 - Input <clk> is never used.
+WARNING:Xst:647 - Input <clr> is never used.
+WARNING:Xst:647 - Input <ce> is never used.
+Unit <xlconvert12> synthesized.
+
+
+Synthesizing Unit <xlconstant11>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <xlconstant11> synthesized.
+
+
+Synthesizing Unit <DAC902_P160>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+WARNING:Xst:647 - Input <DATA_IN_2s_complement_2x> is never used.
+WARNING:Xst:647 - Input <clk_in_2x> is never used.
+    Found 12-bit register for signal <DB>.
+    Found 1-bit register for signal <DAC_CLK2>.
+    Found 1-bit register for signal <DAC_CLK>.
+    Summary:
+	inferred  14 D-type flip-flop(s).
+Unit <DAC902_P160> synthesized.
+
+
+Synthesizing Unit <xlusamp>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+WARNING:Xst:647 - Input <src_ce> is never used.
+WARNING:Xst:647 - Input <dest_clk> is never used.
+WARNING:Xst:647 - Input <dest_clr> is never used.
+WARNING:Xst:647 - Input <src_clk> is never used.
+WARNING:Xst:647 - Input <src_clr> is never used.
+WARNING:Xst:647 - Input <dest_ce> is never used.
+WARNING:Xst:1780 - Signal <mux_sel> is never used or assigned.
+WARNING:Xst:1780 - Signal <zero> is never used or assigned.
+Unit <xlusamp> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_dac1_p160_analog_black_box_wrapper>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <waveform_generator_w_transposed_w_analog_dac1_p160_analog_black_box_wrapper> synthesized.
+
+
+Synthesizing Unit <srl17e>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <srl17e> synthesized.
+
+
+Synthesizing Unit <synth_reg>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+WARNING:Xst:647 - Input <clr> is never used.
+Unit <synth_reg> synthesized.
+
+
+Synthesizing Unit <xlrelational>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+    Found 9-bit comparator equal for signal <$n0023> created at line 2017.
+    Summary:
+	inferred   1 Comparator(s).
+Unit <xlrelational> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_phase_accumulator>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <waveform_generator_w_transposed_w_analog_phase_accumulator> synthesized.
+
+
+Synthesizing Unit <xlconstant10>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <xlconstant10> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_waveform_storage_rom>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+WARNING:Xst:647 - Input <clr> is never used.
+WARNING:Xst:647 - Input <rst<0>> is never used.
+WARNING:Xst:1780 - Signal <sinit> is never used or assigned.
+Unit <waveform_generator_w_transposed_w_analog_waveform_storage_rom> synthesized.
+
+
+Synthesizing Unit <xlconstant9>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <xlconstant9> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_phase_accumulator_x_0>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <waveform_generator_w_transposed_w_analog_phase_accumulator_x_0> synthesized.
+
+
+Synthesizing Unit <single_reg_w_init8>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <single_reg_w_init8> synthesized.
+
+
+Synthesizing Unit <synth_reg_w_init7>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <synth_reg_w_init7> synthesized.
+
+
+Synthesizing Unit <single_reg_w_init6>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <single_reg_w_init6> synthesized.
+
+
+Synthesizing Unit <synth_reg_w_init5>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <synth_reg_w_init5> synthesized.
+
+
+Synthesizing Unit <convert_func_call>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <convert_func_call> synthesized.
+
+
+Synthesizing Unit <xlslv2sl>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <xlslv2sl> synthesized.
+
+
+Synthesizing Unit <xlsl2slv>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <xlsl2slv> synthesized.
+
+
+Synthesizing Unit <xlcast>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <xlcast> synthesized.
+
+
+Synthesizing Unit <xlregister4>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <xlregister4> synthesized.
+
+
+Synthesizing Unit <xlregister>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <xlregister> synthesized.
+
+
+Synthesizing Unit <xlslice3>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+WARNING:Xst:647 - Input <din<10:0>> is never used.
+Unit <xlslice3> synthesized.
+
+
+Synthesizing Unit <xlslice>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+WARNING:Xst:647 - Input <din<11>> is never used.
+Unit <xlslice> synthesized.
+
+
+Synthesizing Unit <xlinv>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+WARNING:Xst:647 - Input <clk> is never used.
+WARNING:Xst:647 - Input <clr> is never used.
+WARNING:Xst:646 - Signal <block_ce> is assigned but never used.
+Unit <xlinv> synthesized.
+
+
+Synthesizing Unit <xlconvert>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+WARNING:Xst:647 - Input <clk> is never used.
+WARNING:Xst:647 - Input <clr> is never used.
+WARNING:Xst:647 - Input <ce> is never used.
+Unit <xlconvert> synthesized.
+
+
+Synthesizing Unit <xlconstant>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <xlconstant> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_concat>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+WARNING:Xst:647 - Input <clk> is never used.
+WARNING:Xst:647 - Input <clr> is never used.
+WARNING:Xst:647 - Input <ce> is never used.
+Unit <waveform_generator_w_transposed_w_analog_concat> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_transposed_fir_11>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <waveform_generator_w_transposed_w_analog_transposed_fir_11> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_dac1_p160_analog>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <waveform_generator_w_transposed_w_analog_dac1_p160_analog> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_arbitrary_waveform_gen>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <waveform_generator_w_transposed_w_analog_arbitrary_waveform_gen> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_adc1_p160_analog1>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <waveform_generator_w_transposed_w_analog_adc1_p160_analog1> synthesized.
+
+
+Synthesizing Unit <single_reg_w_init2>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <single_reg_w_init2> synthesized.
+
+
+Synthesizing Unit <synth_reg_w_init1>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <synth_reg_w_init1> synthesized.
+
+
+Synthesizing Unit <single_reg_w_init>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <single_reg_w_init> synthesized.
+
+
+Synthesizing Unit <synth_reg_w_init>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <synth_reg_w_init> synthesized.
+
+
+Synthesizing Unit <xlclockdriver0>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_clk_wrapper.vhd.
+    Found T flip-flop for signal <clk_num<0>>.
+    Summary:
+	inferred   1 T-type flip-flop(s).
+Unit <xlclockdriver0> synthesized.
+
+
+Synthesizing Unit <xlclockdriver>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_clk_wrapper.vhd.
+WARNING:Xst:1780 - Signal <ce_vec> is never used or assigned.
+WARNING:Xst:1780 - Signal <internal_ce> is never used or assigned.
+    Found T flip-flop for signal <clk_num<0>>.
+    Summary:
+	inferred   1 T-type flip-flop(s).
+Unit <xlclockdriver> synthesized.
+
+
+Synthesizing Unit <xlclkprobe>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+WARNING:Xst:647 - Input <clk> is never used.
+WARNING:Xst:647 - Input <clr> is never used.
+WARNING:Xst:647 - Input <ce> is never used.
+Unit <xlclkprobe> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd.
+Unit <waveform_generator_w_transposed_w_analog> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_clock_driver>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_clk_wrapper.vhd.
+WARNING:Xst:647 - Input <sysce> is never used.
+Unit <waveform_generator_w_transposed_w_analog_clock_driver> synthesized.
+
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_clk_wrapper>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_clk_wrapper.vhd.
+WARNING:Xst:647 - Input <ce> is never used.
+Unit <waveform_generator_w_transposed_w_analog_clk_wrapper> synthesized.
+
+WARNING:Xst:524 - All outputs of the instance <clr_reg> of the block <synth_reg_w_init> are unconnected in block <xlclockdriver>.
+   This instance will be removed from the design along with all underlying logic
+WARNING:Xst:524 - All outputs of the instance <xlclkprobe_x_0> of the block <xlclkprobe> are unconnected in block <waveform_generator_w_transposed_w_analog_clk_wrapper>.
+   This instance will be removed from the design along with all underlying logic
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Advanced RAM inference ...
+Advanced multiplier inference ...
+Advanced Registered AddSub inference ...
+Dynamic shift register inference ...
+
+=========================================================================
+HDL Synthesis Report
+
+Macro Statistics
+# Registers                        : 14
+ 1-bit register                    : 14
+# Toggle Registers                 : 1
+ T flip-flop                       : 1
+# Comparators                      : 1
+ 9-bit comparator equal            : 1
+# Xors                             : 12
+ 1-bit xor2                        : 12
+
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+Launcher: Executing edif2ngd -noa "single_port_block_memory_spartan3_6_1_fb2a50423c3e3c95.edn" "single_port_block_memory_spartan3_6_1_fb2a50423c3e3c95.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Writing the design to
+"single_port_block_memory_spartan3_6_1_fb2a50423c3e3c95.ngo"...
+Launcher: Executing edif2ngd -noa "accumulator_spartan3_7_0_2c941b68774eb9ea.edn" "accumulator_spartan3_7_0_2c941b68774eb9ea.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Writing the design to "accumulator_spartan3_7_0_2c941b68774eb9ea.ngo"...
+Launcher: Executing edif2ngd -noa "adder_subtracter_spartan3_7_0_dd300a6a577a9d28.edn" "adder_subtracter_spartan3_7_0_dd300a6a577a9d28.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Writing the design to "adder_subtracter_spartan3_7_0_dd300a6a577a9d28.ngo"...
+Launcher: Executing edif2ngd -noa "multiplier_spartan3_7_0_5939b28e5fa10f32.edn" "multiplier_spartan3_7_0_5939b28e5fa10f32.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Writing the design to "multiplier_spartan3_7_0_5939b28e5fa10f32.ngo"...
+Launcher: Executing edif2ngd -noa "adder_subtracter_spartan3_7_0_b0393b040a7a2239.edn" "adder_subtracter_spartan3_7_0_b0393b040a7a2239.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Writing the design to "adder_subtracter_spartan3_7_0_b0393b040a7a2239.ngo"...
+Launcher: Executing edif2ngd -noa "adder_subtracter_spartan3_7_0_6aefb676aff84104.edn" "adder_subtracter_spartan3_7_0_6aefb676aff84104.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Writing the design to "adder_subtracter_spartan3_7_0_6aefb676aff84104.ngo"...
+Launcher: Executing edif2ngd -noa "adder_subtracter_spartan3_7_0_286987786e60d22f.edn" "adder_subtracter_spartan3_7_0_286987786e60d22f.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Writing the design to "adder_subtracter_spartan3_7_0_286987786e60d22f.ngo"...
+Launcher: Executing edif2ngd -noa "adder_subtracter_spartan3_7_0_a797869ef7c4506c.edn" "adder_subtracter_spartan3_7_0_a797869ef7c4506c.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Writing the design to "adder_subtracter_spartan3_7_0_a797869ef7c4506c.ngo"...
+Launcher: Executing edif2ngd -noa "adder_subtracter_spartan3_7_0_bb1e2a0d283bbb20.edn" "adder_subtracter_spartan3_7_0_bb1e2a0d283bbb20.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Writing the design to "adder_subtracter_spartan3_7_0_bb1e2a0d283bbb20.ngo"...
+Launcher: Executing edif2ngd -noa "adder_subtracter_spartan3_7_0_03a79fb3fdd760f2.edn" "adder_subtracter_spartan3_7_0_03a79fb3fdd760f2.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Writing the design to "adder_subtracter_spartan3_7_0_03a79fb3fdd760f2.ngo"...
+Launcher: Executing edif2ngd -noa "adder_subtracter_spartan3_7_0_1f0a10888efc3008.edn" "adder_subtracter_spartan3_7_0_1f0a10888efc3008.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Writing the design to "adder_subtracter_spartan3_7_0_1f0a10888efc3008.ngo"...
+Launcher: Executing edif2ngd -noa "adder_subtracter_spartan3_7_0_b9ea848f7e94e655.edn" "adder_subtracter_spartan3_7_0_b9ea848f7e94e655.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Writing the design to "adder_subtracter_spartan3_7_0_b9ea848f7e94e655.ngo"...
+Launcher: Executing edif2ngd -noa "adder_subtracter_spartan3_7_0_dc9bb285e32450cf.edn" "adder_subtracter_spartan3_7_0_dc9bb285e32450cf.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Writing the design to "adder_subtracter_spartan3_7_0_dc9bb285e32450cf.ngo"...
+Launcher: Executing edif2ngd -noa "adder_subtracter_spartan3_7_0_df333c257a586c56.edn" "adder_subtracter_spartan3_7_0_df333c257a586c56.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Writing the design to "adder_subtracter_spartan3_7_0_df333c257a586c56.ngo"...
+Reading core <waveform_generator_w_transposed_w_analog_chipscope.ngc>.
+Launcher: Executing edif2ngd -noa "icon.edn" "icon.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Reading NCF file "icon.ncf"...
+Writing the design to "icon.ngo"...
+Launcher: Executing edif2ngd -noa "ila.edn" "ila.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Reading NCF file "ila.ncf"...
+Writing the design to "ila.ngo"...
+Loading core <single_port_block_memory_spartan3_6_1_fb2a50423c3e3c95> for timing and area information for instance <core_instance0>.
+Loading core <accumulator_spartan3_7_0_2c941b68774eb9ea> for timing and area information for instance <core_instance0>.
+Loading core <adder_subtracter_spartan3_7_0_dd300a6a577a9d28> for timing and area information for instance <core_instance0>.
+Loading core <multiplier_spartan3_7_0_5939b28e5fa10f32> for timing and area information for instance <core_instance0>.
+Loading core <adder_subtracter_spartan3_7_0_b0393b040a7a2239> for timing and area information for instance <core_instance2>.
+Loading core <adder_subtracter_spartan3_7_0_6aefb676aff84104> for timing and area information for instance <core_instance4>.
+Loading core <adder_subtracter_spartan3_7_0_286987786e60d22f> for timing and area information for instance <core_instance6>.
+Loading core <adder_subtracter_spartan3_7_0_a797869ef7c4506c> for timing and area information for instance <core_instance8>.
+Loading core <adder_subtracter_spartan3_7_0_bb1e2a0d283bbb20> for timing and area information for instance <core_instance10>.
+Loading core <adder_subtracter_spartan3_7_0_03a79fb3fdd760f2> for timing and area information for instance <core_instance12>.
+Loading core <adder_subtracter_spartan3_7_0_1f0a10888efc3008> for timing and area information for instance <core_instance14>.
+Loading core <adder_subtracter_spartan3_7_0_b9ea848f7e94e655> for timing and area information for instance <core_instance16>.
+Loading core <adder_subtracter_spartan3_7_0_dc9bb285e32450cf> for timing and area information for instance <core_instance18>.
+Loading core <adder_subtracter_spartan3_7_0_df333c257a586c56> for timing and area information for instance <core_instance20>.
+Loading core <icon> for timing and area information for instance <i_icon_for_syn>.
+Loading core <ila> for timing and area information for instance <i_ila>.
+Loading core <waveform_generator_w_transposed_w_analog_chipscope> for timing and area information for instance <chipscope>.
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_adc1_p160_analog1>: instances <sl2v_9>, <sl2v_6> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_adc1_p160_analog1>: instances <sl2v_8>, <sl2v_5> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_adc1_p160_analog1>: instances <sl2v_8>, <sl2v_4> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_adc1_p160_analog1>: instances <sl2v_8>, <sl2v_2> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_adc1_p160_analog1>: instances <constant4>, <constant2> of unit <xlconstant> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_adc1_p160_analog1>: instances <constant4>, <constant1> of unit <xlconstant> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_phase_accumulator_x_0>: instances <sl2v_1>, <sl2v> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem>: instances <sl2v_4>, <sl2v_2> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem>: instances <sl2v_4>, <sl2v_0> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem>: instances <sl2v_3>, <sl2v_1> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem>: instances <sl2v_3>, <sl2v> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem1>: instances <sl2v_4>, <sl2v_2> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem1>: instances <sl2v_4>, <sl2v_0> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem1>: instances <sl2v_3>, <sl2v_1> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem1>: instances <sl2v_3>, <sl2v> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem10>: instances <sl2v_4>, <sl2v_2> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem10>: instances <sl2v_4>, <sl2v_0> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem10>: instances <sl2v_3>, <sl2v_1> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem10>: instances <sl2v_3>, <sl2v> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem2>: instances <sl2v_4>, <sl2v_2> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem2>: instances <sl2v_4>, <sl2v_0> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem2>: instances <sl2v_3>, <sl2v_1> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem2>: instances <sl2v_3>, <sl2v> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem3>: instances <sl2v_4>, <sl2v_2> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem3>: instances <sl2v_4>, <sl2v_0> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem3>: instances <sl2v_3>, <sl2v_1> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem3>: instances <sl2v_3>, <sl2v> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem4>: instances <sl2v_4>, <sl2v_2> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem4>: instances <sl2v_4>, <sl2v_0> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem4>: instances <sl2v_3>, <sl2v_1> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem4>: instances <sl2v_3>, <sl2v> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem5>: instances <sl2v_4>, <sl2v_2> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem5>: instances <sl2v_4>, <sl2v_0> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem5>: instances <sl2v_3>, <sl2v_1> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem5>: instances <sl2v_3>, <sl2v> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem6>: instances <sl2v_4>, <sl2v_2> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem6>: instances <sl2v_4>, <sl2v_0> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem6>: instances <sl2v_3>, <sl2v_1> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem6>: instances <sl2v_3>, <sl2v> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem7>: instances <sl2v_4>, <sl2v_2> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem7>: instances <sl2v_4>, <sl2v_0> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem7>: instances <sl2v_3>, <sl2v_1> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem7>: instances <sl2v_3>, <sl2v> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem8>: instances <sl2v_4>, <sl2v_2> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem8>: instances <sl2v_4>, <sl2v_0> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem8>: instances <sl2v_3>, <sl2v_1> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem8>: instances <sl2v_3>, <sl2v> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem9>: instances <sl2v_4>, <sl2v_2> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem9>: instances <sl2v_4>, <sl2v_0> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem9>: instances <sl2v_3>, <sl2v_1> of unit <xlsl2slv> are equivalent, second instance is removed
+WARNING:Xst:1989 - Unit <waveform_generator_w_transposed_w_analog_subsystem9>: instances <sl2v_3>, <sl2v> of unit <xlsl2slv> are equivalent, second instance is removed
+
+Optimizing unit <waveform_generator_w_transposed_w_analog_clk_wrapper> ...
+
+Optimizing unit <convert_func_call13> ...
+
+Optimizing unit <single_reg_w_init17> ...
+
+Optimizing unit <single_reg_w_init22> ...
+
+Optimizing unit <single_reg_w_init26> ...
+
+Optimizing unit <single_reg_w_init31> ...
+
+Optimizing unit <single_reg_w_init36> ...
+
+Optimizing unit <single_reg_w_init41> ...
+
+Optimizing unit <single_reg_w_init46> ...
+
+Optimizing unit <single_reg_w_init50> ...
+
+Optimizing unit <single_reg_w_init54> ...
+
+Optimizing unit <single_reg_w_init58> ...
+
+Optimizing unit <single_reg_w_init62> ...
+
+Optimizing unit <waveform_generator_w_transposed_w_analog_adc1_p160_analog1> ...
+Loading device for application Xst from file '3s400.nph' in environment C:/Xilinx.
+
+Mapping all equations...
+Building and optimizing final netlist ...
+Annotating constraints using XCF file 'waveform_generator_w_transposed_w_analog_clk_wrapper.xcf'
+XCF parsing done.
+WARNING:Xst:1600 - Processing TIMEGRP 'p160_dac1_data(0)': Primary port p160_dac1_data(0 not found in block waveform_generator_w_transposed_w_analog_clk_wrapper
+WARNING:Xst:1600 - Processing TIMEGRP 'p160_dac1_data(1)': Primary port p160_dac1_data(1 not found in block waveform_generator_w_transposed_w_analog_clk_wrapper
+WARNING:Xst:1600 - Processing TIMEGRP 'p160_dac1_data(2)': Primary port p160_dac1_data(2 not found in block waveform_generator_w_transposed_w_analog_clk_wrapper
+WARNING:Xst:1600 - Processing TIMEGRP 'p160_dac1_data(3)': Primary port p160_dac1_data(3 not found in block waveform_generator_w_transposed_w_analog_clk_wrapper
+WARNING:Xst:1600 - Processing TIMEGRP 'p160_dac1_data(4)': Primary port p160_dac1_data(4 not found in block waveform_generator_w_transposed_w_analog_clk_wrapper
+WARNING:Xst:1600 - Processing TIMEGRP 'p160_dac1_data(5)': Primary port p160_dac1_data(5 not found in block waveform_generator_w_transposed_w_analog_clk_wrapper
+WARNING:Xst:1600 - Processing TIMEGRP 'p160_dac1_data(6)': Primary port p160_dac1_data(6 not found in block waveform_generator_w_transposed_w_analog_clk_wrapper
+WARNING:Xst:1600 - Processing TIMEGRP 'p160_dac1_data(7)': Primary port p160_dac1_data(7 not found in block waveform_generator_w_transposed_w_analog_clk_wrapper
+WARNING:Xst:1600 - Processing TIMEGRP 'p160_dac1_data(8)': Primary port p160_dac1_data(8 not found in block waveform_generator_w_transposed_w_analog_clk_wrapper
+WARNING:Xst:1600 - Processing TIMEGRP 'p160_dac1_data(9)': Primary port p160_dac1_data(9 not found in block waveform_generator_w_transposed_w_analog_clk_wrapper
+WARNING:Xst:1600 - Processing TIMEGRP 'p160_dac1_data(10)': Primary port p160_dac1_data(10 not found in block waveform_generator_w_transposed_w_analog_clk_wrapper
+WARNING:Xst:1600 - Processing TIMEGRP 'p160_dac1_data(11)': Primary port p160_dac1_data(11 not found in block waveform_generator_w_transposed_w_analog_clk_wrapper
+
+=========================================================================
+*                            Final Report                               *
+=========================================================================
+Final Results
+Top Level Output File Name         : waveform_generator_w_transposed_w_analog_clk_wrapper.ngc
+Output Format                      : NGC
+Optimization Goal                  : SPEED
+Keep Hierarchy                     : NO
+
+Design Statistics
+# IOs                              : 34
+
+Macro Statistics :
+# Registers                        : 15
+#      1-bit register              : 15
+# Comparators                      : 1
+#      9-bit comparator equal      : 1
+
+Cell Usage :
+# BELS                             : 8782
+#      BUF                         : 270
+#      GND                         : 27
+#      INV                         : 6
+#      LUT1                        : 61
+#      LUT2                        : 29
+#      LUT3                        : 67
+#      LUT4                        : 2456
+#      MULT_AND                    : 1056
+#      MUXCY                       : 2277
+#      MUXCY_L                     : 62
+#      MUXF5                       : 43
+#      MUXF6                       : 13
+#      MUXF7                       : 3
+#      MUXF8                       : 1
+#      VCC                         : 14
+#      XORCY                       : 2397
+# FlipFlops/Latches                : 2664
+#      FDC                         : 1
+#      FDCE                        : 23
+#      FDCP                        : 1
+#      FDE                         : 50
+#      FDP                         : 37
+#      FDPE                        : 13
+#      FDR                         : 46
+#      FDRE                        : 2475
+#      FDRS                        : 6
+#      FDS                         : 10
+#      FDSE                        : 2
+# RAMS                             : 8
+#      RAMB16_S18                  : 1
+#      RAMB16_S1_S4                : 7
+# Shifters                         : 61
+#      SRL16                       : 24
+#      SRL16E                      : 1
+#      SRLC16E                     : 36
+# Clock Buffers                    : 2
+#      BUFG                        : 1
+#      BUFGP                       : 1
+# IO Buffers                       : 32
+#      IBUF                        : 12
+#      OBUF                        : 20
+# Others                           : 3
+#      BSCAN_VIRTEX2               : 1
+#      TIMESPEC                    : 2
+=========================================================================
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 3s400pq208-4 
+
+ Number of Slices:                    1780  out of   3584    49%  
+ Number of Slice Flip Flops:          2664  out of   7168    37%  
+ Number of 4 input LUTs:              2674  out of   7168    37%  
+ Number of bonded IOBs:                 32  out of    141    22%  
+ Number of BRAMs:                        8  out of     16    50%  
+ Number of GCLKs:                        2  out of      8    25%  
+
+
+=========================================================================
+TIMING REPORT
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+-----------------------------------+------------------------+-------+
+Clock Signal                       | Clock buffer(FF name)  | Load  |
+-----------------------------------+------------------------+-------+
+clk                                | BUFGP                  | 2615  |
+top/chipscope/i_icon_for_syn/icon/u_icon/i_yes_bscan/u_bs/i_v2/u_bs:DRCK1| BUFG                   | 124   |
+top/chipscope/i_icon_for_syn/icon/u_icon/i_yes_bscan/u_bs/i_v2/u_bs:UPDATE| NONE                   | 1     |
+-----------------------------------+------------------------+-------+
+
+Timing Summary:
+---------------
+Speed Grade: -4
+
+   Minimum period: 8.675ns (Maximum Frequency: 115.274MHz)
+   Minimum input arrival time before clock: 2.373ns
+   Maximum output required time after clock: 6.851ns
+   Maximum combinational path delay: No path found
+-------------------------------------------------------------------------
+
+Timing constraint: TS_J_TO_J = MAXDELAY FROM TIMEGRP "J_CLK" TO TIMEGRP "J_CLK" 30 nS
+-------------------------------------------------------------------------
+Slack:                  21.325ns
+  Source:               top/chipscope/i_icon_for_syn/icon/u_icon/u_cmd/g_target/15/i_eq0/u_target (FF)
+  Destination:          top/chipscope/i_ila/ila/i_yes_d/u_ila/i_intcap/u_capstor/i_case1/i_rt1/i_rdaddr/u_hc/g/13/u_fdre (FF)
+  Data Path Delay:      8.675ns (Levels of Logic = 5)
+  Source Clock:         top/chipscope/i_icon_for_syn/icon/u_icon/i_yes_bscan/u_bs/i_v2/u_bs:DRCK1 rising at 0.000ns
+  Destination Clock:    top/chipscope/i_icon_for_syn/icon/u_icon/i_yes_bscan/u_bs/i_v2/u_bs:DRCK1 rising at 30.000ns
+
+  Data Path: top/chipscope/i_icon_for_syn/icon/u_icon/u_cmd/g_target/15/i_eq0/u_target (FF) to top/chipscope/i_ila/ila/i_yes_d/u_ila/i_intcap/u_capstor/i_case1/i_rt1/i_rdaddr/u_hc/g/13/u_fdre (FF)
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDCE:C->Q            25   0.720   1.314  icon/u_icon/u_cmd/g_target/15/i_eq0/u_target (u_icon/icore_id_0)
+     LUT4:I3->O           32   0.551   1.321  icon/u_icon/u_cmd/u_core_id_sel/i4/fi/0/u_lut (u_icon/icore_id_sel_15)
+     LUT4:I2->O           15   0.551   0.960  icon/u_icon/u_ctrl_out/f_ncp/0/f_cmd/10/u_lce (control0(14))
+     end scope: 'i_icon_for_syn'
+     begin scope: 'i_ila'
+     LUT4:I3->O            4   0.551   0.629  ila/i_yes_d/u_ila/i_intcap/u_capstor/i_case1/i_rt1/i_rdaddr/i_ni_gt_1/i3/u_lut (i_yes_d/u_ila/i_intcap/u_capstor/i_case1/i_rt1/i_rdaddr/lowaddr_rst)
+     LUT2:I0->O           14   0.551   0.925  ila/i_yes_d/u_ila/i_intcap/u_capstor/i_case1/i_rt1/i_rdaddr/i_ni_gt_1/u_highaddr_ce (i_yes_d/u_ila/i_intcap/u_capstor/i_case1/i_rt1/i_rdaddr/highaddr_ce)
+     FDRE:CE                   0.602          ila/i_yes_d/u_ila/i_intcap/u_capstor/i_case1/i_rt1/i_rdaddr/u_hc/g/13/u_fdre
+    ----------------------------------------
+    Total                      8.675ns (3.526ns logic, 5.149ns route)
+                                       (40.6% logic, 59.4% route)
+-------------------------------------------------------------------------
+
+Timing constraint: TS_U_TO_J = MAXDELAY FROM TIMEGRP "U_CLK" TO TIMEGRP "J_CLK" 15 nS
+-------------------------------------------------------------------------
+Slack:                  11.379ns
+  Source:               top/chipscope/i_icon_for_syn/icon/u_icon/u_idata_cmd (FF)
+  Destination:          top/chipscope/i_icon_for_syn/icon/u_icon/u_sync/g_sync_word/6/i_eq0/u_fdr (FF)
+  Data Path Delay:      3.621ns (Levels of Logic = 1)
+  Source Clock:         top/chipscope/i_icon_for_syn/icon/u_icon/i_yes_bscan/u_bs/i_v2/u_bs:UPDATE rising at 0.000ns
+  Destination Clock:    top/chipscope/i_icon_for_syn/icon/u_icon/i_yes_bscan/u_bs/i_v2/u_bs:DRCK1 rising at 15.000ns
+
+  Data Path: top/chipscope/i_icon_for_syn/icon/u_icon/u_idata_cmd (FF) to top/chipscope/i_icon_for_syn/icon/u_icon/u_sync/g_sync_word/6/i_eq0/u_fdr (FF)
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q              3   0.720   0.577  icon/u_icon/u_idata_cmd (u_icon/idata_cmd)
+     INV:I->O              8   0.551   0.747  icon/u_icon/u_sync/u_idata_cmd_n (u_icon/u_sync/idata_cmd_n)
+     FDR:R                     1.026          icon/u_icon/u_sync/g_sync_word/6/i_eq0/u_fdr
+    ----------------------------------------
+    Total                      3.621ns (2.297ns logic, 1.324ns route)
+                                       (63.4% logic, 36.6% route)
+-------------------------------------------------------------------------
+
+Timing constraint: TS_U_TO_U = MAXDELAY FROM TIMEGRP "U_CLK" TO TIMEGRP "U_CLK" 15 nS
+-------------------------------------------------------------------------
+Slack:                  12.709ns
+  Source:               top/chipscope/i_icon_for_syn/icon/u_icon/u_idata_cmd (FF)
+  Destination:          top/chipscope/i_icon_for_syn/icon/u_icon/u_idata_cmd (FF)
+  Data Path Delay:      2.291ns (Levels of Logic = 1)
+  Source Clock:         top/chipscope/i_icon_for_syn/icon/u_icon/i_yes_bscan/u_bs/i_v2/u_bs:UPDATE rising at 0.000ns
+  Destination Clock:    top/chipscope/i_icon_for_syn/icon/u_icon/i_yes_bscan/u_bs/i_v2/u_bs:UPDATE rising at 15.000ns
+
+  Data Path: top/chipscope/i_icon_for_syn/icon/u_icon/u_idata_cmd (FF) to top/chipscope/i_icon_for_syn/icon/u_icon/u_idata_cmd (FF)
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q              3   0.720   0.577  icon/u_icon/u_idata_cmd (u_icon/idata_cmd)
+     INV:I->O              1   0.551   0.240  icon/u_icon/u_idata_cmd_n (u_icon/idata_cmd_n)
+     FDC:D                     0.203          icon/u_icon/u_idata_cmd
+    ----------------------------------------
+    Total                      2.291ns (1.474ns logic, 0.817ns route)
+                                       (64.3% logic, 35.7% route)
+-------------------------------------------------------------------------
+
+Timing constraint: TS_clk_4479df16 = PERIOD TIMEGRP "clk_4479df16" 20 nS HIGH 10 nS
+-------------------------------------------------------------------------
+Slack:                  11.671ns
+  Source:               top/transposed_fir_11/subsystem9/mult/core_instance0/BU1534 (FF)
+  Destination:          top/transposed_fir_11/subsystem9/register_x_0/synth_reg_inst/reg_comp1/fdre_comp34 (FF)
+  Data Path Delay:      8.329ns (Levels of Logic = 34)
+  Source Clock:         clk rising at 0.000ns
+  Destination Clock:    clk rising at 20.000ns
+
+  Data Path: top/transposed_fir_11/subsystem9/mult/core_instance0/BU1534 (FF) to top/transposed_fir_11/subsystem9/register_x_0/synth_reg_inst/reg_comp1/fdre_comp34 (FF)
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDRE:C->Q             1   0.720   0.240  BU1534 (N44895)
+     LUT4:I0->O            1   0.551   0.000  BU1662 (N64786)
+     MUXCY:S->O            1   0.500   0.000  BU1663 (N64789)
+     MUXCY:CI->O           1   0.064   0.000  BU1667 (N64794)
+     MUXCY:CI->O           1   0.064   0.000  BU1671 (N64799)
+     MUXCY:CI->O           1   0.064   0.000  BU1675 (N64804)
+     MUXCY:CI->O           1   0.064   0.000  BU1679 (N64809)
+     MUXCY:CI->O           1   0.064   0.000  BU1683 (N64814)
+     MUXCY:CI->O           1   0.064   0.000  BU1687 (N64819)
+     MUXCY:CI->O           1   0.064   0.000  BU1691 (N64824)
+     MUXCY:CI->O           1   0.064   0.000  BU1695 (N64829)
+     MUXCY:CI->O           1   0.064   0.000  BU1699 (N64834)
+     MUXCY:CI->O           1   0.064   0.000  BU1703 (N64839)
+     MUXCY:CI->O           1   0.064   0.000  BU1707 (N64844)
+     MUXCY:CI->O           1   0.064   0.000  BU1711 (N64849)
+     MUXCY:CI->O           1   0.064   0.000  BU1715 (N64854)
+     MUXCY:CI->O           1   0.064   0.000  BU1719 (N64859)
+     MUXCY:CI->O           1   0.064   0.000  BU1723 (N64864)
+     XORCY:CI->O           1   0.904   0.240  BU1728 (N266)
+     BUF:I->O             12   0.551   0.865  BU1759 (o(23))
+     end scope: 'top/transposed_fir_11/subsystem9/mult/core_instance0'
+     begin scope: 'top/transposed_fir_11/subsystem9/addsub/core_instance20'
+     LUT4:I0->O            1   0.551   0.000  BU95 (N117)
+     MUXCY:S->O            1   0.500   0.000  BU96 (N120)
+     MUXCY:CI->O           1   0.064   0.000  BU100 (N125)
+     MUXCY:CI->O           1   0.064   0.000  BU104 (N130)
+     MUXCY:CI->O           1   0.064   0.000  BU108 (N135)
+     MUXCY:CI->O           1   0.064   0.000  BU112 (N140)
+     MUXCY:CI->O           1   0.064   0.000  BU116 (N145)
+     MUXCY:CI->O           1   0.064   0.000  BU120 (N150)
+     MUXCY:CI->O           1   0.064   0.000  BU124 (N155)
+     MUXCY:CI->O           1   0.064   0.000  BU128 (N160)
+     MUXCY:CI->O           1   0.064   0.000  BU132 (N165)
+     MUXCY:CI->O           0   0.064   0.000  BU136 (N170)
+     XORCY:CI->O           1   0.904   0.000  BU140 (S(34))
+     end scope: 'top/transposed_fir_11/subsystem9/addsub/core_instance20'
+     FDRE:D                    0.203          top/transposed_fir_11/subsystem9/register_x_0/synth_reg_inst/reg_comp1/fdre_comp34
+    ----------------------------------------
+    Total                      8.329ns (6.984ns logic, 1.345ns route)
+                                       (83.9% logic, 16.1% route)
+-------------------------------------------------------------------------
+
+Timing constraint: TS_ce_2_4479df16_group_to_ce_2_4479df16_group = MAXDELAY FROM TIMEGRP "ce_2_4479df16_group" TO TIMEGRP "ce_2_4479df16_group" 40 nS
+-------------------------------------------------------------------------
+Slack:                  31.671ns
+  Source:               top/transposed_fir_11/subsystem9/mult/core_instance0/BU1534 (FF)
+  Destination:          top/transposed_fir_11/subsystem9/register_x_0/synth_reg_inst/reg_comp1/fdre_comp34 (FF)
+  Data Path Delay:      8.329ns (Levels of Logic = 34)
+  Source Clock:         clk rising at 0.000ns
+  Destination Clock:    clk rising at 40.000ns
+
+  Data Path: top/transposed_fir_11/subsystem9/mult/core_instance0/BU1534 (FF) to top/transposed_fir_11/subsystem9/register_x_0/synth_reg_inst/reg_comp1/fdre_comp34 (FF)
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDRE:C->Q             1   0.720   0.240  BU1534 (N44895)
+     LUT4:I0->O            1   0.551   0.000  BU1662 (N64786)
+     MUXCY:S->O            1   0.500   0.000  BU1663 (N64789)
+     MUXCY:CI->O           1   0.064   0.000  BU1667 (N64794)
+     MUXCY:CI->O           1   0.064   0.000  BU1671 (N64799)
+     MUXCY:CI->O           1   0.064   0.000  BU1675 (N64804)
+     MUXCY:CI->O           1   0.064   0.000  BU1679 (N64809)
+     MUXCY:CI->O           1   0.064   0.000  BU1683 (N64814)
+     MUXCY:CI->O           1   0.064   0.000  BU1687 (N64819)
+     MUXCY:CI->O           1   0.064   0.000  BU1691 (N64824)
+     MUXCY:CI->O           1   0.064   0.000  BU1695 (N64829)
+     MUXCY:CI->O           1   0.064   0.000  BU1699 (N64834)
+     MUXCY:CI->O           1   0.064   0.000  BU1703 (N64839)
+     MUXCY:CI->O           1   0.064   0.000  BU1707 (N64844)
+     MUXCY:CI->O           1   0.064   0.000  BU1711 (N64849)
+     MUXCY:CI->O           1   0.064   0.000  BU1715 (N64854)
+     MUXCY:CI->O           1   0.064   0.000  BU1719 (N64859)
+     MUXCY:CI->O           1   0.064   0.000  BU1723 (N64864)
+     XORCY:CI->O           1   0.904   0.240  BU1728 (N266)
+     BUF:I->O             12   0.551   0.865  BU1759 (o(23))
+     end scope: 'top/transposed_fir_11/subsystem9/mult/core_instance0'
+     begin scope: 'top/transposed_fir_11/subsystem9/addsub/core_instance20'
+     LUT4:I0->O            1   0.551   0.000  BU95 (N117)
+     MUXCY:S->O            1   0.500   0.000  BU96 (N120)
+     MUXCY:CI->O           1   0.064   0.000  BU100 (N125)
+     MUXCY:CI->O           1   0.064   0.000  BU104 (N130)
+     MUXCY:CI->O           1   0.064   0.000  BU108 (N135)
+     MUXCY:CI->O           1   0.064   0.000  BU112 (N140)
+     MUXCY:CI->O           1   0.064   0.000  BU116 (N145)
+     MUXCY:CI->O           1   0.064   0.000  BU120 (N150)
+     MUXCY:CI->O           1   0.064   0.000  BU124 (N155)
+     MUXCY:CI->O           1   0.064   0.000  BU128 (N160)
+     MUXCY:CI->O           1   0.064   0.000  BU132 (N165)
+     MUXCY:CI->O           0   0.064   0.000  BU136 (N170)
+     XORCY:CI->O           1   0.904   0.000  BU140 (S(34))
+     end scope: 'top/transposed_fir_11/subsystem9/addsub/core_instance20'
+     FDRE:D                    0.203          top/transposed_fir_11/subsystem9/register_x_0/synth_reg_inst/reg_comp1/fdre_comp34
+    ----------------------------------------
+    Total                      8.329ns (6.984ns logic, 1.345ns route)
+                                       (83.9% logic, 16.1% route)
+-------------------------------------------------------------------------
+
+Timing constraint: NET p160_adc1_clk OFFSET = OUT 20 nS AFTER "clk"
+-------------------------------------------------------------------------
+Slack:                  13.149ns
+  Source:               top/adc1_p160_analog1/register1/synth_reg_inst/reg_comp1/fdre_comp0 (FF)
+  Destination:          p160_adc1_clk (PAD)
+  Data Path Delay:      6.851ns (Levels of Logic = 2)
+  Source Clock:         clk rising at 0.000ns
+
+  Data Path: top/adc1_p160_analog1/register1/synth_reg_inst/reg_comp1/fdre_comp0 (FF) to p160_adc1_clk (PAD)
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDRE:C->Q             1   0.720   0.240  top/adc1_p160_analog1/register1/synth_reg_inst/reg_comp1/fdre_comp0 (top/adc1_p160_analog1/__register1_q__)
+     LUT1:I0->O            2   0.551   0.465  top/adc1_p160_analog1/inverter1/_n00011 (p160_adc1_clk_OBUF)
+     OBUF:I->O                 4.875          p160_adc1_clk_OBUF (p160_adc1_clk)
+    ----------------------------------------
+    Total                      6.851ns (6.146ns logic, 0.705ns route)
+                                       (89.7% logic, 10.3% route)
+-------------------------------------------------------------------------
+
+Timing constraint: NET p160_dac1_clk OFFSET = OUT 20 nS AFTER "clk"
+-------------------------------------------------------------------------
+Slack:                  14.165ns
+  Source:               top/dac1_p160_analog/black_box/DAC902_P160_0/DAC_CLK (FF)
+  Destination:          p160_dac1_clk (PAD)
+  Data Path Delay:      5.835ns (Levels of Logic = 1)
+  Source Clock:         clk rising at 0.000ns
+
+  Data Path: top/dac1_p160_analog/black_box/DAC902_P160_0/DAC_CLK (FF) to p160_dac1_clk (PAD)
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDE:C->Q              1   0.720   0.240  top/dac1_p160_analog/black_box/DAC902_P160_0/DAC_CLK (top/dac1_p160_analog/black_box/DAC902_P160_0/DAC_CLK)
+     OBUF:I->O                 4.875          p160_dac1_clk_OBUF (p160_dac1_clk)
+    ----------------------------------------
+    Total                      5.835ns (5.595ns logic, 0.240ns route)
+                                       (95.9% logic, 4.1% route)
+-------------------------------------------------------------------------
+
+Timing constraint: NET p160_dac1_clk_180 OFFSET = OUT 20 nS AFTER "clk"
+-------------------------------------------------------------------------
+Slack:                  14.165ns
+  Source:               top/dac1_p160_analog/black_box/DAC902_P160_0/DAC_CLK2 (FF)
+  Destination:          p160_dac1_clk_180 (PAD)
+  Data Path Delay:      5.835ns (Levels of Logic = 1)
+  Source Clock:         clk rising at 0.000ns
+
+  Data Path: top/dac1_p160_analog/black_box/DAC902_P160_0/DAC_CLK2 (FF) to p160_dac1_clk_180 (PAD)
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDE:C->Q              1   0.720   0.240  top/dac1_p160_analog/black_box/DAC902_P160_0/DAC_CLK2 (top/dac1_p160_analog/black_box/DAC902_P160_0/DAC_CLK2)
+     OBUF:I->O                 4.875          p160_dac1_clk_180_OBUF (p160_dac1_clk_180)
+    ----------------------------------------
+    Total                      5.835ns (5.595ns logic, 0.240ns route)
+                                       (95.9% logic, 4.1% route)
+-------------------------------------------------------------------------
+
+Timing constraint: NET p160_dac1_data(0) OFFSET = OUT 40 nS AFTER "clk"
+-------------------------------------------------------------------------
+WARNING:Xst:1414 - Destination group does not contain any element
+-------------------------------------------------------------------------
+
+Timing constraint: NET p160_dac1_data(1) OFFSET = OUT 40 nS AFTER "clk"
+-------------------------------------------------------------------------
+WARNING:Xst:1414 - Destination group does not contain any element
+-------------------------------------------------------------------------
+
+Timing constraint: NET p160_dac1_data(2) OFFSET = OUT 40 nS AFTER "clk"
+-------------------------------------------------------------------------
+WARNING:Xst:1414 - Destination group does not contain any element
+-------------------------------------------------------------------------
+
+Timing constraint: NET p160_dac1_data(3) OFFSET = OUT 40 nS AFTER "clk"
+-------------------------------------------------------------------------
+WARNING:Xst:1414 - Destination group does not contain any element
+-------------------------------------------------------------------------
+
+Timing constraint: NET p160_dac1_data(4) OFFSET = OUT 40 nS AFTER "clk"
+-------------------------------------------------------------------------
+WARNING:Xst:1414 - Destination group does not contain any element
+-------------------------------------------------------------------------
+
+Timing constraint: NET p160_dac1_data(5) OFFSET = OUT 40 nS AFTER "clk"
+-------------------------------------------------------------------------
+WARNING:Xst:1414 - Destination group does not contain any element
+-------------------------------------------------------------------------
+
+Timing constraint: NET p160_dac1_data(6) OFFSET = OUT 40 nS AFTER "clk"
+-------------------------------------------------------------------------
+WARNING:Xst:1414 - Destination group does not contain any element
+-------------------------------------------------------------------------
+
+Timing constraint: NET p160_dac1_data(7) OFFSET = OUT 40 nS AFTER "clk"
+-------------------------------------------------------------------------
+WARNING:Xst:1414 - Destination group does not contain any element
+-------------------------------------------------------------------------
+
+Timing constraint: NET p160_dac1_data(8) OFFSET = OUT 40 nS AFTER "clk"
+-------------------------------------------------------------------------
+WARNING:Xst:1414 - Destination group does not contain any element
+-------------------------------------------------------------------------
+
+Timing constraint: NET p160_dac1_data(9) OFFSET = OUT 40 nS AFTER "clk"
+-------------------------------------------------------------------------
+WARNING:Xst:1414 - Destination group does not contain any element
+-------------------------------------------------------------------------
+
+Timing constraint: NET p160_dac1_data(10) OFFSET = OUT 40 nS AFTER "clk"
+-------------------------------------------------------------------------
+WARNING:Xst:1414 - Destination group does not contain any element
+-------------------------------------------------------------------------
+
+Timing constraint: NET p160_dac1_data(11) OFFSET = OUT 40 nS AFTER "clk"
+-------------------------------------------------------------------------
+WARNING:Xst:1414 - Destination group does not contain any element
+
+=========================================================================
+CPU : 252.83 / 253.35 s | Elapsed : 253.00 / 254.00 s
+ 
+--> 
+
+Total memory usage is 190132 kilobytes
+
+

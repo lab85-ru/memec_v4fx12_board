@@ -1,0 +1,245 @@
+Release 7.1i - libgen Xilinx EDK 7.1
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+Command Line: libgen -mhs system.mhs -p xc3s1500fg676-4 system.mss 
+
+Output Directory (-od)		:
+C:\Projects_2005\XFest2005\Spring\workshops\2005\xfest\rtos\lab1\uCOSII_Lab_1\
+Part (-p)			: spartan3
+
+Software Specification file	: system.mss
+Sourcing tcl file
+C:/EDK71/hw/XilinxProcessorIPLib/pcores/microblaze_v4_00_a/data/microblaze_v2_1_
+0.tcl ...
+Sourcing tcl file
+C:/EDK71/hw/XilinxProcessorIPLib/pcores/opb_v20_v1_10_b/data/opb_v20_v2_1_0.tcl
+...
+Sourcing tcl file
+C:/EDK71/hw/XilinxProcessorIPLib/pcores/lmb_v10_v1_00_a/data/lmb_v10_v2_1_0.tcl
+...
+Sourcing tcl file
+C:/EDK71/hw/XilinxProcessorIPLib/pcores/lmb_bram_if_cntlr_v1_00_b/data/lmb_bram_
+if_cntlr_v2_1_0.tcl ...
+
+Overriding IP level properties ...
+microblaze (microblaze_0) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\microblaze_v4_00_a\data\microblaze_v2_1_
+0.mpd:59 - tool overriding c_family value virtex2 to spartan3
+microblaze (microblaze_0) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\microblaze_v4_00_a\data\microblaze_v2_1_
+0.mpd:60 - tool overriding c_instance value microblaze to microblaze_0
+opb_mdm (debug_module) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_mdm_v2_00_a\data\opb_mdm_v2_1_0.mpd:
+37 - tool overriding c_family value virtex2 to spartan3
+bram_block (lmb_bram) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1_
+0.mpd:38 - tool overriding c_family value virtex2 to spartan3
+opb_gpio (leds_4bit) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_gpio_v3_01_b\data\opb_gpio_v2_1_0.mp
+d:37 - tool overriding c_family value virtex2 to spartan3
+opb_gpio (led_7segment1) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_gpio_v3_01_b\data\opb_gpio_v2_1_0.mp
+d:37 - tool overriding c_family value virtex2 to spartan3
+opb_gpio (led_7segment2) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_gpio_v3_01_b\data\opb_gpio_v2_1_0.mp
+d:37 - tool overriding c_family value virtex2 to spartan3
+opb_gpio (push_buttons_2bit) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_gpio_v3_01_b\data\opb_gpio_v2_1_0.mp
+d:37 - tool overriding c_family value virtex2 to spartan3
+opb_gpio (dip_switches_8bit) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_gpio_v3_01_b\data\opb_gpio_v2_1_0.mp
+d:37 - tool overriding c_family value virtex2 to spartan3
+opb_timer (opb_timer_1) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_timer_v1_00_b\data\opb_timer_v2_1_0.
+mpd:31 - tool overriding c_family value virtex2 to spartan3
+opb_intc (opb_intc_0) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_intc_v1_00_c\data\opb_intc_v2_1_0.mp
+d:32 - tool overriding c_family value virtex2 to spartan3
+dcm_module (dcm_0) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\dcm_module_v1_00_a\data\dcm_module_v2_1_
+0.mpd:55 - tool overriding c_family value virtex2 to spartan3
+
+Performing IP level DRCs on properties...
+
+Running DRC Tcl procedures for OPTION IPLEVEL_DRC_PROC...
+Address Map for Processor microblaze_0
+  (0x00000000-0x0000ffff) dlmb_cntlr	dlmb
+  (0x00000000-0x0000ffff) ilmb_cntlr	ilmb
+  (0x80100000-0x8010ffff) opb_timer_1	mb_opb
+  (0x80110000-0x8011ffff) opb_intc_0	mb_opb
+  (0x80120000-0x8012ffff) debug_module	mb_opb
+  (0x80130000-0x8013ffff) RS232	mb_opb
+  (0x80140000-0x8014ffff) Push_Buttons_2Bit	mb_opb
+  (0x80150000-0x8015ffff) LEDs_4Bit	mb_opb
+  (0x80160000-0x8016ffff) LED_7Segment2	mb_opb
+  (0x80170000-0x8017ffff) LED_7Segment1	mb_opb
+  (0x80180000-0x8018ffff) DIP_Switches_8Bit	mb_opb
+
+Check platform configuration ...
+WARNING:MDT - opb_v20 (mb_opb) -
+   C:\Projects_2005\XFest2005\Spring\workshops\2005\xfest\rtos\lab1\uCOSII_Lab_1
+   \system.mhs:51 - deprecated core!
+opb_v20 (mb_opb) -
+C:\Projects_2005\XFest2005\Spring\workshops\2005\xfest\rtos\lab1\uCOSII_Lab_1\sy
+stem.mhs:51 - 2 master(s) : 9 slave(s)
+lmb_v10 (ilmb) -
+C:\Projects_2005\XFest2005\Spring\workshops\2005\xfest\rtos\lab1\uCOSII_Lab_1\sy
+stem.mhs:77 - 1 master(s) : 1 slave(s)
+lmb_v10 (dlmb) -
+C:\Projects_2005\XFest2005\Spring\workshops\2005\xfest\rtos\lab1\uCOSII_Lab_1\sy
+stem.mhs:85 - 1 master(s) : 1 slave(s)
+
+Check port drivers...
+
+Check platform address map ...
+
+Overriding system level properties ...
+opb_v20 (mb_opb) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_v20_v1_10_b\data\opb_v20_v2_1_0.mpd:
+39 - tool overriding c_num_masters value 4 to 2
+opb_v20 (mb_opb) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_v20_v1_10_b\data\opb_v20_v2_1_0.mpd:
+40 - tool overriding c_num_slaves value 4 to 9
+lmb_v10 (ilmb) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\lmb_v10_v1_00_a\data\lmb_v10_v2_1_0.mpd:
+35 - tool overriding c_lmb_num_slaves value 4 to 1
+lmb_v10 (dlmb) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\lmb_v10_v1_00_a\data\lmb_v10_v2_1_0.mpd:
+35 - tool overriding c_lmb_num_slaves value 4 to 1
+lmb_bram_if_cntlr (dlmb_cntlr) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\lmb_bram_if_cntlr_v1_00_b\data\lmb_bram_
+if_cntlr_v2_1_0.mpd:41 - tool overriding c_mask value 0x00800000 to
+0b00000000000100000000000000000000
+lmb_bram_if_cntlr (ilmb_cntlr) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\lmb_bram_if_cntlr_v1_00_b\data\lmb_bram_
+if_cntlr_v2_1_0.mpd:41 - tool overriding c_mask value 0x00800000 to
+0b00000000000100000000000000000000
+bram_block (lmb_bram) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1_
+0.mpd:34 - tool overriding c_memsize value 2048 to 65536
+opb_intc (opb_intc_0) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_intc_v1_00_c\data\opb_intc_v2_1_0.mp
+d:40 - tool overriding c_num_intr_inputs value 2 to 1
+opb_intc (opb_intc_0) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_intc_v1_00_c\data\opb_intc_v2_1_0.mp
+d:41 - tool overriding c_kind_of_intr value 11111111111111111111111111111111 to
+0b00000000000000000000000000000000
+opb_intc (opb_intc_0) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_intc_v1_00_c\data\opb_intc_v2_1_0.mp
+d:42 - tool overriding c_kind_of_edge value 11111111111111111111111111111111 to
+0b00000000000000000000000000000000
+opb_intc (opb_intc_0) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_intc_v1_00_c\data\opb_intc_v2_1_0.mp
+d:43 - tool overriding c_kind_of_lvl value 11111111111111111111111111111111 to
+0b00000000000000000000000000000001
+
+Running DRC Tcl procedures for OPTION SYSLEVEL_DRC_PROC...
+
+Performing System level DRCs on properties...
+WARNING:MDT - Peripheral dcm_0 is not connected to any of the processors in the
+   system. Check for the following reasons.
+   1. dcm_0 is not connected to any of the buses connected to a processor. 
+   2. dcm_0 does not have adresses set correctly. 
+   3. dcm_0's address is not within any of the bridge windows connected to a
+   processor.
+INFO:MDT - List of peripherals addressable from processor instance microblaze_0
+   : 
+  - dlmb_cntlr
+  - ilmb_cntlr
+  - debug_module
+  - RS232
+  - LEDs_4Bit
+  - LED_7Segment1
+  - LED_7Segment2
+  - Push_Buttons_2Bit
+  - DIP_Switches_8Bit
+  - opb_timer_1
+  - opb_intc_0
+
+Building Directory Structure for microblaze_0
+
+Generating platform libraries and device drivers ...
+
+Running CopyFiles ...
+
+Copying files for os standalone_v1_00_a from
+C:\EDK71\sw\lib\bsp\standalone_v1_00_a\src\ to
+C:\Projects_2005\XFest2005\Spring\workshops\2005\xfest\rtos\lab1\uCOSII_Lab_1\mi
+croblaze_0\libsrc\standalone_v1_00_a\ ...
+
+Copying files for driver uartlite_v1_00_b from
+C:\EDK71\sw\XilinxProcessorIPLib\drivers\uartlite_v1_00_b\src\ to
+C:\Projects_2005\XFest2005\Spring\workshops\2005\xfest\rtos\lab1\uCOSII_Lab_1\mi
+croblaze_0\libsrc\uartlite_v1_00_b\ ...
+
+Copying files for driver gpio_v2_00_a from
+C:\EDK71\sw\XilinxProcessorIPLib\drivers\gpio_v2_00_a\src\ to
+C:\Projects_2005\XFest2005\Spring\workshops\2005\xfest\rtos\lab1\uCOSII_Lab_1\mi
+croblaze_0\libsrc\gpio_v2_00_a\ ...
+
+Copying files for driver tmrctr_v1_00_b from
+C:\EDK71\sw\XilinxProcessorIPLib\drivers\tmrctr_v1_00_b\src\ to
+C:\Projects_2005\XFest2005\Spring\workshops\2005\xfest\rtos\lab1\uCOSII_Lab_1\mi
+croblaze_0\libsrc\tmrctr_v1_00_b\ ...
+
+Copying files for driver intc_v1_00_c from
+C:\EDK71\sw\XilinxProcessorIPLib\drivers\intc_v1_00_c\src\ to
+C:\Projects_2005\XFest2005\Spring\workshops\2005\xfest\rtos\lab1\uCOSII_Lab_1\mi
+croblaze_0\libsrc\intc_v1_00_c\ ...
+
+Copying files for driver cpu_v1_00_a from
+C:\EDK71\sw\XilinxProcessorIPLib\drivers\cpu_v1_00_a\src\ to
+C:\Projects_2005\XFest2005\Spring\workshops\2005\xfest\rtos\lab1\uCOSII_Lab_1\mi
+croblaze_0\libsrc\cpu_v1_00_a\ ...
+
+Running DRCs for OSes, Drivers and Libraries ... 
+
+Running generate for OS'es, Drivers and Libraries ... 
+
+Running post_generate for OS'es, Drivers and Libraries ... 
+
+Running make for Drivers and Libraries ... 
+
+Configuring make for target include using:
+
+make -s include "COMPILER=mb-gcc" "ARCHIVER=mb-ar"
+"COMPILER_FLAGS=-mno-xl-soft-mul  -O2 -c" "EXTRA_COMPILER_FLAGS=-O2" 
+
+Configuring make for target libs using:
+
+make -s libs "COMPILER=mb-gcc" "ARCHIVER=mb-ar"
+"COMPILER_FLAGS=-mno-xl-soft-mul  -O2 -c" "EXTRA_COMPILER_FLAGS=-O2" 
+Compiling commo
+Compiling ipi
+Compiling  microblaze_disable_dcache.
+Compiling  microblaze_disable_exceptions.
+Compiling  microblaze_disable_icache.
+Compiling  microblaze_disable_interrupts.
+Compiling  microblaze_enable_dcache.
+Compiling  microblaze_enable_exceptions.
+Compiling  microblaze_enable_icache.
+Compiling  microblaze_enable_interrupts.
+Compiling  microblaze_init_dcache_range.
+Compiling  microblaze_init_icache_range.
+Compiling  microblaze_update_dcache.
+Compiling  microblaze_update_icache.
+Compiling  inbyte.
+Compiling  microblaze_exception_handler.
+Compiling  microblaze_exceptions_g.
+Compiling  microblaze_interrupt_handler.
+Compiling  microblaze_interrupts_g.
+Compiling  outbyte.
+Compiling  hw_exception_handler.
+Compiling uartlit
+Compiling gpi
+Compiling tmrct
+Compiling int
+Compiling cp
+
+Libraries generated in
+C:\Projects_2005\XFest2005\Spring\workshops\2005\xfest\rtos\lab1\uCOSII_Lab_1\mi
+croblaze_0\lib\ directory
+
+Running execs_generate for OS'es, Drivers and Libraries ... 
+
+LibGen Done. 

@@ -1,0 +1,38 @@
+// File: C:\workshops\2005\xfest\v4_apu\lab2\implementation\system.bmm
+
+ADDRESS_BLOCK plb_bram_if_cntlr_1_bram RAMB16 [0xffff0000:0xffffffff]
+	BUS_BLOCK
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_0 [63:62] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_1 [61:60] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_2 [59:58] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_3 [57:56] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_4 [55:54] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_5 [53:52] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_6 [51:50] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_7 [49:48] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_8 [47:46] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_9 [45:44] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_10 [43:42] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_11 [41:40] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_12 [39:38] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_13 [37:36] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_14 [35:34] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_15 [33:32] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_16 [31:30] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_17 [29:28] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_18 [27:26] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_19 [25:24] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_20 [23:22] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_21 [21:20] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_22 [19:18] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_23 [17:16] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_24 [15:14] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_25 [13:12] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_26 [11:10] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_27 [9:8] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_28 [7:6] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_29 [5:4] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_30 [3:2] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_31 [1:0] ;
+	END_BUS_BLOCK;
+END_ADDRESS_BLOCK;

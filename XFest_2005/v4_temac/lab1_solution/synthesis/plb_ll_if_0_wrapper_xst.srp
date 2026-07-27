@@ -1,0 +1,493 @@
+Release 7.1i - xst H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+--> 
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Compilation
+  3) HDL Analysis
+  4) HDL Synthesis
+  5) Advanced HDL Synthesis
+     5.1) HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Final Report
+     7.1) Device utilization summary
+     7.2) TIMING REPORT
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input Format                       : MIXED
+Input File Name                    : "plb_ll_if_0_wrapper_xst.prj"
+
+---- Target Parameters
+Target Device                      : xc4vfx12ff668-10
+Output File Name                   : "../implementation/plb_ll_if_0_wrapper/plb_ll_if_0_wrapper.ngc"
+
+---- Source Options
+Top Module Name                    : plb_ll_if_0_wrapper
+
+---- Target Options
+Add IO Buffers                     : NO
+
+---- General Options
+Optimization Effort                : 2
+Optimization Goal                  : speed
+RTL Output                         : YES
+Hierarchy Separator                : /
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab1\pcores\plb_ll_if_v1_00_a/hdl/verilog/plb_ipif_slv_sram.v"
+Module <plb_ipif_slv_sram> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab1\pcores\plb_ll_if_v1_00_a/hdl/verilog/ll_ipif.v"
+Module <ll_ipif> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab1\pcores\plb_ll_if_v1_00_a/hdl/verilog/plb_ll_if.v"
+Module <plb_ll_if> compiled
+Compiling verilog file "../hdl/plb_ll_if_0_wrapper.v"
+Module <plb_ll_if_0_wrapper> compiled
+No errors in compilation
+Analysis of file <"plb_ll_if_0_wrapper_xst.prj"> succeeded.
+ 
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+Analyzing top module <plb_ll_if_0_wrapper>.
+Module <plb_ll_if_0_wrapper> is correct for synthesis.
+ 
+Analyzing module <plb_ll_if>.
+	C_NUM_MASTERS = 2
+	C_BASEADDR = <u>10100000000100000000000000000000
+	C_HIGHADDR = <u>10100000000100000000000011111111
+	C_PLB_DWIDTH = 64
+	C_PLB_AWIDTH = 32
+	C_PLB_MID_WIDTH = 1
+	C_LSB_ADDR = 25
+Module <plb_ll_if> is correct for synthesis.
+ 
+Analyzing module <plb_ipif_slv_sram>.
+	LSB_ADDR_BIT = 25
+	BASE_ADDR = <u>10100000000100000000000000000000
+Module <plb_ipif_slv_sram> is correct for synthesis.
+ 
+Analyzing module <ll_ipif>.
+Module <ll_ipif> is correct for synthesis.
+ 
+    Set user-defined property "X_CORE_INFO =  plb_ll_if_v1_00_a" for unit <plb_ll_if_0_wrapper>.
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+INFO:Xst:1304 - Contents of register <Bus2IP_Addr<30>> in unit <plb_ipif_slv_sram> never changes during circuit operation. The register is replaced by logic.
+INFO:Xst:1304 - Contents of register <Bus2IP_Addr<31>> in unit <plb_ipif_slv_sram> never changes during circuit operation. The register is replaced by logic.
+
+Synthesizing Unit <ll_ipif>.
+    Related source file is "C:\workshops\2005\xfest\v4_temac\lab1\pcores\plb_ll_if_v1_00_a/hdl/verilog/ll_ipif.v".
+WARNING:Xst:647 - Input <Bus2IP_Addr<0:25>> is never used.
+WARNING:Xst:647 - Input <Bus2IP_Addr<29:31>> is never used.
+WARNING:Xst:647 - Input <Bus2IP_BE> is never used.
+WARNING:Xst:647 - Input <Bus2IP_SRAM_CE> is never used.
+WARNING:Xst:646 - Signal <dummy> is assigned but never used.
+    Found 1-bit 4-to-1 multiplexer for signal <ll_rx_dst_rdy_n>.
+    Found 32-bit 4-to-1 multiplexer for signal <IP2Bus_Data>.
+    Found 32-bit register for signal <ll_rx_data_reg>.
+    Found 1-bit 4-to-1 multiplexer for signal <ll_rx_data_reg_ce>.
+    Found 32-bit register for signal <ll_tx_data_reg>.
+    Found 1-bit 4-to-1 multiplexer for signal <ll_tx_data_reg_ce>.
+    Found 1-bit register for signal <state>.
+    Summary:
+	inferred  65 D-type flip-flop(s).
+	inferred  35 Multiplexer(s).
+Unit <ll_ipif> synthesized.
+
+
+Synthesizing Unit <plb_ipif_slv_sram>.
+    Related source file is "C:\workshops\2005\xfest\v4_temac\lab1\pcores\plb_ll_if_v1_00_a/hdl/verilog/plb_ipif_slv_sram.v".
+WARNING:Xst:647 - Input <PLB_wrPrim> is never used.
+WARNING:Xst:647 - Input <PLB_MSize> is never used.
+WARNING:Xst:647 - Input <PLB_rdBurst> is never used.
+WARNING:Xst:647 - Input <IP2Bus_Retry> is never used.
+WARNING:Xst:647 - Input <PLB_guarded> is never used.
+WARNING:Xst:647 - Input <PLB_busLock> is never used.
+WARNING:Xst:647 - Input <PLB_lockErr> is never used.
+WARNING:Xst:647 - Input <PLB_wrBurst> is never used.
+WARNING:Xst:647 - Input <PLB_ordered> is never used.
+WARNING:Xst:647 - Input <PLB_compress> is never used.
+WARNING:Xst:647 - Input <PLB_rdPrim> is never used.
+WARNING:Xst:647 - Input <PLB_ABus<29:31>> is never used.
+WARNING:Xst:646 - Signal <base_addr_comp<26:31>> is assigned but never used.
+    Register <Sl_rdDAck> equivalent to <Sl_rdComp> has been removed
+    Register <Sl_wrDAck> equivalent to <Sl_wrComp> has been removed
+    Found 1-bit register for signal <Bus2IP_RdReq>.
+    Found 2-bit register for signal <Sl_MErr>.
+    Found 1-bit register for signal <Sl_rdComp>.
+    Found 1-bit register for signal <Bus2IP_WrReq>.
+    Found 32-bit register for signal <Bus2IP_Data>.
+    Found 30-bit register for signal <Bus2IP_Addr<0:29>>.
+    Found 64-bit register for signal <Sl_rdDBus>.
+    Found 1-bit register for signal <Sl_wrComp>.
+    Found 4-bit register for signal <Sl_rdWdAddr>.
+    Found 4-bit register for signal <Bus2IP_BE>.
+    Found 1-bit register for signal <Bus2IP_SRAM_CE>.
+    Found 1-bit register for signal <Sl_wait>.
+    Found 1-bit register for signal <access_valid>.
+    Found 1-bit register for signal <busy>.
+    Found 4-bit register for signal <byte_enable32>.
+    Found 4-bit register for signal <masterID_hold>.
+    Found 1-bit register for signal <word_addr2_sel>.
+    Summary:
+	inferred 153 D-type flip-flop(s).
+Unit <plb_ipif_slv_sram> synthesized.
+
+
+Synthesizing Unit <plb_ll_if>.
+    Related source file is "C:\workshops\2005\xfest\v4_temac\lab1\pcores\plb_ll_if_v1_00_a/hdl/verilog/plb_ll_if.v".
+WARNING:Xst:647 - Input <PLB_pendPri> is never used.
+WARNING:Xst:647 - Input <PLB_reqPri> is never used.
+WARNING:Xst:647 - Input <PLB_ordered> is never used.
+WARNING:Xst:647 - Input <PLB_compress> is never used.
+WARNING:Xst:647 - Input <PLB_pendReq> is never used.
+Unit <plb_ll_if> synthesized.
+
+
+Synthesizing Unit <plb_ll_if_0_wrapper>.
+    Related source file is "../hdl/plb_ll_if_0_wrapper.v".
+Unit <plb_ll_if_0_wrapper> synthesized.
+
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Advanced RAM inference ...
+MAC inference ...
+Advanced multiplier inference ...
+Advanced Registered AddSub inference ...
+DSP optimizations ...
+Dynamic shift register inference ...
+
+=========================================================================
+HDL Synthesis Report
+
+Macro Statistics
+# Registers                        : 50
+ 1-bit register                    : 42
+ 32-bit register                   : 3
+ 4-bit register                    : 4
+ 64-bit register                   : 1
+# Multiplexers                     : 4
+ 1-bit 4-to-1 multiplexer          : 3
+ 32-bit 4-to-1 multiplexer         : 1
+
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+WARNING:Xst:1710 - FF/Latch  <Sl_rdWdAddr_3> (without init value) has a constant value of 0 in block <plb_ipif_slv_sram>.
+Register <Sl_rdDBus_31> equivalent to <Sl_rdDBus_63> has been removed
+Register <Sl_rdDBus_30> equivalent to <Sl_rdDBus_62> has been removed
+Register <Sl_rdDBus_29> equivalent to <Sl_rdDBus_61> has been removed
+Register <Sl_rdDBus_28> equivalent to <Sl_rdDBus_60> has been removed
+Register <Sl_rdDBus_27> equivalent to <Sl_rdDBus_59> has been removed
+Register <Sl_rdDBus_26> equivalent to <Sl_rdDBus_58> has been removed
+Register <Sl_rdDBus_25> equivalent to <Sl_rdDBus_57> has been removed
+Register <Sl_rdDBus_24> equivalent to <Sl_rdDBus_56> has been removed
+Register <Sl_rdDBus_23> equivalent to <Sl_rdDBus_55> has been removed
+Register <Sl_rdDBus_22> equivalent to <Sl_rdDBus_54> has been removed
+Register <Sl_rdDBus_21> equivalent to <Sl_rdDBus_53> has been removed
+Register <Sl_rdDBus_20> equivalent to <Sl_rdDBus_52> has been removed
+Register <Sl_rdDBus_19> equivalent to <Sl_rdDBus_51> has been removed
+Register <Sl_rdDBus_18> equivalent to <Sl_rdDBus_50> has been removed
+Register <Sl_rdDBus_17> equivalent to <Sl_rdDBus_49> has been removed
+Register <Sl_rdDBus_16> equivalent to <Sl_rdDBus_48> has been removed
+Register <Sl_rdDBus_15> equivalent to <Sl_rdDBus_47> has been removed
+Register <Sl_rdDBus_14> equivalent to <Sl_rdDBus_46> has been removed
+Register <Sl_rdDBus_13> equivalent to <Sl_rdDBus_45> has been removed
+Register <Sl_rdDBus_12> equivalent to <Sl_rdDBus_44> has been removed
+Register <Sl_rdDBus_11> equivalent to <Sl_rdDBus_43> has been removed
+Register <Sl_rdDBus_10> equivalent to <Sl_rdDBus_42> has been removed
+Register <Sl_rdDBus_9> equivalent to <Sl_rdDBus_41> has been removed
+Register <Sl_rdDBus_8> equivalent to <Sl_rdDBus_40> has been removed
+Register <Sl_rdDBus_7> equivalent to <Sl_rdDBus_39> has been removed
+Register <Sl_rdDBus_6> equivalent to <Sl_rdDBus_38> has been removed
+Register <Sl_rdDBus_5> equivalent to <Sl_rdDBus_37> has been removed
+Register <Sl_rdDBus_4> equivalent to <Sl_rdDBus_36> has been removed
+Register <Sl_rdDBus_3> equivalent to <Sl_rdDBus_35> has been removed
+Register <Sl_rdDBus_2> equivalent to <Sl_rdDBus_34> has been removed
+Register <Sl_rdDBus_1> equivalent to <Sl_rdDBus_33> has been removed
+Register <Sl_rdDBus_0> equivalent to <Sl_rdDBus_32> has been removed
+WARNING:Xst:1710 - FF/Latch  <state> (without init value) has a constant value of 1 in block <ll_ipif>.
+WARNING:Xst:1291 - FF/Latch <byte_enable32_3> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <byte_enable32_2> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_BE_3> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <byte_enable32_1> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <byte_enable32_0> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_Addr_0> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_Addr_1> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_Addr_2> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_Addr_3> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_Addr_4> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_Addr_5> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_Addr_6> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_Addr_7> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_Addr_8> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_Addr_9> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_Addr_10> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_Addr_11> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_Addr_12> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_Addr_13> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_Addr_14> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_Addr_15> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_Addr_16> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_Addr_17> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_Addr_18> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_Addr_19> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_Addr_20> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_Addr_21> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_Addr_22> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_Addr_23> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_Addr_24> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_Addr_25> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_Addr_29> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_BE_0> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_SRAM_CE> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_BE_2> is unconnected in block <IPIF>.
+WARNING:Xst:1291 - FF/Latch <Bus2IP_BE_1> is unconnected in block <IPIF>.
+Register <masterID_hold_0> equivalent to <masterID_hold_1> has been removed
+Register <masterID_hold_1> equivalent to <masterID_hold_2> has been removed
+WARNING:Xst:1710 - FF/Latch  <masterID_hold_2> (without init value) has a constant value of 0 in block <plb_ipif_slv_sram>.
+Loading device for application Rf_Device from file '4vfx12.nph' in environment c:/Xilinx_71.
+
+Optimizing unit <plb_ll_if_0_wrapper> ...
+
+Optimizing unit <plb_ipif_slv_sram> ...
+
+Optimizing unit <ll_ipif> ...
+
+Mapping all equations...
+WARNING:Xst:1710 - FF/Latch  <plb_ll_if_0/IPIF/Sl_MErr_1> (without init value) has a constant value of 0 in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <plb_ll_if_0/IPIF/Sl_MErr_0> (without init value) has a constant value of 0 in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/byte_enable32_3> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/byte_enable32_2> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_BE_3> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/byte_enable32_1> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/byte_enable32_0> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_Addr_0> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_Addr_1> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_Addr_2> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_Addr_3> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_Addr_4> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_Addr_5> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_Addr_6> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_Addr_7> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_Addr_8> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_Addr_9> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_Addr_10> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_Addr_11> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_Addr_12> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_Addr_13> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_Addr_14> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_Addr_15> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_Addr_16> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_Addr_17> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_Addr_18> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_Addr_19> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_Addr_20> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_Addr_21> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_Addr_22> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_Addr_23> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_Addr_24> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_Addr_25> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_Addr_29> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_BE_0> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_SRAM_CE> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_BE_2> is unconnected in block <plb_ll_if_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <plb_ll_if_0/IPIF/Bus2IP_BE_1> is unconnected in block <plb_ll_if_0_wrapper>.
+Building and optimizing final netlist ...
+FlipFlop plb_ll_if_0/IPIF/Bus2IP_Addr_26 has been replicated 5 time(s)
+FlipFlop plb_ll_if_0/IPIF/Bus2IP_Addr_27 has been replicated 4 time(s)
+FlipFlop plb_ll_if_0/IPIF/Bus2IP_Addr_28 has been replicated 4 time(s)
+FlipFlop plb_ll_if_0/IPIF/Bus2IP_RdReq has been replicated 6 time(s)
+FlipFlop plb_ll_if_0/IPIF/word_addr2_sel has been replicated 3 time(s)
+
+=========================================================================
+*                            Final Report                               *
+=========================================================================
+Final Results
+RTL Top Level Output File Name     : ../implementation/plb_ll_if_0_wrapper/plb_ll_if_0_wrapper.ngr
+Top Level Output File Name         : ../implementation/plb_ll_if_0_wrapper/plb_ll_if_0_wrapper.ngc
+Output Format                      : ngc
+Optimization Goal                  : speed
+Keep Hierarchy                     : no
+
+Design Statistics
+# IOs                              : 301
+
+Macro Statistics :
+# Registers                        : 50
+#      1-bit register              : 42
+#      32-bit register             : 3
+#      4-bit register              : 4
+#      64-bit register             : 1
+# Multiplexers                     : 4
+#      1-bit 4-to-1 multiplexer    : 3
+#      32-bit 4-to-1 multiplexer   : 1
+
+Cell Usage :
+# BELS                             : 243
+#      GND                         : 1
+#      LUT2                        : 4
+#      LUT2_L                      : 26
+#      LUT3                        : 14
+#      LUT3_D                      : 7
+#      LUT3_L                      : 127
+#      LUT4                        : 48
+#      LUT4_D                      : 9
+#      LUT4_L                      : 6
+#      VCC                         : 1
+# FlipFlops/Latches                : 165
+#      FD                          : 54
+#      FDR                         : 111
+=========================================================================
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 4vfx12ff668-10 
+
+ Number of Slices:                     129  out of   5472     2%  
+ Number of Slice Flip Flops:           165  out of  10944     1%  
+ Number of 4 input LUTs:               241  out of  10944     2%  
+ Number of bonded IOBs:                301  out of    320    94%  
+
+
+=========================================================================
+TIMING REPORT
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+-----------------------------------+------------------------+-------+
+Clock Signal                       | Clock buffer(FF name)  | Load  |
+-----------------------------------+------------------------+-------+
+PLB_Clk                            | NONE                   | 165   |
+-----------------------------------+------------------------+-------+
+INFO:Xst:2169 - HDL ADVISOR - Some clock signals were not automatically buffered by XST with BUFG/BUFR resources. Please use the buffer_type constraint in order to insert these buffers to the clock signals to help prevent skew problems.
+
+Timing Summary:
+---------------
+Speed Grade: -10
+
+   Minimum period: 2.587ns (Maximum Frequency: 386.593MHz)
+   Minimum input arrival time before clock: 5.065ns
+   Maximum output required time after clock: 1.543ns
+   Maximum combinational path delay: 0.373ns
+
+Timing Detail:
+--------------
+All values displayed in nanoseconds (ns)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'PLB_Clk'
+  Clock period: 2.587ns (frequency: 386.593MHz)
+  Total number of paths / destination ports: 733 / 160
+-------------------------------------------------------------------------
+Delay:               2.587ns (Levels of Logic = 2)
+  Source:            plb_ll_if_0/IPIF/Bus2IP_Addr_28_1 (FF)
+  Destination:       plb_ll_if_0/ll_ipif/ll_tx_data_reg_29 (FF)
+  Source Clock:      PLB_Clk rising
+  Destination Clock: PLB_Clk rising
+
+  Data Path: plb_ll_if_0/IPIF/Bus2IP_Addr_28_1 to plb_ll_if_0/ll_ipif/ll_tx_data_reg_29
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FD:C->Q               8   0.360   0.862  plb_ll_if_0/IPIF/Bus2IP_Addr_28_1 (plb_ll_if_0/IPIF/Bus2IP_Addr_28_1)
+     LUT4:I0->O            8   0.195   0.706  plb_ll_if_0/ll_ipif/_n00011_2 (plb_ll_if_0/ll_ipif/_n000111)
+     LUT3_L:I2->LO         1   0.195   0.000  plb_ll_if_0/ll_ipif/ll_tx_data_reg_271 (N331)
+     FDR:D                     0.268          plb_ll_if_0/ll_ipif/ll_tx_data_reg_27
+    ----------------------------------------
+    Total                      2.587ns (1.018ns logic, 1.569ns route)
+                                       (39.4% logic, 60.6% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'PLB_Clk'
+  Total number of paths / destination ports: 371 / 215
+-------------------------------------------------------------------------
+Offset:              5.065ns (Levels of Logic = 6)
+  Source:            PLB_ABus<12> (PAD)
+  Destination:       plb_ll_if_0/IPIF/access_valid (FF)
+  Destination Clock: PLB_Clk rising
+
+  Data Path: PLB_ABus<12> to plb_ll_if_0/IPIF/access_valid
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     LUT4:I0->O            1   0.195   0.765  plb_ll_if_0/IPIF/_n0001183 (CHOICE263)
+     LUT4:I0->O            1   0.195   0.547  plb_ll_if_0/IPIF/_n0001186 (CHOICE264)
+     LUT4:I3->O            1   0.195   0.609  plb_ll_if_0/IPIF/_n0001202 (CHOICE265)
+     LUT3:I2->O            1   0.195   0.712  plb_ll_if_0/IPIF/_n0001215 (CHOICE266)
+     LUT4:I1->O            1   0.195   0.765  plb_ll_if_0/IPIF/_n00001_SW0 (N237)
+     LUT4_L:I0->LO         1   0.195   0.000  plb_ll_if_0/IPIF/access_valid1 (N198)
+     FD:D                      0.268          plb_ll_if_0/IPIF/access_valid
+    ----------------------------------------
+    Total                      5.065ns (1.669ns logic, 3.396ns route)
+                                       (33.0% logic, 67.0% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'PLB_Clk'
+  Total number of paths / destination ports: 127 / 118
+-------------------------------------------------------------------------
+Offset:              1.543ns (Levels of Logic = 1)
+  Source:            plb_ll_if_0/IPIF/Bus2IP_Addr_26 (FF)
+  Destination:       ll_tx_src_rdy_n (PAD)
+  Source Clock:      PLB_Clk rising
+
+  Data Path: plb_ll_if_0/IPIF/Bus2IP_Addr_26 to ll_tx_src_rdy_n
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FD:C->Q              14   0.360   0.988  plb_ll_if_0/IPIF/Bus2IP_Addr_26 (plb_ll_if_0/IPIF/Bus2IP_Addr_26)
+     LUT4:I0->O            0   0.195   0.000  plb_ll_if_0/ll_ipif/ll_tx_src_rdy_n1 (ll_tx_src_rdy_n)
+    ----------------------------------------
+    Total                      1.543ns (0.555ns logic, 0.988ns route)
+                                       (36.0% logic, 64.0% route)
+
+=========================================================================
+Timing constraint: Default path analysis
+  Total number of paths / destination ports: 1 / 1
+-------------------------------------------------------------------------
+Delay:               0.373ns (Levels of Logic = 1)
+  Source:            PLB_PAValid (PAD)
+  Destination:       Sl_addrAck (PAD)
+
+  Data Path: PLB_PAValid to Sl_addrAck
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     LUT3:I1->O            0   0.195   0.000  plb_ll_if_0/IPIF/Sl_addrAck1 (Sl_addrAck)
+    ----------------------------------------
+    Total                      0.373ns (0.373ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+CPU : 13.27 / 13.44 s | Elapsed : 14.00 / 14.00 s
+ 
+--> 
+
+Total memory usage is 177556 kilobytes
+
+Number of errors   :    0 (   0 filtered)
+Number of warnings :  100 (   0 filtered)
+Number of infos    :    3 (   0 filtered)
+

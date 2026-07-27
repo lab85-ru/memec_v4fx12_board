@@ -1,0 +1,79 @@
+m255
+13
+cModel Technology
+d/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/test/func_sim
+vglbl
+I;3bdO6U;R_i?oXm0zZ=6m3
+VnN]4Gon>inod6>M^M2[SV1
+w1095808863
+F/build/xfndry/G.37/rtf/verilog/src/glbl.v
+L0 5
+OE;L;6.0;29
+r1
+31
+o-work work +libext+.vmd+.v -y $XILINX/verilog/src/XilinxCoreLib -y $XILINX/verilog/src/unisims -y $XILINX/verilog/src/simprims
+vGT_SWIFT
+IQWOfE]4kRgN0_mkc6iPJf3
+V11ebJ;BX??bdQ_4O>3G_d3
+w1085618261
+F/build/xfndry/G.37/rtf/smartmodel/sol/wrappers/mtiverilog/GT_SWIFT.v
+L0 3
+OE;L;6.0;29
+r1
+31
+o-work work +libext+.vmd+.v -y $XILINX/verilog/src/XilinxCoreLib -y $XILINX/verilog/src/unisims -y $XILINX/verilog/src/simprims
+n@g@t_@s@w@i@f@t
+vGT_SWIFT_BIT
+I]nQ>SCOLebcP0GnLLM0;41
+VT^2d?2EX8]Dl5Aj]a>i:h3
+w1085618261
+F/build/xfndry/G.37/rtf/smartmodel/sol/wrappers/mtiverilog/GT_SWIFT_BIT.v
+L0 4
+OE;L;6.0;29
+r1
+31
+o-work work +libext+.vmd+.v -y $XILINX/verilog/src/XilinxCoreLib -y $XILINX/verilog/src/unisims -y $XILINX/verilog/src/simprims
+n@g@t_@s@w@i@f@t_@b@i@t
+vLL_DST_IF
+ILCA=gAYJ03Kkki]5K:6zg2
+V2HOfelFI=nUBKbh0ANf>a1
+w1099798743
+F../../hdl/verilog/ll_dst_if.v
+L0 29
+OE;L;6.0;29
+r1
+31
+o-work work +libext+.vmd+.v -y $XILINX/verilog/src/XilinxCoreLib -y $XILINX/verilog/src/unisims -y $XILINX/verilog/src/simprims
+n@l@l_@d@s@t_@i@f
+vLL_RECORD
+I81E3[Ui[O7d^<32P;cbZh0
+VAWoC1eZ5EeVRK1_MW;NhC1
+w1099102751
+F../../../ll_gemac_v1_00_b/test/hdl/verilog/ll_record.v
+L0 29
+OE;L;6.0;29
+r1
+31
+o-work work +libext+.vmd+.v -y $XILINX/verilog/src/XilinxCoreLib -y $XILINX/verilog/src/unisims -y $XILINX/verilog/src/simprims
+n@l@l_@r@e@c@o@r@d
+vLL_STIM
+I[g[4o845hab;nJ@Z<]W:J1
+Ve^j5ldNAX^Y9OcG_zL?Zk3
+w1099743637
+F../../../ll_gemac_v1_00_b/test/hdl/verilog/ll_stim.v
+L0 29
+OE;L;6.0;29
+r1
+31
+o-work work +libext+.vmd+.v -y $XILINX/verilog/src/XilinxCoreLib -y $XILINX/verilog/src/unisims -y $XILINX/verilog/src/simprims
+n@l@l_@s@t@i@m
+vtestbench
+IF6n:1[2LoNVZb9i]GCEjI2
+VhGfW:390DM[oDMzegDH9`2
+w1099782498
+F../hdl/verilog/tb_ll_dst_if.v
+L0 28
+OE;L;6.0;29
+r1
+31
+o-work work +libext+.vmd+.v -y $XILINX/verilog/src/XilinxCoreLib -y $XILINX/verilog/src/unisims -y $XILINX/verilog/src/simprims

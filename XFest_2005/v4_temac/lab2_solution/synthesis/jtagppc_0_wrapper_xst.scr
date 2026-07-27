@@ -1,0 +1,11 @@
+run
+-opt_level 2
+-opt_mode speed
+-ifmt MIXED
+-ifn jtagppc_0_wrapper_xst.prj
+-top jtagppc_0_wrapper
+-p xc4vfx12ff668-10
+-ofn ../implementation/jtagppc_0_wrapper/jtagppc_0_wrapper.ngc
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /

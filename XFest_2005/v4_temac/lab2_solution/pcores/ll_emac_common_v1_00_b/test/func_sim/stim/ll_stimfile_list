@@ -1,0 +1,12 @@
+//
+// LocalLink GMAC Peripheral: LocalLink Stimulus
+//
+./stim/ll_stim/stim_min_001.dma
+./stim/ll_stim/stim_min_002.dma
+./stim/ll_stim/stim_min_003.dma
+./stim/ll_stim/stim_min_004.dma
+//./stim/ll_stim/stim_max_001.dma
+//./stim/ll_stim/stim_max_002.dma
+//./stim/ll_stim/stim_max_003.dma
+//./stim/ll_stim/stim_max_004.dma
+//./stim/ll_stim/stim_max_005.dma

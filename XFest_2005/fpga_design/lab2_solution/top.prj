@@ -1,0 +1,4 @@
+verilog work "clock_module.v"
+verilog work "C:/workshops/2005/xfest/s3e_fund/lab2_solution/sources/bus_read.v"
+verilog work "C:/workshops/2005/xfest/s3e_fund/lab2_solution/sources/bus_write.v"
+verilog work "C:/workshops/2005/xfest/s3e_fund/lab2_solution/sources/top.v"

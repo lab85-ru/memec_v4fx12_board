@@ -1,0 +1,11 @@
+run
+-opt_level 2
+-opt_mode speed
+-ifmt MIXED
+-ifn led_7segment2_wrapper_xst.prj
+-top led_7segment2_wrapper
+-p xc3s1500fg676-4
+-ofn ../implementation/led_7segment2_wrapper/led_7segment2_wrapper.ngc
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /

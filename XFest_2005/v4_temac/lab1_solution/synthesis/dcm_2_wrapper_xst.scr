@@ -1,0 +1,11 @@
+run
+-opt_level 2
+-opt_mode speed
+-ifmt MIXED
+-ifn dcm_2_wrapper_xst.prj
+-top dcm_2_wrapper
+-p xc4vfx12ff668-10
+-ofn ../implementation/dcm_2_wrapper/dcm_2_wrapper.ngc
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /

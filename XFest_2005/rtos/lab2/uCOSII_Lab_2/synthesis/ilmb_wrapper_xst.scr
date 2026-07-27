@@ -1,0 +1,11 @@
+run
+-opt_level 2
+-opt_mode speed
+-ifmt MIXED
+-ifn ilmb_wrapper_xst.prj
+-top ilmb_wrapper
+-p xc3s1500fg676-4
+-ofn ../implementation/ilmb_wrapper/ilmb_wrapper.ngc
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /

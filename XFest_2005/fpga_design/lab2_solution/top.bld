@@ -1,0 +1,31 @@
+Release 7.1.01i ngdbuild H.39
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+Command Line: ngdbuild -intstyle ise -dd
+c:\workshops\2005\xfest\s3e_fund\lab2_solution/_ngo -nt timestamp -uc
+C:/workshops/2005/xfest/s3e_fund/lab2_solution/sources/constraints.ucf -p
+xc3s100e-tq144-4 top.ngc top.ngd 
+
+Reading NGO file 'C:/workshops/2005/xfest/s3e_fund/lab2_solution/top.ngc' ...
+
+Applying constraints in
+"C:/workshops/2005/xfest/s3e_fund/lab2_solution/sources/constraints.ucf" to the
+design...
+
+Checking timing specifications ...
+INFO:XdmHelpers:851 - TNM "OPBClk", used in period specification "TS_OPBClk_p",
+   was traced into DCM instance "test/DCM_INST". The following new TNM groups
+   and period specifications were generated at the DCM output(s):
+   CLK0: TS_test_CLK0_BUF=PERIOD test_CLK0_BUF TS_OPBClk_p*1.000000 HIGH
+50.000000%
+Checking expanded design ...
+
+NGDBUILD Design Results Summary:
+  Number of errors:     0
+  Number of warnings:   0
+
+Total memory usage is 63212 kilobytes
+
+Writing NGD file "top.ngd" ...
+
+Writing NGDBUILD log file "top.bld"...

@@ -1,0 +1,134 @@
+make[1]: Entering directory `/cygdrive/c/workshops/2005/xfest/v4_temac/lab2_solution/ppc405_0/libsrc/lwip_v1_01_a/src'
+
+Building dependancies...
+powerpc-eabi-gcc -Wall -g -DIPv4 -msdata=eabi -mcpu=403 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include/ipv4 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/include -I../../../include  \
+               -MM C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/mem.c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/memp.c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/netif.c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/pbuf.c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/stats.c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/sys.c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/tcp.c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/tcp_in.c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/tcp_out.c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/udp.c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/ipv4/icmp.c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/ipv4/ip.c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/inet.c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/ipv4/ip_addr.c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/ipv4/ip_frag.c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/netif/etharp.c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/lib_arch.c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/perf.c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/netif/xemacif.c > .depend || rm -f .depend
+make[1]: Leaving directory `/cygdrive/c/workshops/2005/xfest/v4_temac/lab2_solution/ppc405_0/libsrc/lwip_v1_01_a/src'
+make[1]: Entering directory `/cygdrive/c/workshops/2005/xfest/v4_temac/lab2_solution/ppc405_0/libsrc/lwip_v1_01_a/src'
+cp -r C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include/ipv4/lwip ../../../include
+cp -r C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include/lwip ../../../include
+cp -r C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include/netif ../../../include
+cp -r C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/include/netif ../../../include
+cp -r C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/include/arch ../../../include
+cp -r C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/lwipopts.h ../../../include
+
+Building File: mem.o
+
+powerpc-eabi-gcc -Wall -g -DIPv4 -msdata=eabi -mcpu=403 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include/ipv4 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/include -I../../../include  -c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/mem.c
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/mem.c: In function `mem_init':
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/mem.c:114: warning: implicit declaration of function `memset'
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/mem.c: In function `mem_reallocm':
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/mem.c:180: warning: implicit declaration of function `memcpy'
+
+Building File: memp.o
+
+powerpc-eabi-gcc -Wall -g -DIPv4 -msdata=eabi -mcpu=403 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include/ipv4 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/include -I../../../include  -c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/memp.c
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/memp.c: In function `memp_malloc':
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/memp.c:204: warning: implicit declaration of function `memset'
+
+Building File: netif.o
+
+powerpc-eabi-gcc -Wall -g -DIPv4 -msdata=eabi -mcpu=403 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include/ipv4 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/include -I../../../include  -c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/netif.c
+
+Building File: pbuf.o
+
+powerpc-eabi-gcc -Wall -g -DIPv4 -msdata=eabi -mcpu=403 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include/ipv4 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/include -I../../../include  -c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/pbuf.c
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/pbuf.c: In function `pbuf_take':
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/pbuf.c:828: warning: implicit declaration of function `memcpy'
+
+Building File: stats.o
+
+powerpc-eabi-gcc -Wall -g -DIPv4 -msdata=eabi -mcpu=403 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include/ipv4 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/include -I../../../include  -c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/stats.c
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/stats.c: In function `stats_init':
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/stats.c:48: warning: implicit declaration of function `memset'
+
+Building File: sys.o
+
+powerpc-eabi-gcc -Wall -g -DIPv4 -msdata=eabi -mcpu=403 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include/ipv4 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/include -I../../../include  -c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/sys.c
+
+Building File: tcp.o
+
+powerpc-eabi-gcc -Wall -g -DIPv4 -msdata=eabi -mcpu=403 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include/ipv4 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/include -I../../../include  -c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/tcp.c
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/tcp.c: In function `tcp_seg_copy':
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/tcp.c:720: warning: implicit declaration of function `memcpy'
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/tcp.c: In function `tcp_alloc':
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/tcp.c:811: warning: implicit declaration of function `memset'
+
+Building File: tcp_in.o
+
+powerpc-eabi-gcc -Wall -g -DIPv4 -msdata=eabi -mcpu=403 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include/ipv4 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/include -I../../../include  -c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/tcp_in.c
+
+Building File: tcp_out.o
+
+powerpc-eabi-gcc -Wall -g -DIPv4 -msdata=eabi -mcpu=403 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include/ipv4 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/include -I../../../include  -c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/tcp_out.c
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/tcp_out.c: In function `tcp_enqueue':
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/tcp_out.c:181: warning: implicit declaration of function `memcpy'
+
+Building File: udp.o
+
+powerpc-eabi-gcc -Wall -g -DIPv4 -msdata=eabi -mcpu=403 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include/ipv4 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/include -I../../../include  -c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/udp.c
+
+Building File: icmp.o
+
+powerpc-eabi-gcc -Wall -g -DIPv4 -msdata=eabi -mcpu=403 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include/ipv4 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/include -I../../../include  -c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/ipv4/icmp.c
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/ipv4/icmp.c: In function `icmp_dest_unreach':
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/ipv4/icmp.c:158: warning: implicit declaration of function `memcpy'
+
+Building File: ip.o
+
+powerpc-eabi-gcc -Wall -g -DIPv4 -msdata=eabi -mcpu=403 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include/ipv4 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/include -I../../../include  -c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/ipv4/ip.c
+
+Building File: inet.o
+
+powerpc-eabi-gcc -Wall -g -DIPv4 -msdata=eabi -mcpu=403 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include/ipv4 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/include -I../../../include  -c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/inet.c
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/inet.c: In function `inet_aton':
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/inet.c:213: warning: implicit declaration of function `isdigit'
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/inet.c:224: warning: implicit declaration of function `isascii'
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/inet.c:227: warning: implicit declaration of function `isxdigit'
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/inet.c:229: warning: implicit declaration of function `islower'
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/inet.c:251: warning: implicit declaration of function `isspace'
+
+Building File: ip_addr.o
+
+powerpc-eabi-gcc -Wall -g -DIPv4 -msdata=eabi -mcpu=403 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include/ipv4 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/include -I../../../include  -c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/ipv4/ip_addr.c
+/cygdrive/c/DOCUME~1/NASSER~1/LOCALS~1/Temp/ccHWDsql.s: Assembler messages:
+/cygdrive/c/DOCUME~1/NASSER~1/LOCALS~1/Temp/ccHWDsql.s:11: Warning: setting incorrect section attributes for .sdata2
+
+Building File: ip_frag.o
+
+powerpc-eabi-gcc -Wall -g -DIPv4 -msdata=eabi -mcpu=403 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include/ipv4 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/include -I../../../include  -c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/ipv4/ip_frag.c
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/ipv4/ip_frag.c: In function `copy_from_pbuf':
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/ipv4/ip_frag.c:66: warning: implicit declaration of function `memcpy'
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/ipv4/ip_frag.c: In function `ip_reass':
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/ipv4/ip_frag.c:128: warning: implicit declaration of function `memset'
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/ipv4/ip_frag.c: At top level:
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/core/ipv4/ip_frag.c:95: warning: 'ip_reass_timer' defined but not used
+/cygdrive/c/DOCUME~1/NASSER~1/LOCALS~1/Temp/ccltaYnv.s: Assembler messages:
+/cygdrive/c/DOCUME~1/NASSER~1/LOCALS~1/Temp/ccltaYnv.s:117: Warning: setting incorrect section attributes for .sdata2
+
+Building File: etharp.o
+
+powerpc-eabi-gcc -Wall -g -DIPv4 -msdata=eabi -mcpu=403 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include/ipv4 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/include -I../../../include  -c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/netif/etharp.c
+/cygdrive/c/DOCUME~1/NASSER~1/LOCALS~1/Temp/ccZhOu9L.s: Assembler messages:
+/cygdrive/c/DOCUME~1/NASSER~1/LOCALS~1/Temp/ccZhOu9L.s:10: Warning: setting incorrect section attributes for .sdata2
+
+Building File: lib_arch.o
+
+powerpc-eabi-gcc -Wall -g -DIPv4 -msdata=eabi -mcpu=403 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include/ipv4 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/include -I../../../include  -c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/lib_arch.c
+
+Building File: perf.o
+
+powerpc-eabi-gcc -Wall -g -DIPv4 -msdata=eabi -mcpu=403 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include/ipv4 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/include -I../../../include  -c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/perf.c
+
+Building File: xemacif.o
+
+powerpc-eabi-gcc -Wall -g -DIPv4 -msdata=eabi -mcpu=403 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/lwip/src/include/ipv4 -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro -IC:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/include -I../../../include  -c C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/netif/xemacif.c
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/netif/xemacif.c: In function `xemacif_input':
+C:/workshops/2005/xfest/v4_temac/lab2_solution/sw_services/liblwip/contrib/ports/v2pro/netif/xemacif.c:270: warning: passing arg 2 of `etharp_arp_input' from incompatible pointer type
+/cygdrive/c/DOCUME~1/NASSER~1/LOCALS~1/Temp/ccIaBT7j.s: Assembler messages:
+/cygdrive/c/DOCUME~1/NASSER~1/LOCALS~1/Temp/ccIaBT7j.s:10: Warning: setting incorrect section attributes for .sdata2
+
+Building lwIP Library, liblwip4.a
+powerpc-eabi-ar rs liblwip4.a mem.o memp.o netif.o pbuf.o stats.o sys.o tcp.o tcp_in.o tcp_out.o udp.o icmp.o ip.o inet.o ip_addr.o ip_frag.o etharp.o lib_arch.o perf.o xemacif.o
+powerpc-eabi-ar: creating liblwip4.a
+make[1]: Leaving directory `/cygdrive/c/workshops/2005/xfest/v4_temac/lab2_solution/ppc405_0/libsrc/lwip_v1_01_a/src'

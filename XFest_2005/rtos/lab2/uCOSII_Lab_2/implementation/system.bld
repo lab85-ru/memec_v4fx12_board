@@ -1,0 +1,369 @@
+Release 7.1i ngdbuild H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+Command Line: ngdbuild -p xc3s1500fg676-4 -nt timestamp -bm system.bmm -uc
+system.ucf
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/im
+plementation/system.ngc system.ngd 
+
+Reading NGO file
+'C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/system.ngc' ...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/push_buttons_2bit_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/dip_switches_8bit_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/opb_timer_1_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/opb_intc_0_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/dcm_0_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/microblaze_0_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/mb_opb_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/debug_module_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/ilmb_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/dlmb_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/dlmb_cntlr_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/ilmb_cntlr_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/lmb_bram_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/rs232_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/leds_4bit_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/led_7segment1_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/led_7segment2_wrapper.ngc"...
+
+Applying constraints in "system.ucf" to the design...
+
+Checking timing specifications ...
+
+Processing BMM file ...
+
+Checking expanded design ...
+WARNING:NgdBuild:443 - SFF primitive 'opb_timer_1/opb_timer_1/SEQADDR_FF_I' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive 'opb_timer_1/opb_timer_1/ABUS_FF_I16' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive 'opb_timer_1/opb_timer_1/ABUS_FF_I17' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive 'opb_timer_1/opb_timer_1/ABUS_FF_I18' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive 'opb_timer_1/opb_timer_1/ABUS_FF_I19' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive 'opb_timer_1/opb_timer_1/ABUS_FF_I20' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive 'opb_timer_1/opb_timer_1/ABUS_FF_I21' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive 'opb_timer_1/opb_timer_1/ABUS_FF_I22' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive 'opb_timer_1/opb_timer_1/ABUS_FF_I23' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive 'opb_timer_1/opb_timer_1/ABUS_FF_I24' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive 'opb_timer_1/opb_timer_1/ABUS_FF_I25' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive 'opb_timer_1/opb_timer_1/ABUS_FF_I30' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive 'opb_timer_1/opb_timer_1/ABUS_FF_I31' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I11' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I10' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I8' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I7' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I6' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I5' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I4' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I3' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I2' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I1' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I0' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I20' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I19' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I16' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I15' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I17' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I18' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I12' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I9' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I12' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I14' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I13' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I9' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I10' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I11' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I8' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I3' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I4' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I5' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I6' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I7' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I2' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I0' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I1' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I13' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I18' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I19' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I16' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I17' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I14' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I15' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I20' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I16' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I17' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I18' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I19' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I20' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I21' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I22' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I23' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I24' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I25' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I26' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I30' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I31' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I0' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I1' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I2' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I3' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I4' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I5' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I6' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I7' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I8' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I9' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I10' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I11' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I12' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I13' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I14' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I15' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I16' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I17' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I18' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I19' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I20' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I21' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I22' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I23' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I24' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I25' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I26' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I27' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I28' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I29' has unconnected
+   output pin
+WARNING:NgdBuild:452 - logical net
+   'microblaze_0/microblaze_0/Data_Flow_I/word_r1_r2_unalignment' has no driver
+WARNING:NgdBuild:452 - logical net
+   'microblaze_0/microblaze_0/Data_Flow_I/word_r1_imm_unalignment' has no driver
+WARNING:NgdBuild:452 - logical net
+   'microblaze_0/microblaze_0/Data_Flow_I/halfword_unalignment' has no driver
+WARNING:NgdBuild:478 - clock net debug_module/bscan_drck1 with clock driver
+   debug_module/debug_module/BUFG_DRCK1 drives no clock pins
+
+NGDBUILD Design Results Summary:
+  Number of errors:     0
+  Number of warnings: 102
+
+Total memory usage is 77032 kilobytes
+
+Writing NGD file "system.ngd" ...
+
+Writing NGDBUILD log file "system.bld"...

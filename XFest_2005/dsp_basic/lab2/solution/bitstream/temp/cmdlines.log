@@ -1,0 +1,2 @@
+c:/Xilinx/ChipScope_Pro_6_3i/generate.exe ila_pro -f="C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/temp"/ila.ut > chipscope_ila.log
+c:/Xilinx/ChipScope_Pro_6_3i/generate.exe icon_pro -f="C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/temp"/icon.ut > chipscope_icon.log

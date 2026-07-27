@@ -1,0 +1,21 @@
+ppc405_0
+TRECKHTTP_SOURCES = sw/treckhttp/main.c sw/treckhttp/websrv.c sw/treckhttp/txcgi.c sw/treckhttp/plbadp.c sw/treckhttp/ll_temac_driver.c G:/Data/EDK63_Designs/ml403_lltemac/sw/iic_access/production_test_iic/xrom_input.c G:/Data/EDK63_Designs/ml403_lltemac/sw/iic_access/production_test_iic/gpio_iic_low_level.c G:/Data/EDK63_Designs/ml403_lltemac/sw/iic_access/production_test_iic/gpio_iic.c G:/Data/EDK63_Designs/ml403_lltemac/sw/iic_access/production_test_iic/gpio.c G:/Data/EDK63_Designs/ml403_lltemac/sw/iic_access/production_test_iic/manu_test_iic_rom.c G:/Data/EDK63_Designs/ml403_lltemac/sw/iic_access/production_test_iic/MC24LC04B.c 
+TRECKHTTP_HEADERS = sw/treckhttp/websrv.h sw/treckhttp/plbadp.h sw/treckhttp/ll_temac_driver.h sw/treckhttp/xgpemac_l.h sw/iic_access/production_test_iic/gpio.h sw/iic_access/production_test_iic/manu_test_iic_rom.h sw/iic_access/production_test_iic/gpio_iic.h sw/iic_access/production_test_iic/gpio_iic_low_level.h sw/iic_access/production_test_iic/xrom_input.h sw/iic_access/my_ace_lcd/xrom_lcd.h 
+TRECKHTTP_CC = powerpc-eabi-gcc
+TRECKHTTP_CC_SIZE = powerpc-eabi-size
+TRECKHTTP_CC_OPT = -O0
+TRECKHTTP_CFLAGS = 
+TRECKHTTP_CC_SEARCH = # -B
+TRECKHTTP_LIBPATH = -L./ppc405_0/lib/ # -L
+TRECKHTTP_INCLUDES = -I./ppc405_0/include/  -Isw/treckhttp/ -Isw/iic_access/production_test_iic/ -Isw/iic_access/my_ace_lcd/ # -I
+TRECKHTTP_LFLAGS = # -l
+TRECKHTTP_CC_PREPROC_FLAG = # -Wp,
+TRECKHTTP_CC_ASM_FLAG = # -Wa,
+TRECKHTTP_CC_LINKER_FLAG =   -Wl,-ltreck 
+TRECKHTTP_LINKER_SCRIPT = sw/treckhttp/ddr_linker_script
+TRECKHTTP_CC_DEBUG_FLAG =  -g 
+TRECKHTTP_CC_PROFILE_FLAG = # -pg
+TRECKHTTP_CC_GLOBPTR_FLAG= # -msdata=eabi
+TRECKHTTP_CC_START_ADDR_FLAG=  # -Wl,-defsym -Wl,_START_ADDR=
+TRECKHTTP_CC_STACK_SIZE_FLAG=  # -Wl,-defsym -Wl,_STACK_SIZE=
+TRECKHTTP_CC_HEAP_SIZE_FLAG=  # -Wl,-defsym -Wl,_HEAP_SIZE=

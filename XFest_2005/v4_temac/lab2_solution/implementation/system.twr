@@ -1,0 +1,138 @@
+--------------------------------------------------------------------------------
+Release 7.1i Trace H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+trce -e 5 -xml system.twx system.ncd system.pcf
+
+
+Design file:              system.ncd
+Physical constraint file: system.pcf
+Device,speed:             xc4vfx12,-10 (ADVANCED 1.52 2005-01-22, STEPPING level 0)
+Report level:             error report, limited to 5 items per constraint
+
+Environment Variable      Effect 
+--------------------      ------ 
+NONE                      No environment variables were set
+--------------------------------------------------------------------------------
+
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths
+   option. All paths that are not constrained will be reported in the
+   unconstrained paths section(s) of the report.
+
+================================================================================
+Timing constraint: NET "sys_clk_in_IBUF" PERIOD = 10 ns HIGH 50%;
+
+ 0 items analyzed, 0 timing errors detected.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: PERIOD analysis for net "dcm_0/dcm_0/CLKFX_BUF" derived from
+ NET "sys_clk_in_IBUF" PERIOD = 10 ns HIGH 50%;
+ 
+multiplied by 1.33 and duty cycle corrected to 13.333 nS  HIGH 6.666 nS 
+
+ 59388 items analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+ Minimum period is  11.197ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: PERIOD analysis for net "dcm_1/dcm_1/CLK90_BUF" derived from
+ NET "sys_clk_in_IBUF" PERIOD = 10 ns HIGH 50%;
+ 
+duty cycle corrected to 13.333 nS  HIGH 6.666 nS 
+
+ 0 items analyzed, 0 timing errors detected.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: NET "bufgp_4/IBUFG" PERIOD = 8 ns HIGH 50%;
+
+ 0 items analyzed, 0 timing errors detected.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: TSCLK2CLK90_DDR_SDRAM_32Mx16 = MAXDELAY FROM TIMEGRP
+        "OPB_Clk_DDR_SDRAM_32Mx16" TO TIMEGRP 
+"Clk90_in_DDR_SDRAM_32Mx16"
+        3.08325 ns;
+
+ 14 items analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+ Maximum delay is   2.922ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: TS_rx_clk = PERIOD TIMEGRP "rx_clock" 8 ns HIGH 50%;
+
+ 10 items analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+ Minimum period is   4.413ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: TS_rx_clk_core = PERIOD TIMEGRP "rx_clock_core" 8 ns HIGH 50%;
+
+ 4663 items analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+ Minimum period is   6.856ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: TS_tx_clk = PERIOD TIMEGRP "tx_clock" 8 ns HIGH 50%;
+
+ 0 items analyzed, 0 timing errors detected.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: TS_tx_clk_gmii = PERIOD TIMEGRP "tx_clock_gmii" 8 ns HIGH 50%;
+
+ 0 items analyzed, 0 timing errors detected.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: TS_tx_clk_core = PERIOD TIMEGRP "tx_clock_core" 8 ns HIGH 50%;
+
+ 1728 items analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+ Minimum period is   7.349ns.
+--------------------------------------------------------------------------------
+
+
+All constraints were met.
+
+
+Data Sheet report:
+-----------------
+All values displayed in nanoseconds (ns)
+
+Clock to Setup on destination clock gmii_rx_clk
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+gmii_rx_clk    |    4.413|         |         |         |
+---------------+---------+---------+---------+---------+
+
+Clock to Setup on destination clock sys_clk_in
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+sys_clk_in     |   11.197|    3.184|    5.589|    3.184|
+---------------+---------+---------+---------+---------+
+
+
+Timing summary:
+---------------
+
+Timing errors: 0  Score: 0
+
+Constraints cover 65803 paths, 0 nets, and 17850 connections
+
+Design statistics:
+   Minimum period:  11.197ns (Maximum frequency:  89.310MHz)
+   Maximum path delay from/to any node:   2.922ns
+
+
+Analysis completed Tue Apr 05 13:43:33 2005
+--------------------------------------------------------------------------------
+
+
+
+Peak Memory Usage: 200 MB

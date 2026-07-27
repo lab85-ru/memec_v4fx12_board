@@ -1,0 +1,23 @@
+microblaze_0
+ENDGAME_SOURCES = EndGame/src/bsp.c EndGame/src/game.c 
+ENDGAME_HEADERS = 
+ENDGAME_CC = mb-gcc
+ENDGAME_CC_SIZE = mb-size
+ENDGAME_CC_OPT = -O2
+ENDGAME_CFLAGS = 
+ENDGAME_CC_SEARCH = # -B
+ENDGAME_LIBPATH = -L./microblaze_0/lib/ # -L
+ENDGAME_INCLUDES = -I./microblaze_0/include/ # -I
+ENDGAME_LFLAGS = # -l
+ENDGAME_CC_PREPROC_FLAG = # -Wp,
+ENDGAME_CC_ASM_FLAG = # -Wa,
+ENDGAME_CC_LINKER_FLAG = # -Wl,
+ENDGAME_LINKER_SCRIPT = 
+ENDGAME_CC_DEBUG_FLAG =  -g 
+ENDGAME_CC_GLOBPTR_FLAG= # -mxl-gp-opt
+ENDGAME_MODE = executable
+ENDGAME_LIBG_OPT = -$(ENDGAME_MODE) microblaze_0
+ENDGAME_CC_SOFTMUL_FLAG= -mno-xl-soft-mul 
+ENDGAME_CC_START_ADDR_FLAG=  # -Wl,-defsym -Wl,_TEXT_START_ADDR=
+ENDGAME_CC_STACK_SIZE_FLAG=  # -Wl,-defsym -Wl,_STACK_SIZE=
+                  $(ENDGAME_CC_SOFTMUL_FLAG)  \

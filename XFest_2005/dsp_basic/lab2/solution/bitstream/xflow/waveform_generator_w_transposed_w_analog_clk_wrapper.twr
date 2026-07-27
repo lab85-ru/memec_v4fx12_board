@@ -1,0 +1,241 @@
+--------------------------------------------------------------------------------
+Release 6.3.03i Trace G.38
+Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+
+trce -e 3 -intstyle xflow -xml
+waveform_generator_w_transposed_w_analog_clk_wrapper.twx
+waveform_generator_w_transposed_w_analog_clk_wrapper.ncd
+waveform_generator_w_transposed_w_analog_clk_wrapper.pcf
+
+
+Design file:              waveform_generator_w_transposed_w_analog_clk_wrapper.ncd
+Physical constraint file: waveform_generator_w_transposed_w_analog_clk_wrapper.pcf
+Device,speed:             xc3s400,-4 (PRODUCTION 1.35 2004-11-11)
+Report level:             error report
+
+Environment Variable      Effect 
+--------------------      ------ 
+NONE                      No environment variables were set
+--------------------------------------------------------------------------------
+
+WARNING:Timing:2666 - Constraint ignored: PATH "FROM U_CLK TO D_CLK"  TIG ;
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths
+   option. All paths that are not constrained will be reported in the
+   unconstrained paths section(s) of the report.
+
+================================================================================
+Timing constraint: TS_J_TO_J = MAXDELAY FROM TIMEGRP "J_CLK" TO TIMEGRP "J_CLK" 30 nS  ; 
+
+ 2250 items analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+ Maximum delay is  11.712ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: TS_U_TO_J = MAXDELAY FROM TIMEGRP "U_CLK" TO TIMEGRP "J_CLK" 15 nS  ; 
+
+ 18 items analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+ Maximum delay is   4.223ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: TS_U_TO_U = MAXDELAY FROM TIMEGRP "U_CLK" TO TIMEGRP "U_CLK" 15 nS  ; 
+
+ 1 item analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+ Maximum delay is   1.707ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: PATH "FROM U_CLK TO D_CLK"  TIG ;
+
+ 0 items analyzed, 0 timing errors detected.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: PATH "FROM J_CLK TO D_CLK"  TIG ;
+
+ 92 items analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: PATH "FROM D_CLK TO J_CLK"  TIG ;
+
+ 144 items analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: TS_clk_4479df16 = PERIOD TIMEGRP "clk_4479df16"  20 nS   HIGH 50.000000 % ;
+
+ 3455 items analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+ Minimum period is  11.197ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: TS_ce_2_4479df16_group_to_ce_2_4479df16_group = MAXDELAY FROM TIMEGRP 
+"ce_2_4479df16_group" TO TIMEGRP 
+"ce_2_4479df16_group" 40 nS ;
+
+ 76102 items analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+ Maximum delay is  14.018ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: COMP "p160_dac1_data(11)" OFFSET = OUT 40 nS  AFTER COMP "clk" ;
+
+ 1 item analyzed, 0 timing errors detected.
+ Minimum allowable offset is   5.535ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: COMP "p160_dac1_data(5)" OFFSET = OUT 40 nS  AFTER COMP "clk" ;
+
+ 1 item analyzed, 0 timing errors detected.
+ Minimum allowable offset is   6.219ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: COMP "p160_dac1_data(6)" OFFSET = OUT 40 nS  AFTER COMP "clk" ;
+
+ 1 item analyzed, 0 timing errors detected.
+ Minimum allowable offset is   6.511ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: COMP "p160_dac1_data(4)" OFFSET = OUT 40 nS  AFTER COMP "clk" ;
+
+ 1 item analyzed, 0 timing errors detected.
+ Minimum allowable offset is   6.860ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: COMP "p160_dac1_data(1)" OFFSET = OUT 40 nS  AFTER COMP "clk" ;
+
+ 1 item analyzed, 0 timing errors detected.
+ Minimum allowable offset is   7.470ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: COMP "p160_dac1_data(9)" OFFSET = OUT 40 nS  AFTER COMP "clk" ;
+
+ 1 item analyzed, 0 timing errors detected.
+ Minimum allowable offset is   6.216ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: COMP "p160_dac1_data(2)" OFFSET = OUT 40 nS  AFTER COMP "clk" ;
+
+ 1 item analyzed, 0 timing errors detected.
+ Minimum allowable offset is   6.298ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: COMP "p160_dac1_data(10)" OFFSET = OUT 40 nS  AFTER COMP "clk" ;
+
+ 1 item analyzed, 0 timing errors detected.
+ Minimum allowable offset is   5.535ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: COMP "p160_dac1_clk" OFFSET = OUT 20 nS  AFTER COMP "clk" ;
+
+ 1 item analyzed, 0 timing errors detected.
+ Minimum allowable offset is   4.480ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: COMP "p160_adc1_clk" OFFSET = OUT 20 nS  AFTER COMP "clk" ;
+
+ 1 item analyzed, 0 timing errors detected.
+ Minimum allowable offset is   5.543ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: COMP "p160_dac1_data(0)" OFFSET = OUT 40 nS  AFTER COMP "clk" ;
+
+ 1 item analyzed, 0 timing errors detected.
+ Minimum allowable offset is   6.644ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: COMP "p160_dac1_clk_180" OFFSET = OUT 20 nS  AFTER COMP "clk" ;
+
+ 1 item analyzed, 0 timing errors detected.
+ Minimum allowable offset is   4.480ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: COMP "p160_dac1_data(7)" OFFSET = OUT 40 nS  AFTER COMP "clk" ;
+
+ 1 item analyzed, 0 timing errors detected.
+ Minimum allowable offset is   6.362ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: COMP "p160_dac1_data(8)" OFFSET = OUT 40 nS  AFTER COMP "clk" ;
+
+ 1 item analyzed, 0 timing errors detected.
+ Minimum allowable offset is   5.500ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: COMP "p160_dac1_data(3)" OFFSET = OUT 40 nS  AFTER COMP "clk" ;
+
+ 1 item analyzed, 0 timing errors detected.
+ Minimum allowable offset is   6.895ns.
+--------------------------------------------------------------------------------
+
+
+All constraints were met.
+
+
+Data Sheet report:
+-----------------
+All values displayed in nanoseconds (ns)
+
+Clock clk to Pad
+------------------+------------+------------------+--------+
+                  | clk (edge) |                  |  Clock |
+Destination       | to PAD     |Internal Clock(s) |  Phase |
+------------------+------------+------------------+--------+
+p160_adc1_clk     |    5.543(R)|clk_BUFGP         |   0.000|
+p160_dac1_clk     |    4.480(R)|clk_BUFGP         |   0.000|
+p160_dac1_clk_180 |    4.480(R)|clk_BUFGP         |   0.000|
+p160_dac1_data(0) |    6.644(R)|clk_BUFGP         |   0.000|
+p160_dac1_data(1) |    7.470(R)|clk_BUFGP         |   0.000|
+p160_dac1_data(10)|    5.535(R)|clk_BUFGP         |   0.000|
+p160_dac1_data(11)|    5.535(R)|clk_BUFGP         |   0.000|
+p160_dac1_data(2) |    6.298(R)|clk_BUFGP         |   0.000|
+p160_dac1_data(3) |    6.895(R)|clk_BUFGP         |   0.000|
+p160_dac1_data(4) |    6.860(R)|clk_BUFGP         |   0.000|
+p160_dac1_data(5) |    6.219(R)|clk_BUFGP         |   0.000|
+p160_dac1_data(6) |    6.511(R)|clk_BUFGP         |   0.000|
+p160_dac1_data(7) |    6.362(R)|clk_BUFGP         |   0.000|
+p160_dac1_data(8) |    5.500(R)|clk_BUFGP         |   0.000|
+p160_dac1_data(9) |    6.216(R)|clk_BUFGP         |   0.000|
+------------------+------------+------------------+--------+
+
+Clock to Setup on destination clock clk
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+clk            |   14.562|         |         |         |
+---------------+---------+---------+---------+---------+
+
+
+Timing summary:
+---------------
+
+Timing errors: 0  Score: 0
+
+Constraints cover 82077 paths, 0 nets, and 8563 connections
+
+Design statistics:
+   Minimum period:  14.018ns (Maximum frequency:  71.337MHz)
+   Maximum path delay from/to any node:  14.018ns
+   Minimum output required time after clock:   7.470ns
+
+
+Analysis completed Sun Apr 10 00:53:57 2005
+--------------------------------------------------------------------------------
+
+Peak Memory Usage: 89 MB

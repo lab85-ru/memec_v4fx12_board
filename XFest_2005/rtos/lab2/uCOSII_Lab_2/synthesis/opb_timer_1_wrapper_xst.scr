@@ -1,0 +1,11 @@
+run
+-opt_level 2
+-opt_mode speed
+-ifmt MIXED
+-ifn opb_timer_1_wrapper_xst.prj
+-top opb_timer_1_wrapper
+-p xc3s1500fg676-4
+-ofn ../implementation/opb_timer_1_wrapper/opb_timer_1_wrapper.ngc
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /

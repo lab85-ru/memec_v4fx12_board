@@ -1,0 +1,81 @@
+--------------------------------------------------------------------------------
+Release 7.1i Trace H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+trce -e 3 -xml system.twx system.ncd system.pcf
+
+
+Design file:              system.ncd
+Physical constraint file: system.pcf
+Device,speed:             xc4vfx12,-10 (ADVANCED 1.52 2005-01-22, STEPPING level 0)
+Report level:             error report
+
+Environment Variable      Effect 
+--------------------      ------ 
+NONE                      No environment variables were set
+--------------------------------------------------------------------------------
+
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths
+   option. All paths that are not constrained will be reported in the
+   unconstrained paths section(s) of the report.
+
+================================================================================
+Timing constraint: NET "dcm_clk_s" PERIOD = 10 ns HIGH 50%;
+
+ 0 items analyzed, 0 timing errors detected.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: PERIOD analysis for net "dcm_0/dcm_0/CLK2X_BUF" derived from
+ NET "dcm_clk_s" PERIOD = 10 ns HIGH 50%;
+ divided 
+by 2.00 and duty cycle corrected to 5 nS  HIGH 2.500 nS 
+
+ 3 items analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+ Minimum period is   2.796ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: PERIOD analysis for net "dcm_0/dcm_0/CLKDV_BUF" derived from
+ NET "dcm_clk_s" PERIOD = 10 ns HIGH 50%;
+ 
+multiplied by 2.00 and duty cycle corrected to 20 nS  HIGH 10 nS 
+
+ 66253 items analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+ Minimum period is  15.536ns.
+--------------------------------------------------------------------------------
+
+
+All constraints were met.
+
+
+Data Sheet report:
+-----------------
+All values displayed in nanoseconds (ns)
+
+Clock to Setup on destination clock sys_clk_pin
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+sys_clk_pin    |   13.211|    1.529|    1.814|         |
+---------------+---------+---------+---------+---------+
+
+
+Timing summary:
+---------------
+
+Timing errors: 0  Score: 0
+
+Constraints cover 66256 paths, 0 nets, and 7725 connections
+
+Design statistics:
+   Minimum period:  15.536ns (Maximum frequency:  64.367MHz)
+
+
+Analysis completed Tue Apr 05 20:51:12 2005
+--------------------------------------------------------------------------------
+
+
+
+Peak Memory Usage: 168 MB

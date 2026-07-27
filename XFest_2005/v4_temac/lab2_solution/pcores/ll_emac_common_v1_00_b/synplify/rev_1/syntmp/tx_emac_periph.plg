@@ -1,0 +1,21 @@
+@P:  Worst Slack : -0.666
+@P:  TX_EMAC_PERIPH|SYS_CLK - Estimated Frequency : 201.7 MHz
+@P:  TX_EMAC_PERIPH|SYS_CLK - Requested Frequency : 233.0 MHz
+@P:  TX_EMAC_PERIPH|SYS_CLK - Estimated Period : 4.958
+@P:  TX_EMAC_PERIPH|SYS_CLK - Requested Period : 4.292
+@P:  TX_EMAC_PERIPH|SYS_CLK - Slack : -0.666
+@P:  TX_EMAC_PERIPH|TX_CLK - Estimated Frequency : 354.5 MHz
+@P:  TX_EMAC_PERIPH|TX_CLK - Requested Frequency : 233.0 MHz
+@P:  TX_EMAC_PERIPH|TX_CLK - Estimated Period : 2.821
+@P:  TX_EMAC_PERIPH|TX_CLK - Requested Period : 4.292
+@P:  TX_EMAC_PERIPH|TX_CLK - Slack : 1.471
+@P:  System - Estimated Frequency : 570.0 MHz
+@P:  System - Requested Frequency : 233.0 MHz
+@P:  System - Estimated Period : 1.754
+@P:  System - Requested Period : 4.292
+@P:  System - Slack : 2.538
+@P: TX_EMAC_PERIPH Part : xc2vp2fg256-7
+@P: TX_EMAC_PERIPH I/O primitives : 80
+@P: TX_EMAC_PERIPH I/O Register bits : 0
+@P: TX_EMAC_PERIPH Register bits (Non I/O) : 196 (6%)
+@P: TX_EMAC_PERIPH Total Luts : 208 (7%)

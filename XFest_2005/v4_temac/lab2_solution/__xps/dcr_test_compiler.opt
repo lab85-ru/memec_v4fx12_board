@@ -1,0 +1,20 @@
+ppc405_0
+DCR_TEST_SOURCES = dcr_test/dcr_test.c dcr_test/ll_temac_driver.c 
+DCR_TEST_HEADERS = dcr_test/xgpemac_l.h dcr_test/ll_temac_driver.h 
+DCR_TEST_CC = powerpc-eabi-gcc
+DCR_TEST_CC_SIZE = powerpc-eabi-size
+DCR_TEST_CC_OPT = -O0
+DCR_TEST_CFLAGS = 
+DCR_TEST_CC_SEARCH = # -B
+DCR_TEST_LIBPATH = -L./ppc405_0/lib/ # -L
+DCR_TEST_INCLUDES = -I./ppc405_0/include/  -Idcr_test/ # -I
+DCR_TEST_LFLAGS = # -l
+DCR_TEST_CC_PREPROC_FLAG = # -Wp,
+DCR_TEST_CC_ASM_FLAG = # -Wa,
+DCR_TEST_CC_LINKER_FLAG = # -Wl,
+DCR_TEST_LINKER_SCRIPT = dcr_test/linker_script
+DCR_TEST_CC_DEBUG_FLAG =  -g 
+DCR_TEST_CC_GLOBPTR_FLAG= # -msdata=eabi
+DCR_TEST_CC_START_ADDR_FLAG=  # -Wl,-defsym -Wl,_START_ADDR=
+DCR_TEST_CC_STACK_SIZE_FLAG=  # -Wl,-defsym -Wl,_STACK_SIZE=
+DCR_TEST_CC_HEAP_SIZE_FLAG=  # -Wl,-defsym -Wl,_HEAP_SIZE=

@@ -1,0 +1,20 @@
+ppc405_0
+EMAC_TX_SOURCES = emac_tx/ll_temac_driver.c emac_tx/tx_test.c 
+EMAC_TX_HEADERS = emac_tx/xgpemac_l.h emac_tx/ll_temac_driver.h 
+EMAC_TX_CC = powerpc-eabi-gcc
+EMAC_TX_CC_SIZE = powerpc-eabi-size
+EMAC_TX_CC_OPT = -O0
+EMAC_TX_CFLAGS = 
+EMAC_TX_CC_SEARCH = # -B
+EMAC_TX_LIBPATH = -L./ppc405_0/lib/ # -L
+EMAC_TX_INCLUDES = -I./ppc405_0/include/  -Iemac_tx/ # -I
+EMAC_TX_LFLAGS = # -l
+EMAC_TX_CC_PREPROC_FLAG = # -Wp,
+EMAC_TX_CC_ASM_FLAG = # -Wa,
+EMAC_TX_CC_LINKER_FLAG = # -Wl,
+EMAC_TX_LINKER_SCRIPT = emac_tx/linker_script
+EMAC_TX_CC_DEBUG_FLAG =  -g 
+EMAC_TX_CC_GLOBPTR_FLAG= # -msdata=eabi
+EMAC_TX_CC_START_ADDR_FLAG=  # -Wl,-defsym -Wl,_START_ADDR=
+EMAC_TX_CC_STACK_SIZE_FLAG=  # -Wl,-defsym -Wl,_STACK_SIZE=
+EMAC_TX_CC_HEAP_SIZE_FLAG=  # -Wl,-defsym -Wl,_HEAP_SIZE=

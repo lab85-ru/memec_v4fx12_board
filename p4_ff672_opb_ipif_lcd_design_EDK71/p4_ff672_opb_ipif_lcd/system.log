@@ -1,0 +1,1124 @@
+Saved contents of this file to system_log.63 during revup to EDK 7.1.
+
+Project Opened.
+No changes to be saved in XMP file
+Reving up design to EDK 7.1...
+revup
+Xilinx EDK 7.1
+Copyright (c) 1995-2004 Xilinx, Inc. All rights reserved.
+
+Input File: system.xmp
+Creating backup of system.xmp as system_xmp.63
+Creating backup of system.log as system_log.63
+Creating backup of  system.mhs as  system_mhs.63
+Creating backup of  system.mss as  system_mss.63
+Congratulations!! Your project has been successfully updated to EDK 7.1
+Project Opened.
+No changes to be saved in XMP file
+Project Opened.
+At Local date and time: Wed Apr 27 09:26:02 2005
+Command xbash -q -c "cd /cygdrive/g/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_opb_ipif_lcd_design/p4_ff672_opb_ipif_lcd/; /usr/bin/make -f system.make init_bram; exit;" Started...
+****************************************************
+Creating system netlist for hardware specification..
+****************************************************
+platgen -p xc2vp4ff672-7 -lang vhdl   -st xst system.mhs
+
+Release Xilinx EDK 7.1 - platgen EDK_H.10.4
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+Command Line: platgen -p xc2vp4ff672-7 -lang vhdl -st xst system.mhs 
+
+Parse system.mhs ...
+
+Read MPD definitions ...
+Sourcing tcl file
+C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ppc405_v2_00_c/data/ppc405_v2_1_0.tcl
+...
+Sourcing tcl file
+C:/EDK_71/hw/XilinxProcessorIPLib/pcores/jtagppc_cntlr_v2_00_a/data/jtagppc_cntl
+r_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK_71/hw/XilinxProcessorIPLib/pcores/plb_v34_v1_01_a/data/plb_v34_v2_1_0.tcl
+...
+Sourcing tcl file
+C:/EDK_71/hw/XilinxProcessorIPLib/pcores/plb_bram_if_cntlr_v1_00_b/data/plb_bram
+_if_cntlr_v2_1_0.tcl ...
+
+Overriding IP level properties ...
+jtagppc_cntlr (jtagppc_0) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\jtagppc_cntlr_v2_00_a\data\jtagppc_cntl
+r_v2_1_0.mpd:32 - tool overriding c_device value X2VP4 to 2vp4
+bram_block (bram) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:38 - tool overriding c_family value virtex2 to virtex2p
+opb_lcd_controller (mylcd) -
+G:\Data\EDK71_Designs\Memec_Board_Reference_Designs_RDC\FF672_Board\p4_ff672_opb
+_ipif_lcd_design\p4_ff672_opb_ipif_lcd\pcores\opb_lcd_controller_v1_00_a\data\op
+b_lcd_controller_v2_1_0.mpd:31 - tool overriding c_family value
+virtex2p:virtex2:spartan2:spartan3 to virtex2p
+
+Performing IP level DRCs on properties...
+
+Running DRC Tcl procedures for OPTION IPLEVEL_DRC_PROC...
+Address Map for Processor ppc405_i
+  (0xf0000300-0xf00003ff) mylcd	myplb->myplb2opb->myopb
+  (0xffffc000-0xffffffff) myplbbram_cntlr	myplb
+
+Check platform configuration ...
+plb_v34 (myplb) -
+G:\Data\EDK71_Designs\Memec_Board_Reference_Designs_RDC\FF672_Board\p4_ff672_opb
+_ipif_lcd_design\p4_ff672_opb_ipif_lcd\system.mhs:53 - 2 master(s) : 2 slave(s)
+opb_v20 (myopb) -
+G:\Data\EDK71_Designs\Memec_Board_Reference_Designs_RDC\FF672_Board\p4_ff672_opb
+_ipif_lcd_design\p4_ff672_opb_ipif_lcd\system.mhs:62 - 1 master(s) : 1 slave(s)
+
+Check port drivers...
+
+Check platform address map ...
+
+Overriding system level properties ...
+plb_v34 (myplb) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\plb_v34_v1_01_a\data\plb_v34_v2_1_0.mpd
+:38 - tool overriding c_plb_num_masters value 4 to 2
+plb_v34 (myplb) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\plb_v34_v1_01_a\data\plb_v34_v2_1_0.mpd
+:39 - tool overriding c_plb_num_slaves value 4 to 2
+plb_v34 (myplb) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\plb_v34_v1_01_a\data\plb_v34_v2_1_0.mpd
+:40 - tool overriding c_plb_mid_width value 2 to 1
+opb_v20 (myopb) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\opb_v20_v1_10_c\data\opb_v20_v2_1_0.mpd
+:35 - tool overriding c_num_masters value 4 to 1
+opb_v20 (myopb) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\opb_v20_v1_10_c\data\opb_v20_v2_1_0.mpd
+:36 - tool overriding c_num_slaves value 4 to 1
+plb2opb_bridge (myplb2opb) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_00_b\data\plb2opb_bri
+dge_v2_1_0.mpd:46 - tool overriding c_plb_num_masters value 4 to 2
+plb2opb_bridge (myplb2opb) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_00_b\data\plb2opb_bri
+dge_v2_1_0.mpd:47 - tool overriding c_plb_mid_width value 4 to 1
+plb_bram_if_cntlr (myplbbram_cntlr) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\plb_bram_if_cntlr_v1_00_b\data\plb_bram
+_if_cntlr_v2_1_0.mpd:39 - tool overriding c_num_masters value 8 to 2
+plb_bram_if_cntlr (myplbbram_cntlr) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\plb_bram_if_cntlr_v1_00_b\data\plb_bram
+_if_cntlr_v2_1_0.mpd:46 - tool overriding c_plb_mid_width value 3 to 1
+bram_block (bram) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:34 - tool overriding c_memsize value 2048 to 16384
+bram_block (bram) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:35 - tool overriding c_port_dwidth value 32 to 64
+bram_block (bram) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:37 - tool overriding c_num_we value 4 to 8
+
+Running DRC Tcl procedures for OPTION SYSLEVEL_DRC_PROC...
+
+Performing System level DRCs on properties...
+
+Running UPDATE Tcl procedures for OPTION PLATGEN_SYSLEVEL_UPDATE_PROC...
+
+Modify defaults ...
+
+Performing XLPP processing on licensed instances ...
+Completion time: 0.00 seconds
+
+Creating hardware output directories ...
+
+Managing hardware (BBD-specified) netlist files ...
+
+Managing cache ...
+
+Elaborating instances ...
+bram_block (bram) -
+G:\Data\EDK71_Designs\Memec_Board_Reference_Designs_RDC\FF672_Board\p4_ff672_opb
+_ipif_lcd_design\p4_ff672_opb_ipif_lcd\system.mhs:92 - elaborating IP
+
+Writing HDL for elaborated instances ...
+
+Inserting wrapper level ...
+Completion time: 2.00 seconds
+
+Constructing platform-level signal connectivity ...
+Completion time: 5.00 seconds
+
+Writing (top-level) BMM ...
+Writing BMM -
+G:\Data\EDK71_Designs\Memec_Board_Reference_Designs_RDC\FF672_Board\p4_ff672_opb
+_ipif_lcd_design\p4_ff672_opb_ipif_lcd\implementation\system.bmm
+
+Writing (top-level and wrappers) HDL ...
+
+Generating synthesis project file ...
+
+Running XST synthesis ...
+INFO:MDT - The following instances are synthesized with XST. The MPD option
+   IMP_NETLIST=TRUE indicates that a NGC file is to be produced using XST
+   synthesis. IMP_NETLIST=FALSE (default) instances are not synthesized. A batch
+   file, synthesis.sh, has been created that allows you to synthesize those
+   instances in your specified synthesis tool of choice.
+ppc405_i_wrapper (ppc405_i) -
+G:\Data\EDK71_Designs\Memec_Board_Reference_Designs_RDC\FF672_Board\p4_ff672_opb
+_ipif_lcd_design\p4_ff672_opb_ipif_lcd\system.mhs:14 - Running XST synthesis
+jtagppc_0_wrapper (jtagppc_0) -
+G:\Data\EDK71_Designs\Memec_Board_Reference_Designs_RDC\FF672_Board\p4_ff672_opb
+_ipif_lcd_design\p4_ff672_opb_ipif_lcd\system.mhs:30 - Running XST synthesis
+reset_block_wrapper (reset_block) -
+G:\Data\EDK71_Designs\Memec_Board_Reference_Designs_RDC\FF672_Board\p4_ff672_opb
+_ipif_lcd_design\p4_ff672_opb_ipif_lcd\system.mhs:36 - Running XST synthesis
+myplb_wrapper (myplb) -
+G:\Data\EDK71_Designs\Memec_Board_Reference_Designs_RDC\FF672_Board\p4_ff672_opb
+_ipif_lcd_design\p4_ff672_opb_ipif_lcd\system.mhs:53 - Running XST synthesis
+myopb_wrapper (myopb) -
+G:\Data\EDK71_Designs\Memec_Board_Reference_Designs_RDC\FF672_Board\p4_ff672_opb
+_ipif_lcd_design\p4_ff672_opb_ipif_lcd\system.mhs:62 - Running XST synthesis
+myplb2opb_wrapper (myplb2opb) -
+G:\Data\EDK71_Designs\Memec_Board_Reference_Designs_RDC\FF672_Board\p4_ff672_opb
+_ipif_lcd_design\p4_ff672_opb_ipif_lcd\system.mhs:69 - Running XST synthesis
+myplbbram_cntlr_wrapper (myplbbram_cntlr) -
+G:\Data\EDK71_Designs\Memec_Board_Reference_Designs_RDC\FF672_Board\p4_ff672_opb
+_ipif_lcd_design\p4_ff672_opb_ipif_lcd\system.mhs:83 - Running XST synthesis
+bram_wrapper (bram) -
+G:\Data\EDK71_Designs\Memec_Board_Reference_Designs_RDC\FF672_Board\p4_ff672_opb
+_ipif_lcd_design\p4_ff672_opb_ipif_lcd\system.mhs:92 - Running XST synthesis
+mylcd_wrapper (mylcd) -
+G:\Data\EDK71_Designs\Memec_Board_Reference_Designs_RDC\FF672_Board\p4_ff672_opb
+_ipif_lcd_design\p4_ff672_opb_ipif_lcd\system.mhs:98 - Running XST synthesis
+
+Running NGCBUILD ...
+
+Rebuilding cache ...
+Total run time: 121.00 seconds
+Running synthesis...
+bash -c "cd synthesis; ./synthesis.sh; cd .."
+Release 7.1i - xst H.39
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+--> 
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Compilation
+  3) HDL Analysis
+  4) HDL Synthesis
+  5) Advanced HDL Synthesis
+     5.1) HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Final Report
+     7.1) Device utilization summary
+     7.2) TIMING REPORT
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input Format                       : MIXED
+Input File Name                    : "system_xst.prj"
+
+---- Target Parameters
+Target Device                      : xc2vp4ff672-7
+Output File Name                   : "../implementation/system.ngc"
+
+---- Source Options
+Top Module Name                    : system
+
+---- Target Options
+Add IO Buffers                     : NO
+
+---- General Options
+Optimization Effort                : 2
+Optimization Goal                  : speed
+RTL Output                         : YES
+Hierarchy Separator                : /
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+Compiling vhdl file "g:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_opb_ipif_lcd_design/p4_ff672_opb_ipif_lcd/synthesis/../hdl/system.vhd" in Library work.
+Entity <system> compiled.
+Entity <system> (Architecture <STRUCTURE>) compiled.
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+Analyzing Entity <system> (Architecture <STRUCTURE>).
+WARNING:Xst:766 - "g:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_opb_ipif_lcd_design/p4_ff672_opb_ipif_lcd/synthesis/../hdl/system.vhd" line 1193: Generating a Black Box for component <BUFGP>.
+WARNING:Xst:766 - "g:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_opb_ipif_lcd_design/p4_ff672_opb_ipif_lcd/synthesis/../hdl/system.vhd" line 1199: Generating a Black Box for component <IBUF>.
+WARNING:Xst:766 - "g:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_opb_ipif_lcd_design/p4_ff672_opb_ipif_lcd/synthesis/../hdl/system.vhd" line 1205: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "g:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_opb_ipif_lcd_design/p4_ff672_opb_ipif_lcd/synthesis/../hdl/system.vhd" line 1211: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "g:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_opb_ipif_lcd_design/p4_ff672_opb_ipif_lcd/synthesis/../hdl/system.vhd" line 1217: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "g:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_opb_ipif_lcd_design/p4_ff672_opb_ipif_lcd/synthesis/../hdl/system.vhd" line 1223: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "g:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_opb_ipif_lcd_design/p4_ff672_opb_ipif_lcd/synthesis/../hdl/system.vhd" line 1229: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "g:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_opb_ipif_lcd_design/p4_ff672_opb_ipif_lcd/synthesis/../hdl/system.vhd" line 1235: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "g:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_opb_ipif_lcd_design/p4_ff672_opb_ipif_lcd/synthesis/../hdl/system.vhd" line 1241: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "g:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_opb_ipif_lcd_design/p4_ff672_opb_ipif_lcd/synthesis/../hdl/system.vhd" line 1247: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "g:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_opb_ipif_lcd_design/p4_ff672_opb_ipif_lcd/synthesis/../hdl/system.vhd" line 1253: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "g:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_opb_ipif_lcd_design/p4_ff672_opb_ipif_lcd/synthesis/../hdl/system.vhd" line 1259: Generating a Black Box for component <OBUF>.
+Entity <system> analyzed. Unit <system> generated.
+
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <system>.
+    Related source file is "g:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_opb_ipif_lcd_design/p4_ff672_opb_ipif_lcd/synthesis/../hdl/system.vhd".
+Unit <system> synthesized.
+
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Advanced RAM inference ...
+Advanced multiplier inference ...
+Advanced Registered AddSub inference ...
+Dynamic shift register inference ...
+
+=========================================================================
+HDL Synthesis Report
+
+Found no macro
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+Loading device for application Rf_Device from file '2vp4.nph' in environment c:/Xilinx_71.
+
+Optimizing unit <system> ...
+
+Mapping all equations...
+Building and optimizing final netlist ...
+
+=========================================================================
+*                            Final Report                               *
+=========================================================================
+Final Results
+RTL Top Level Output File Name     : ../implementation/system.ngr
+Top Level Output File Name         : ../implementation/system.ngc
+Output Format                      : ngc
+Optimization Goal                  : speed
+Keep Hierarchy                     : no
+
+Design Statistics
+# IOs                              : 12
+
+Cell Usage :
+# BELS                             : 2
+#      GND                         : 1
+#      VCC                         : 1
+# Clock Buffers                    : 1
+#      BUFGP                       : 1
+# IO Buffers                       : 11
+#      IBUF                        : 1
+#      OBUF                        : 10
+# Others                           : 9
+#      bram_wrapper                : 1
+#      jtagppc_0_wrapper           : 1
+#      mylcd_wrapper               : 1
+#      myopb_wrapper               : 1
+#      myplb2opb_wrapper           : 1
+#      myplb_wrapper               : 1
+#      myplbbram_cntlr_wrapper     : 1
+#      ppc405_i_wrapper            : 1
+#      reset_block_wrapper         : 1
+=========================================================================
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 2vp4ff672-7 
+
+ Number of bonded IOBs:                 12  out of    348     3%  
+ Number of GCLKs:                        1  out of     16     6%  
+
+
+=========================================================================
+TIMING REPORT
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+No clock signals found in this design
+
+Timing Summary:
+---------------
+Speed Grade: -7
+
+   Minimum period: No path found
+   Minimum input arrival time before clock: No path found
+   Maximum output required time after clock: No path found
+   Maximum combinational path delay: 2.924ns
+
+Timing Detail:
+--------------
+All values displayed in nanoseconds (ns)
+
+=========================================================================
+Timing constraint: Default path analysis
+  Total number of paths / destination ports: 1259 / 1259
+-------------------------------------------------------------------------
+Delay:               2.924ns (Levels of Logic = 1)
+  Source:            mylcd:lcd_en (PAD)
+  Destination:       lcd_en (PAD)
+
+  Data Path: mylcd:lcd_en to lcd_en
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+    mylcd_wrapper:lcd_en    1   0.000   0.332  mylcd (lcd_en_OBUF)
+     OBUF:I->O                 2.592          obuf_10 (lcd_en)
+    ----------------------------------------
+    Total                      2.924ns (2.592ns logic, 0.332ns route)
+                                       (88.7% logic, 11.3% route)
+
+=========================================================================
+CPU : 8.88 / 9.02 s | Elapsed : 9.00 / 9.00 s
+ 
+--> 
+
+Total memory usage is 127620 kilobytes
+
+Number of errors   :    0 (   0 filtered)
+Number of warnings :   12 (   0 filtered)
+Number of infos    :    0 (   0 filtered)
+Copying Xilinx Implementation tool scripts..
+*********************************************
+Running Xilinx Implementation tools..
+*********************************************
+xflow -wd implementation -p xc2vp4ff672-7 -implement fast_runtime.opt system.ngc
+Release 7.1i - Xflow H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+xflow.exe -wd implementation -p xc2vp4ff672-7 -implement fast_runtime.opt
+system.ngc  
+.... Copying flowfile c:/Xilinx_71/xilinx/data/fpga.flw into working directory
+G:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_opb
+_ipif_lcd_design/p4_ff672_opb_ipif_lcd/implementation 
+
+Using Flow File:
+G:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_opb
+_ipif_lcd_design/p4_ff672_opb_ipif_lcd/implementation/fpga.flw 
+Using Option File(s): 
+ G:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_op
+b_ipif_lcd_design/p4_ff672_opb_ipif_lcd/implementation/fast_runtime.opt 
+
+Creating Script File ... 
+
+#----------------------------------------------#
+# Starting program ngdbuild
+# ngdbuild -p xc2vp4ff672-7 -nt timestamp -bm system.bmm
+G:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_opb
+_ipif_lcd_design/p4_ff672_opb_ipif_lcd/implementation/system.ngc -uc system.ucf
+system.ngd 
+#----------------------------------------------#
+Release 7.1i - ngdbuild H.39
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+Command Line: ngdbuild -p xc2vp4ff672-7 -nt timestamp -bm system.bmm -uc
+system.ucf
+G:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_opb
+_ipif_lcd_design/p4_ff672_opb_ipif_lcd/implementation/system.ngc system.ngd 
+
+Reading NGO file
+'G:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_op
+b_ipif_lcd_design/p4_ff672_opb_ipif_lcd/implementation/system.ngc' ...
+Loading design module
+"G:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_op
+b_ipif_lcd_design/p4_ff672_opb_ipif_lcd/implementation/mylcd_wrapper.ngc"...
+Loading design module
+"G:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_op
+b_ipif_lcd_design/p4_ff672_opb_ipif_lcd/implementation/bram_wrapper.ngc"...
+Loading design module
+"G:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_op
+b_ipif_lcd_design/p4_ff672_opb_ipif_lcd/implementation/myplbbram_cntlr_wrapper.n
+gc"...
+Loading design module
+"G:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_op
+b_ipif_lcd_design/p4_ff672_opb_ipif_lcd/implementation/myplb2opb_wrapper.ngc"...
+Loading design module
+"G:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_op
+b_ipif_lcd_design/p4_ff672_opb_ipif_lcd/implementation/myopb_wrapper.ngc"...
+Loading design module
+"G:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_op
+b_ipif_lcd_design/p4_ff672_opb_ipif_lcd/implementation/myplb_wrapper.ngc"...
+Loading design module
+"G:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_op
+b_ipif_lcd_design/p4_ff672_opb_ipif_lcd/implementation/reset_block_wrapper.ngc".
+..
+Loading design module
+"G:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_op
+b_ipif_lcd_design/p4_ff672_opb_ipif_lcd/implementation/jtagppc_0_wrapper.ngc"...
+Loading design module
+"G:/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_op
+b_ipif_lcd_design/p4_ff672_opb_ipif_lcd/implementation/ppc405_i_wrapper.ngc"...
+
+Applying constraints in "system.ucf" to the design...
+INFO:NgdBuild:738 - A case sensitive search for the INST, PAD, or NET element
+   referred to by a constraint entry in 'system.ucf' that accompanies this
+   design has failed, while a case insensitive search is in progress. The result
+   of the case insensitive search will be used, but messages will accompany each
+   and every use of a case insensitive result. Constraints are case sensitive
+   with respect to user-specified identifiers, which includes names of logic
+   elements in a design.
+INFO:NgdBuild:740 - Line 7 in 'system.ucf': Found case insensitive match for NET
+   name 'SYS_CLK'. NET is 'sys_clk'.
+
+Checking timing specifications ...
+
+Processing BMM file ...
+
+Checking expanded design ...
+WARNING:NgdBuild:443 - SFF primitive
+   'myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUN
+   TER/I_SIZE_S_H_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUN
+   TER/I_SIZE_S_H_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECODER/I_CS
+   _SIZE_REG2' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECODER/I_CS
+   _SIZE_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECODER/I_CS
+   _SIZE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECODER/I_BK
+   END_WRCE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECODER/I_BK
+   END_RDCE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECODER/I_BK
+   END_CE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECODER/I_AD
+   DR_S_H_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECODER/I_AD
+   DR_S_H_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECODER/I_AD
+   DR_S_H_REG2' has unconnected output pin
+
+NGDBUILD Design Results Summary:
+  Number of errors:     0
+  Number of warnings:  11
+
+Writing NGD file "system.ngd" ...
+
+Writing NGDBUILD log file "system.bld"...
+
+NGDBUILD done.
+
+
+
+#----------------------------------------------#
+# Starting program map
+# map -o system_map.ncd -pr b system.ngd system.pcf 
+#----------------------------------------------#
+Release 7.1i - Map H.39
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+Using target part "2vp4ff672-7".
+Mapping design into LUTs...
+Writing file system_map.ngm...
+Running directed packing...
+Running delay-based LUT packing...
+Running related packing...
+Writing design file "system_map.ncd"...
+
+Design Summary:
+Number of errors:      0
+Number of warnings:    6
+Logic Utilization:
+  Number of Slice Flip Flops:         831 out of   6,016   13%
+  Number of 4 input LUTs:             769 out of   6,016   12%
+Logic Distribution:
+  Number of occupied Slices:          847 out of   3,008   28%
+  Number of Slices containing only related logic:     847 out of     847  100%
+  Number of Slices containing unrelated logic:          0 out of     847    0%
+        *See NOTES below for an explanation of the effects of unrelated logic
+Total Number 4 input LUTs:          1,034 out of   6,016   17%
+  Number used as logic:               769
+  Number used as a route-thru:         39
+  Number used for Dual Port RAMs:     196
+    (Two LUTs used per Dual Port RAM)
+  Number used as Shift registers:      30
+
+  Number of bonded IOBs:               12 out of     348    3%
+  Number of PPC405s:                   1 out of       1  100%
+  Number of JTAGPPCs:                  1 out of       1  100%
+  Number of Block RAMs:                 8 out of      28   28%
+  Number of GCLKs:                      1 out of      16    6%
+  Number of GTs:                        0 out of       4    0%
+  Number of GT10s:                      0 out of       0    0%
+
+Total equivalent gate count for design:  563,071
+Additional JTAG gate count for IOBs:  576
+Peak Memory Usage:  143 MB
+
+NOTES:
+
+   Related logic is defined as being logic that shares connectivity - e.g. two
+   LUTs are "related" if they share common inputs.  When assembling slices,
+   Map gives priority to combine logic that is related.  Doing so results in
+   the best timing performance.
+
+   Unrelated logic shares no connectivity.  Map will only begin packing
+   unrelated logic into a slice once 99% of the slices are occupied through
+   related logic packing.
+
+   Note that once logic distribution reaches the 99% level through related
+   logic packing, this does not mean the device is completely utilized.
+   Unrelated logic packing will then begin, continuing until all usable LUTs
+   and FFs are occupied.  Depending on your timing budget, increased levels of
+   unrelated logic packing may adversely affect the overall timing performance
+   of your design.
+
+Mapping completed.
+See MAP report file "system_map.mrp" for details.
+
+
+
+#----------------------------------------------#
+# Starting program par
+# par -w -ol std system_map.ncd system.ncd system.pcf 
+#----------------------------------------------#
+Release 7.1i - par H.39
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+
+
+Constraints file: system.pcf.
+Loading device for application Rf_Device from file '2vp4.nph' in environment
+c:/Xilinx_71.
+   "system" is an NCD, version 3.1, device xc2vp4, package ff672, speed -7
+
+Initializing temperature to 85.000 Celsius. (default - Range: -40.000 to 100.000
+Celsius)
+Initializing voltage to 1.500 Volts. (default - Range: 1.400 to 1.600 Volts)
+
+
+Device speed data version:  "PRODUCTION 1.91 2005-02-23".
+
+
+Device Utilization Summary:
+
+   Number of BUFGMUXs                  1 out of 16      6%
+   Number of External IOBs            12 out of 348     3%
+      Number of LOCed IOBs            12 out of 12    100%
+
+   Number of JTAGPPCs                  1 out of 1     100%
+   Number of PPC405s                   1 out of 1     100%
+   Number of RAMB16s                   8 out of 28     28%
+   Number of SLICEs                  847 out of 3008   28%
+
+
+Overall effort level (-ol):   Standard (set by user)
+Placer effort level (-pl):    Standard (set by user)
+Placer cost table entry (-t): 1
+Router effort level (-rl):    Standard (set by user)
+
+
+Starting Placer
+
+Phase 1.1
+Phase 1.1 (Checksum:98ba29) REAL time: 2 secs 
+
+Phase 2.31
+Phase 2.31 (Checksum:1312cfe) REAL time: 2 secs 
+
+Phase 3.2
+.
+
+
+Phase 3.2 (Checksum:1c9c37d) REAL time: 2 secs 
+
+Phase 4.30
+Phase 4.30 (Checksum:26259fc) REAL time: 2 secs 
+
+Phase 5.3
+Phase 5.3 (Checksum:2faf07b) REAL time: 2 secs 
+
+Phase 6.5
+Phase 6.5 (Checksum:39386fa) REAL time: 2 secs 
+
+Phase 7.8
+...........................................................
+Phase 7.8 (Checksum:c30b3a) REAL time: 3 secs 
+
+Phase 8.5
+Phase 8.5 (Checksum:4c4b3f8) REAL time: 3 secs 
+
+Phase 9.18
+Phase 9.18 (Checksum:55d4a77) REAL time: 3 secs 
+
+Phase 10.5
+Phase 10.5 (Checksum:5f5e0f6) REAL time: 3 secs 
+
+Phase 11.27
+Phase 11.27 (Checksum:68e7775) REAL time: 3 secs 
+
+Phase 12.24
+Phase 12.24 (Checksum:7270df4) REAL time: 3 secs 
+
+Writing design to file system.ncd
+
+Total REAL time to Placer completion: 3 secs 
+Total CPU time to Placer completion: 3 secs 
+
+Starting Router
+
+Phase 1: 7662 unrouted;       REAL time: 4 secs 
+
+Phase 2: 6349 unrouted;       REAL time: 4 secs 
+Phase 3: 1600 unrouted;       REAL time: 8 secs 
+Phase 4: 0 unrouted;       REAL time: 10 secs 
+
+
+Total REAL time to Router completion: 10 secs 
+Total CPU time to Router completion: 10 secs 
+
+Generating "PAR" statistics.
+
+**************************
+Generating Clock Report
+**************************
+
++---------------------+--------------+------+------+------------+-------------+
+|        Clock Net    |   Resource   |Locked|Fanout|Net Skew(ns)|Max Delay(ns)|
++---------------------+--------------+------+------+------------+-------------+
+|      porta_BRAM_Clk |     BUFGMUX1P| No   |  624 |  0.137     |  0.958      |
++---------------------+--------------+------+------+------------+-------------+
+|jtagppc_0_0_JTGC405T |              |      |      |            |             |
+|                  CK |         Local|      |    1 |  0.000     |  1.290      |
++---------------------+--------------+------+------+------------+-------------+
+
+Generating Pad Report.
+
+All signals are completely routed.
+
+Total REAL time to PAR completion: 11 secs 
+Total CPU time to PAR completion: 11 secs 
+
+Peak Memory Usage:  118 MB
+
+Placement: Completed - No errors found.
+Routing: Completed - No errors found.
+
+Number of error messages: 0
+Number of warning messages: 0
+Number of info messages: 1
+
+Writing design to file system.ncd
+
+
+
+PAR done!
+
+
+
+#----------------------------------------------#
+# Starting program post_par_trce
+# trce -e 3 -xml system.twx system.ncd system.pcf 
+#----------------------------------------------#
+Release 7.1i - Trace H.39
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+
+Loading device for application Rf_Device from file '2vp4.nph' in environment
+c:/Xilinx_71.
+   "system" is an NCD, version 3.1, device xc2vp4, package ff672, speed -7
+INFO:Timing:2698 - No timing constraints found, doing default enumeration.
+--------------------------------------------------------------------------------
+Release 7.1i Trace H.39
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+trce -e 3 -xml system.twx system.ncd system.pcf
+
+
+Design file:              system.ncd
+Physical constraint file: system.pcf
+Device,speed:             xc2vp4,-7 (PRODUCTION 1.91 2005-02-23)
+Report level:             error report
+--------------------------------------------------------------------------------
+
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths
+   option. All paths that are not constrained will be reported in the
+   unconstrained paths section(s) of the report.
+
+Analysis completed Wed Apr 27 09:28:44 2005
+--------------------------------------------------------------------------------
+
+Generating Report ...
+
+Number of warnings: 0
+Number of info messages: 2
+Total time: 5 secs 
+
+
+xflow done!
+cd implementation; bitgen -w -f bitgen.ut system
+Release 7.1i - Bitgen H.39
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+Loading device for application Rf_Device from file '2vp4.nph' in environment
+c:/Xilinx_71.
+   "system" is an NCD, version 3.1, device xc2vp4, package ff672, speed -7
+Opened constraints file system.pcf.
+
+Wed Apr 27 09:28:47 2005
+
+Running DRC.
+WARNING:PhysDesignRules:1009 - Blockcheck: The clock pin CPMC405CLOCK for the
+   comp ppc405_i/ppc405_i/PPC405_i is not connected to the output of a DCM
+   driven clock buffer.
+WARNING:PhysDesignRules:1009 - Blockcheck: The clock pin PLBCLK for the comp
+   ppc405_i/ppc405_i/PPC405_i is not connected to the output of a DCM driven
+   clock buffer.
+WARNING:PhysDesignRules:1009 - Blockcheck: The clock pin BRAMISOCMCLK for the
+   comp ppc405_i/ppc405_i/PPC405_i is not connected to the output of a DCM
+   driven clock buffer.
+WARNING:PhysDesignRules:1009 - Blockcheck: The clock pin BRAMDSOCMCLK for the
+   comp ppc405_i/ppc405_i/PPC405_i is not connected to the output of a DCM
+   driven clock buffer.
+DRC detected 0 errors and 4 warnings.
+Creating bit map...
+Saving bit stream in "system.bit".
+Creating bit mask...
+Saving mask bit stream in "system.msk".
+Bitstream generation is complete.
+*********************************************
+Creating software libraries...
+*********************************************
+libgen -mhs system.mhs -p xc2vp4ff672-7  system.mss
+libgen
+Xilinx EDK 7.1 Build EDK_H.10.4
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+Command Line: libgen -mhs system.mhs -p xc2vp4ff672-7 system.mss 
+
+Output Directory (-od)		:
+G:\Data\EDK71_Designs\Memec_Board_Reference_Designs_RDC\FF672_Board\p4_ff672_opb
+_ipif_lcd_design\p4_ff672_opb_ipif_lcd\
+Part (-p)			: virtex2p
+
+Software Specification file	: system.mss
+Sourcing tcl file
+C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ppc405_v2_00_c/data/ppc405_v2_1_0.tcl
+...
+Sourcing tcl file
+C:/EDK_71/hw/XilinxProcessorIPLib/pcores/jtagppc_cntlr_v2_00_a/data/jtagppc_cntl
+r_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK_71/hw/XilinxProcessorIPLib/pcores/plb_v34_v1_01_a/data/plb_v34_v2_1_0.tcl
+...
+Sourcing tcl file
+C:/EDK_71/hw/XilinxProcessorIPLib/pcores/plb_bram_if_cntlr_v1_00_b/data/plb_bram
+_if_cntlr_v2_1_0.tcl ...
+
+Overriding IP level properties ...
+jtagppc_cntlr (jtagppc_0) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\jtagppc_cntlr_v2_00_a\data\jtagppc_cntl
+r_v2_1_0.mpd:32 - tool overriding c_device value X2VP4 to 2vp4
+bram_block (bram) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:38 - tool overriding c_family value virtex2 to virtex2p
+opb_lcd_controller (mylcd) -
+G:\Data\EDK71_Designs\Memec_Board_Reference_Designs_RDC\FF672_Board\p4_ff672_opb
+_ipif_lcd_design\p4_ff672_opb_ipif_lcd\pcores\opb_lcd_controller_v1_00_a\data\op
+b_lcd_controller_v2_1_0.mpd:31 - tool overriding c_family value
+virtex2p:virtex2:spartan2:spartan3 to virtex2p
+
+Performing IP level DRCs on properties...
+
+Running DRC Tcl procedures for OPTION IPLEVEL_DRC_PROC...
+Address Map for Processor ppc405_i
+  (0xf0000300-0xf00003ff) mylcd	myplb->myplb2opb->myopb
+  (0xffffc000-0xffffffff) myplbbram_cntlr	myplb
+
+Check platform configuration ...
+plb_v34 (myplb) -
+G:\Data\EDK71_Designs\Memec_Board_Reference_Designs_RDC\FF672_Board\p4_ff672_opb
+_ipif_lcd_design\p4_ff672_opb_ipif_lcd\system.mhs:53 - 2 master(s) : 2 slave(s)
+opb_v20 (myopb) -
+G:\Data\EDK71_Designs\Memec_Board_Reference_Designs_RDC\FF672_Board\p4_ff672_opb
+_ipif_lcd_design\p4_ff672_opb_ipif_lcd\system.mhs:62 - 1 master(s) : 1 slave(s)
+
+Check port drivers...
+
+Check platform address map ...
+
+Overriding system level properties ...
+plb_v34 (myplb) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\plb_v34_v1_01_a\data\plb_v34_v2_1_0.mpd
+:38 - tool overriding c_plb_num_masters value 4 to 2
+plb_v34 (myplb) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\plb_v34_v1_01_a\data\plb_v34_v2_1_0.mpd
+:39 - tool overriding c_plb_num_slaves value 4 to 2
+plb_v34 (myplb) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\plb_v34_v1_01_a\data\plb_v34_v2_1_0.mpd
+:40 - tool overriding c_plb_mid_width value 2 to 1
+opb_v20 (myopb) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\opb_v20_v1_10_c\data\opb_v20_v2_1_0.mpd
+:35 - tool overriding c_num_masters value 4 to 1
+opb_v20 (myopb) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\opb_v20_v1_10_c\data\opb_v20_v2_1_0.mpd
+:36 - tool overriding c_num_slaves value 4 to 1
+plb2opb_bridge (myplb2opb) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_00_b\data\plb2opb_bri
+dge_v2_1_0.mpd:46 - tool overriding c_plb_num_masters value 4 to 2
+plb2opb_bridge (myplb2opb) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_00_b\data\plb2opb_bri
+dge_v2_1_0.mpd:47 - tool overriding c_plb_mid_width value 4 to 1
+plb_bram_if_cntlr (myplbbram_cntlr) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\plb_bram_if_cntlr_v1_00_b\data\plb_bram
+_if_cntlr_v2_1_0.mpd:39 - tool overriding c_num_masters value 8 to 2
+plb_bram_if_cntlr (myplbbram_cntlr) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\plb_bram_if_cntlr_v1_00_b\data\plb_bram
+_if_cntlr_v2_1_0.mpd:46 - tool overriding c_plb_mid_width value 3 to 1
+bram_block (bram) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:34 - tool overriding c_memsize value 2048 to 16384
+bram_block (bram) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:35 - tool overriding c_port_dwidth value 32 to 64
+bram_block (bram) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:37 - tool overriding c_num_we value 4 to 8
+
+Running DRC Tcl procedures for OPTION SYSLEVEL_DRC_PROC...
+
+Performing System level DRCs on properties...
+INFO:MDT - List of peripherals addressable from processor instance ppc405_i : 
+  - mylcd
+  - myplbbram_cntlr
+
+Building Directory Structure for ppc405_i
+
+Generating platform libraries and device drivers ...
+
+Running CopyFiles ...
+
+Copying files for os standalone_v1_00_a from
+C:\EDK_71\sw\lib\bsp\standalone_v1_00_a\src\ to
+G:\Data\EDK71_Designs\Memec_Board_Reference_Designs_RDC\FF672_Board\p4_ff672_opb
+_ipif_lcd_design\p4_ff672_opb_ipif_lcd\ppc405_i\libsrc\standalone_v1_00_a\ ...
+
+Copying files for driver opb_lcd_controller_v1_00_a from
+G:\Data\EDK71_Designs\Memec_Board_Reference_Designs_RDC\FF672_Board\p4_ff672_opb
+_ipif_lcd_design\p4_ff672_opb_ipif_lcd\drivers\opb_lcd_controller_v1_00_a\src\
+to
+G:\Data\EDK71_Designs\Memec_Board_Reference_Designs_RDC\FF672_Board\p4_ff672_opb
+_ipif_lcd_design\p4_ff672_opb_ipif_lcd\ppc405_i\libsrc\opb_lcd_controller_v1_00_
+a\ ...
+
+Copying files for driver cpu_ppc405_v1_00_a from
+C:\EDK_71\sw\XilinxProcessorIPLib\drivers\cpu_ppc405_v1_00_a\src\ to
+G:\Data\EDK71_Designs\Memec_Board_Reference_Designs_RDC\FF672_Board\p4_ff672_opb
+_ipif_lcd_design\p4_ff672_opb_ipif_lcd\ppc405_i\libsrc\cpu_ppc405_v1_00_a\ ...
+
+Running DRCs for OSes, Drivers and Libraries ... 
+
+Running generate for OS'es, Drivers and Libraries ... 
+
+Running post_generate for OS'es, Drivers and Libraries ... 
+
+Running make for Drivers and Libraries ... 
+
+Configuring make for target include using:
+
+make -s include "COMPILER=powerpc-eabi-gcc" "ARCHIVER=powerpc-eabi-ar"
+"COMPILER_FLAGS= -O2 -c" "EXTRA_COMPILER_FLAGS=-g" 
+
+Configuring make for target libs using:
+
+make -s libs "COMPILER=powerpc-eabi-gcc" "ARCHIVER=powerpc-eabi-ar"
+"COMPILER_FLAGS= -O2 -c" "EXTRA_COMPILER_FLAGS=-g" 
+Compiling commo
+powerpc-eabi-ar: creating ../../../lib/libxil.
+Compiling bs
+Compiling opb_lcd_controlle
+Compiling cpu_ppc40
+
+Libraries generated in
+G:\Data\EDK71_Designs\Memec_Board_Reference_Designs_RDC\FF672_Board\p4_ff672_opb
+_ipif_lcd_design\p4_ff672_opb_ipif_lcd\ppc405_i\lib\ directory
+
+Running execs_generate for OS'es, Drivers and Libraries ... 
+
+LibGen Done. 
+powerpc-eabi-gcc -O2 code/system.c code/lcd.c  -o ppc405_i/code/executable.elf \
+ -Wl,-defsym -Wl,_START_ADDR=0xFFFFC000         -I./ppc405_i/include/  -L./ppc405_i/lib/  \
+  
+powerpc-eabi-size ppc405_i/code/executable.elf 
+   text	   data	    bss	    dec	    hex	filename
+    882	    816	   8192	   9890	   26a2	ppc405_i/code/executable.elf
+*********************************************
+Initializing BRAM contents of the bitstream
+*********************************************
+bitinit system.mhs  -pe ppc405_i ppc405_i/code/executable.elf  \
+-bt implementation/system.bit -o implementation/download.bit
+
+bitinit version Xilinx EDK 7.1 Build EDK_H.10.4
+Copyright (c) Xilinx Inc. 2002.
+
+Parsing MHS File system.mhs...
+Sourcing tcl file
+C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ppc405_v2_00_c/data/ppc405_v2_1_0.tcl
+...
+Sourcing tcl file
+C:/EDK_71/hw/XilinxProcessorIPLib/pcores/jtagppc_cntlr_v2_00_a/data/jtagppc_cntl
+r_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK_71/hw/XilinxProcessorIPLib/pcores/plb_v34_v1_01_a/data/plb_v34_v2_1_0.tcl
+...
+Sourcing tcl file
+C:/EDK_71/hw/XilinxProcessorIPLib/pcores/plb_bram_if_cntlr_v1_00_b/data/plb_bram
+_if_cntlr_v2_1_0.tcl ...
+
+Overriding IP level properties ...
+jtagppc_cntlr (jtagppc_0) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\jtagppc_cntlr_v2_00_a\data\jtagppc_cntl
+r_v2_1_0.mpd:32 - tool overriding c_device value X2VP4 to 
+plb2opb_bridge (myplb2opb) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_00_b\data\plb2opb_bri
+dge_v2_1_0.mpd:34 - tool overriding c_family value virtex2p to 
+bram_block (bram) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:38 - tool overriding c_family value virtex2 to 
+opb_lcd_controller (mylcd) -
+G:\Data\EDK71_Designs\Memec_Board_Reference_Designs_RDC\FF672_Board\p4_ff672_opb
+_ipif_lcd_design\p4_ff672_opb_ipif_lcd\pcores\opb_lcd_controller_v1_00_a\data\op
+b_lcd_controller_v2_1_0.mpd:31 - tool overriding c_family value
+virtex2p:virtex2:spartan2:spartan3 to 
+
+Performing IP level DRCs on properties...
+
+Running DRC Tcl procedures for OPTION IPLEVEL_DRC_PROC...
+Address Map for Processor ppc405_i
+  (0xf0000300-0xf00003ff) mylcd	myplb->myplb2opb->myopb
+  (0xffffc000-0xffffffff) myplbbram_cntlr	myplb
+
+Initializing Memory...
+Checking ELFs associated with PPC405 instance ppc405_i for overlap...
+
+
+Analyzing file ppc405_i/code/executable.elf...
+Running Data2Mem with the following command:
+data2mem -bm implementation/system_bd -bt implementation/system.bit  -bd
+ppc405_i/code/executable.elf tag bram  -o b implementation/download.bit 
+Memory Initialization completed successfully.
+Done.
+At Local date and time: Wed Apr 27 09:30:06 2005
+Command xbash -q -c "cd /cygdrive/g/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_opb_ipif_lcd_design/p4_ff672_opb_ipif_lcd/; /usr/bin/make -f system.make download; exit;" Started...
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1i - iMPACT H.39
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 0378h.
+ ECP base address = 0778h.
+ ECP hardware is detected.
+Cable connection established.
+Connecting to cable (Parallel Port - LPT1) in ECP mode.
+Checking cable driver.
+ Driver xpc4drvr.sys version = 1.0.4.0. LPT base address = 0378h.
+ Cable Type = 1, Revision = 0.
+ Setting cable speed to 5 MHz.
+Cable connection established.
+// *** BATCH CMD : identify
+Identifying chain contents ....Version is 0000
+'1': : Manufacturer's ID =Xilinx xc2vp4, Version : 0
+INFO:iMPACT:1777 - 
+   Reading c:/Xilinx_71/virtex2p/data/xc2vp4.bsd...
+INFO:iMPACT:501 - '1': Added Device xc2vp4 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Version is 0000
+'2': : Manufacturer's ID =Xilinx xcf04s, Version : 0
+INFO:iMPACT:1777 - 
+   Reading c:/Xilinx_71/xcf/data/xcf04s.bsd...
+INFO:iMPACT:501 - '1': Added Device xcf04s successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+done.
+Validating chain...
+Boundary-scan chain validated successfully.
+Elapsed time =      1 sec.
+// *** BATCH CMD : identifyMPM
+Elapsed time =      0 sec.
+// *** BATCH CMD : setAttribute -position 2 -attr configFileName -value
+"implementation/download.bit"
+'2': Loading file 'implementation/download.bit' ...
+done.
+INFO:iMPACT:501 - '2': Added Device xc2vp4 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : program -p 2 
+Validating chain...
+Boundary-scan chain validated successfully.
+'2':Programming  device...
+'2': Reading status register contents...
+CRC error                                         :         0
+Decryptor security set                            :         0
+DCM locked                                        :         1
+DCI matched                                       :         1
+legacy input error                                :         0
+status of GTS_CFG_B                               :         1
+status of GWE                                     :         1
+status of GHIGH                                   :         1
+value or MODE pin M0                              :         0
+value or MODE pin M1                              :         0
+value or MODE pin M2                              :         0
+value of CFG_RDY (INIT_B)                         :         1
+DONEIN input from DONE pin                        :         1
+IDCODE not validated while trying to write FDRI   :         0
+write FDRI issued before or after decrypt operation:         0
+Decryptor keys not used in proper sequence        :         0
+INFO:iMPACT:2219 - Status register values:
+INFO:iMPACT - 0011 0111 0001 1000 0000 0000 0000 0000 
+done.
+INFO:iMPACT:579 - '2': Completed downloading bit file to device.
+INFO:iMPACT:580 - '2':Checking done pin ....done.
+'2': Programmed successfully.
+Elapsed time =      1 sec.
+// *** BATCH CMD : quit
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Done.
+At Local date and time: Wed Apr 27 09:30:34 2005
+Command xbash -q -c "cd /cygdrive/g/Data/EDK71_Designs/Memec_Board_Reference_Designs_RDC/FF672_Board/p4_ff672_opb_ipif_lcd_design/p4_ff672_opb_ipif_lcd/; /usr/bin/make -f system.make clean; exit;" Started...
+rm -f implementation/system.ngc
+rm -f implementation/system.bmm
+rm -f implementation/system.bit
+rm -f implementation/system.ncd
+rm -f implementation/system_bd.bmm 
+rm -rf implementation synthesis xst hdl
+rm -rf xst.srp system.srp
+rm -rf ppc405_i/lib/
+rm -f ppc405_i/code/executable.elf 
+rm -rf simulation/behavioral
+rm -rf virtualplatform
+rm -f _impact.cmd
+Done.
+No changes to be saved in XMP file

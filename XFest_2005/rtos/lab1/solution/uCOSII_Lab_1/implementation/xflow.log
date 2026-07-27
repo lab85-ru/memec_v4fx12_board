@@ -1,0 +1,674 @@
+Release 7.1i Xflow H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+xflow.exe -wd implementation -p xc3s1500fg676-4 -implement fast_runtime.opt
+system.ngc  
+
+Using Flow File:
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/im
+plementation/fpga.flw 
+Using Option File(s): 
+ C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/fast_runtime.opt 
+
+Creating Script File ... 
+
+#----------------------------------------------#
+# Starting program ngdbuild
+# ngdbuild -p xc3s1500fg676-4 -nt timestamp -bm system.bmm
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/im
+plementation/system.ngc -uc system.ucf system.ngd 
+#----------------------------------------------#
+Release 7.1i - ngdbuild H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+Command Line: ngdbuild -p xc3s1500fg676-4 -nt timestamp -bm system.bmm -uc
+system.ucf
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/im
+plementation/system.ngc system.ngd 
+
+Reading NGO file
+'C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/system.ngc' ...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/push_buttons_2bit_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/dip_switches_8bit_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/opb_timer_1_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/opb_intc_0_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/dcm_0_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/microblaze_0_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/mb_opb_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/debug_module_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/ilmb_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/dlmb_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/dlmb_cntlr_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/ilmb_cntlr_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/lmb_bram_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/rs232_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/leds_4bit_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/led_7segment1_wrapper.ngc"...
+Loading design module
+"C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/i
+mplementation/led_7segment2_wrapper.ngc"...
+
+Applying constraints in "system.ucf" to the design...
+
+Checking timing specifications ...
+
+Processing BMM file ...
+
+Checking expanded design ...
+WARNING:NgdBuild:443 - SFF primitive 'opb_timer_1/opb_timer_1/SEQADDR_FF_I' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive 'opb_timer_1/opb_timer_1/ABUS_FF_I16' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive 'opb_timer_1/opb_timer_1/ABUS_FF_I17' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive 'opb_timer_1/opb_timer_1/ABUS_FF_I18' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive 'opb_timer_1/opb_timer_1/ABUS_FF_I19' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive 'opb_timer_1/opb_timer_1/ABUS_FF_I20' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive 'opb_timer_1/opb_timer_1/ABUS_FF_I21' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive 'opb_timer_1/opb_timer_1/ABUS_FF_I22' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive 'opb_timer_1/opb_timer_1/ABUS_FF_I23' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive 'opb_timer_1/opb_timer_1/ABUS_FF_I24' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive 'opb_timer_1/opb_timer_1/ABUS_FF_I25' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive 'opb_timer_1/opb_timer_1/ABUS_FF_I30' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive 'opb_timer_1/opb_timer_1/ABUS_FF_I31' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I11' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I10' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I8' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I7' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I6' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I5' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I4' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I3' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I2' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I1' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I0' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I20' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I19' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I16' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I15' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I17' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I18' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I12' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I9' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I12' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I14' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I13' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I9' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I10' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I11' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I8' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I3' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I4' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I5' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I6' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I7' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I2' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I0' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR0_FF_I1' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I13' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I18' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I19' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I16' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I17' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I14' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I15' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_timer_1/opb_timer_1/TC_CORE_I/TIMER_CONTROL_I/TCSR1_FF_I20' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I16' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I17' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I18' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I19' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I20' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I21' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I22' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I23' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I24' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I25' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I26' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I30' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I31' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I0' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I1' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I2' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I3' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I4' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I5' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I6' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I7' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I8' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I9' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I10' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I11' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I12' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I13' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I14' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I15' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I16' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I17' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I18' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I19' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I20' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I21' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I22' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I23' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I24' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I25' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I26' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I27' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I28' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I29' has unconnected
+   output pin
+WARNING:NgdBuild:452 - logical net
+   'microblaze_0/microblaze_0/Data_Flow_I/word_r1_r2_unalignment' has no driver
+WARNING:NgdBuild:452 - logical net
+   'microblaze_0/microblaze_0/Data_Flow_I/word_r1_imm_unalignment' has no driver
+WARNING:NgdBuild:452 - logical net
+   'microblaze_0/microblaze_0/Data_Flow_I/halfword_unalignment' has no driver
+WARNING:NgdBuild:478 - clock net debug_module/bscan_drck1 with clock driver
+   debug_module/debug_module/BUFG_DRCK1 drives no clock pins
+
+NGDBUILD Design Results Summary:
+  Number of errors:     0
+  Number of warnings: 102
+
+Writing NGD file "system.ngd" ...
+
+Writing NGDBUILD log file "system.bld"...
+
+NGDBUILD done.
+
+
+
+#----------------------------------------------#
+# Starting program map
+# map -o system_map.ncd -pr b system.ngd system.pcf 
+#----------------------------------------------#
+Release 7.1i - Map H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+Using target part "3s1500fg676-4".
+Mapping design into LUTs...
+Writing file system_map.ngm...
+Running directed packing...
+Running delay-based LUT packing...
+Running related packing...
+Writing design file "system_map.ncd"...
+
+Design Summary:
+Number of errors:      0
+Number of warnings:    7
+Logic Utilization:
+  Number of Slice Flip Flops:       1,409 out of  26,624    5%
+  Number of 4 input LUTs:           1,789 out of  26,624    6%
+Logic Distribution:
+  Number of occupied Slices:                        1,579 out of  13,312   11%
+    Number of Slices containing only related logic:   1,579 out of   1,579  100%
+    Number of Slices containing unrelated logic:          0 out of   1,579    0%
+      *See NOTES below for an explanation of the effects of unrelated logic
+Total Number 4 input LUTs:          2,221 out of  26,624    8%
+  Number used as logic:              1,789
+  Number used as a route-thru:          14
+  Number used for Dual Port RAMs:      256
+    (Two LUTs used per Dual Port RAM)
+  Number used as Shift registers:      162
+  Number of bonded IOBs:               32 out of     487    6%
+    IOB Flip Flops:                    30
+  Number of Block RAMs:               32 out of      32  100%
+  Number of MULT18X18s:                3 out of      32    9%
+  Number of GCLKs:                     3 out of       8   37%
+  Number of DCMs:                      1 out of       4   25%
+  Number of BSCANs:                    1 out of       1  100%
+
+   Number of RPM macros:            5
+Total equivalent gate count for design:  2,167,290
+Additional JTAG gate count for IOBs:  1,536
+Peak Memory Usage:  151 MB
+
+NOTES:
+
+   Related logic is defined as being logic that shares connectivity - e.g. two
+   LUTs are "related" if they share common inputs.  When assembling slices,
+   Map gives priority to combine logic that is related.  Doing so results in
+   the best timing performance.
+
+   Unrelated logic shares no connectivity.  Map will only begin packing
+   unrelated logic into a slice once 99% of the slices are occupied through
+   related logic packing.
+
+   Note that once logic distribution reaches the 99% level through related
+   logic packing, this does not mean the device is completely utilized.
+   Unrelated logic packing will then begin, continuing until all usable LUTs
+   and FFs are occupied.  Depending on your timing budget, increased levels of
+   unrelated logic packing may adversely affect the overall timing performance
+   of your design.
+
+Mapping completed.
+See MAP report file "system_map.mrp" for details.
+
+
+
+#----------------------------------------------#
+# Starting program par
+# par -w -ol std system_map.ncd system.ncd system.pcf 
+#----------------------------------------------#
+Release 7.1i - par H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+
+
+Constraints file: system.pcf.
+Loading device for application Rf_Device from file '3s1500.nph' in environment
+C:/Xilinx71.
+   "system" is an NCD, version 3.1, device xc3s1500, package fg676, speed -4
+
+Initializing temperature to 85.000 Celsius. (default - Range: 0.000 to 85.000
+Celsius)
+Initializing voltage to 1.140 Volts. (default - Range: 1.140 to 1.260 Volts)
+
+
+Device speed data version:  "PRODUCTION 1.35 2005-01-22".
+
+
+Device Utilization Summary:
+
+   Number of BSCANs                    1 out of 1     100%
+   Number of BUFGMUXs                  3 out of 8      37%
+   Number of DCMs                      1 out of 4      25%
+   Number of External IOBs            32 out of 487     6%
+      Number of LOCed IOBs            32 out of 32    100%
+
+   Number of MULT18X18s                3 out of 32      9%
+   Number of RAMB16s                  32 out of 32    100%
+   Number of Slices                 1579 out of 13312  11%
+      Number of SLICEMs              298 out of 6656    4%
+
+
+
+Overall effort level (-ol):   Standard (set by user)
+Placer effort level (-pl):    Standard (set by user)
+Placer cost table entry (-t): 1
+Router effort level (-rl):    Standard (set by user)
+
+Starting initial Timing Analysis.  REAL time: 4 secs 
+Finished initial Timing Analysis.  REAL time: 4 secs 
+
+
+Starting Placer
+
+Phase 1.1
+Phase 1.1 (Checksum:990867) REAL time: 7 secs 
+
+Phase 2.31
+Phase 2.31 (Checksum:1312cfe) REAL time: 7 secs 
+
+Phase 3.2
+
+
+
+Phase 3.2 (Checksum:1c9c37d) REAL time: 10 secs 
+
+Phase 4.8
+...............................................
+.......
+Phase 4.8 (Checksum:c74443) REAL time: 14 secs 
+
+Phase 5.5
+Phase 5.5 (Checksum:2faf07b) REAL time: 14 secs 
+
+Phase 6.18
+Phase 6.18 (Checksum:39386fa) REAL time: 16 secs 
+
+Phase 7.5
+Phase 7.5 (Checksum:42c1d79) REAL time: 16 secs 
+
+Writing design to file system.ncd
+
+
+Total REAL time to Placer completion: 18 secs 
+Total CPU time to Placer completion: 15 secs 
+
+Starting Router
+
+Phase 1: 12577 unrouted;       REAL time: 18 secs 
+
+Phase 2: 11105 unrouted;       REAL time: 19 secs 
+
+Phase 3: 3680 unrouted;       REAL time: 22 secs 
+
+Phase 4: 3680 unrouted; (21941)      REAL time: 23 secs 
+
+Phase 5: 3676 unrouted; (0)      REAL time: 24 secs 
+
+Phase 6: 3676 unrouted; (0)      REAL time: 24 secs 
+
+Phase 7: 0 unrouted; (0)      REAL time: 53 secs 
+
+Phase 8: 0 unrouted; (0)      REAL time: 55 secs 
+
+
+Total REAL time to Router completion: 56 secs 
+Total CPU time to Router completion: 54 secs 
+
+Generating "PAR" statistics.
+
+**************************
+Generating Clock Report
+**************************
+
++---------------------+--------------+------+------+------------+-------------+
+|        Clock Net    |   Resource   |Locked|Fanout|Net Skew(ns)|Max Delay(ns)|
++---------------------+--------------+------+------+------------+-------------+
+|  dlmb_port_BRAM_Clk |      BUFGMUX2| No   | 1089 |  0.539     |  1.277      |
++---------------------+--------------+------+------+------------+-------------+
+|           DBG_CLK_s |      BUFGMUX7| No   |  138 |  0.376     |  1.221      |
++---------------------+--------------+------+------+------------+-------------+
+|debug_module/bscan_u |              |      |      |            |             |
+|               pdate |         Local|      |    1 |  0.000     |  1.002      |
++---------------------+--------------+------+------+------------+-------------+
+
+Timing Score: 0
+
+Asterisk (*) preceding a constraint indicates it was not met.
+   This may be due to a setup or hold violation.
+
+--------------------------------------------------------------------------------
+  Constraint                                | Requested  | Actual     | Logic 
+                                            |            |            | Levels
+--------------------------------------------------------------------------------
+  NET "dcm_clk_s" PERIOD = 13.333 ns HIGH 5 | N/A        | N/A        | N/A  
+  0%                                        |            |            |      
+--------------------------------------------------------------------------------
+  PERIOD analysis for net "dcm_0/dcm_0/CLKD | 19.999ns   | 19.542ns   | 5    
+  V_BUF" derived from  NET "dcm_clk_s" PERI |            |            |      
+  OD = 13.333 ns HIGH 50%                   |            |            |      
+--------------------------------------------------------------------------------
+
+
+All constraints were met.
+INFO:Timing:2761 - N/A entries in the Constraints list may indicate that the
+   constraint does not cover any paths or that it has no requested value.
+Generating Pad Report.
+
+All signals are completely routed.
+
+Total REAL time to PAR completion: 1 mins 
+Total CPU time to PAR completion: 57 secs 
+
+Peak Memory Usage:  173 MB
+
+Placement: Completed - No errors found.
+Routing: Completed - No errors found.
+Timing: Completed - No errors found.
+
+Number of error messages: 0
+Number of warning messages: 0
+Number of info messages: 0
+
+Writing design to file system.ncd
+
+
+
+PAR done!
+
+
+
+#----------------------------------------------#
+# Starting program post_par_trce
+# trce -e 3 -xml system.twx system.ncd system.pcf 
+#----------------------------------------------#
+Release 7.1i - Trace H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+
+Loading device for application Rf_Device from file '3s1500.nph' in environment
+C:/Xilinx71.
+   "system" is an NCD, version 3.1, device xc3s1500, package fg676, speed -4
+--------------------------------------------------------------------------------
+Release 7.1i Trace H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+trce -e 3 -xml system.twx system.ncd system.pcf
+
+
+Design file:              system.ncd
+Physical constraint file: system.pcf
+Device,speed:             xc3s1500,-4 (PRODUCTION 1.35 2005-01-22)
+Report level:             error report
+--------------------------------------------------------------------------------
+
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths
+   option. All paths that are not constrained will be reported in the
+   unconstrained paths section(s) of the report.
+
+
+Timing summary:
+---------------
+
+Timing errors: 0  Score: 0
+
+Constraints cover 474948 paths, 0 nets, and 11016 connections
+
+Design statistics:
+   Minimum period:  19.542ns (Maximum frequency:  51.172MHz)
+
+
+Analysis completed Fri Mar 18 16:12:12 2005
+--------------------------------------------------------------------------------
+
+Generating Report ...
+
+Number of warnings: 0
+Number of info messages: 1
+Total time: 5 secs 
+
+

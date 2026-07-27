@@ -1,0 +1,21 @@
+NET "OPBClk" TNM_NET = "OPBClk";
+TIMESPEC "TS_OPBClk" = PERIOD "OPBClk" 20 ns HIGH 50 %;
+
+NET "OPBClk" LOC = "P129";
+
+NET "OPB_select" LOC = "P6";
+NET "OPB_select"	PULLUP;
+
+NET "OPB_RNW" LOC = "P12";
+NET "OPB_RNW"		PULLUP;
+
+NET "Sln_xferAck" LOC = "P21";
+
+NET "OPB_ABus<0>" LOC = "P18";
+NET "OPB_ABus<0>"	PULLUP;
+NET "OPB_ABus<1>" LOC = "P31";
+NET "OPB_ABus<1>"	PULLUP;
+NET "OPB_ABus<2>" LOC = "P24";
+NET "OPB_ABus<2>"	PULLUP;
+NET "OPB_ABus<3>" LOC = "P36";
+NET "OPB_ABus<3>"	PULLUP;

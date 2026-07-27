@@ -1,0 +1,6 @@
+setenv LMC_HOME $XILINX/smartmodel/sol/installed_sol
+setenv LMC_CONFIG $LMC_HOME/data/solaris.lmc
+setenv LMC_HOME_LIB $LMC_HOME/lib/sun4Solaris.lib/
+setenv LD_LIBRARY_PATH $LMC_HOME/lib/sun4Solaris.lib:$LD_LIBRARY_PATH
+setenv PATH $LMC_HOME/bin:${PATH}
+

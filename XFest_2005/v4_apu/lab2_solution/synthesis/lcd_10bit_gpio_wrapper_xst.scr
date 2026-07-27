@@ -1,0 +1,11 @@
+run
+-opt_level 2
+-opt_mode speed
+-ifmt MIXED
+-ifn lcd_10bit_gpio_wrapper_xst.prj
+-top lcd_10bit_gpio_wrapper
+-p xc4vfx12ff668-10
+-ofn ../implementation/lcd_10bit_gpio_wrapper/lcd_10bit_gpio_wrapper.ngc
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /

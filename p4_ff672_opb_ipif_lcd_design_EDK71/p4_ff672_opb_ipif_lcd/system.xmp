@@ -1,0 +1,50 @@
+#Please do not modify this file by hand
+XmpVersion: 7.1
+IntStyle: default
+MHS File: system.mhs
+MSS File: system.mss
+NPL File: C:/Data/opb_ipif_design_ppc/projnav/system.ise
+Architecture: virtex2p
+Device: xc2vp4
+Package: ff672
+SpeedGrade: -7
+UseProjNav: 0
+AddToNPL: 0
+PNImportBitFile: C:/Data/opb_ipif_design_ppc/projnav/system.bit
+PNImportBmmFile: implementation/bram_init.bmm
+UserCmd1: 
+UserCmd1Type: 0
+UserCmd2: 
+UserCmd2Type: 0
+SynProj: xst
+ReloadPbde: 0
+MainMhsEditor: 0
+InsertNoPads: 0
+HdlLang: VHDL
+Simulator: mti
+SimModel: BEHAVIORAL
+SimXLib: 
+SimEdkLib: 
+MixLangSim: 1
+UcfFile: data/system.ucf
+Processor: ppc405_i
+BootLoop: 0
+XmdStub: 0
+SwProj: PPC405_i_default
+Processor: ppc405_i
+Executable: ppc405_i/code/executable.elf
+Source: code/system.c
+Source: code/lcd.c
+DefaultInit: executable
+InitBram: 1
+Active: 1
+CompilerOptLevel: 2
+GlobPtrOpt: 0
+DebugSym: 0
+AsmOpt: 
+LinkOpt: 
+ProgStart: 0xFFFFC000
+StackSize: 
+HeapSize: 
+LinkerScript: 
+ProgCCFlags: 

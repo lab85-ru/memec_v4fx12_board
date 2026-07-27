@@ -1,0 +1,44 @@
+# Xilinx CORE Generator 6.3.03i; Cores Update # 4
+# Username = llangloi
+# COREGenPath = C:\Xilinx\coregen
+# ProjectPath = C:\My_Documents\Insight\DSP\XFEST_05\templates\2005\xfest\dsp_basic\lab2\solution\bitstream\temp\coregen_tmp
+# ExpandedProjectPath = C:\My_Documents\Insight\DSP\XFEST_05\templates\2005\xfest\dsp_basic\lab2\solution\bitstream\temp\coregen_tmp
+# OverwriteFiles = True
+# Core name: single_port_block_memory_spartan3_6_1_fb2a50423c3e3c95
+# Number of Primitives in design: 1
+# Number of CLBs used in design cannot be determined when there is no RPMed logic
+# Number of Slices used in design cannot be determined when there is no RPMed logic
+# Number of LUT sites used in design: 0
+# Number of LUTs used in design: 0
+# Number of REG used in design: 0
+# Number of SRL16s used in design: 0
+# Number of Distributed RAM primitives used in design: 0
+# Number of Block Memories used in design: 1
+# Number of Dedicated Multipliers used in design: 0
+# Number of HU_SETs used: 0
+# 
+SET BusFormat = BusFormatParen
+SET XilinxFamily = Spartan3
+SET OutputOption = OutputProducts
+SET FlowVendor = Other
+SET FormalVerification = None
+SET OutputProducts = ImpNetlist
+SET SimElabOptions = CreateNdf
+SELECT Single_Port_Block_Memory Spartan3 Xilinx,_Inc. 6.1
+CSET width = 12
+CSET port_configuration = Read_Only
+CSET init_pin = FALSE
+CSET enable_pin = TRUE
+CSET depth = 200
+CSET has_limit_data_pitch = FALSE
+CSET coefficient_file = single_port_block_memory_spartan3_6_1_fb2a50423c3e3c95.coe
+CSET handshaking_pins = FALSE
+CSET write_mode = Read_After_Write
+CSET additional_output_pipe_stages = 0
+CSET global_init_value = 0
+CSET init_value = 0
+CSET register_inputs = FALSE
+CSET component_name = single_port_block_memory_spartan3_6_1_fb2a50423c3e3c95
+CSET load_init_file = TRUE
+CSET limit_data_pitch = 18
+GENERATE

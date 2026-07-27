@@ -1,0 +1,1016 @@
+
+
+block waveform_generator_w_transposed_w_analog {
+  port ce_2_sg: in "std_logic"  "" 
+    attrs {
+      "domain" => ""
+      "width" => 1
+      "rate_pair" => [
+        1
+        2
+      ]
+      "type" => "logic"
+      "is_ce" => true
+    }
+  port ce_sg: in "std_logic"  "" 
+    attrs {
+      "domain" => ""
+      "width" => 1
+      "rate_pair" => [
+        1
+        1
+      ]
+      "type" => "logic"
+      "is_ce" => true
+    }
+  port clk_2_sg: in "std_logic"  "" 
+    attrs {
+      "domain" => ""
+      "width" => 1
+      "rate_pair" => [
+        1
+        2
+      ]
+      "is_clk" => true
+      "type" => "logic"
+    }
+  port clk_sg: in "std_logic"  "" 
+    attrs {
+      "domain" => ""
+      "width" => 1
+      "rate_pair" => [
+        1
+        1
+      ]
+      "is_clk" => true
+      "type" => "logic"
+    }
+  port p160_adc1_data: in "std_logic_vector(11 downto 0)"  "[11 : 0]" 
+    attrs {
+      "width" => 12
+      "iob_map" => [
+        "P189"
+        "P190"
+        "P191"
+        "P194"
+        "P196"
+        "P197"
+        "P198"
+        "P199"
+        "P200"
+        "P203"
+        "P204"
+        "P205"
+      ]
+      "type" => "UFix_12_0"
+      "sysgeninterface" => {
+        "Xilinx" => {
+          "jtaghwcosim" => {
+            "non_memory_mapped_port" => "P160_ADC1_DATA"
+          }
+        }
+      }
+      "timing_constraint" => "none"
+      "period" => 2
+      "port_id" => "1"
+      "bin_pt" => 0
+      "must_be_hdl_vector" => true
+      "simulink_name" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/P160_ADC1_DATA"
+      "is_gateway_port" => true
+      "source_block" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/P160_ADC1_DATA"
+      "is_floating_block" => true
+    }
+  port p160_adc1_clk: out "std_logic"  "" 
+    attrs {
+      "width" => 1
+      "iob_map" => [
+        "P2"
+      ]
+      "type" => "UFix_1_0"
+      "sysgeninterface" => {
+        "Xilinx" => {
+          "jtaghwcosim" => {
+            "non_memory_mapped_port" => "P160_ADC1_CLK"
+          }
+        }
+      }
+      "timing_constraint" => "normal"
+      "period" => 1
+      "port_id" => "1"
+      "bin_pt" => 0
+      "must_be_hdl_vector" => true
+      "simulink_name" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/P160_ADC1_CLK"
+      "is_gateway_port" => true
+      "source_block" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/P160_ADC1_CLK"
+      "is_floating_block" => true
+    }
+  port p160_adc1_fssel: out "std_logic"  "" 
+    attrs {
+      "width" => 1
+      "iob_map" => [
+        "P187"
+      ]
+      "type" => "UFix_1_0"
+      "sysgeninterface" => {
+        "Xilinx" => {
+          "jtaghwcosim" => {
+            "non_memory_mapped_port" => "P160_ADC1_FSSEL"
+          }
+        }
+      }
+      "timing_constraint" => "none"
+      "period" => 2
+      "port_id" => "1"
+      "bin_pt" => 0
+      "must_be_hdl_vector" => true
+      "simulink_name" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/P160_ADC1_FSSEL"
+      "is_gateway_port" => true
+      "source_block" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/P160_ADC1_FSSEL"
+      "is_floating_block" => true
+    }
+  port p160_adc1_oen: out "std_logic"  "" 
+    attrs {
+      "width" => 1
+      "iob_map" => [
+        "P154"
+      ]
+      "type" => "UFix_1_0"
+      "sysgeninterface" => {
+        "Xilinx" => {
+          "jtaghwcosim" => {
+            "non_memory_mapped_port" => "P160_ADC1_OEn"
+          }
+        }
+      }
+      "timing_constraint" => "none"
+      "period" => 2
+      "port_id" => "1"
+      "bin_pt" => 0
+      "must_be_hdl_vector" => true
+      "simulink_name" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/P160_ADC1_OEn"
+      "is_gateway_port" => true
+      "source_block" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/P160_ADC1_OEn"
+      "is_floating_block" => true
+    }
+  port p160_adc1_refsel: out "std_logic"  "" 
+    attrs {
+      "width" => 1
+      "iob_map" => [
+        "P155"
+      ]
+      "type" => "UFix_1_0"
+      "sysgeninterface" => {
+        "Xilinx" => {
+          "jtaghwcosim" => {
+            "non_memory_mapped_port" => "P160_ADC1_REFSEL"
+          }
+        }
+      }
+      "timing_constraint" => "none"
+      "period" => 2
+      "port_id" => "1"
+      "bin_pt" => 0
+      "must_be_hdl_vector" => true
+      "simulink_name" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/P160_ADC1_REFSEL"
+      "is_gateway_port" => true
+      "source_block" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/P160_ADC1_REFSEL"
+      "is_floating_block" => true
+    }
+  port p160_dac1_clk: out "std_logic"  "" 
+    attrs {
+      "width" => 1
+      "iob_map" => [
+        "P40"
+      ]
+      "type" => "UFix_1_0"
+      "sysgeninterface" => {
+        "Xilinx" => {
+          "jtaghwcosim" => {
+            "non_memory_mapped_port" => "P160_DAC1_CLK"
+          }
+        }
+      }
+      "timing_constraint" => "normal"
+      "period" => 2
+      "port_id" => "1"
+      "bin_pt" => 0
+      "must_be_hdl_vector" => true
+      "simulink_name" => "waveform_generator_w_transposed_w_analog/DAC1 P160 Analog/P160_DAC1_CLK"
+      "is_gateway_port" => true
+      "source_block" => "waveform_generator_w_transposed_w_analog/DAC1 P160 Analog/P160_DAC1_CLK"
+      "is_floating_block" => true
+    }
+  port p160_dac1_clk_180: out "std_logic"  "" 
+    attrs {
+      "width" => 1
+      "iob_map" => [
+        "P67"
+      ]
+      "type" => "UFix_1_0"
+      "sysgeninterface" => {
+        "Xilinx" => {
+          "jtaghwcosim" => {
+            "non_memory_mapped_port" => "P160_DAC1_CLK_180"
+          }
+        }
+      }
+      "timing_constraint" => "normal"
+      "period" => 2
+      "port_id" => "1"
+      "bin_pt" => 0
+      "must_be_hdl_vector" => true
+      "simulink_name" => "waveform_generator_w_transposed_w_analog/DAC1 P160 Analog/P160_DAC1_CLK_180"
+      "is_gateway_port" => true
+      "source_block" => "waveform_generator_w_transposed_w_analog/DAC1 P160 Analog/P160_DAC1_CLK_180"
+      "is_floating_block" => true
+    }
+  port p160_dac1_data: out "std_logic_vector(11 downto 0)"  "[11 : 0]" 
+    attrs {
+      "width" => 12
+      "iob_map" => [
+        "P42"
+        "P43"
+        "P44"
+        "P45"
+        "P46"
+        "P48"
+        "P50"
+        "P51"
+        "P52"
+        "P57"
+        "P58"
+        "P61"
+      ]
+      "type" => "UFix_12_0"
+      "sysgeninterface" => {
+        "Xilinx" => {
+          "jtaghwcosim" => {
+            "non_memory_mapped_port" => "P160_DAC1_DATA"
+          }
+        }
+      }
+      "timing_constraint" => "normal"
+      "period" => 2
+      "port_id" => "1"
+      "bin_pt" => 0
+      "must_be_hdl_vector" => true
+      "simulink_name" => "waveform_generator_w_transposed_w_analog/DAC1 P160 Analog/P160_DAC1_DATA"
+      "is_gateway_port" => true
+      "source_block" => "waveform_generator_w_transposed_w_analog/DAC1 P160 Analog/P160_DAC1_DATA"
+      "is_floating_block" => true
+    }
+  port p160_dac1_pd: out "std_logic"  "" 
+    attrs {
+      "width" => 1
+      "iob_map" => [
+        "P65"
+      ]
+      "type" => "UFix_1_0"
+      "sysgeninterface" => {
+        "Xilinx" => {
+          "jtaghwcosim" => {
+            "non_memory_mapped_port" => "P160_DAC1_PD"
+          }
+        }
+      }
+      "timing_constraint" => "none"
+      "period" => 2
+      "port_id" => "1"
+      "bin_pt" => 0
+      "must_be_hdl_vector" => true
+      "simulink_name" => "waveform_generator_w_transposed_w_analog/DAC1 P160 Analog/P160_DAC1_PD"
+      "is_gateway_port" => true
+      "source_block" => "waveform_generator_w_transposed_w_analog/DAC1 P160 Analog/P160_DAC1_PD"
+      "is_floating_block" => true
+    }
+  port p160_dac1_refselect: out "std_logic"  "" 
+    attrs {
+      "width" => 1
+      "iob_map" => [
+        "P64"
+      ]
+      "type" => "UFix_1_0"
+      "sysgeninterface" => {
+        "Xilinx" => {
+          "jtaghwcosim" => {
+            "non_memory_mapped_port" => "P160_DAC1_REFSELECT"
+          }
+        }
+      }
+      "timing_constraint" => "none"
+      "period" => 2
+      "port_id" => "1"
+      "bin_pt" => 0
+      "must_be_hdl_vector" => true
+      "simulink_name" => "waveform_generator_w_transposed_w_analog/DAC1 P160 Analog/P160_DAC1_REFSELECT"
+      "is_gateway_port" => true
+      "source_block" => "waveform_generator_w_transposed_w_analog/DAC1 P160 Analog/P160_DAC1_REFSELECT"
+      "is_floating_block" => true
+    }
+
+
+  ce_2_sg <= .ce_2_sg
+  ce_sg <= .ce_sg
+  clk_2_sg <= .clk_2_sg
+  clk_sg <= .clk_sg
+  p160_adc1_data <= .p160_adc1_data
+  adc1_p160_analog1.p160_adc1_clk <= p160_adc1_clk
+  adc1_p160_analog1.p160_adc1_fssel <= p160_adc1_fssel
+  adc1_p160_analog1.p160_adc1_oen <= p160_adc1_oen
+  adc1_p160_analog1.p160_adc1_refsel <= p160_adc1_refsel
+  dac1_p160_analog.p160_dac1_clk <= p160_dac1_clk
+  dac1_p160_analog.p160_dac1_clk_180 <= p160_dac1_clk_180
+  dac1_p160_analog.p160_dac1_data <= p160_dac1_data
+  dac1_p160_analog.p160_dac1_pd <= p160_dac1_pd
+  dac1_p160_analog.p160_dac1_refselect <= p160_dac1_refselect
+
+  subblock adc1_p160_analog1 waveform_generator_w_transposed_w_analog_adc1_p160_analog1 {
+    ce_2_sg => .ce_2_sg
+    ce_sg => .ce_sg
+    clk_2_sg => .clk_2_sg
+    clk_sg => .clk_sg
+    p160_adc1_data => .p160_adc1_data
+    digital => adc1_p160_analog1.digital
+    p160_adc1_clk => adc1_p160_analog1.p160_adc1_clk
+    p160_adc1_fssel => adc1_p160_analog1.p160_adc1_fssel
+    p160_adc1_oen => adc1_p160_analog1.p160_adc1_oen
+    p160_adc1_refsel => adc1_p160_analog1.p160_adc1_refsel
+  }
+  subblock arbitrary_waveform_gen waveform_generator_w_transposed_w_analog_arbitrary_waveform_gen {
+    ce_2_sg => .ce_2_sg
+    clk_2_sg => .clk_2_sg
+    out1 => arbitrary_waveform_gen.out1
+  }
+  subblock chipscope waveform_generator_w_transposed_w_analog_chipscope {
+    ce => .ce_2_sg
+    clk => .clk_2_sg
+    clr => '0' : 1'b0
+    data0 => arbitrary_waveform_gen.out1
+    data1 => adc1_p160_analog1.digital
+    trig0 => transposed_fir_11.out2
+  }
+  subblock dac1_p160_analog waveform_generator_w_transposed_w_analog_dac1_p160_analog {
+    ce_2_sg => .ce_2_sg
+    ce_sg => .ce_sg
+    clk_2_sg => .clk_2_sg
+    clk_sg => .clk_sg
+    in1 => transposed_fir_11.out2
+    p160_dac1_clk => dac1_p160_analog.p160_dac1_clk
+    p160_dac1_clk_180 => dac1_p160_analog.p160_dac1_clk_180
+    p160_dac1_data => dac1_p160_analog.p160_dac1_data
+    p160_dac1_pd => dac1_p160_analog.p160_dac1_pd
+    p160_dac1_refselect => dac1_p160_analog.p160_dac1_refselect
+  }
+  subblock transposed_fir_11 waveform_generator_w_transposed_w_analog_transposed_fir_11 {
+    ce_2_sg => .ce_2_sg
+    clk_2_sg => .clk_2_sg
+    in1 => arbitrary_waveform_gen.out1
+    out2 => transposed_fir_11.out2
+  }
+}
+  attrs {
+    "simulink_name" => "waveform_generator_w_transposed_w_analog"
+    "is_top_level" => true
+  }
+
+
+block waveform_generator_w_transposed_w_analog_adc1_p160_analog1 {
+  port ce_2_sg: in "std_logic"  "" 
+    attrs {
+      "domain" => ""
+      "width" => 1
+      "rate_pair" => [
+        1
+        2
+      ]
+      "type" => "logic"
+      "is_ce" => true
+    }
+  port ce_sg: in "std_logic"  "" 
+    attrs {
+      "domain" => ""
+      "width" => 1
+      "rate_pair" => [
+        1
+        1
+      ]
+      "type" => "logic"
+      "is_ce" => true
+    }
+  port clk_2_sg: in "std_logic"  "" 
+    attrs {
+      "domain" => ""
+      "width" => 1
+      "rate_pair" => [
+        1
+        2
+      ]
+      "is_clk" => true
+      "type" => "logic"
+    }
+  port clk_sg: in "std_logic"  "" 
+    attrs {
+      "domain" => ""
+      "width" => 1
+      "rate_pair" => [
+        1
+        1
+      ]
+      "is_clk" => true
+      "type" => "logic"
+    }
+  port p160_adc1_data: in "std_logic_vector(11 downto 0)"  "[11 : 0]" 
+    attrs {
+      "width" => 12
+      "iob_map" => [
+        "P189"
+        "P190"
+        "P191"
+        "P194"
+        "P196"
+        "P197"
+        "P198"
+        "P199"
+        "P200"
+        "P203"
+        "P204"
+        "P205"
+      ]
+      "type" => "UFix_12_0"
+      "sysgeninterface" => {
+        "Xilinx" => {
+          "jtaghwcosim" => {
+            "non_memory_mapped_port" => "P160_ADC1_DATA"
+          }
+        }
+      }
+      "timing_constraint" => "none"
+      "period" => 2
+      "port_id" => "1"
+      "bin_pt" => 0
+      "must_be_hdl_vector" => true
+      "simulink_name" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/P160_ADC1_DATA"
+      "is_gateway_port" => true
+      "source_block" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/P160_ADC1_DATA"
+      "is_floating_block" => true
+    }
+  port digital: out "std_logic_vector(11 downto 0)"  "[11 : 0]" 
+    attrs {
+      "port_id" => "1"
+      "bin_pt" => 12
+      "simulink_name" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/Digital"
+      "type" => "Fix_12_12"
+      "width" => 12
+      "period" => 2
+    }
+  port p160_adc1_clk: out "std_logic"  "" 
+    attrs {
+      "width" => 1
+      "iob_map" => [
+        "P2"
+      ]
+      "type" => "UFix_1_0"
+      "sysgeninterface" => {
+        "Xilinx" => {
+          "jtaghwcosim" => {
+            "non_memory_mapped_port" => "P160_ADC1_CLK"
+          }
+        }
+      }
+      "timing_constraint" => "normal"
+      "period" => 1
+      "port_id" => "1"
+      "bin_pt" => 0
+      "must_be_hdl_vector" => true
+      "simulink_name" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/P160_ADC1_CLK"
+      "is_gateway_port" => true
+      "source_block" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/P160_ADC1_CLK"
+      "is_floating_block" => true
+    }
+  port p160_adc1_fssel: out "std_logic"  "" 
+    attrs {
+      "width" => 1
+      "iob_map" => [
+        "P187"
+      ]
+      "type" => "UFix_1_0"
+      "sysgeninterface" => {
+        "Xilinx" => {
+          "jtaghwcosim" => {
+            "non_memory_mapped_port" => "P160_ADC1_FSSEL"
+          }
+        }
+      }
+      "timing_constraint" => "none"
+      "period" => 2
+      "port_id" => "1"
+      "bin_pt" => 0
+      "must_be_hdl_vector" => true
+      "simulink_name" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/P160_ADC1_FSSEL"
+      "is_gateway_port" => true
+      "source_block" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/P160_ADC1_FSSEL"
+      "is_floating_block" => true
+    }
+  port p160_adc1_oen: out "std_logic"  "" 
+    attrs {
+      "width" => 1
+      "iob_map" => [
+        "P154"
+      ]
+      "type" => "UFix_1_0"
+      "sysgeninterface" => {
+        "Xilinx" => {
+          "jtaghwcosim" => {
+            "non_memory_mapped_port" => "P160_ADC1_OEn"
+          }
+        }
+      }
+      "timing_constraint" => "none"
+      "period" => 2
+      "port_id" => "1"
+      "bin_pt" => 0
+      "must_be_hdl_vector" => true
+      "simulink_name" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/P160_ADC1_OEn"
+      "is_gateway_port" => true
+      "source_block" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/P160_ADC1_OEn"
+      "is_floating_block" => true
+    }
+  port p160_adc1_refsel: out "std_logic"  "" 
+    attrs {
+      "width" => 1
+      "iob_map" => [
+        "P155"
+      ]
+      "type" => "UFix_1_0"
+      "sysgeninterface" => {
+        "Xilinx" => {
+          "jtaghwcosim" => {
+            "non_memory_mapped_port" => "P160_ADC1_REFSEL"
+          }
+        }
+      }
+      "timing_constraint" => "none"
+      "period" => 2
+      "port_id" => "1"
+      "bin_pt" => 0
+      "must_be_hdl_vector" => true
+      "simulink_name" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/P160_ADC1_REFSEL"
+      "is_gateway_port" => true
+      "source_block" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/P160_ADC1_REFSEL"
+      "is_floating_block" => true
+    }
+}
+  attrs {
+    "simulink_name" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1"
+  }
+
+
+block waveform_generator_w_transposed_w_analog_arbitrary_waveform_gen {
+  port ce_2_sg: in "std_logic"  "" 
+    attrs {
+      "domain" => ""
+      "width" => 1
+      "rate_pair" => [
+        1
+        2
+      ]
+      "type" => "logic"
+      "is_ce" => true
+    }
+  port clk_2_sg: in "std_logic"  "" 
+    attrs {
+      "domain" => ""
+      "width" => 1
+      "rate_pair" => [
+        1
+        2
+      ]
+      "is_clk" => true
+      "type" => "logic"
+    }
+  port out1: out "std_logic_vector(11 downto 0)"  "[11 : 0]" 
+    attrs {
+      "port_id" => "1"
+      "bin_pt" => 11
+      "simulink_name" => "waveform_generator_w_transposed_w_analog/Arbitrary_Waveform_Gen/Out1"
+      "type" => "Fix_12_11"
+      "width" => 12
+      "period" => 2
+    }
+}
+  attrs {
+    "simulink_name" => "waveform_generator_w_transposed_w_analog/Arbitrary_Waveform_Gen"
+  }
+
+
+block waveform_generator_w_transposed_w_analog_chipscope {
+  port ce: in "std_logic"  "" 
+    attrs {
+      "width" => 1
+      "rate_pair" => [
+        1
+        2
+      ]
+      "type" => "logic"
+      "is_ce" => true
+    }
+  port clk: in "std_logic"  "" 
+    attrs {
+      "width" => 1
+      "rate_pair" => [
+        1
+        2
+      ]
+      "is_clk" => true
+      "type" => "logic"
+    }
+  port clr: in "std_logic"  "" 
+    attrs {
+      "width" => 1
+      "valid_bit_used" => false
+      "is_clr" => true
+      "rate_pair" => [
+        1
+        2
+      ]
+      "type" => "logic"
+    }
+  port data0: in "std_logic_vector(11 downto 0)"  "[11 : 0]" 
+    attrs {
+      "port_id" => "2"
+      "bin_pt" => 11
+      "must_be_hdl_vector" => true
+      "simulink_name" => "waveform_generator_w_transposed_w_analog/ChipScope/data0"
+      "type" => "Fix_12_11"
+      "width" => 12
+      "period" => 2
+    }
+  port data1: in "std_logic_vector(11 downto 0)"  "[11 : 0]" 
+    attrs {
+      "port_id" => "3"
+      "bin_pt" => 12
+      "must_be_hdl_vector" => true
+      "simulink_name" => "waveform_generator_w_transposed_w_analog/ChipScope/data1"
+      "type" => "Fix_12_12"
+      "width" => 12
+      "period" => 2
+    }
+  port trig0: in "std_logic_vector(11 downto 0)"  "[11 : 0]" 
+    attrs {
+      "port_id" => "1"
+      "bin_pt" => 11
+      "must_be_hdl_vector" => true
+      "simulink_name" => "waveform_generator_w_transposed_w_analog/ChipScope/trig0"
+      "type" => "Fix_12_11"
+      "width" => 12
+      "period" => 2
+    }
+}
+  attrs {
+    "needs_component_declaration" => true
+    "is_floating_block" => false
+    "suppress_std_generics" => 1
+    "needs_vhdl_wrapper" => false
+    "simulink_name" => "waveform_generator_w_transposed_w_analog/ChipScope"
+    "generics" => [    ]
+  }
+
+
+block waveform_generator_w_transposed_w_analog_dac1_p160_analog {
+  port ce_2_sg: in "std_logic"  "" 
+    attrs {
+      "domain" => ""
+      "width" => 1
+      "rate_pair" => [
+        1
+        2
+      ]
+      "type" => "logic"
+      "is_ce" => true
+    }
+  port ce_sg: in "std_logic"  "" 
+    attrs {
+      "domain" => ""
+      "width" => 1
+      "rate_pair" => [
+        1
+        1
+      ]
+      "type" => "logic"
+      "is_ce" => true
+    }
+  port clk_2_sg: in "std_logic"  "" 
+    attrs {
+      "domain" => ""
+      "width" => 1
+      "rate_pair" => [
+        1
+        2
+      ]
+      "is_clk" => true
+      "type" => "logic"
+    }
+  port clk_sg: in "std_logic"  "" 
+    attrs {
+      "domain" => ""
+      "width" => 1
+      "rate_pair" => [
+        1
+        1
+      ]
+      "is_clk" => true
+      "type" => "logic"
+    }
+  port in1: in "std_logic_vector(11 downto 0)"  "[11 : 0]" 
+    attrs {
+      "port_id" => "1"
+      "bin_pt" => 11
+      "simulink_name" => "waveform_generator_w_transposed_w_analog/DAC1 P160 Analog/In1"
+      "type" => "Fix_12_11"
+      "width" => 12
+      "period" => 2
+    }
+  port p160_dac1_clk: out "std_logic"  "" 
+    attrs {
+      "width" => 1
+      "iob_map" => [
+        "P40"
+      ]
+      "type" => "UFix_1_0"
+      "sysgeninterface" => {
+        "Xilinx" => {
+          "jtaghwcosim" => {
+            "non_memory_mapped_port" => "P160_DAC1_CLK"
+          }
+        }
+      }
+      "timing_constraint" => "normal"
+      "period" => 2
+      "port_id" => "1"
+      "bin_pt" => 0
+      "must_be_hdl_vector" => true
+      "simulink_name" => "waveform_generator_w_transposed_w_analog/DAC1 P160 Analog/P160_DAC1_CLK"
+      "is_gateway_port" => true
+      "source_block" => "waveform_generator_w_transposed_w_analog/DAC1 P160 Analog/P160_DAC1_CLK"
+      "is_floating_block" => true
+    }
+  port p160_dac1_clk_180: out "std_logic"  "" 
+    attrs {
+      "width" => 1
+      "iob_map" => [
+        "P67"
+      ]
+      "type" => "UFix_1_0"
+      "sysgeninterface" => {
+        "Xilinx" => {
+          "jtaghwcosim" => {
+            "non_memory_mapped_port" => "P160_DAC1_CLK_180"
+          }
+        }
+      }
+      "timing_constraint" => "normal"
+      "period" => 2
+      "port_id" => "1"
+      "bin_pt" => 0
+      "must_be_hdl_vector" => true
+      "simulink_name" => "waveform_generator_w_transposed_w_analog/DAC1 P160 Analog/P160_DAC1_CLK_180"
+      "is_gateway_port" => true
+      "source_block" => "waveform_generator_w_transposed_w_analog/DAC1 P160 Analog/P160_DAC1_CLK_180"
+      "is_floating_block" => true
+    }
+  port p160_dac1_data: out "std_logic_vector(11 downto 0)"  "[11 : 0]" 
+    attrs {
+      "width" => 12
+      "iob_map" => [
+        "P42"
+        "P43"
+        "P44"
+        "P45"
+        "P46"
+        "P48"
+        "P50"
+        "P51"
+        "P52"
+        "P57"
+        "P58"
+        "P61"
+      ]
+      "type" => "UFix_12_0"
+      "sysgeninterface" => {
+        "Xilinx" => {
+          "jtaghwcosim" => {
+            "non_memory_mapped_port" => "P160_DAC1_DATA"
+          }
+        }
+      }
+      "timing_constraint" => "normal"
+      "period" => 2
+      "port_id" => "1"
+      "bin_pt" => 0
+      "must_be_hdl_vector" => true
+      "simulink_name" => "waveform_generator_w_transposed_w_analog/DAC1 P160 Analog/P160_DAC1_DATA"
+      "is_gateway_port" => true
+      "source_block" => "waveform_generator_w_transposed_w_analog/DAC1 P160 Analog/P160_DAC1_DATA"
+      "is_floating_block" => true
+    }
+  port p160_dac1_pd: out "std_logic"  "" 
+    attrs {
+      "width" => 1
+      "iob_map" => [
+        "P65"
+      ]
+      "type" => "UFix_1_0"
+      "sysgeninterface" => {
+        "Xilinx" => {
+          "jtaghwcosim" => {
+            "non_memory_mapped_port" => "P160_DAC1_PD"
+          }
+        }
+      }
+      "timing_constraint" => "none"
+      "period" => 2
+      "port_id" => "1"
+      "bin_pt" => 0
+      "must_be_hdl_vector" => true
+      "simulink_name" => "waveform_generator_w_transposed_w_analog/DAC1 P160 Analog/P160_DAC1_PD"
+      "is_gateway_port" => true
+      "source_block" => "waveform_generator_w_transposed_w_analog/DAC1 P160 Analog/P160_DAC1_PD"
+      "is_floating_block" => true
+    }
+  port p160_dac1_refselect: out "std_logic"  "" 
+    attrs {
+      "width" => 1
+      "iob_map" => [
+        "P64"
+      ]
+      "type" => "UFix_1_0"
+      "sysgeninterface" => {
+        "Xilinx" => {
+          "jtaghwcosim" => {
+            "non_memory_mapped_port" => "P160_DAC1_REFSELECT"
+          }
+        }
+      }
+      "timing_constraint" => "none"
+      "period" => 2
+      "port_id" => "1"
+      "bin_pt" => 0
+      "must_be_hdl_vector" => true
+      "simulink_name" => "waveform_generator_w_transposed_w_analog/DAC1 P160 Analog/P160_DAC1_REFSELECT"
+      "is_gateway_port" => true
+      "source_block" => "waveform_generator_w_transposed_w_analog/DAC1 P160 Analog/P160_DAC1_REFSELECT"
+      "is_floating_block" => true
+    }
+}
+  attrs {
+    "simulink_name" => "waveform_generator_w_transposed_w_analog/DAC1 P160 Analog"
+  }
+
+
+block waveform_generator_w_transposed_w_analog_transposed_fir_11 {
+  port ce_2_sg: in "std_logic"  "" 
+    attrs {
+      "domain" => ""
+      "width" => 1
+      "rate_pair" => [
+        1
+        2
+      ]
+      "type" => "logic"
+      "is_ce" => true
+    }
+  port clk_2_sg: in "std_logic"  "" 
+    attrs {
+      "domain" => ""
+      "width" => 1
+      "rate_pair" => [
+        1
+        2
+      ]
+      "is_clk" => true
+      "type" => "logic"
+    }
+  port in1: in "std_logic_vector(11 downto 0)"  "[11 : 0]" 
+    attrs {
+      "port_id" => "1"
+      "bin_pt" => 11
+      "simulink_name" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/In1"
+      "type" => "Fix_12_11"
+      "width" => 12
+      "period" => 2
+    }
+  port out2: out "std_logic_vector(11 downto 0)"  "[11 : 0]" 
+    attrs {
+      "port_id" => "1"
+      "bin_pt" => 11
+      "simulink_name" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Out2"
+      "type" => "Fix_12_11"
+      "width" => 12
+      "period" => 2
+    }
+}
+  attrs {
+    "simulink_name" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11"
+  }
+
+attrs {
+  "coregen_part_family" => "Spartan3"
+  "part_family" => "Spartan3"
+  "simulink_names" => {
+    "transposed_fir_11/subsystem3/mult" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem3/Mult"
+    "transposed_fir_11/subsystem6/constant_x_0" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem6/Constant"
+    "transposed_fir_11/subsystem7/constant_x_0" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem7/Constant"
+    "transposed_fir_11/subsystem2/mult" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem2/Mult"
+    "transposed_fir_11/subsystem8/constant_x_0" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem8/Constant"
+    "transposed_fir_11/subsystem9/constant_x_0" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem9/Constant"
+    "transposed_fir_11/subsystem1/mult" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem1/Mult"
+    "adc1_p160_analog1/register_x_0" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/Register"
+    "transposed_fir_11/convert" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Convert"
+    "transposed_fir_11/subsystem5/register_x_0" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem5/Register"
+    "transposed_fir_11/subsystem2/register_x_0" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem2/Register"
+    "transposed_fir_11/subsystem6/register_x_0" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem6/Register"
+    "transposed_fir_11/subsystem3/register_x_0" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem3/Register"
+    "transposed_fir_11/subsystem4/register_x_0" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem4/Register"
+    "transposed_fir_11/subsystem4/addsub" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem4/AddSub"
+    "arbitrary_waveform_gen/phase_accumulator/constant_x_0" => "waveform_generator_w_transposed_w_analog/Arbitrary_Waveform_Gen/Phase Accumulator/Constant"
+    "adc1_p160_analog1/concat" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/Concat"
+    "adc1_p160_analog1/lsbits" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/LSbits"
+    "chipscope" => "waveform_generator_w_transposed_w_analog/ChipScope"
+    "transposed_fir_11/subsystem2/constant_x_0" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem2/Constant"
+    "transposed_fir_11/subsystem3/constant_x_0" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem3/Constant"
+    "transposed_fir_11/subsystem4/constant_x_0" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem4/Constant"
+    "transposed_fir_11/subsystem1/constant_x_0" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem1/Constant"
+    "transposed_fir_11/subsystem5/constant_x_0" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem5/Constant"
+    "adc1_p160_analog1/inverter1" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/Inverter1"
+    "transposed_fir_11/subsystem8/addsub" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem8/AddSub"
+    "transposed_fir_11/subsystem6/addsub" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem6/AddSub"
+    "transposed_fir_11/subsystem1/register_x_0" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem1/Register"
+    "arbitrary_waveform_gen/phase_accumulator/phase_accumulator" => "waveform_generator_w_transposed_w_analog/Arbitrary_Waveform_Gen/Phase Accumulator/Phase Accumulator"
+    "dac1_p160_analog/black_box" => "waveform_generator_w_transposed_w_analog/DAC1 P160 Analog/Black Box"
+    "transposed_fir_11/subsystem/addsub" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem/AddSub"
+    "transposed_fir_11/subsystem/register_x_0" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem/Register"
+    "transposed_fir_11/subsystem3/addsub" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem3/AddSub"
+    "adc1_p160_analog1/constant4" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/Constant4"
+    "adc1_p160_analog1/convert" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/Convert"
+    "arbitrary_waveform_gen/phase_accumulator/relational" => "waveform_generator_w_transposed_w_analog/Arbitrary_Waveform_Gen/Phase Accumulator/Relational"
+    "dac1_p160_analog/up_sample" => "waveform_generator_w_transposed_w_analog/DAC1 P160 Analog/Up Sample"
+    "transposed_fir_11/subsystem1/addsub" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem1/AddSub"
+    "adc1_p160_analog1/constant2" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/Constant2"
+    "adc1_p160_analog1/constant1" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/Constant1"
+    "transposed_fir_11/subsystem10/mult" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem10/Mult"
+    "transposed_fir_11/subsystem/constant_x_0" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem/Constant"
+    "transposed_fir_11/constant_x_0" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Constant"
+    "adc1_p160_analog1/msbit" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/MSbit"
+    "arbitrary_waveform_gen/waveform_storage_rom" => "waveform_generator_w_transposed_w_analog/Arbitrary_Waveform_Gen/Waveform storage ROM"
+    "adc1_p160_analog1/reinterpret" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/Reinterpret"
+    "transposed_fir_11/subsystem7/addsub" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem7/AddSub"
+    "transposed_fir_11/subsystem5/addsub" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem5/AddSub"
+    "transposed_fir_11/subsystem/mult" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem/Mult"
+    "transposed_fir_11/subsystem10/constant_x_0" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem10/Constant"
+    "transposed_fir_11/subsystem10/addsub" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem10/AddSub"
+    "transposed_fir_11/subsystem9/register_x_0" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem9/Register"
+    "transposed_fir_11/subsystem9/addsub" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem9/AddSub"
+    "transposed_fir_11/subsystem7/register_x_0" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem7/Register"
+    "transposed_fir_11/subsystem8/register_x_0" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem8/Register"
+    "transposed_fir_11/subsystem9/mult" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem9/Mult"
+    "adc1_p160_analog1/register1" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/Register1"
+    "transposed_fir_11/subsystem2/addsub" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem2/AddSub"
+    "transposed_fir_11/subsystem8/mult" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem8/Mult"
+    "transposed_fir_11/subsystem10/register_x_0" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem10/Register"
+    "arbitrary_waveform_gen/phase_increment" => "waveform_generator_w_transposed_w_analog/Arbitrary_Waveform_Gen/Phase increment"
+    "transposed_fir_11/subsystem7/mult" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem7/Mult"
+    "transposed_fir_11/subsystem6/mult" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem6/Mult"
+    "transposed_fir_11/subsystem5/mult" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem5/Mult"
+    "adc1_p160_analog1/inverter" => "waveform_generator_w_transposed_w_analog/ADC1 P160 Analog1/Inverter"
+    "transposed_fir_11/subsystem4/mult" => "waveform_generator_w_transposed_w_analog/Transposed_fir_11/Subsystem4/Mult"
+  }
+  "device" => "xc3s400-4pq208"
+  "design" => "waveform_generator_w_transposed_w_analog"
+  "verilog" => [  ]
+  "system_clock_period" => 20
+  "sysgen" => "C:/MATLAB704/toolbox/xilinx/sysgen"
+  "config_script" => "C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/waveform_generator_w_transposed_w_analog_config.m"
+  "vhdl" => [  ]
+  "top_level" => "waveform_generator_w_transposed_w_analog"
+  "stop_time" => 4.0E-4
+  "target_dir" => "C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream"
+  "start_time" => 0
+  "use_strict_names" => false
+  "clk_iob_map" => [
+    "P184"
+  ]
+  "mdl_path" => "C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/waveform_generator_w_transposed_w_analog.mdl"
+  "version" => "6.3.p04"
+  "matlab_perl_directory" => "C:/MATLAB704/sys/perl/win32/bin/"
+  "synthesis_tool" => "XST"
+  "hdl_files" => [
+    "conv_pkg.vhd"
+    "waveform_generator_w_transposed_w_analog_files.vhd"
+  ]
+  "design_file" => "C:\\My_Documents\\Insight\\DSP\\XFEST_05\\revisions\\release_april_7\\2005\\xfest\\dsp_basic\\lab2\\solution\\bitstream\\temp/waveform_generator_w_transposed_w_analog.vhd"
+  "hdl_kind" => "vhdl"
+  "xilinx" => "C:/Xilinx"
+  "ise_version" => "6.3i"
+  "clocks_gcd" => 2.0E-8
+  "matlab_java_directory" => "C:/MATLAB704/sys/java/jre/win32/jre1.5.0/bin"
+}

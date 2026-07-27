@@ -1,0 +1,4 @@
+# Output products list for <adder_subtracter_spartan3_7_0_b9ea848f7e94e655>
+adder_subtracter_spartan3_7_0_b9ea848f7e94e655.edn
+adder_subtracter_spartan3_7_0_b9ea848f7e94e655.xco
+adder_subtracter_spartan3_7_0_b9ea848f7e94e655.xcp

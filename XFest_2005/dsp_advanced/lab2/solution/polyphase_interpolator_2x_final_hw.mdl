@@ -1,0 +1,1225 @@
+Model {
+  Name			  "polyphase_interpolator_2x_final_hw"
+  Version		  6.2
+  MdlSubVersion		  0
+  GraphicalInterface {
+    NumRootInports	    0
+    NumRootOutports	    0
+    ParameterArgumentNames  ""
+    ComputedModelVersion    "1.77"
+    NumModelReferences	    0
+    NumTestPointedSignals   0
+  }
+  SavedCharacterEncoding  "ibm-5348_P100-1997"
+  PreLoadFcn		  "system_clock = 400e6;\nb_struct=load('init_384_half"
+"band.mat', 'b'); % read into a structure the coefficients for 384-tap halfban"
+"d filter\nb= b_struct.b;\nclear b_struct;\n%b = xlfda_numerator('FDATool');"
+  SaveDefaultBlockParams  on
+  SampleTimeColors	  off
+  LibraryLinkDisplay	  "none"
+  WideLines		  off
+  ShowLineDimensions	  off
+  ShowPortDataTypes	  off
+  ShowLoopsOnError	  on
+  IgnoreBidirectionalLines off
+  ShowStorageClass	  off
+  ShowTestPointIcons	  on
+  ShowViewerIcons	  on
+  SortedOrder		  off
+  ExecutionContextIcon	  off
+  ShowLinearizationAnnotations on
+  RecordCoverage	  off
+  CovPath		  "/"
+  CovSaveName		  "covdata"
+  CovMetricSettings	  "dw"
+  CovNameIncrementing	  off
+  CovHtmlReporting	  on
+  covSaveCumulativeToWorkspaceVar on
+  CovSaveSingleToWorkspaceVar on
+  CovCumulativeVarName	  "covCumulativeData"
+  CovCumulativeReport	  off
+  CovReportOnPause	  on
+  ScopeRefreshTime	  0.035000
+  OverrideScopeRefreshTime on
+  DisableAllScopes	  off
+  DataTypeOverride	  "UseLocalSettings"
+  MinMaxOverflowLogging	  "UseLocalSettings"
+  MinMaxOverflowArchiveMode "Overwrite"
+  BlockNameDataTip	  off
+  BlockParametersDataTip  off
+  BlockDescriptionStringDataTip	off
+  ToolBar		  on
+  StatusBar		  on
+  BrowserShowLibraryLinks off
+  BrowserLookUnderMasks	  off
+  Created		  "Tue Feb 15 22:09:00 2005"
+  UpdateHistory		  "UpdateHistoryNever"
+  ModifiedByFormat	  "%<Auto>"
+  LastModifiedBy	  "llangloi"
+  ModifiedDateFormat	  "%<Auto>"
+  LastModifiedDate	  "Wed Apr 06 19:52:23 2005"
+  ModelVersionFormat	  "1.%<AutoIncrement:77>"
+  ConfigurationManager	  "None"
+  LinearizationMsg	  "none"
+  Profile		  off
+  ParamWorkspaceSource	  "MATLABWorkspace"
+  AccelSystemTargetFile	  "accel.tlc"
+  AccelTemplateMakefile	  "accel_default_tmf"
+  AccelMakeCommand	  "make_rtw"
+  TryForcingSFcnDF	  off
+  ExtModeBatchMode	  off
+  ExtModeEnableFloating	  on
+  ExtModeTrigType	  "manual"
+  ExtModeTrigMode	  "normal"
+  ExtModeTrigPort	  "1"
+  ExtModeTrigElement	  "any"
+  ExtModeTrigDuration	  1000
+  ExtModeTrigDurationFloating "auto"
+  ExtModeTrigHoldOff	  0
+  ExtModeTrigDelay	  0
+  ExtModeTrigDirection	  "rising"
+  ExtModeTrigLevel	  0
+  ExtModeArchiveMode	  "off"
+  ExtModeAutoIncOneShot	  off
+  ExtModeIncDirWhenArm	  off
+  ExtModeAddSuffixToVar	  off
+  ExtModeWriteAllDataToWs off
+  ExtModeArmWhenConnect	  on
+  ExtModeSkipDownloadWhenConnect off
+  ExtModeLogAll		  on
+  ExtModeAutoUpdateStatusClock on
+  BufferReuse		  on
+  StrictBusMsg		  "None"
+  ProdHWDeviceType	  "32-bit Generic"
+  ShowModelReferenceBlockVersion off
+  ShowModelReferenceBlockIO off
+  Array {
+    Type		    "Handle"
+    Dimension		    1
+    Simulink.ConfigSet {
+      $ObjectID		      1
+      Version		      "1.1.0"
+      Array {
+	Type			"Handle"
+	Dimension		7
+	Simulink.SolverCC {
+	  $ObjectID		  2
+	  Version		  "1.1.0"
+	  StartTime		  "0.0"
+	  StopTime		  "60e-6"
+	  AbsTol		  "auto"
+	  FixedStep		  "auto"
+	  InitialStep		  "auto"
+	  MaxNumMinSteps	  "-1"
+	  MaxOrder		  5
+	  ExtrapolationOrder	  4
+	  NumberNewtonIterations  1
+	  MaxStep		  "auto"
+	  MinStep		  "auto"
+	  RelTol		  "1e-3"
+	  SolverMode		  "Auto"
+	  Solver		  "ode45"
+	  SolverName		  "ode45"
+	  ZeroCrossControl	  "UseLocalSettings"
+	  AlgebraicLoopSolver	  "TrustRegion"
+	  SolverResetMethod	  "Fast"
+	  PositivePriorityOrder	  off
+	  AutoInsertRateTranBlk	  off
+	  SampleTimeConstraint	  "Unconstrained"
+	  RateTranMode		  "Deterministic"
+	}
+	Simulink.DataIOCC {
+	  $ObjectID		  3
+	  Version		  "1.1.0"
+	  Decimation		  "1"
+	  ExternalInput		  "[t, u]"
+	  FinalStateName	  "xFinal"
+	  InitialState		  "xInitial"
+	  LimitDataPoints	  on
+	  MaxDataPoints		  "1000"
+	  LoadExternalInput	  off
+	  LoadInitialState	  off
+	  SaveFinalState	  off
+	  SaveFormat		  "Array"
+	  SaveOutput		  on
+	  SaveState		  off
+	  SignalLogging		  on
+	  SaveTime		  on
+	  StateSaveName		  "xout"
+	  TimeSaveName		  "tout"
+	  OutputSaveName	  "yout"
+	  SignalLoggingName	  "logsout"
+	  OutputOption		  "RefineOutputTimes"
+	  OutputTimes		  "[]"
+	  Refine		  "1"
+	}
+	Simulink.OptimizationCC {
+	  $ObjectID		  4
+	  Array {
+	    Type		    "Cell"
+	    Dimension		    5
+	    Cell		    "ZeroExternalMemoryAtStartup"
+	    Cell		    "ZeroInternalMemoryAtStartup"
+	    Cell		    "InitFltsAndDblsToZero"
+	    Cell		    "OptimizeModelRefInitCode"
+	    Cell		    "NoFixptDivByZeroProtection"
+	    PropName		    "DisabledProps"
+	  }
+	  Version		  "1.1.0"
+	  BlockReduction	  on
+	  BooleanDataType	  on
+	  ConditionallyExecuteInputs on
+	  InlineParams		  off
+	  InlineInvariantSignals  on
+	  OptimizeBlockIOStorage  on
+	  BufferReuse		  on
+	  EnforceIntegerDowncast  on
+	  ExpressionFolding	  on
+	  FoldNonRolledExpr	  on
+	  LocalBlockOutputs	  on
+	  ParameterPooling	  on
+	  RollThreshold		  5
+	  SystemCodeInlineAuto	  off
+	  StateBitsets		  off
+	  DataBitsets		  off
+	  UseTempVars		  off
+	  ZeroExternalMemoryAtStartup on
+	  ZeroInternalMemoryAtStartup on
+	  InitFltsAndDblsToZero	  on
+	  NoFixptDivByZeroProtection off
+	  EfficientFloat2IntCast  off
+	  OptimizeModelRefInitCode off
+	  LifeSpan		  "inf"
+	  BufferReusableBoundary  on
+	}
+	Simulink.DebuggingCC {
+	  $ObjectID		  5
+	  Version		  "1.1.0"
+	  RTPrefix		  "error"
+	  ConsistencyChecking	  "none"
+	  ArrayBoundsChecking	  "none"
+	  SignalInfNanChecking	  "none"
+	  AlgebraicLoopMsg	  "warning"
+	  ArtificialAlgebraicLoopMsg "warning"
+	  CheckSSInitialOutputMsg on
+	  CheckExecutionContextPreStartOutputMsg off
+	  CheckExecutionContextRuntimeOutputMsg	off
+	  SignalResolutionControl "TryResolveAllWithWarning"
+	  BlockPriorityViolationMsg "warning"
+	  MinStepSizeMsg	  "warning"
+	  SolverPrmCheckMsg	  "warning"
+	  InheritedTsInSrcMsg	  "warning"
+	  DiscreteInheritContinuousMsg "warning"
+	  MultiTaskDSMMsg	  "warning"
+	  MultiTaskRateTransMsg	  "error"
+	  SingleTaskRateTransMsg  "none"
+	  TasksWithSamePriorityMsg "warning"
+	  CheckMatrixSingularityMsg "none"
+	  IntegerOverflowMsg	  "warning"
+	  Int32ToFloatConvMsg	  "warning"
+	  ParameterDowncastMsg	  "error"
+	  ParameterOverflowMsg	  "error"
+	  ParameterPrecisionLossMsg "warning"
+	  UnderSpecifiedDataTypeMsg "none"
+	  UnnecessaryDatatypeConvMsg "none"
+	  VectorMatrixConversionMsg "none"
+	  InvalidFcnCallConnMsg	  "error"
+	  FcnCallInpInsideContextMsg "Use local settings"
+	  SignalLabelMismatchMsg  "none"
+	  UnconnectedInputMsg	  "warning"
+	  UnconnectedOutputMsg	  "warning"
+	  UnconnectedLineMsg	  "warning"
+	  SFcnCompatibilityMsg	  "none"
+	  UniqueDataStoreMsg	  "none"
+	  BusObjectLabelMismatch  "warning"
+	  RootOutportRequireBusObject "warning"
+	  AssertControl		  "UseLocalSettings"
+	  EnableOverflowDetection off
+	  ModelReferenceIOMsg	  "none"
+	  ModelReferenceVersionMismatchMessage "none"
+	  ModelReferenceIOMismatchMessage "none"
+	  ModelReferenceCSMismatchMessage "none"
+	  ModelReferenceSimTargetVerbose off
+	  UnknownTsInhSupMsg	  "warning"
+	  ModelReferenceDataLoggingMessage "warning"
+	  ModelReferenceSymbolNameMessage "warning"
+	  ModelReferenceExtraNoncontSigs "error"
+	}
+	Simulink.HardwareCC {
+	  $ObjectID		  6
+	  Version		  "1.1.0"
+	  ProdBitPerChar	  8
+	  ProdBitPerShort	  16
+	  ProdBitPerInt		  32
+	  ProdBitPerLong	  32
+	  ProdIntDivRoundTo	  "Undefined"
+	  ProdEndianess		  "Unspecified"
+	  ProdWordSize		  32
+	  ProdShiftRightIntArith  on
+	  ProdHWDeviceType	  "32-bit Generic"
+	  TargetBitPerChar	  8
+	  TargetBitPerShort	  16
+	  TargetBitPerInt	  32
+	  TargetBitPerLong	  32
+	  TargetShiftRightIntArith on
+	  TargetIntDivRoundTo	  "Undefined"
+	  TargetEndianess	  "Unspecified"
+	  TargetWordSize	  32
+	  TargetTypeEmulationWarnSuppressLevel 0
+	  TargetPreprocMaxBitsSint 32
+	  TargetPreprocMaxBitsUint 32
+	  TargetHWDeviceType	  "Specified"
+	  TargetUnknown		  off
+	  ProdEqTarget		  on
+	}
+	Simulink.ModelReferenceCC {
+	  $ObjectID		  7
+	  Version		  "1.1.0"
+	  UpdateModelReferenceTargets "IfOutOfDateOrStructuralChange"
+	  CheckModelReferenceTargetMessage "error"
+	  ModelReferenceNumInstancesAllowed "Multi"
+	  ModelReferencePassRootInputsByReference on
+	  ModelReferenceMinAlgLoopOccurrences off
+	}
+	Simulink.RTWCC {
+	  $BackupClass		  "Simulink.RTWCC"
+	  $ObjectID		  8
+	  Array {
+	    Type		    "Cell"
+	    Dimension		    1
+	    Cell		    "IncludeHyperlinkInReport"
+	    PropName		    "DisabledProps"
+	  }
+	  Version		  "1.1.0"
+	  SystemTargetFile	  "grt.tlc"
+	  GenCodeOnly		  off
+	  MakeCommand		  "make_rtw"
+	  TemplateMakefile	  "grt_default_tmf"
+	  GenerateReport	  off
+	  SaveLog		  off
+	  RTWVerbose		  on
+	  RetainRTWFile		  off
+	  ProfileTLC		  off
+	  TLCDebug		  off
+	  TLCCoverage		  off
+	  TLCAssert		  off
+	  ProcessScriptMode	  "Default"
+	  ConfigurationMode	  "Optimized"
+	  ConfigAtBuild		  off
+	  IncludeHyperlinkInReport off
+	  LaunchReport		  off
+	  TargetLang		  "C"
+	  Array {
+	    Type		    "Handle"
+	    Dimension		    2
+	    Simulink.CodeAppCC {
+	      $ObjectID		      9
+	      Array {
+		Type			"Cell"
+		Dimension		9
+		Cell			"IgnoreCustomStorageClasses"
+		Cell			"InsertBlockDesc"
+		Cell			"SFDataObjDesc"
+		Cell			"SimulinkDataObjDesc"
+		Cell			"DefineNamingRule"
+		Cell			"SignalNamingRule"
+		Cell			"ParamNamingRule"
+		Cell			"InlinedPrmAccess"
+		Cell			"CustomSymbolStr"
+		PropName		"DisabledProps"
+	      }
+	      Version		      "1.1.0"
+	      ForceParamTrailComments off
+	      GenerateComments	      on
+	      IgnoreCustomStorageClasses on
+	      IncHierarchyInIds	      off
+	      MaxIdLength	      31
+	      PreserveName	      off
+	      PreserveNameWithParent  off
+	      ShowEliminatedStatement off
+	      IncAutoGenComments      off
+	      SimulinkDataObjDesc     off
+	      SFDataObjDesc	      off
+	      IncDataTypeInIds	      off
+	      PrefixModelToSubsysFcnNames on
+	      CustomSymbolStr	      "$R$N$M"
+	      MangleLength	      1
+	      DefineNamingRule	      "None"
+	      ParamNamingRule	      "None"
+	      SignalNamingRule	      "None"
+	      InsertBlockDesc	      off
+	      SimulinkBlockComments   on
+	      EnableCustomComments    off
+	      InlinedPrmAccess	      "Literals"
+	      ReqsInCode	      off
+	    }
+	    Simulink.GRTTargetCC {
+	      $BackupClass	      "Simulink.TargetCC"
+	      $ObjectID		      10
+	      Array {
+		Type			"Cell"
+		Dimension		12
+		Cell			"IncludeMdlTerminateFcn"
+		Cell			"CombineOutputUpdateFcns"
+		Cell			"SuppressErrorStatus"
+		Cell			"ERTCustomFileBanners"
+		Cell			"GenerateSampleERTMain"
+		Cell			"MultiInstanceERTCode"
+		Cell			"PurelyIntegerCode"
+		Cell			"SupportNonFinite"
+		Cell			"SupportComplex"
+		Cell			"SupportAbsoluteTime"
+		Cell			"SupportContinuousTime"
+		Cell			"SupportNonInlinedSFcns"
+		PropName		"DisabledProps"
+	      }
+	      Version		      "1.1.0"
+	      TargetFcnLib	      "ansi_tfl_tmw.mat"
+	      TargetLibSuffix	      ""
+	      TargetPreCompLibLocation ""
+	      GenFloatMathFcnCalls    "ANSI_C"
+	      UtilityFuncGeneration   "Auto"
+	      GenerateFullHeader      on
+	      GenerateSampleERTMain   off
+	      IsPILTarget	      off
+	      ModelReferenceCompliant on
+	      IncludeMdlTerminateFcn  on
+	      CombineOutputUpdateFcns off
+	      SuppressErrorStatus     off
+	      IncludeFileDelimiter    "Auto"
+	      ERTCustomFileBanners    off
+	      SupportAbsoluteTime     on
+	      LogVarNameModifier      "rt_"
+	      MatFileLogging	      on
+	      MultiInstanceERTCode    off
+	      SupportNonFinite	      on
+	      SupportComplex	      on
+	      PurelyIntegerCode	      off
+	      SupportContinuousTime   on
+	      SupportNonInlinedSFcns  on
+	      ExtMode		      off
+	      ExtModeStaticAlloc      off
+	      ExtModeTesting	      off
+	      ExtModeStaticAllocSize  1000000
+	      ExtModeTransport	      0
+	      ExtModeMexFile	      "ext_comm"
+	      RTWCAPISignals	      off
+	      RTWCAPIParams	      off
+	      RTWCAPIStates	      off
+	      GenerateASAP2	      off
+	    }
+	    PropName		    "Components"
+	  }
+	}
+	PropName		"Components"
+      }
+      Name		      "Configuration"
+      SimulationMode	      "normal"
+      CurrentDlgPage	      "Solver"
+    }
+    PropName		    "ConfigurationSets"
+  }
+  Simulink.ConfigSet {
+    $PropName		    "ActiveConfigurationSet"
+    $ObjectID		    1
+  }
+  BlockDefaults {
+    Orientation		    "right"
+    ForegroundColor	    "black"
+    BackgroundColor	    "white"
+    DropShadow		    off
+    NamePlacement	    "normal"
+    FontName		    "Helvetica"
+    FontSize		    10
+    FontWeight		    "normal"
+    FontAngle		    "normal"
+    ShowName		    on
+  }
+  BlockParameterDefaults {
+    Block {
+      BlockType		      Constant
+      Value		      "1"
+      VectorParams1D	      on
+      OutDataTypeMode	      "Inherit from 'Constant value'"
+      OutDataType	      "sfix(16)"
+      ConRadixGroup	      "Use specified scaling"
+      OutScaling	      "2^0"
+      SampleTime	      "inf"
+    }
+    Block {
+      BlockType		      DataTypeConversion
+      OutDataTypeMode	      "Inherit via back propagation"
+      OutDataType	      "sfix(16)"
+      OutScaling	      "2^0"
+      LockScale		      off
+      ConvertRealWorld	      "Real World Value (RWV)"
+      RndMeth		      "Zero"
+      SaturateOnIntegerOverflow	on
+      SampleTime	      "-1"
+    }
+    Block {
+      BlockType		      DiscretePulseGenerator
+      PulseType		      "Sample based"
+      TimeSource	      "Use simulation time"
+      Amplitude		      "1"
+      Period		      "2"
+      PulseWidth	      "1"
+      PhaseDelay	      "0"
+      SampleTime	      "1"
+      VectorParams1D	      on
+    }
+    Block {
+      BlockType		      Gain
+      Gain		      "1"
+      Multiplication	      "Element-wise(K.*u)"
+      ParameterDataTypeMode   "Same as input"
+      ParameterDataType	      "sfix(16)"
+      ParameterScalingMode    "Best Precision: Matrix-wise"
+      ParameterScaling	      "2^0"
+      OutDataTypeMode	      "Same as input"
+      OutDataType	      "sfix(16)"
+      OutScaling	      "2^0"
+      LockScale		      off
+      RndMeth		      "Floor"
+      SaturateOnIntegerOverflow	on
+      SampleTime	      "-1"
+    }
+    Block {
+      BlockType		      SignalConversion
+      OverrideOpt	      off
+    }
+    Block {
+      BlockType		      Inport
+      UseBusObject	      off
+      BusObject		      "BusObject"
+      BusOutputAsStruct	      off
+      PortDimensions	      "-1"
+      SampleTime	      "-1"
+      DataType		      "auto"
+      OutDataType	      "sfix(16)"
+      OutScaling	      "2^0"
+      SignalType	      "auto"
+      SamplingMode	      "auto"
+      Interpolate	      on
+    }
+    Block {
+      BlockType		      Math
+      Operator		      "exp"
+      OutputSignalType	      "auto"
+      SampleTime	      "-1"
+      OutDataTypeMode	      "Same as first input"
+      OutDataType	      "sfix(16)"
+      OutScaling	      "2^0"
+      LockScale		      off
+      RndMeth		      "Floor"
+      SaturateOnIntegerOverflow	on
+    }
+    Block {
+      BlockType		      "M-S-Function"
+      MFile		      "mlfile"
+    }
+    Block {
+      BlockType		      Mux
+      Inputs		      "4"
+      DisplayOption	      "none"
+      UseBusObject	      off
+      BusObject		      "BusObject"
+      NonVirtualBus	      off
+    }
+    Block {
+      BlockType		      Outport
+      Port		      "1"
+      UseBusObject	      off
+      BusObject		      "BusObject"
+      BusOutputAsStruct	      off
+      PortDimensions	      "-1"
+      SampleTime	      "-1"
+      DataType		      "auto"
+      OutDataType	      "sfix(16)"
+      OutScaling	      "2^0"
+      SignalType	      "auto"
+      SamplingMode	      "auto"
+      OutputWhenDisabled      "held"
+      InitialOutput	      "[]"
+    }
+    Block {
+      BlockType		      Product
+      Inputs		      "2"
+      Multiplication	      "Element-wise(.*)"
+      InputSameDT	      on
+      OutDataTypeMode	      "Same as first input"
+      OutDataType	      "sfix(16)"
+      OutScaling	      "2^0"
+      LockScale		      off
+      RndMeth		      "Zero"
+      SaturateOnIntegerOverflow	on
+      SampleTime	      "-1"
+    }
+    Block {
+      BlockType		      Reference
+    }
+    Block {
+      BlockType		      Scope
+      Floating		      off
+      ModelBased	      off
+      TickLabels	      "OneTimeTick"
+      ZoomMode		      "on"
+      Grid		      "on"
+      TimeRange		      "auto"
+      YMin		      "-5"
+      YMax		      "5"
+      SaveToWorkspace	      off
+      SaveName		      "ScopeData"
+      LimitDataPoints	      on
+      MaxDataPoints	      "5000"
+      Decimation	      "1"
+      SampleInput	      off
+      SampleTime	      "0"
+    }
+    Block {
+      BlockType		      "S-Function"
+      FunctionName	      "system"
+      SFunctionModules	      "''"
+      PortCounts	      "[]"
+    }
+    Block {
+      BlockType		      Sin
+      SineType		      "Time based"
+      TimeSource	      "Use simulation time"
+      Amplitude		      "1"
+      Bias		      "0"
+      Frequency		      "1"
+      Phase		      "0"
+      Samples		      "10"
+      Offset		      "0"
+      SampleTime	      "-1"
+      VectorParams1D	      on
+    }
+    Block {
+      BlockType		      SubSystem
+      ShowPortLabels	      on
+      Permissions	      "ReadWrite"
+      PermitHierarchicalResolution "All"
+      SystemSampleTime	      "-1"
+      RTWFcnNameOpts	      "Auto"
+      RTWFileNameOpts	      "Auto"
+      SimViewingDevice	      off
+      DataTypeOverride	      "UseLocalSettings"
+      MinMaxOverflowLogging   "UseLocalSettings"
+    }
+    Block {
+      BlockType		      Switch
+      Criteria		      "u2 >= Threshold"
+      Threshold		      "0"
+      InputSameDT	      on
+      OutDataTypeMode	      "Inherit via internal rule"
+      RndMeth		      "Floor"
+      SaturateOnIntegerOverflow	on
+      ZeroCross		      on
+      SampleTime	      "-1"
+    }
+    Block {
+      BlockType		      Terminator
+    }
+  }
+  AnnotationDefaults {
+    HorizontalAlignment	    "center"
+    VerticalAlignment	    "middle"
+    ForegroundColor	    "black"
+    BackgroundColor	    "white"
+    DropShadow		    off
+    FontName		    "Helvetica"
+    FontSize		    10
+    FontWeight		    "normal"
+    FontAngle		    "normal"
+  }
+  LineDefaults {
+    FontName		    "Helvetica"
+    FontSize		    9
+    FontWeight		    "normal"
+    FontAngle		    "normal"
+  }
+  System {
+    Name		    "polyphase_interpolator_2x_final_hw"
+    Location		    [2, 80, 1014, 740]
+    Open		    on
+    ModelBrowserVisibility  off
+    ModelBrowserWidth	    200
+    ScreenColor		    "white"
+    PaperOrientation	    "landscape"
+    PaperPositionMode	    "auto"
+    PaperType		    "usletter"
+    PaperUnits		    "inches"
+    ZoomFactor		    "100"
+    ReportName		    "simulink-default.rpt"
+    Block {
+      BlockType		      Reference
+      Name		      " System Generator"
+      Tag		      "genX"
+      Ports		      []
+      Position		      [49, 488, 195, 585]
+      ShowName		      off
+      AttributesFormatString  "System\\nGenerator"
+      UserDataPersistent      on
+      UserData		      "DataTag0"
+      FontName		      "Arial"
+      FontSize		      16
+      SourceBlock	      "xbsIndex_r3/ System Generator"
+      SourceType	      "Xilinx System Generator"
+      ShowPortLabels	      on
+      xilinxfamily	      "Virtex4"
+      part		      "xc4vsx35"
+      speed		      "-10"
+      package		      "ff668"
+      synthesis_tool	      "XST"
+      directory		      "./hw_cosim"
+      testbench		      off
+      simulink_period	      "1/system_clock"
+      sysclk_period	      "10"
+      incr_netlist	      off
+      trim_vbits	      "According to Block Masks"
+      dbl_ovrd		      "According to Block Masks"
+      core_generation	      "According to Block Masks"
+      run_coregen	      off
+      deprecated_control      off
+      eval_field	      "0"
+    }
+    Block {
+      BlockType		      Reference
+      Name		      "Discrete \nImpulse"
+      Ports		      [0, 1]
+      Position		      [30, 233, 90, 287]
+      FontName		      "Arial"
+      FontSize		      16
+      SourceBlock	      "dspsrcs4/Discrete \nImpulse"
+      SourceType	      "Discrete Impulse "
+      Delay		      "0"
+      SampleTime	      "8/system_clock"
+      FrameSample	      "1"
+      additionalParams	      off
+      allowOverrides	      on
+      dataType		      "double"
+      isSigned		      on
+      wordLen		      "16"
+      udDataType	      "sfix(16)"
+      fracBitsMode	      "Best precision"
+      numFracBits	      "15"
+    }
+    Block {
+      BlockType		      Gain
+      Name		      "Gain"
+      Position		      [115, 235, 155, 285]
+      FontName		      "Arial"
+      FontSize		      16
+      Gain		      "0.5"
+      ParameterDataTypeMode   "Inherit via internal rule"
+      OutDataTypeMode	      "Inherit via internal rule"
+      SaturateOnIntegerOverflow	off
+    }
+    Block {
+      BlockType		      Reference
+      Name		      "Gateway In"
+      Ports		      [1, 1]
+      Position		      [330, 114, 385, 136]
+      FontSize		      16
+      SourceBlock	      "xbsIndex_r3/Gateway In"
+      SourceType	      "Xilinx Gateway In"
+      arith_type	      "Signed  (2's comp)"
+      n_bits		      "18"
+      bin_pt		      "16"
+      quantization	      "Truncate"
+      overflow		      "Wrap"
+      period		      "8/system_clock"
+      timing_constraint	      "None"
+      locs_specified	      off
+      LOCs		      "{}"
+      needs_fixed_name	      off
+      dbl_ovrd		      off
+      show_param	      off
+      xl_area		      "[0, 0, 0, 0, 0, 0, 0]"
+      xl_use_area	      off
+    }
+    Block {
+      BlockType		      Reference
+      Name		      "Gateway Out"
+      Ports		      [1, 1]
+      Position		      [720, 114, 775, 136]
+      FontSize		      16
+      SourceBlock	      "xbsIndex_r3/Gateway Out"
+      SourceType	      "Xilinx Gateway Out"
+      output_type	      "Double"
+      nbits		      "8"
+      bin_pt		      "6"
+      arith_type	      "Boolean"
+      quantization	      "Truncate"
+      overflow		      "Wrap"
+      hdl_port		      on
+      timing_constraint	      "None"
+      locs_specified	      off
+      LOCs		      "{}"
+      needs_fixed_name	      off
+      show_param	      off
+      xl_area		      "[0, 0, 0, 0, 0, 0, 0]"
+      xl_use_area	      off
+    }
+    Block {
+      BlockType		      Reference
+      Name		      "Manual Switch"
+      Ports		      [2, 1]
+      Position		      [235, 107, 265, 143]
+      FontName		      "Arial"
+      FontSize		      16
+      SourceBlock	      "simulink/Signal\nRouting/Manual Switch"
+      SourceType	      "Manual Switch"
+      ShowPortLabels	      on
+      sw		      "1"
+      action		      "0"
+    }
+    Block {
+      BlockType		      Scope
+      Name		      "Scope"
+      Ports		      [1]
+      Position		      [840, 234, 935, 336]
+      FontName		      "Arial"
+      FontSize		      16
+      Location		      [5, 56, 1029, 771]
+      Open		      off
+      NumInputPorts	      "1"
+      ZoomMode		      "xonly"
+      List {
+	ListType		AxesTitles
+	axes1			"%<SignalLabel>"
+      }
+      TimeRange		      "5e-006"
+      YMin		      "-0.25"
+      YMax		      "0.25"
+      DataFormat	      "StructureWithTime"
+    }
+    Block {
+      BlockType		      Sin
+      Name		      "Sine Wave"
+      Ports		      [0, 1]
+      Position		      [30, 88, 90, 142]
+      FontSize		      16
+      SineType		      "Time based"
+      Amplitude		      "0.5"
+      Frequency		      "2*pi*22500000"
+      SampleTime	      "0"
+    }
+    Block {
+      BlockType		      Reference
+      Name		      "Spectrum\nScope"
+      Ports		      [1]
+      Position		      [840, 70, 930, 180]
+      FontSize		      16
+      SourceBlock	      "dspsnks4/Spectrum\nScope"
+      SourceType	      "Spectrum Scope"
+      ShowPortLabels	      off
+      ScopeProperties	      on
+      Domain		      "Frequency"
+      HorizSpan		      "1"
+      UseBuffer		      on
+      BufferSize	      "4096"
+      Overlap		      "2048"
+      inpFftLenInherit	      off
+      FFTlength		      "128"
+      numAvg		      "2"
+      DisplayProperties	      off
+      AxisGrid		      on
+      Memory		      off
+      FrameNumber	      on
+      AxisLegend	      off
+      AxisZoom		      off
+      OpenScopeAtSimStart     on
+      OpenScopeImmediately    off
+      FigPos		      "[232 246 560 420]"
+      AxisProperties	      off
+      XUnits		      "Hertz"
+      XRange		      "[0...Fs/2]"
+      InheritXIncr	      on
+      XIncr		      "1"
+      XLabel		      "Samples"
+      YUnits		      "dB"
+      YMin		      "-165"
+      YMax		      "20"
+      YLabel		      "Magnitude-squared, dB"
+      LineProperties	      off
+      wintypeSpecScope	      "Hann"
+      RsSpecScope	      "50"
+      betaSpecScope	      "5"
+      winsampSpecScope	      "Periodic"
+    }
+    Block {
+      BlockType		      "S-Function"
+      Name		      "polyphase_interpolator_2x_final\nhwcosim1"
+      Ports		      [1, 1]
+      Position		      [425, 64, 670, 186]
+      BackgroundColor	      "black"
+      CopyFcn		      ";\nset_param(gcb,'LinkStatus','none');"
+      FontName		      "Arial"
+      FontSize		      16
+      FunctionName	      "xlcosim"
+      Parameters	      "sfcn_mwsv__"
+      MaskType		      "Xilinx JTAG Hardware Co-Simulation"
+      MaskDescription	      "Performs hardware co-simulation using JTAG and "
+"the Parallel Cable IV."
+      MaskHelp		      "web(xlhtmldoclink('JTAG Co-Simulation'));"
+      MaskPromptString	      "Bit File Name|Clock|Supports BUFGMUX|Internal B"
+"lock Period|Instruction Reg Lengths|BSCAN Position|Port Signal Type|Port Name"
+"s (specified as cell array of strings)|Port Types (specified as cell array of"
+" strings, eg 'Fix_8_7')|Port Directions (specified as vector of integers, eg "
+"'in'= 0 'out'=1)|Port Data Rates (specified as vector of integers)"
+      MaskStyleString	      "edit,popup(Single Stepped|Free Running|Select f"
+"rom Input Port),checkbox,edit,edit,edit,popup(Double|XFix),edit,edit,edit,edi"
+"t"
+      MaskTunableValueString  "on,on,on,on,on,on,on,on,on,on,on"
+      MaskCallbackString      "||xlJTAGCallback||||||||"
+      MaskEnableString	      "on,on,on,on,on,on,on,on,on,on,on"
+      MaskVisibilityString    "on,on,off,off,off,off,off,off,off,off,off"
+      MaskToolTipString	      "on,on,on,on,on,on,on,on,on,on,on"
+      MaskVarAliasString      ",,,,,,,,,,"
+      MaskVariables	      "bitfileName=&1;clkSrc=@2;hasBufgmux=@3;blkPerio"
+"d=@4;IRLengths=@5;bscanPos=@6;prtSignalType=@7;prtNames=@8;prtTypes=@9;prtDir"
+"s=@10;prtDataRates=@11;"
+      MaskInitialization      "[bg,fg] = xlcmap('XBlock',1);\n\niPos = get_par"
+"am(gcb,'Position');\niWidth=iPos(3)-iPos(1); iHeight=iPos(4)-iPos(2);\niCx=iW"
+"idth/2;\niCy=iHeight/2;\n[logoX, logoY] = xlogo(iPos);\n\n% support optional "
+"port that allows \n% selection between single-stepped and \n% free-running cl"
+"ocks during simulation\nif (clkSrc == 3) \n  clkselprt = length(prtDirs)-sum("
+"prtDirs)+1;\n  clkseldir = 'input';\n  clkselstr = 'clk_sel';\nelse\n  clksel"
+"str = '';\n  if (length(prtDirs) == sum(prtDirs))\n    clkseldir = 'output';"
+"\n  else\n	clkseldir = 'input';\n  end\n  clkselprt = 1;\nend\n\n% ass"
+"umes the cosim DLL resides in the same\n% directory as the library containing"
+" the\n% cosim block\nlibDir = which('JTAGRunTimeCosim');\nbinDir = fileparts("
+"libDir);\n\n% Extract target directory from bitstream\n% name.\n[targetDir,to"
+"plevelName] = fileparts(bitfileName);\n\n% cosim DLL name goes here\nengineDl"
+"l = 'JTAGCosimEngine.dll';\n\n% pass all mask workspace variables \n% to S-fu"
+"nction\nsfcn_mwsv__ = get_param(gcb, 'MaskWSVariables');\n"
+      MaskDisplay	      "patch([0 iWidth iWidth 0],[0 0 iHeight iHeight]"
+" , bg);\npatch(logoX,logoY, fg);\n;plot([0 0 iWidth iWidth 0], [0 iHeight iHe"
+"ight 0 0]);\ndisp('JTAG\\nCo-Sim');\nport_label(clkseldir, clkselprt, clksels"
+"tr);\nport_label('input',1,'Gateway In');\nport_label('output',1,'Gateway Out"
+"');\n"
+      MaskSelfModifiable      on
+      MaskIconFrame	      off
+      MaskIconOpaque	      off
+      MaskIconRotate	      "none"
+      MaskIconUnits	      "autoscale"
+      MaskValueString	      "..\\hw_cosim\\polyphase_interpolator_2x_final_c"
+"lk_wrapper.bit|Single Stepped|on|2.5e-009|[8,10]|2|XFix|{'gateway_in','gatewa"
+"y_out'}|{'Fix_18_16','Fix_34_32'}|[0,1]|[8,4]"
+      MaskTabNameString	      ",,,,,,,,,,"
+    }
+    Line {
+      SrcBlock		      "Gateway Out"
+      SrcPort		      1
+      Points		      [0, 0; 20, 0]
+      Branch {
+	DstBlock		"Spectrum\nScope"
+	DstPort			1
+      }
+      Branch {
+	Points			[0, 160]
+	DstBlock		"Scope"
+	DstPort			1
+      }
+    }
+    Line {
+      SrcBlock		      "Discrete \nImpulse"
+      SrcPort		      1
+      DstBlock		      "Gain"
+      DstPort		      1
+    }
+    Line {
+      SrcBlock		      "Gain"
+      SrcPort		      1
+      Points		      [30, 0; 0, -125]
+      DstBlock		      "Manual Switch"
+      DstPort		      2
+    }
+    Line {
+      SrcBlock		      "Sine Wave"
+      SrcPort		      1
+      DstBlock		      "Manual Switch"
+      DstPort		      1
+    }
+    Line {
+      SrcBlock		      "Manual Switch"
+      SrcPort		      1
+      DstBlock		      "Gateway In"
+      DstPort		      1
+    }
+    Line {
+      SrcBlock		      "Gateway In"
+      SrcPort		      1
+      DstBlock		      "polyphase_interpolator_2x_final\nhwcosim1"
+      DstPort		      1
+    }
+    Line {
+      SrcBlock		      "polyphase_interpolator_2x_final\nhwcosim1"
+      SrcPort		      1
+      DstBlock		      "Gateway Out"
+      DstPort		      1
+    }
+    Annotation {
+      Name		      "\nA 22.5 MHz tone is sampled at 50 MSPS. This i"
+"s close to the Nyquist rate. \n\nAfter 2x upsampling, observe in the spectrum"
+" scope the 27.5 MHz tone from the spectral image centered around the 2nd Nyqu"
+"ist zone. \n\n"
+      Position		      [37, 420]
+      HorizontalAlignment     "left"
+      DropShadow	      on
+      FontName		      "Arial"
+      FontSize		      12
+    }
+  }
+}
+MatData {
+  NumRecords		  1
+  DataRecord {
+    Tag			    DataTag0
+    Data		    "  %)30     .    ^#4   8    (     @         %    "
+"\"     $    !     0         %  0 !@    $    ,    <V%V960 =V]R:P        X   #0"
+"&@  !@    @    \"          4    (     0    $    !          4 !  ,     0   !@ "
+"  !S:&%R960       !C;VUP:6QA=&EO;@ .    . 4   8    (     @         %    \"   "
+"  $    !     0         %  0 $P    $   \"%    8V]M<&EL871I;VX          &-O;7!I"
+";&%T:6]N7VQU=     !S:6UU;&EN:U]P97)I;V0     :6YC<E]N971L:7-T         '1R:6U?="
+"F)I=',           !D8FQ?;W9R9               9&5P<F5C871E9%]C;VYT<F]L      X   "
+" X    !@    @    $          4    (     0    <    !         !     '    =&%R9V5"
+"T-  .    V (   8    (     @         %    \"     $    !     0         %  0 !P "
+"   $    .    :V5Y<P   '9A;'5E<P    X   !8 0  !@    @    !          4    (    "
+" 0    0    !          X   !     !@    @    $          4    (     0    L    ! "
+"        !     +    2$1,($YE=&QI<W0       X   !0    !@    @    $          4   "
+" (     0   !D    !         !     9    24Y324=(5\" R5E W($9'-#4V(\"A*5$%'*0   "
+"      .    0     8    (    !          %    \"     $    )     0         0    "
+"\"0   $)I='-T<F5A;0         .    0     8    (    !          %    \"     $    "
+"/     0         0    #P   $UE;65C7U8T3%AX>%]-0@ .    * $   8    (     0      "
+"   %    \"     $    $     0         .    .     8    (    !          %    \"  "
+"   $    '     0         0    !P   '1A<F=E=#$ #@   #@    &    \"     0        "
+" !0    @    !    !P    $         $     <   !T87)G970R  X    X    !@    @    $"
+"          4    (     0    <    !         !     '    =&%R9V5T,P .    .     8  "
+"  (    !          %    \"     $    '     0         0    !P   '1A<F=E=#0 #@   "
+"$     &    \"     0         !0    @    !    #@    $         $     X    Q+W-Y<"
+"W1E;5]C;&]C:P  #@   #     &    \"     0         !0    @    !     P    $      "
+"   $  # &]F9@ .    2     8    (    !          %    \"     $    7     0       "
+"  0    %P   $5V97)Y=VAE<F4@:6X@4W5B4WES=&5M  X   !(    !@    @    $          "
+"4    (     0   !@    !         !     8    06-C;W)D:6YG('1O($)L;V-K($UA<VMS#@ "
+"  #     &    \"     0         !0    @    !     P    $         $  # &]F9@ .   "
+" .!4   8    (     @         %    \"     $    !     0         %  0 \"     $   "
+" @    =&%R9V5T,0!T87)G970R '1A<F=E=#, =&%R9V5T-  .    0 0   8    (     @     "
+"    %    \"     $    !     0         %  0 $P    $   #W    >&EL:6YX9F%M:6QY   "
+"      '!A<G0                   !S<&5E9                   <&%C:V%G90          "
+"     '-Y;G1H97-I<U]T;V]L      !D:7)E8W1O<GD             =&5S=&)E;F-H         "
+"    '-Y<V-L:U]P97)I;V0       !C;W)E7V=E;F5R871I;VX     <G5N7V-O<F5G96X       "
+"   &5V86Q?9FEE;&0           !C;&]C:U]L;V,             <WEN=&AE<VES7VQA;F=U86="
+"E   .    .     8    (    !          %    \"     $    (     0         0    \" "
+"   %9I<G1E>#)0#@   #@    &    \"     0         !0    @    !    !@    $       "
+"  $     8   !X8S)V<#<   X    P    !@    @    $          4    (     0    (    "
+"!         !   @ M-P  #@   #@    &    \"     0         !0    @    !    !0    $"
+"         $     4   !F9S0U-@    X    P    !@    @    $          4    (     0  "
+"  ,    !         !   P!84U0 #@   #@    &    \"     0         !0    @    !    "
+"\"     $         $     @    N+VUY7VAD; X    P    !@    @    $          4    ("
+"     0    ,    !         !   P!O9F8 #@   #     &    \"     0         !0    @ "
+"   !     @    $         $  \" #$P   .    2     8    (    !          %    \"  "
+"   $    8     0         0    &    $%C8V]R9&EN9R!T;R!\";&]C:R!-87-K<PX    P   "
+" !@    @    $          4    (     0    ,    !         !   P!O9F8 #@   #     &"
+"    \"     0         !0    @    !     0    $         $  ! #     .    ,     8 "
+"   (    !          %    \"     $    #     0         0  , =C$R  X    P    !@  "
+"  @    $          4    (     0    0    !         !  ! !62$1,#@   ) %   &    "
+"\"     (         !0    @    !     0    $         !0 $ !,    !    '0$  'AI;&EN"
+">&9A;6EL>0        !P87)T                    <W!E960                  '!A8VMA9"
+"V4               !S>6YT:&5S:7-?=&]O;       9&ER96-T;W)Y             '1E<W1B96"
+"YC:             !S>7-C;&M?<&5R:6]D        8V]R95]G96YE<F%T:6]N     ')U;E]C;W)"
+"E9V5N          !E=F%L7V9I96QD            8VQO8VM?;&]C             '!O<W1G96YE"
+"<F%T:6]N7V9C;@!P<F5C;VUP:6QE7V9C;@      9V5T:6UP;W)T8FQO8VM?9F-N      X    X "
+"   !@    @    $          4    (     0    @    !         !     (    5FER=&5X,E"
+" .    .     8    (    !          %    \"     $    &     0         0    !@   '"
+"AC,G9P-P  #@   #     &    \"     0         !0    @    !     @    $         $ "
+" \" \"TU   .    .     8    (    !          %    \"     $    %     0         0"
+"    !0   &9G-#4V    #@   #     &    \"     0         !0    @    !     P    $ "
+"        $  # %A35  .    H     8    (    !          %    \"     $   !P     0  "
+"       0    <    $,Z+TUY7T1O8W5M96YT<R]->5]$97-I9VYS+TEN<VEG:'1?4V-A;&%B;&5?4"
+"V]L;B]81%-0+T%U9&EO7U-A;7!L95]E9&ET+W-I;75L:6YK+UA?1D535%\\P,R]S>7-G96Y?-C$O<"
+"WES7V=E;E]R97,.    ,     8    (    !          %    \"     $    #     0       "
+"  0  , ;V9F  X    P    !@    @    $          4    (     0    (    !         !"
+"   @ Q,   #@   $@    &    \"     0         !0    @    !    &     $         $ "
+"   !@   !!8V-O<F1I;F<@=&\\@0FQO8VL@36%S:W,.    ,     8    (    !          %  "
+"  \"     $    #     0         0  , ;V9F  X    P    !@    @    $          4   "
+" (     0    $    !         !   0 P    #@   #@    &    \"     0         !0    "
+"@    !    !0    $         $     4   !&:7AE9     X   !0    !@    @    $       "
+"   4    (     0   !L    !         !     ;    :6YS:6=H=%\\R=G W7W!O<W1G96YE<F%"
+"T:6]N       .    0     8    (    !          %    \"     $    0     0         "
+"0    $    'AL2E1!1U!R94-O;7!I;&4.    2     8    (    !          %    \"     $"
+"    5     0         0    %0   'AL1V5T2'=C;W-I;4)L;V-K3F%M90    X    0!0  !@  "
+"  @    \"          4    (     0    $    !          4 !  3     0   !T!  !X:6QI"
+";GAF86UI;'D         <&%R=                    '-P965D                  !P86-K8"
+"6=E                <WEN=&AE<VES7W1O;VP      &1I<F5C=&]R>0            !T97-T8F"
+"5N8V@             <WES8VQK7W!E<FEO9        &-O<F5?9V5N97)A=&EO;@    !R=6Y?8V]"
+"R96=E;@          979A;%]F:65L9            &-L;V-K7VQO8P            !P;W-T9V5N"
+"97)A=&EO;E]F8VX <V5T=&EN9W-?9F-N         '-Y;G1H97-I<U]L86YG=6%G90     .    ."
+"     8    (    !          %    \"     $    (     0         0    \"    %9I<G1E"
+">#)0#@   #@    &    \"     0         !0    @    !    !P    $         $     < "
+"  !X8S)V<#(P  X    P    !@    @    $          4    (     0    (    !         "
+"!   @ M-@  #@   #@    &    \"     0         !0    @    !    !@    $         $"
+"     8   !F9C$Q-3(   X    P    !@    @    $          4    (     0    ,    !  "
+"       !   P!84U0 #@   $     &    \"     0         !0    @    !    \"P    $  "
+"       $     L    N+V)I='-T<F5A;0      #@   #     &    \"     0         !0   "
+" @    !     P    $         $  # &]F9@ .    ,     8    (    !          %    \""
+"     $    !     0         0  $ -0    X   !(    !@    @    $          4    (  "
+"   0   !@    !         !     8    06-C;W)D:6YG('1O($)L;V-K($UA<VMS#@   #     "
+"&    \"     0         !0    @    !     P    $         $  # &]F9@ .    ,     8"
+"    (    !          %    \"     $    !     0         0  $ ,     X    P    !@ "
+"   @    $          4    (     0         !         !          #@   $@    &    "
+"\"     0         !0    @    !    %@    $         $    !8   !X;'1O;VQS7W!O<W1G"
+"96YE<F%T:6]N   .    2     8    (    !          %    \"     $    4     0      "
+"   0    %    'AL5&]P3&5V96Q.971L:7-T1U5)      X    P    !@    @    $         "
+" 4    (     0    0    !         !  ! !62$1,#@   . %   &    \"     (         !"
+"0    @    !     0    $         !0 $ !,    !    0P$  'AI;&EN>&9A;6EL>0        "
+"!P87)T                    <W!E960                  '!A8VMA9V4               !"
+"S>6YT:&5S:7-?=&]O;       9&ER96-T;W)Y             '1E<W1B96YC:             !S"
+">7-C;&M?<&5R:6]D        8V]R95]G96YE<F%T:6]N     ')U;E]C;W)E9V5N          !E="
+"F%L7V9I96QD            8VQO8VM?;&]C             '-Y;G1H97-I<U]L86YG=6%G90!P;W"
+"-T9V5N97)A=&EO;E]F8VX <')E8V]M<&EL95]F8VX      &=E=&EM<&]R=&)L;V-K7V9C;@!S971"
+"T:6YG<U]F8VX                .    .     8    (    !          %    \"     $    "
+"'     0         0    !P   %9I<G1E>#0 #@   #@    &    \"     0         !0    @"
+"    !    \"     $         $     @   !X8S1V<W@S-0X    P    !@    @    $       "
+"   4    (     0    ,    !         !   P M,3  #@   #@    &    \"     0        "
+" !0    @    !    !0    $         $     4   !F9C8V.     X    P    !@    @    $"
+"          4    (     0    ,    !         !   P!84U0 #@   $     &    \"     0 "
+"        !0    @    !    \"@    $         $     H    N+VAW7V-O<VEM        #@  "
+" #     &    \"     0         !0    @    !     P    $         $  # &]F9@ .    "
+",     8    (    !          %    \"     $    \"     0         0  ( ,3    X   !"
+"(    !@    @    $          4    (     0   !@    !         !     8    06-C;W)D"
+":6YG('1O($)L;V-K($UA<VMS#@   #     &    \"     0         !0    @    !     P  "
+"  $         $  # &]F9@ .    ,     8    (    !          %    \"     $    !    "
+" 0         0  $ ,     X    X    !@    @    $          4    (     0    4    ! "
+"        !     %    1FEX960    .    ,     8    (    !          %    \"     $  "
+"  $     0         0  0 5DA$3 X   !0    !@    @    $          4    (     0   !"
+"X    !         !     >    ;65M96-?=C1L>'AX7VUB7W!O<W1G96YE<F%T:6]N   .    0  "
+"   8    (    !          %    \"     $    0     0         0    $    'AL2E1!1U!"
+"R94-O;7!I;&4.    2     8    (    !          %    \"     $    5     0         "
+"0    %0   'AL1V5T2'=C;W-I;4)L;V-K3F%M90    X   !(    !@    @    $          4 "
+"   (     0   !,    !         !     3    >&Q*5$%'6$9L;W=3971T:6YG<P      #@   "
+"- :   &    \"     (         !0    @    !     0    $         !0 $  P    !    &"
+"    '-H87)E9        &-O;7!I;&%T:6]N  X    X!0  !@    @    \"          4    ( "
+"    0    $    !          4 !  3     0   (4   !C;VUP:6QA=&EO;@          8V]M<&"
+"EL871I;VY?;'5T     '-I;75L:6YK7W!E<FEO9     !I;F-R7VYE=&QI<W0         =')I;5]"
+"V8FET<P           &1B;%]O=G)D              !D97!R96-A=&5D7V-O;G1R;VP     #@  "
+" #@    &    \"     0         !0    @    !    !P    $         $     <   !T87)G"
+"970T  X   #8 @  !@    @    \"          4    (     0    $    !          4 !  '"
+"     0    X   !K97ES    =F%L=65S    #@   %@!   &    \"     $         !0    @ "
+"   !    !     $         #@   $     &    \"     0         !0    @    !    \"P "
+"   $         $     L   !(1$P@3F5T;&ES=       #@   %     &    \"     0        "
+" !0    @    !    &0    $         $    !D   !)3E-)1TA4(#)64#<@1D<T-38@*$I404<I"
+"          X   !     !@    @    $          4    (     0    D    !         !   "
+"  )    0FET<W1R96%M          X   !     !@    @    $          4    (     0    "
+"\\    !         !     /    365M96-?5C1,6'AX7TU\"  X    H 0  !@    @    !     "
+"     4    (     0    0    !          X    X    !@    @    $          4    (  "
+"   0    <    !         !     '    =&%R9V5T,0 .    .     8    (    !          "
+"%    \"     $    '     0         0    !P   '1A<F=E=#( #@   #@    &    \"     "
+"0         !0    @    !    !P    $         $     <   !T87)G970S  X    X    !@ "
+"   @    $          4    (     0    <    !         !     '    =&%R9V5T-  .    "
+"0     8    (    !          %    \"     $    .     0         0    #@   #$O<WES"
+"=&5M7V-L;V-K   .    ,     8    (    !          %    \"     $    #     0      "
+"   0  , ;V9F  X   !(    !@    @    $          4    (     0   !<    !         "
+"!     7    179E<GEW:&5R92!I;B!3=6)3>7-T96T #@   $@    &    \"     0         !"
+"0    @    !    &     $         $    !@   !!8V-O<F1I;F<@=&\\@0FQO8VL@36%S:W,. "
+"   ,     8    (    !          %    \"     $    #     0         0  , ;V9F  X  "
+"  X%0  !@    @    \"          4    (     0    $    !          4 !  (     0   "
+"\"    !T87)G970Q '1A<F=E=#( =&%R9V5T,P!T87)G970T  X   ! !   !@    @    \"    "
+"      4    (     0    $    !          4 !  3     0   /<   !X:6QI;GAF86UI;'D  "
+"       <&%R=                    '-P965D                  !P86-K86=E          "
+"      <WEN=&AE<VES7W1O;VP      &1I<F5C=&]R>0            !T97-T8F5N8V@        "
+"     <WES8VQK7W!E<FEO9        &-O<F5?9V5N97)A=&EO;@    !R=6Y?8V]R96=E;@      "
+"    979A;%]F:65L9            &-L;V-K7VQO8P            !S>6YT:&5S:7-?;&%N9W5A9"
+"V4   X    X    !@    @    $          4    (     0    @    !         !     (  "
+"  5FER=&5X,E .    .     8    (    !          %    \"     $    &     0        "
+" 0    !@   'AC,G9P-P  #@   #     &    \"     0         !0    @    !     @    "
+"$         $  \" \"TW   .    .     8    (    !          %    \"     $    %    "
+" 0         0    !0   &9G-#4V    #@   #     &    \"     0         !0    @    !"
+"     P    $         $  # %A35  .    .     8    (    !          %    \"     $ "
+"   (     0         0    \"    \"XO;7E?:&1L#@   #     &    \"     0         !0"
+"    @    !     P    $         $  # &]F9@ .    ,     8    (    !          %   "
+" \"     $    \"     0         0  ( ,3    X   !(    !@    @    $          4   "
+" (     0   !@    !         !     8    06-C;W)D:6YG('1O($)L;V-K($UA<VMS#@   # "
+"    &    \"     0         !0    @    !     P    $         $  # &]F9@ .    ,  "
+"   8    (    !          %    \"     $    !     0         0  $ ,     X    P   "
+" !@    @    $          4    (     0    ,    !         !   P!V,3( #@   #     &"
+"    \"     0         !0    @    !    !     $         $  $ %9(1$P.    D 4   8 "
+"   (     @         %    \"     $    !     0         %  0 $P    $    = 0  >&EL"
+":6YX9F%M:6QY         '!A<G0                   !S<&5E9                   <&%C:"
+"V%G90               '-Y;G1H97-I<U]T;V]L      !D:7)E8W1O<GD             =&5S=&"
+")E;F-H             '-Y<V-L:U]P97)I;V0       !C;W)E7V=E;F5R871I;VX     <G5N7V-"
+"O<F5G96X          &5V86Q?9FEE;&0           !C;&]C:U]L;V,             <&]S=&=E"
+";F5R871I;VY?9F-N '!R96-O;7!I;&5?9F-N      !G971I;7!O<G1B;&]C:U]F8VX     #@   "
+"#@    &    \"     0         !0    @    !    \"     $         $     @   !6:7)T"
+"97@R4 X    X    !@    @    $          4    (     0    8    !         !     & "
+"   >&,R=G W   .    ,     8    (    !          %    \"     $    \"     0      "
+"   0  ( +34   X    X    !@    @    $          4    (     0    4    !         "
+"!     %    9F<T-38    .    ,     8    (    !          %    \"     $    #     "
+"0         0  , 6%-4  X   \"@    !@    @    $          4    (     0   '     ! "
+"        !    !P    0SHO37E?1&]C=6UE;G1S+TUY7T1E<VEG;G,O26YS:6=H=%]38V%L86)L95"
+"]3;VQN+UA$4U O075D:6]?4V%M<&QE7V5D:70O<VEM=6QI;FLO6%]&15-47S S+W-Y<V=E;E\\V,2"
+"]S>7-?9V5N7W)E<PX    P    !@    @    $          4    (     0    ,    !       "
+"  !   P!O9F8 #@   #     &    \"     0         !0    @    !     @    $        "
+" $  \" #$P   .    2     8    (    !          %    \"     $    8     0        "
+" 0    &    $%C8V]R9&EN9R!T;R!\";&]C:R!-87-K<PX    P    !@    @    $          "
+"4    (     0    ,    !         !   P!O9F8 #@   #     &    \"     0         !0"
+"    @    !     0    $         $  ! #     .    .     8    (    !          %   "
+" \"     $    %     0         0    !0   $9I>&5D    #@   %     &    \"     0   "
+"      !0    @    !    &P    $         $    !L   !I;G-I9VAT7S)V<#=?<&]S=&=E;F5"
+"R871I;VX       X   !     !@    @    $          4    (     0   !     !        "
+" !     0    >&Q*5$%'4')E0V]M<&EL90X   !(    !@    @    $          4    (     "
+"0   !4    !         !     5    >&Q'971(=V-O<VEM0FQO8VM.86UE    #@   ! %   &  "
+"  \"     (         !0    @    !     0    $         !0 $ !,    !    '0$  'AI;&"
+"EN>&9A;6EL>0        !P87)T                    <W!E960                  '!A8VM"
+"A9V4               !S>6YT:&5S:7-?=&]O;       9&ER96-T;W)Y             '1E<W1B"
+"96YC:             !S>7-C;&M?<&5R:6]D        8V]R95]G96YE<F%T:6]N     ')U;E]C;"
+"W)E9V5N          !E=F%L7V9I96QD            8VQO8VM?;&]C             '!O<W1G96"
+"YE<F%T:6]N7V9C;@!S971T:6YG<U]F8VX         <WEN=&AE<VES7VQA;F=U86=E      X    "
+"X    !@    @    $          4    (     0    @    !         !     (    5FER=&5X"
+",E .    .     8    (    !          %    \"     $    '     0         0    !P  "
+" 'AC,G9P,C  #@   #     &    \"     0         !0    @    !     @    $         "
+"$  \" \"TV   .    .     8    (    !          %    \"     $    &     0        "
+" 0    !@   &9F,3$U,@  #@   #     &    \"     0         !0    @    !     P    "
+"$         $  # %A35  .    0     8    (    !          %    \"     $    +     0"
+"         0    \"P   \"XO8FET<W1R96%M       .    ,     8    (    !          % "
+"   \"     $    #     0         0  , ;V9F  X    P    !@    @    $          4  "
+"  (     0    $    !         !   0 U    #@   $@    &    \"     0         !0   "
+" @    !    &     $         $    !@   !!8V-O<F1I;F<@=&\\@0FQO8VL@36%S:W,.    ,"
+"     8    (    !          %    \"     $    #     0         0  , ;V9F  X    P "
+"   !@    @    $          4    (     0    $    !         !   0 P    #@   #    "
+" &    \"     0         !0    @    !          $         $          .    2     "
+"8    (    !          %    \"     $    6     0         0    %@   'AL=&]O;'-?<&"
+"]S=&=E;F5R871I;VX   X   !(    !@    @    $          4    (     0   !0    !   "
+"      !     4    >&Q4;W!,979E;$YE=&QI<W1'54D     #@   #     &    \"     0    "
+"     !0    @    !    !     $         $  $ %9(1$P.    X 4   8    (     @      "
+"   %    \"     $    !     0         %  0 $P    $   !# 0  >&EL:6YX9F%M:6QY    "
+"     '!A<G0                   !S<&5E9                   <&%C:V%G90           "
+"    '-Y;G1H97-I<U]T;V]L      !D:7)E8W1O<GD             =&5S=&)E;F-H          "
+"   '-Y<V-L:U]P97)I;V0       !C;W)E7V=E;F5R871I;VX     <G5N7V-O<F5G96X        "
+"  &5V86Q?9FEE;&0           !C;&]C:U]L;V,             <WEN=&AE<VES7VQA;F=U86=E"
+" '!O<W1G96YE<F%T:6]N7V9C;@!P<F5C;VUP:6QE7V9C;@      9V5T:6UP;W)T8FQO8VM?9F-N "
+"'-E='1I;F=S7V9C;@                X    X    !@    @    $          4    (     0"
+"    <    !         !     '    5FER=&5X-  .    .     8    (    !          %   "
+" \"     $    (     0         0    \"    'AC-'9S>#,U#@   #     &    \"     0  "
+"       !0    @    !     P    $         $  # \"TQ,  .    .     8    (    !    "
+"      %    \"     $    %     0         0    !0   &9F-C8X    #@   #     &    "
+"\"     0         !0    @    !     P    $         $  # %A35  .    0     8    ("
+"    !          %    \"     $    *     0         0    \"@   \"XO:'=?8V]S:6T   "
+"     .    ,     8    (    !          %    \"     $    #     0         0  , ;V"
+"9F  X    P    !@    @    $          4    (     0    (    !         !   @ Q,  "
+" #@   $@    &    \"     0         !0    @    !    &     $         $    !@   !"
+"!8V-O<F1I;F<@=&\\@0FQO8VL@36%S:W,.    ,     8    (    !          %    \"     "
+"$    #     0         0  , ;V9F  X    P    !@    @    $          4    (     0 "
+"   $    !         !   0 P    #@   #@    &    \"     0         !0    @    !   "
+" !0    $         $     4   !&:7AE9     X    P    !@    @    $          4    ("
+"     0    0    !         !  ! !62$1,#@   %     &    \"     0         !0    @ "
+"   !    '@    $         $    !X   !M96UE8U]V-&QX>'A?;6)?<&]S=&=E;F5R871I;VX  "
+" X   !     !@    @    $          4    (     0   !     !         !     0    >&"
+"Q*5$%'4')E0V]M<&EL90X   !(    !@    @    $          4    (     0   !4    !   "
+"      !     5    >&Q'971(=V-O<VEM0FQO8VM.86UE    #@   $@    &    \"     0    "
+"     !0    @    !    $P    $         $    !,   !X;$I404=81FQO=U-E='1I;F=S    "
+"   "
+  }
+}

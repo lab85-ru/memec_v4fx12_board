@@ -1,0 +1,577 @@
+(edif test (edifVersion 2 0 0) (edifLevel 0) (keywordMap (keywordLevel 0))
+(status (written (timeStamp 2005 4 7 12 42 5)
+   (author "Xilinx, Inc.")
+   (program "Xilinx CORE Generator" (version "Xilinx CORE Generator 6.3.03i; Cores Update # 4"))))
+   (comment "                                                                                
+      This file is owned and controlled by Xilinx and must be used              
+      solely for design, simulation, implementation and creation of             
+      design files limited to Xilinx devices or technologies. Use               
+      with non-Xilinx devices or technologies is expressly prohibited           
+      and immediately terminates your license.                                  
+                                                                                
+      XILINX IS PROVIDING THIS DESIGN, CODE, OR INFORMATION 'AS IS'             
+      SOLELY FOR USE IN DEVELOPING PROGRAMS AND SOLUTIONS FOR                   
+      XILINX DEVICES.  BY PROVIDING THIS DESIGN, CODE, OR INFORMATION           
+      AS ONE POSSIBLE IMPLEMENTATION OF THIS FEATURE, APPLICATION               
+      OR STANDARD, XILINX IS MAKING NO REPRESENTATION THAT THIS                 
+      IMPLEMENTATION IS FREE FROM ANY CLAIMS OF INFRINGEMENT,                   
+      AND YOU ARE RESPONSIBLE FOR OBTAINING ANY RIGHTS YOU MAY REQUIRE          
+      FOR YOUR IMPLEMENTATION.  XILINX EXPRESSLY DISCLAIMS ANY                  
+      WARRANTY WHATSOEVER WITH RESPECT TO THE ADEQUACY OF THE                   
+      IMPLEMENTATION, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OR            
+      REPRESENTATIONS THAT THIS IMPLEMENTATION IS FREE FROM CLAIMS OF           
+      INFRINGEMENT, IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS           
+      FOR A PARTICULAR PURPOSE.                                                 
+                                                                                
+      Xilinx products are not intended for use in life support                  
+      appliances, devices, or systems. Use in such applications are             
+      expressly prohibited.                                                     
+                                                                                
+      (c) Copyright 1995-2004 Xilinx, Inc.                                      
+      All rights reserved.                                                      
+                                                                                
+   ")
+   (comment "Core parameters: ")
+       (comment "c_has_bypass_with_cin = false ")
+       (comment "c_has_sclr = true ")
+       (comment "c_sync_priority = 1 ")
+       (comment "c_has_b_out = false ")
+       (comment "c_has_aset = false ")
+       (comment "c_has_s = false ")
+       (comment "InstanceName = accumulator_spartan3_7_0_2c941b68774eb9ea ")
+       (comment "c_family = spartan3 ")
+       (comment "c_bypass_enable = false ")
+       (comment "c_b_constant = false ")
+       (comment "c_has_ovfl = false ")
+       (comment "c_high_bit = 7 ")
+       (comment "c_sinit_val = 0 ")
+       (comment "c_has_bypass = false ")
+       (comment "c_pipe_stages = 0 ")
+       (comment "c_has_sset = false ")
+       (comment "c_has_ainit = false ")
+       (comment "c_has_q_c_out = false ")
+       (comment "c_b_type = 1 ")
+       (comment "c_has_add = false ")
+       (comment "c_has_sinit = false ")
+       (comment "c_has_b_in = false ")
+       (comment "c_has_b_signed = false ")
+       (comment "c_bypass_low = false ")
+       (comment "c_enable_rlocs = false ")
+       (comment "c_b_value = 0000 ")
+       (comment "c_add_mode = 0 ")
+       (comment "c_has_aclr = false ")
+       (comment "c_out_width = 8 ")
+       (comment "c_ainit_val = 0000 ")
+       (comment "c_saturate = false ")
+       (comment "c_low_bit = 0 ")
+       (comment "c_has_q_ovfl = false ")
+       (comment "c_has_q_b_out = false ")
+       (comment "c_has_c_out = false ")
+       (comment "c_b_width = 6 ")
+       (comment "c_scale = 0 ")
+       (comment "c_sync_enable = 0 ")
+       (comment "c_has_ce = true ")
+       (comment "c_has_c_in = false ")
+   (external xilinxun (edifLevel 0)
+      (technology (numberDefinition))
+       (cell VCC (cellType GENERIC)
+           (view view_1 (viewType NETLIST)
+               (interface
+                   (port P (direction OUTPUT))
+               )
+           )
+       )
+       (cell GND (cellType GENERIC)
+           (view view_1 (viewType NETLIST)
+               (interface
+                   (port G (direction OUTPUT))
+               )
+           )
+       )
+       (cell FDRE (cellType GENERIC)
+           (view view_1 (viewType NETLIST)
+               (interface
+                   (port D (direction INPUT))
+                   (port C (direction INPUT))
+                   (port CE (direction INPUT))
+                   (port R (direction INPUT))
+                   (port Q (direction OUTPUT))
+               )
+           )
+       )
+       (cell LUT4 (cellType GENERIC)
+           (view view_1 (viewType NETLIST)
+               (interface
+                   (port I0 (direction INPUT))
+                   (port I1 (direction INPUT))
+                   (port I2 (direction INPUT))
+                   (port I3 (direction INPUT))
+                   (port O (direction OUTPUT))
+               )
+           )
+       )
+       (cell MUXCY (cellType GENERIC)
+           (view view_1 (viewType NETLIST)
+               (interface
+                   (port DI (direction INPUT))
+                   (port CI (direction INPUT))
+                   (port S (direction INPUT))
+                   (port O (direction OUTPUT))
+               )
+           )
+       )
+       (cell XORCY (cellType GENERIC)
+           (view view_1 (viewType NETLIST)
+               (interface
+                   (port LI (direction INPUT))
+                   (port CI (direction INPUT))
+                   (port O (direction OUTPUT))
+               )
+           )
+       )
+   )
+(library test_lib (edifLevel 0) (technology (numberDefinition (scale 1 (E 1 -12) (unit Time))))
+(cell accumulator_spartan3_7_0_2c941b68774eb9ea
+ (cellType GENERIC) (view view_1 (viewType NETLIST)
+  (interface
+   (port ( rename B_0_ "B(0)") (direction INPUT))
+   (port ( rename B_1_ "B(1)") (direction INPUT))
+   (port ( rename B_2_ "B(2)") (direction INPUT))
+   (port ( rename B_3_ "B(3)") (direction INPUT))
+   (port ( rename B_4_ "B(4)") (direction INPUT))
+   (port ( rename B_5_ "B(5)") (direction INPUT))
+   (port ( rename CLK "CLK") (direction INPUT))
+   (port ( rename CE "CE") (direction INPUT))
+   (port ( rename SCLR "SCLR") (direction INPUT))
+   (port ( rename Q_0_ "Q(0)") (direction OUTPUT))
+   (port ( rename Q_1_ "Q(1)") (direction OUTPUT))
+   (port ( rename Q_2_ "Q(2)") (direction OUTPUT))
+   (port ( rename Q_3_ "Q(3)") (direction OUTPUT))
+   (port ( rename Q_4_ "Q(4)") (direction OUTPUT))
+   (port ( rename Q_5_ "Q(5)") (direction OUTPUT))
+   (port ( rename Q_6_ "Q(6)") (direction OUTPUT))
+   (port ( rename Q_7_ "Q(7)") (direction OUTPUT))
+   )
+  (contents
+   (instance VCC (viewRef view_1 (cellRef VCC  (libraryRef xilinxun))))
+   (instance GND (viewRef view_1 (cellRef GND  (libraryRef xilinxun))))
+   (instance BU6
+      (viewRef view_1 (cellRef LUT4 (libraryRef xilinxun)))
+      (property INIT (string "6666"))
+   )
+   (instance BU7
+      (viewRef view_1 (cellRef MUXCY (libraryRef xilinxun)))
+   )
+   (instance BU8
+      (viewRef view_1 (cellRef XORCY (libraryRef xilinxun)))
+   )
+   (instance BU10
+      (viewRef view_1 (cellRef FDRE (libraryRef xilinxun)))
+   )
+   (instance BU12
+      (viewRef view_1 (cellRef LUT4 (libraryRef xilinxun)))
+      (property INIT (string "6666"))
+   )
+   (instance BU13
+      (viewRef view_1 (cellRef MUXCY (libraryRef xilinxun)))
+   )
+   (instance BU14
+      (viewRef view_1 (cellRef XORCY (libraryRef xilinxun)))
+   )
+   (instance BU16
+      (viewRef view_1 (cellRef FDRE (libraryRef xilinxun)))
+   )
+   (instance BU18
+      (viewRef view_1 (cellRef LUT4 (libraryRef xilinxun)))
+      (property INIT (string "6666"))
+   )
+   (instance BU19
+      (viewRef view_1 (cellRef MUXCY (libraryRef xilinxun)))
+   )
+   (instance BU20
+      (viewRef view_1 (cellRef XORCY (libraryRef xilinxun)))
+   )
+   (instance BU22
+      (viewRef view_1 (cellRef FDRE (libraryRef xilinxun)))
+   )
+   (instance BU24
+      (viewRef view_1 (cellRef LUT4 (libraryRef xilinxun)))
+      (property INIT (string "6666"))
+   )
+   (instance BU25
+      (viewRef view_1 (cellRef MUXCY (libraryRef xilinxun)))
+   )
+   (instance BU26
+      (viewRef view_1 (cellRef XORCY (libraryRef xilinxun)))
+   )
+   (instance BU28
+      (viewRef view_1 (cellRef FDRE (libraryRef xilinxun)))
+   )
+   (instance BU30
+      (viewRef view_1 (cellRef LUT4 (libraryRef xilinxun)))
+      (property INIT (string "6666"))
+   )
+   (instance BU31
+      (viewRef view_1 (cellRef MUXCY (libraryRef xilinxun)))
+   )
+   (instance BU32
+      (viewRef view_1 (cellRef XORCY (libraryRef xilinxun)))
+   )
+   (instance BU34
+      (viewRef view_1 (cellRef FDRE (libraryRef xilinxun)))
+   )
+   (instance BU36
+      (viewRef view_1 (cellRef LUT4 (libraryRef xilinxun)))
+      (property INIT (string "6666"))
+   )
+   (instance BU37
+      (viewRef view_1 (cellRef MUXCY (libraryRef xilinxun)))
+   )
+   (instance BU38
+      (viewRef view_1 (cellRef XORCY (libraryRef xilinxun)))
+   )
+   (instance BU40
+      (viewRef view_1 (cellRef FDRE (libraryRef xilinxun)))
+   )
+   (instance BU42
+      (viewRef view_1 (cellRef LUT4 (libraryRef xilinxun)))
+      (property INIT (string "aaaa"))
+   )
+   (instance BU43
+      (viewRef view_1 (cellRef MUXCY (libraryRef xilinxun)))
+   )
+   (instance BU44
+      (viewRef view_1 (cellRef XORCY (libraryRef xilinxun)))
+   )
+   (instance BU46
+      (viewRef view_1 (cellRef FDRE (libraryRef xilinxun)))
+   )
+   (instance BU48
+      (viewRef view_1 (cellRef LUT4 (libraryRef xilinxun)))
+      (property INIT (string "aaaa"))
+   )
+   (instance BU49
+      (viewRef view_1 (cellRef XORCY (libraryRef xilinxun)))
+   )
+   (instance BU51
+      (viewRef view_1 (cellRef FDRE (libraryRef xilinxun)))
+   )
+   (net N0
+    (joined
+      (portRef G (instanceRef GND))
+      (portRef CI (instanceRef BU7))
+      (portRef CI (instanceRef BU8))
+      (portRef I2 (instanceRef BU6))
+      (portRef I3 (instanceRef BU6))
+      (portRef I2 (instanceRef BU12))
+      (portRef I3 (instanceRef BU12))
+      (portRef I2 (instanceRef BU18))
+      (portRef I3 (instanceRef BU18))
+      (portRef I2 (instanceRef BU24))
+      (portRef I3 (instanceRef BU24))
+      (portRef I2 (instanceRef BU30))
+      (portRef I3 (instanceRef BU30))
+      (portRef I2 (instanceRef BU36))
+      (portRef I3 (instanceRef BU36))
+      (portRef I1 (instanceRef BU42))
+      (portRef I2 (instanceRef BU42))
+      (portRef I3 (instanceRef BU42))
+      (portRef I1 (instanceRef BU48))
+      (portRef I2 (instanceRef BU48))
+      (portRef I3 (instanceRef BU48))
+    )
+   )
+   (net (rename N10 "Q(0)")
+    (joined
+      (portRef Q_0_)
+      (portRef DI (instanceRef BU7))
+      (portRef I0 (instanceRef BU6))
+      (portRef Q (instanceRef BU10))
+    )
+   )
+   (net (rename N11 "Q(1)")
+    (joined
+      (portRef Q_1_)
+      (portRef DI (instanceRef BU13))
+      (portRef I0 (instanceRef BU12))
+      (portRef Q (instanceRef BU16))
+    )
+   )
+   (net (rename N12 "Q(2)")
+    (joined
+      (portRef Q_2_)
+      (portRef DI (instanceRef BU19))
+      (portRef I0 (instanceRef BU18))
+      (portRef Q (instanceRef BU22))
+    )
+   )
+   (net (rename N13 "Q(3)")
+    (joined
+      (portRef Q_3_)
+      (portRef DI (instanceRef BU25))
+      (portRef I0 (instanceRef BU24))
+      (portRef Q (instanceRef BU28))
+    )
+   )
+   (net (rename N14 "Q(4)")
+    (joined
+      (portRef Q_4_)
+      (portRef DI (instanceRef BU31))
+      (portRef I0 (instanceRef BU30))
+      (portRef Q (instanceRef BU34))
+    )
+   )
+   (net (rename N15 "Q(5)")
+    (joined
+      (portRef Q_5_)
+      (portRef DI (instanceRef BU37))
+      (portRef I0 (instanceRef BU36))
+      (portRef Q (instanceRef BU40))
+    )
+   )
+   (net (rename N16 "Q(6)")
+    (joined
+      (portRef Q_6_)
+      (portRef DI (instanceRef BU43))
+      (portRef I0 (instanceRef BU42))
+      (portRef Q (instanceRef BU46))
+    )
+   )
+   (net (rename N17 "Q(7)")
+    (joined
+      (portRef Q_7_)
+      (portRef I0 (instanceRef BU48))
+      (portRef Q (instanceRef BU51))
+    )
+   )
+   (net (rename N43 "B(0)")
+    (joined
+      (portRef B_0_)
+      (portRef I1 (instanceRef BU6))
+    )
+   )
+   (net (rename N44 "B(1)")
+    (joined
+      (portRef B_1_)
+      (portRef I1 (instanceRef BU12))
+    )
+   )
+   (net (rename N45 "B(2)")
+    (joined
+      (portRef B_2_)
+      (portRef I1 (instanceRef BU18))
+    )
+   )
+   (net (rename N46 "B(3)")
+    (joined
+      (portRef B_3_)
+      (portRef I1 (instanceRef BU24))
+    )
+   )
+   (net (rename N47 "B(4)")
+    (joined
+      (portRef B_4_)
+      (portRef I1 (instanceRef BU30))
+    )
+   )
+   (net (rename N48 "B(5)")
+    (joined
+      (portRef B_5_)
+      (portRef I1 (instanceRef BU36))
+    )
+   )
+   (net (rename N57 "CLK")
+    (joined
+      (portRef CLK)
+      (portRef C (instanceRef BU10))
+      (portRef C (instanceRef BU16))
+      (portRef C (instanceRef BU22))
+      (portRef C (instanceRef BU28))
+      (portRef C (instanceRef BU34))
+      (portRef C (instanceRef BU40))
+      (portRef C (instanceRef BU46))
+      (portRef C (instanceRef BU51))
+    )
+   )
+   (net (rename N58 "CE")
+    (joined
+      (portRef CE)
+      (portRef CE (instanceRef BU10))
+      (portRef CE (instanceRef BU16))
+      (portRef CE (instanceRef BU22))
+      (portRef CE (instanceRef BU28))
+      (portRef CE (instanceRef BU34))
+      (portRef CE (instanceRef BU40))
+      (portRef CE (instanceRef BU46))
+      (portRef CE (instanceRef BU51))
+    )
+   )
+   (net (rename N59 "SCLR")
+    (joined
+      (portRef SCLR)
+      (portRef R (instanceRef BU10))
+      (portRef R (instanceRef BU16))
+      (portRef R (instanceRef BU22))
+      (portRef R (instanceRef BU28))
+      (portRef R (instanceRef BU34))
+      (portRef R (instanceRef BU40))
+      (portRef R (instanceRef BU46))
+      (portRef R (instanceRef BU51))
+    )
+   )
+   (net N60
+    (joined
+      (portRef O (instanceRef BU8))
+      (portRef D (instanceRef BU10))
+    )
+   )
+   (net N61
+    (joined
+      (portRef O (instanceRef BU14))
+      (portRef D (instanceRef BU16))
+    )
+   )
+   (net N62
+    (joined
+      (portRef O (instanceRef BU20))
+      (portRef D (instanceRef BU22))
+    )
+   )
+   (net N63
+    (joined
+      (portRef O (instanceRef BU26))
+      (portRef D (instanceRef BU28))
+    )
+   )
+   (net N64
+    (joined
+      (portRef O (instanceRef BU32))
+      (portRef D (instanceRef BU34))
+    )
+   )
+   (net N65
+    (joined
+      (portRef O (instanceRef BU38))
+      (portRef D (instanceRef BU40))
+    )
+   )
+   (net N66
+    (joined
+      (portRef O (instanceRef BU44))
+      (portRef D (instanceRef BU46))
+    )
+   )
+   (net N67
+    (joined
+      (portRef O (instanceRef BU49))
+      (portRef D (instanceRef BU51))
+    )
+   )
+   (net N68
+    (joined
+      (portRef S (instanceRef BU7))
+      (portRef LI (instanceRef BU8))
+      (portRef O (instanceRef BU6))
+    )
+   )
+   (net N71
+    (joined
+      (portRef O (instanceRef BU7))
+      (portRef CI (instanceRef BU13))
+      (portRef CI (instanceRef BU14))
+    )
+   )
+   (net N74
+    (joined
+      (portRef S (instanceRef BU13))
+      (portRef LI (instanceRef BU14))
+      (portRef O (instanceRef BU12))
+    )
+   )
+   (net N77
+    (joined
+      (portRef O (instanceRef BU13))
+      (portRef CI (instanceRef BU19))
+      (portRef CI (instanceRef BU20))
+    )
+   )
+   (net N80
+    (joined
+      (portRef S (instanceRef BU19))
+      (portRef LI (instanceRef BU20))
+      (portRef O (instanceRef BU18))
+    )
+   )
+   (net N83
+    (joined
+      (portRef O (instanceRef BU19))
+      (portRef CI (instanceRef BU25))
+      (portRef CI (instanceRef BU26))
+    )
+   )
+   (net N86
+    (joined
+      (portRef S (instanceRef BU25))
+      (portRef LI (instanceRef BU26))
+      (portRef O (instanceRef BU24))
+    )
+   )
+   (net N89
+    (joined
+      (portRef O (instanceRef BU25))
+      (portRef CI (instanceRef BU31))
+      (portRef CI (instanceRef BU32))
+    )
+   )
+   (net N92
+    (joined
+      (portRef S (instanceRef BU31))
+      (portRef LI (instanceRef BU32))
+      (portRef O (instanceRef BU30))
+    )
+   )
+   (net N95
+    (joined
+      (portRef O (instanceRef BU31))
+      (portRef CI (instanceRef BU37))
+      (portRef CI (instanceRef BU38))
+    )
+   )
+   (net N98
+    (joined
+      (portRef S (instanceRef BU37))
+      (portRef LI (instanceRef BU38))
+      (portRef O (instanceRef BU36))
+    )
+   )
+   (net N101
+    (joined
+      (portRef O (instanceRef BU37))
+      (portRef CI (instanceRef BU43))
+      (portRef CI (instanceRef BU44))
+    )
+   )
+   (net N104
+    (joined
+      (portRef S (instanceRef BU43))
+      (portRef LI (instanceRef BU44))
+      (portRef O (instanceRef BU42))
+    )
+   )
+   (net N106
+    (joined
+      (portRef O (instanceRef BU43))
+      (portRef CI (instanceRef BU49))
+    )
+   )
+   (net N109
+    (joined
+      (portRef LI (instanceRef BU49))
+      (portRef O (instanceRef BU48))
+    )
+   )
+))))
+(design accumulator_spartan3_7_0_2c941b68774eb9ea (cellRef accumulator_spartan3_7_0_2c941b68774eb9ea (libraryRef test_lib))
+  (property X_CORE_INFO (string "C_ACCUM_V7_0, Coregen 6.3.03i_ip4"))
+  (property PART (string "XC3S5000-4-fg900") (owner "Xilinx")))
+)

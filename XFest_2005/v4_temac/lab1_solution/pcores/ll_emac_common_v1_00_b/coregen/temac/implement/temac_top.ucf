@@ -1,0 +1,140 @@
+ 
+# Set the part type to: 4vlx15ff668-10 if Virtex4, 3s4000fg900-5 if Spartan3, 2v1000fg456-4 if Virtex2, xc2vp7-ff896-5 if Virtex2P
+CONFIG PART = 2vp7-ff896-5 ;
+
+############################################################
+# Reset path constraints                                   #
+#  These constraints add a measure of protection against   #
+#  metastability and skew in the reset nets.               #
+############################################################
+NET "trimac_core?BU2?U0?TRIMAC_INST?SYNC_RX_RESET_I_RESET_OUT*" MAXDELAY = 6100 ps;
+NET "trimac_core?BU2?U0?TRIMAC_INST?SYNC_TX_RESET_I_RESET_OUT*" MAXDELAY = 6100 ps;
+NET "trimac_core?BU2?U0?TRIMAC_INST?SYNC_GMII_MII_RX_RESET_I_RESET_OUT*" MAXDELAY = 6100 ps;
+NET "trimac_core?BU2?U0?TRIMAC_INST?SYNC_GMII_MII_TX_RESET_I_RESET_OUT*" MAXDELAY = 6100 ps;
+NET "trimac_core?BU2?U0?TRIMAC_INST?SYNC_MGMT_RESET_HOST_I_RESET_OUT*" MAXDELAY = 6100 ps;
+
+############################################################
+# External GMII Constraints                                #
+############################################################
+
+# GMII Transmitter Constraints:  place flip-flops in IOB   
+INST "gmii_txd_reg*"    IOB = true;
+INST "gmii_tx_en_reg"   IOB = true;
+INST "gmii_tx_er_reg"   IOB = true;
+
+
+# GMII Receiver Constraints:  place flip-flops in IOB      
+INST "gmii_rxd_reg*"    IOB = true;
+INST "gmii_rx_dv_reg"   IOB = true;
+INST "gmii_rx_er_reg"   IOB = true;
+
+# GMII IOSTANDARD Constraints: the LVTTL I/O Standard is the           
+# default for Spartan2E, VirtexE and Virtex2 devices: the     
+# following constraints may be added without harm.  LVTTL is 
+# not the default I/O Standard for Virtex4, Virtex2Pro and  
+# Spartan3 devices: use the following constraints with the
+# device IO Banking rules.                                                  
+
+INST "gmii_txd<?>"     IOSTANDARD = LVTTL;
+INST "gmii_tx_en"      IOSTANDARD = LVTTL;
+INST "gmii_tx_er"      IOSTANDARD = LVTTL;
+
+INST "gmii_rxd<?>"     IOSTANDARD = LVTTL;
+INST "gmii_rx_dv"      IOSTANDARD = LVTTL;
+INST "gmii_rx_er"      IOSTANDARD = LVTTL;
+
+INST "gmii_tx_clk"     IOSTANDARD = LVTTL;
+INST "gmii_rx_clk"     IOSTANDARD = LVTTL;
+
+INST "gmii_txd<?>" SLEW = FAST;
+INST "gmii_tx_en"  SLEW = FAST;
+INST "gmii_tx_er"  SLEW = FAST;
+INST "gmii_tx_clk" SLEW = FAST;
+
+
+############################################################
+# Clock period Constraints                                 #
+############################################################
+# Receiver clock period constraints: please do not relax
+NET "gmii_rx_clk*" TNM_NET = "clk_rx";
+TIMEGRP "rx_clock"         = "clk_rx";
+TIMESPEC "TS_rx_clk"       = PERIOD "rx_clock" 8000 ps HIGH 50 %;
+
+NET "rx_clk_int" TNM_NET   = "clk_rx_core";
+TIMEGRP "rx_clock_core"    = "clk_rx_core";
+TIMESPEC "TS_rx_clk_core"  = PERIOD "rx_clock_core" 8000 ps HIGH 50 %;
+
+# Transmitter clock period constraints: please do not relax
+NET "gtx_clk*" TNM_NET      = "clk_tx";
+TIMEGRP "tx_clock"         = "clk_tx";
+TIMESPEC "TS_tx_clk"       = PERIOD "tx_clock" 8000 ps HIGH 50 %;
+
+NET "tx_gmii_mii_clk*" TNM_NET = "clk_tx_gmii";
+TIMEGRP "tx_clock_gmii"        = "clk_tx_gmii";
+TIMESPEC "TS_tx_clk_gmii"      = PERIOD "tx_clock_gmii" 8000 ps HIGH 50 %;
+
+NET "tx_clk_int" TNM_NET  = "clk_tx_core";
+TIMEGRP "tx_clock_core"   = "clk_tx_core";
+TIMESPEC "TS_tx_clk_core" = PERIOD "tx_clock_core" 8000 ps HIGH 50 %;
+
+
+# Management Clock period constraints: relax as required
+NET "host_clk" TNM_NET    = "host_clk";
+TIMEGRP "host"            = "host_clk" EXCEPT "mdio_logic";
+TIMESPEC "TS_host_clk"    = PERIOD "host" 10000 ps HIGH 50 %;
+
+
+############################################################
+# Crossing of Clock Domain Constraints: please do not edit #
+############################################################
+# Flow Control logic reclocking
+INST "trimac_core?BU2?U0?TRIMAC_INST?FLOW_RX_PAUSE_GOOD_FRAME_TO_TX"   TNM="flow_rx_to_tx";
+INST "trimac_core?BU2?U0?TRIMAC_INST?FLOW_RX_PAUSE_PAUSE_REQ_TO_TX"    TNM="flow_rx_to_tx";
+INST "trimac_core?BU2?U0?TRIMAC_INST?FLOW_RX_PAUSE_PAUSE_VALUE_TO_TX*" TNM="flow_rx_to_tx";
+# TIMESPEC "TS_flow_rx_to_tx" = FROM "flow_rx_to_tx" TO "tx_clock" 8000 ps; 
+
+# Configuration Register reclocking
+INST "trimac_core?BU2?U0?TRIMAC_INST?MANAGEN_CONF_RX0_OUT*"            TNM="config_to_rx";
+INST "trimac_core?BU2?U0?TRIMAC_INST?MANAGEN_CONF_RX1_OUT*"            TNM="config_to_rx";
+INST "trimac_core?BU2?U0?TRIMAC_INST?MANAGEN_CONF_FC_OUT_29"           TNM="config_to_rx";
+TIMESPEC "TS_config_to_rx" = FROM "config_to_rx" TO "rx_clock" TIG; 
+
+INST "trimac_core?BU2?U0?TRIMAC_INST?MANAGEN_CONF_TX_OUT*"             TNM="config_to_tx";
+INST "trimac_core?BU2?U0?TRIMAC_INST?MANAGEN_CONF_FC_OUT_30"           TNM="config_to_tx";
+TIMESPEC "TS_config_to_tx" = FROM "config_to_tx" TO "tx_clock" TIG; 
+
+############################################################
+# MDIO Constraints: please do not edit                     #
+############################################################
+
+# Place the MDIO logic in it's own timing groups
+INST "trimac_core?BU2?U0?TRIMAC_INST?MANAGEN_PHY_ENABLE_REG"    TNM = "mdc_rising";
+INST "trimac_core?BU2?U0?TRIMAC_INST?MANAGEN_PHY_READY_INT"     TNM = "mdc_rising";
+INST "trimac_core?BU2?U0?TRIMAC_INST?MANAGEN_PHY_STATE_COUNT*"  TNM = FFS "mdc_rising";
+INST "trimac_core?BU2?U0?TRIMAC_INST?MANAGEN_PHY_MDIO_TRISTATE" TNM = "mdc_falling";
+INST "trimac_core?BU2?U0?TRIMAC_INST?MANAGEN_PHY_MDIO_OUT"      TNM = "mdc_falling";
+TIMEGRP "mdio_logic" = "mdc_rising" "mdc_falling";
+
+TIMESPEC "TS_mdio1" = PERIOD "mdio_logic" 400 ns;
+TIMESPEC "TS_mdio2" = FROM "mdc_rising" TO "mdc_falling" 200 ns; 
+
+
+############################################################
+# NOTE: The transmitter and receiver statistic vectors are #
+# routed to IOB's in this design example only to enable    #
+# them to be viewed from the demonstration testbench. In a # 
+# real design it is expected that they will either be left #
+# unconnected or used internally within the FPGA to        #
+# generate further statistical counters.                   #
+############################################################
+
+INST rx_statistics_valid_reg   IOB = true;
+INST rx_statistics_vector_reg* IOB = true;
+INST tx_statistics_valid_reg   IOB = true;
+INST tx_statistics_vector_reg* IOB = true;
+
+
+
+
+
+

@@ -1,0 +1,23 @@
+microblaze_0
+GAME_SOURCES = Game/src/bsp.c Game/src/myApp.c uCOS-II-MicroBlaze/os_cpu_a.s uCOS-II-MicroBlaze/os_cpu_c.c uCOS-II-MicroBlaze/os_dbg.c 
+GAME_HEADERS = Game/src/bsp.h Game/src/includes.h Game/src/os_cfg.h 
+GAME_CC = mb-gcc
+GAME_CC_SIZE = mb-size
+GAME_CC_OPT = -O2
+GAME_CFLAGS = 
+GAME_CC_SEARCH = # -B
+GAME_LIBPATH = -L./microblaze_0/lib/ # -L
+GAME_INCLUDES = -I./microblaze_0/include/  -IGame/src/   -IUCOS-II -IUCOS-II-Microblaze 
+GAME_LFLAGS = # -l
+GAME_CC_PREPROC_FLAG = # -Wp,
+GAME_CC_ASM_FLAG = # -Wa,
+GAME_CC_LINKER_FLAG =   -Wl,uCOS-II/micrium.a 
+GAME_LINKER_SCRIPT = 
+GAME_CC_DEBUG_FLAG =  -g 
+GAME_CC_GLOBPTR_FLAG= # -mxl-gp-opt
+GAME_MODE = executable
+GAME_LIBG_OPT = -$(GAME_MODE) microblaze_0
+GAME_CC_SOFTMUL_FLAG= -mno-xl-soft-mul 
+GAME_CC_START_ADDR_FLAG=  # -Wl,-defsym -Wl,_TEXT_START_ADDR=
+GAME_CC_STACK_SIZE_FLAG=  # -Wl,-defsym -Wl,_STACK_SIZE=
+                  $(GAME_CC_SOFTMUL_FLAG)  \

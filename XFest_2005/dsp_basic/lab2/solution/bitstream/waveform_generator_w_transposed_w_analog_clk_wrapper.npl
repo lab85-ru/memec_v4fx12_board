@@ -1,0 +1,32 @@
+JDF G
+//
+// Created by System Generator v6.3.p04    Sun Apr 10 00:48:24 2005
+//
+// Note: This file is produced automatically, and will be overwritten the next
+// time you press "Generate" in System Generator.
+//
+PROJECT waveform_generator_w_transposed_w_analog_clk_wrapper
+DESIGN waveform_generator_w_transposed_w_analog_clk_wrapper Normal
+DEVFAM spartan3
+DEVFAMTIME 0
+DEVICE xc3s400
+DEVICETIME 0
+DEVPKG pq208
+DEVPKGTIME 0
+DEVSPEED -4
+DEVSPEEDTIME 0
+DEVTOPLEVELMODULETYPE HDL
+DEVGENERATEDSIMULATIONMODEL VHDL
+DEVSYNTHESISTOOL XST (VHDL/Verilog)
+SYNTHESISTOOLTIME 0
+SOURCE conv_pkg.vhd
+SOURCE waveform_generator_w_transposed_w_analog_files.vhd
+SOURCE waveform_generator_w_transposed_w_analog_clk_wrapper.vhd
+[STRATEGY-LIST]
+Normal=True, 0
+[Normal]
+NetlistDoNotWriteNcf=leovhd, spartan3, VHDL.t_synthesize, 0, True
+p_xstWriteTimingConstraints=xstvhd, spartan3, Schematic.t_synthesize, 0, True
+p_xstBusDelimiter=xstvhd, virtex2, VHDL.t_synthesize, 0, ()
+xilxMapPackRegInto=xstvhd, spartan3, Implementation.t_placeAndRouteDes, 0, For Inputs and Outputs
+_SynthConstraintsFile=xstvhd, spartan3, Synthesis.t_synthesize, 0, .\waveform_generator_w_transposed_w_analog_clk_wrapper.xcf

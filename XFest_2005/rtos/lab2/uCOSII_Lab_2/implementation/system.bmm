@@ -1,0 +1,38 @@
+// File: C:\Projects_2005\XFest2005\Spring\workshops\2005\xfest\rtos\lab1\uCOSII_Lab_1\implementation\system.bmm
+
+ADDRESS_BLOCK lmb_bram RAMB16 [0x00000000:0x0000ffff]
+	BUS_BLOCK
+	lmb_bram/lmb_bram/ramb16_s1_s1_0 [31:31] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_1 [30:30] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_2 [29:29] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_3 [28:28] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_4 [27:27] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_5 [26:26] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_6 [25:25] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_7 [24:24] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_8 [23:23] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_9 [22:22] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_10 [21:21] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_11 [20:20] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_12 [19:19] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_13 [18:18] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_14 [17:17] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_15 [16:16] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_16 [15:15] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_17 [14:14] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_18 [13:13] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_19 [12:12] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_20 [11:11] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_21 [10:10] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_22 [9:9] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_23 [8:8] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_24 [7:7] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_25 [6:6] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_26 [5:5] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_27 [4:4] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_28 [3:3] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_29 [2:2] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_30 [1:1] ;
+	lmb_bram/lmb_bram/ramb16_s1_s1_31 [0:0] ;
+	END_BUS_BLOCK;
+END_ADDRESS_BLOCK;

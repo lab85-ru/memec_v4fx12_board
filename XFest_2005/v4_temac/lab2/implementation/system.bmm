@@ -1,0 +1,22 @@
+// File: C:\workshops\2005\xfest\v4_temac\lab2\implementation\system.bmm
+
+ADDRESS_BLOCK plb_bram_if_cntlr_1_bram RAMB16 [0xffff8000:0xffffffff]
+	BUS_BLOCK
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_0 [63:60] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_1 [59:56] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_2 [55:52] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_3 [51:48] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_4 [47:44] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_5 [43:40] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_6 [39:36] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_7 [35:32] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_8 [31:28] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_9 [27:24] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_10 [23:20] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_11 [19:16] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_12 [15:12] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_13 [11:8] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_14 [7:4] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_15 [3:0] ;
+	END_BUS_BLOCK;
+END_ADDRESS_BLOCK;

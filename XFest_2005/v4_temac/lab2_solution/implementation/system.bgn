@@ -1,0 +1,390 @@
+Release 7.1i - Bitgen H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+Loading device for application Rf_Device from file '4vfx12.nph' in environment
+c:/Xilinx_71.
+   "system" is an NCD, version 3.1, device xc4vfx12, package ff668, speed -10
+This design is using the default stepping level (major silicon revision) for
+this device (0). Unless your design is targeted at devices of this stepping
+level, it is recommended that you explicitly specify the stepping level of the
+parts you will be using. This will allow the tools to take advantage of any
+available performance and functional enhancements for this device. The latest
+stepping level for this device is '1'. Additional information on "stepping
+level" is available at support.xilinx.com.
+Opened constraints file system.pcf.
+
+Tue Apr 05 13:43:39 2005
+
+c:\Xilinx_71\bin\nt\bitgen.exe -w -g ConfigRate:4 -g CclkPin:PULLUP -g TdoPin:PULLNONE -g M1Pin:PULLDOWN -g DonePin:PULLUP -g DriveDone:No -g StartUpClk:JTAGCLK -g DONE_cycle:4 -g GTS_cycle:5 -g M0Pin:PULLUP -g M2Pin:PULLUP -g ProgPin:PULLUP -g TckPin:PULLUP -g TdiPin:PULLUP -g TmsPin:PULLUP -g DonePipe:No -g GWE_cycle:6 -g LCK_cycle:NoWait -g Security:NONE -m -g Persist:No system.ncd 
+
+Summary of Bitgen Options:
++----------------------+----------------------+
+| Option Name          | Current Setting      |
++----------------------+----------------------+
+| Compress             | (Not Specified)*     |
++----------------------+----------------------+
+| Readback             | (Not Specified)*     |
++----------------------+----------------------+
+| CRC                  | Enable*              |
++----------------------+----------------------+
+| DebugBitstream       | No*                  |
++----------------------+----------------------+
+| ConfigRate           | 4**                  |
++----------------------+----------------------+
+| StartupClk           | JtagClk              |
++----------------------+----------------------+
+| DCMShutdown          | Disable*             |
++----------------------+----------------------+
+| CclkPin              | Pullup**             |
++----------------------+----------------------+
+| DonePin              | Pullup**             |
++----------------------+----------------------+
+| HswapenPin           | Pullup*              |
++----------------------+----------------------+
+| M0Pin                | Pullup**             |
++----------------------+----------------------+
+| M1Pin                | Pulldown             |
++----------------------+----------------------+
+| M2Pin                | Pullup**             |
++----------------------+----------------------+
+| PowerdownPin         | Pullup*              |
++----------------------+----------------------+
+| ProgPin              | Pullup**             |
++----------------------+----------------------+
+| InitPin              | Pullup*              |
++----------------------+----------------------+
+| CsPin                | Pullup*              |
++----------------------+----------------------+
+| DinPin               | Pullup*              |
++----------------------+----------------------+
+| BusyPin              | Pullup*              |
++----------------------+----------------------+
+| RdWrPin              | Pullup*              |
++----------------------+----------------------+
+| TckPin               | Pullup**             |
++----------------------+----------------------+
+| TdiPin               | Pullup**             |
++----------------------+----------------------+
+| TdoPin               | Pullnone             |
++----------------------+----------------------+
+| TmsPin               | Pullup**             |
++----------------------+----------------------+
+| UnusedPin            | Pulldown*            |
++----------------------+----------------------+
+| GWE_cycle            | 6**                  |
++----------------------+----------------------+
+| GTS_cycle            | 5**                  |
++----------------------+----------------------+
+| LCK_cycle            | NoWait**             |
++----------------------+----------------------+
+| Match_cycle          | Auto*                |
++----------------------+----------------------+
+| DONE_cycle           | 4**                  |
++----------------------+----------------------+
+| Persist              | No**                 |
++----------------------+----------------------+
+| DriveDone            | No**                 |
++----------------------+----------------------+
+| DonePipe             | No**                 |
++----------------------+----------------------+
+| Security             | None**               |
++----------------------+----------------------+
+| UserID               | 0xFFFFFFFF*          |
++----------------------+----------------------+
+| ActivateGclk         | No*                  |
++----------------------+----------------------+
+| ActiveReconfig       | No*                  |
++----------------------+----------------------+
+| PartialMask0         | (Not Specified)*     |
++----------------------+----------------------+
+| PartialMask1         | (Not Specified)*     |
++----------------------+----------------------+
+| PartialMask2         | (Not Specified)*     |
++----------------------+----------------------+
+| PartialGclk          | (Not Specified)*     |
++----------------------+----------------------+
+| PartialLeft          | (Not Specified)*     |
++----------------------+----------------------+
+| PartialRight         | (Not Specified)*     |
++----------------------+----------------------+
+| Encrypt              | No*                  |
++----------------------+----------------------+
+| Key0                 | pick*                |
++----------------------+----------------------+
+| KeyFile              | (Not Specified)*     |
++----------------------+----------------------+
+| StartCBC             | pick*                |
++----------------------+----------------------+
+| DCIUpdateMode        | AsRequired*          |
++----------------------+----------------------+
+| ICAP_Select          | Auto*                |
++----------------------+----------------------+
+| IEEE1532             | No*                  |
++----------------------+----------------------+
+| Binary               | No*                  |
++----------------------+----------------------+
+ *  Default setting.
+ ** The specified setting matches the default setting.
+
+Running DRC.
+WARNING:PhysDesignRules:367 - The signal <XIL_ML_UNUSED_DCM_CLKFX_1> is
+   incomplete. The signal does not drive any load pins in the design.
+WARNING:PhysDesignRules:367 - The signal <XIL_ML_UNUSED_DCM_CLKOUT_1> is
+   incomplete. The signal does not drive any load pins in the design.
+WARNING:PhysDesignRules - Dangling pins on
+   block:<XIL_ML_UNUSED_DCM_1/XIL_ML_UNUSED_DCM_1>:<DCM_ADV_DCM_ADV>.
+   For VARIABLE or DIRECT phase shifting the phase shift pins PSEN PSCLK and
+   PSDONE should be connected to active signals.
+INFO:PhysDesignRules:727 - To achieve optimal frequency synthesis performance
+   with the CLKFX and CLKFX180 outputs of the DCM_ADV comp
+   XIL_ML_UNUSED_DCM_1/XIL_ML_UNUSED_DCM_1, consult the device Interactive Data
+   Sheet.
+INFO:PhysDesignRules:727 - To achieve optimal frequency synthesis performance
+   with the CLKFX and CLKFX180 outputs of the DCM_ADV comp
+   dcm_0/dcm_0/DCM_ADV_INST/dcm_0/dcm_0/DCM_ADV_INST, consult the device
+   Interactive Data Sheet.
+DRC detected 0 errors and 3 warnings.
+Creating bit map...
+WARNING:Bitgen - Unknown general data "DFS_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DFS_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DFS_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DFS_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DFS_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DFS_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DFS_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DFS_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DFS_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DFS_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DFS_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DFS_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DFS_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DFS_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DFS_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DFS_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DFS_HARDSYNC" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DFS_HARDSYNC" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DCM_PULSE_WIDTH_CORRECTION_LOW" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DCM_PULSE_WIDTH_CORRECTION_LOW" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DCM_PULSE_WIDTH_CORRECTION_LOW" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DCM_PULSE_WIDTH_CORRECTION_LOW" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DCM_PULSE_WIDTH_CORRECTION_LOW" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DCM_PULSE_WIDTH_CORRECTION_HIGH" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DCM_PULSE_WIDTH_CORRECTION_HIGH" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DCM_PULSE_WIDTH_CORRECTION_HIGH" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DCM_PULSE_WIDTH_CORRECTION_HIGH" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DCM_PULSE_WIDTH_CORRECTION_HIGH" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DFS_COIN_WINDOW" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DFS_COIN_WINDOW" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "PHASE_SHIFT" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "PHASE_SHIFT" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "PHASE_SHIFT" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "PHASE_SHIFT" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "PHASE_SHIFT" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "PHASE_SHIFT" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "PHASE_SHIFT" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "PHASE_SHIFT" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "PHASE_SHIFT" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "PHASE_SHIFT" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "PHASE_SHIFT" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "PHASE_SHIFT" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_PHASE_SHIFT_LFC" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_PHASE_SHIFT_LFC" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_PHASE_SHIFT_LFC" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_PHASE_SHIFT_LFC" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_PHASE_SHIFT_LFC" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_PHASE_SHIFT_LFC" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_PHASE_SHIFT_LFC" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_PHASE_SHIFT_LFC" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_PHASE_SHIFT_HFC" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_PHASE_SHIFT_HFC" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_PHASE_SHIFT_HFC" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_PHASE_SHIFT_HFC" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_PHASE_SHIFT_HFC" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_PHASE_SHIFT_HFC" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_PHASE_SHIFT_HFC" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_PHASE_SHIFT_HFC" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_FREQUENCY_MODE" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_FREQUENCY_MODE" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_FREQUENCY_MODE" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_SPARE" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "FACTORY_JF" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "FACTORY_JF" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "FACTORY_JF" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "FACTORY_JF" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "FACTORY_JF" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_FREQUENCY_MODE" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_FREQUENCY_MODE" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_FREQUENCY_MODE" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "FACTORY_JF" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_FREQUENCY_MODE" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_FREQUENCY_MODE" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_FREQUENCY_MODE" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "FACTORY_JF" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_FREQUENCY_MODE" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_FREQUENCY_MODE" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_FREQUENCY_MODE" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "FACTORY_JF" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_FREQUENCY_MODE" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_FREQUENCY_MODE" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_FREQUENCY_MODE" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "FACTORY_JF" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "FACTORY_JF" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "FACTORY_JF" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "FACTORY_JF" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "FACTORY_JF" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_FREQUENCY_MODE" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_FREQUENCY_MODE" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_FREQUENCY_MODE" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "FACTORY_JF" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_FREQUENCY_MODE" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_FREQUENCY_MODE" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_FREQUENCY_MODE" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "FACTORY_JF" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_FREQUENCY_MODE" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_FREQUENCY_MODE" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_FREQUENCY_MODE" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "FACTORY_JF" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_FREQUENCY_MODE" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_FREQUENCY_MODE" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_FREQUENCY_MODE" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DCM_VBG_SEL" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DCM_VBG_SEL" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DCM_VBG_SEL" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DCM_VBG_SEL" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DCM_VBG_PD" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DCM_VBG_PD" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DCM_VREG_PHASE_MARGIN" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DCM_VREG_PHASE_MARGIN" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DCM_VREG_PHASE_MARGIN" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_DESKEW_MINTAP" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_DESKEW_MINTAP" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_DESKEW_MINTAP" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_DESKEW_MINTAP" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_DESKEW_MINTAP" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_DESKEW_MINTAP" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_DESKEW_MINTAP" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_DESKEW_MINTAP" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_DESKEW_MAXTAP" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_DESKEW_MAXTAP" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_DESKEW_MAXTAP" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_DESKEW_MAXTAP" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_DESKEW_MAXTAP" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_DESKEW_MAXTAP" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_DESKEW_MAXTAP" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_DESKEW_MAXTAP" for site
+   "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_LIVE_TIME" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_LIVE_TIME" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_LIVE_TIME" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_LIVE_TIME" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_LIVE_TIME" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_LIVE_TIME" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_LIVE_TIME" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_LIVE_TIME" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_DEAD_TIME" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_DEAD_TIME" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_DEAD_TIME" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_DEAD_TIME" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_DEAD_TIME" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_DEAD_TIME" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_DEAD_TIME" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_DEAD_TIME" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_SETTLE_TIME" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_SETTLE_TIME" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_SETTLE_TIME" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_SETTLE_TIME" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_SETTLE_TIME" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_SETTLE_TIME" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_SETTLE_TIME" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_SETTLE_TIME" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_TEST_MUX_SEL" for site "DCM_ADV_SITE"
+WARNING:Bitgen - Unknown general data "DLL_TEST_MUX_SEL" for site "DCM_ADV_SITE"
+Saving bit stream in "system.bit".
+Creating bit mask...
+Saving mask bit stream in "system.msk".
+Bitstream generation is complete.

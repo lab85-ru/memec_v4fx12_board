@@ -1,0 +1,42 @@
+//! **************************************************************************
+// Written by: Map H.38 on Fri Mar 18 16:11:01 2005
+//! **************************************************************************
+
+SCHEMATIC START;
+NET "microblaze_0/microblaze_0/pc_Write" USELOWSKEWLINES;
+COMP "fpga_0_LEDs_4Bit_GPIO_d_out_pin<0>" LOCATE = SITE "W7" LEVEL 1;
+COMP "fpga_0_LEDs_4Bit_GPIO_d_out_pin<1>" LOCATE = SITE "R7" LEVEL 1;
+COMP "fpga_0_LEDs_4Bit_GPIO_d_out_pin<2>" LOCATE = SITE "R6" LEVEL 1;
+COMP "fpga_0_LEDs_4Bit_GPIO_d_out_pin<3>" LOCATE = SITE "U6" LEVEL 1;
+COMP "fpga_0_LED_7Segment1_GPIO_d_out_pin<0>" LOCATE = SITE "AC17" LEVEL 1;
+COMP "fpga_0_LED_7Segment1_GPIO_d_out_pin<1>" LOCATE = SITE "AB17" LEVEL 1;
+COMP "fpga_0_LED_7Segment1_GPIO_d_out_pin<2>" LOCATE = SITE "AA16" LEVEL 1;
+COMP "fpga_0_LED_7Segment1_GPIO_d_out_pin<3>" LOCATE = SITE "AB16" LEVEL 1;
+COMP "fpga_0_LED_7Segment1_GPIO_d_out_pin<4>" LOCATE = SITE "AC16" LEVEL 1;
+COMP "fpga_0_LED_7Segment1_GPIO_d_out_pin<5>" LOCATE = SITE "AF20" LEVEL 1;
+COMP "fpga_0_LED_7Segment1_GPIO_d_out_pin<6>" LOCATE = SITE "AE20" LEVEL 1;
+COMP "sys_clk_pin" LOCATE = SITE "AE14" LEVEL 1;
+COMP "fpga_0_RS232_RX_pin" LOCATE = SITE "A3" LEVEL 1;
+COMP "fpga_0_RS232_TX_pin" LOCATE = SITE "B4" LEVEL 1;
+COMP "sys_rst_pin" LOCATE = SITE "AC25" LEVEL 1;
+COMP "fpga_0_Push_Buttons_2Bit_GPIO_in_pin<0>" LOCATE = SITE "P8" LEVEL 1;
+COMP "fpga_0_Push_Buttons_2Bit_GPIO_in_pin<1>" LOCATE = SITE "T6" LEVEL 1;
+COMP "fpga_0_DIP_Switches_8Bit_GPIO_in_pin<0>" LOCATE = SITE "W6" LEVEL 1;
+COMP "fpga_0_DIP_Switches_8Bit_GPIO_in_pin<1>" LOCATE = SITE "V5" LEVEL 1;
+COMP "fpga_0_DIP_Switches_8Bit_GPIO_in_pin<2>" LOCATE = SITE "U5" LEVEL 1;
+COMP "fpga_0_DIP_Switches_8Bit_GPIO_in_pin<3>" LOCATE = SITE "T5" LEVEL 1;
+COMP "fpga_0_DIP_Switches_8Bit_GPIO_in_pin<4>" LOCATE = SITE "R5" LEVEL 1;
+COMP "fpga_0_DIP_Switches_8Bit_GPIO_in_pin<5>" LOCATE = SITE "P5" LEVEL 1;
+COMP "fpga_0_DIP_Switches_8Bit_GPIO_in_pin<6>" LOCATE = SITE "P6" LEVEL 1;
+COMP "fpga_0_DIP_Switches_8Bit_GPIO_in_pin<7>" LOCATE = SITE "P7" LEVEL 1;
+COMP "fpga_0_LED_7Segment2_GPIO_d_out_pin<0>" LOCATE = SITE "AA14" LEVEL 1;
+COMP "fpga_0_LED_7Segment2_GPIO_d_out_pin<1>" LOCATE = SITE "Y14" LEVEL 1;
+COMP "fpga_0_LED_7Segment2_GPIO_d_out_pin<2>" LOCATE = SITE "AD15" LEVEL 1;
+COMP "fpga_0_LED_7Segment2_GPIO_d_out_pin<3>" LOCATE = SITE "AB15" LEVEL 1;
+COMP "fpga_0_LED_7Segment2_GPIO_d_out_pin<4>" LOCATE = SITE "AA15" LEVEL 1;
+COMP "fpga_0_LED_7Segment2_GPIO_d_out_pin<5>" LOCATE = SITE "W14" LEVEL 1;
+COMP "fpga_0_LED_7Segment2_GPIO_d_out_pin<6>" LOCATE = SITE "AD14" LEVEL 1;
+NET "dcm_clk_s" PERIOD = 13.333 ns HIGH 50%;
+PIN sys_rst_pin_pins<0> = BEL "sys_rst_pin" PINNAME PAD;
+PIN "sys_rst_pin_pins<0>" TIG;
+SCHEMATIC END;

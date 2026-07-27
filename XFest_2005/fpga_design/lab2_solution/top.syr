@@ -1,0 +1,375 @@
+Release 7.1.01i - xst H.39
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+--> Parameter TMPDIR set to __projnav
+CPU : 0.00 / 0.23 s | Elapsed : 0.00 / 0.00 s
+ 
+--> Parameter xsthdpdir set to ./xst
+CPU : 0.00 / 0.23 s | Elapsed : 0.00 / 0.00 s
+ 
+--> Reading design: top.prj
+
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Compilation
+  3) HDL Analysis
+  4) HDL Synthesis
+  5) Advanced HDL Synthesis
+     5.1) HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Final Report
+     7.1) Device utilization summary
+     7.2) TIMING REPORT
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input File Name                    : "top.prj"
+Input Format                       : mixed
+Ignore Synthesis Constraint File   : NO
+
+---- Target Parameters
+Output File Name                   : "top"
+Output Format                      : NGC
+Target Device                      : xc3s100e-4-tq144
+
+---- Source Options
+Top Module Name                    : top
+Automatic FSM Extraction           : YES
+FSM Encoding Algorithm             : Auto
+FSM Style                          : lut
+RAM Extraction                     : Yes
+RAM Style                          : Auto
+ROM Extraction                     : Yes
+ROM Style                          : Auto
+Mux Extraction                     : YES
+Mux Style                          : Auto
+Decoder Extraction                 : YES
+Priority Encoder Extraction        : YES
+Shift Register Extraction          : YES
+Logical Shifter Extraction         : YES
+XOR Collapsing                     : YES
+Resource Sharing                   : YES
+Multiplier Style                   : auto
+Automatic Register Balancing       : No
+
+---- Target Options
+Add IO Buffers                     : YES
+Global Maximum Fanout              : 500
+Add Generic Clock Buffer(BUFG)     : 8
+Register Duplication               : YES
+Equivalent register Removal        : YES
+Slice Packing                      : YES
+Pack IO Registers into IOBs        : auto
+
+---- General Options
+Optimization Goal                  : Speed
+Optimization Effort                : 1
+Keep Hierarchy                     : NO
+Global Optimization                : AllClockNets
+RTL Output                         : Yes
+Write Timing Constraints           : NO
+Hierarchy Separator                : /
+Bus Delimiter                      : <>
+Case Specifier                     : maintain
+Slice Utilization Ratio            : 100
+Slice Utilization Ratio Delta      : 5
+
+---- Other Options
+lso                                : top.lso
+Read Cores                         : YES
+cross_clock_analysis               : NO
+verilog2001                        : YES
+safe_implementation                : No
+Optimize Instantiated Primitives   : NO
+use_clock_enable                   : Yes
+use_sync_set                       : Yes
+use_sync_reset                     : Yes
+enable_auto_floorplanning          : No
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+Compiling verilog file "clock_module.v"
+Module <clock_module> compiled
+Compiling verilog file "C:/workshops/2005/xfest/s3e_fund/lab2_solution/sources/bus_read.v"
+Module <bus_read> compiled
+Compiling verilog file "C:/workshops/2005/xfest/s3e_fund/lab2_solution/sources/bus_write.v"
+Module <bus_write> compiled
+Compiling verilog file "C:/workshops/2005/xfest/s3e_fund/lab2_solution/sources/top.v"
+Module <top> compiled
+No errors in compilation
+Analysis of file <"top.prj"> succeeded.
+ 
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+Analyzing top module <top>.
+	MY_ADDR = <u>0001
+Module <top> is correct for synthesis.
+ 
+Analyzing module <clock_module>.
+WARNING:Xst:2185 - "clock_module.v" line 47: Possible simulation mismatch on property <CLKDV_DIVIDE> of instance <DCM_INST> set by attribute.
+WARNING:Xst:2185 - "clock_module.v" line 47: Possible simulation mismatch on property <CLKFX_DIVIDE> of instance <DCM_INST> set by attribute.
+WARNING:Xst:2185 - "clock_module.v" line 47: Possible simulation mismatch on property <CLKFX_MULTIPLY> of instance <DCM_INST> set by attribute.
+WARNING:Xst:2185 - "clock_module.v" line 47: Possible simulation mismatch on property <CLKIN_DIVIDE_BY_2> of instance <DCM_INST> set by attribute.
+WARNING:Xst:2185 - "clock_module.v" line 47: Possible simulation mismatch on property <CLKIN_PERIOD> of instance <DCM_INST> set by attribute.
+WARNING:Xst:2185 - "clock_module.v" line 47: Possible simulation mismatch on property <CLKOUT_PHASE_SHIFT> of instance <DCM_INST> set by attribute.
+WARNING:Xst:2185 - "clock_module.v" line 47: Possible simulation mismatch on property <CLK_FEEDBACK> of instance <DCM_INST> set by attribute.
+WARNING:Xst:2185 - "clock_module.v" line 47: Possible simulation mismatch on property <DESKEW_ADJUST> of instance <DCM_INST> set by attribute.
+WARNING:Xst:2185 - "clock_module.v" line 47: Possible simulation mismatch on property <DFS_FREQUENCY_MODE> of instance <DCM_INST> set by attribute.
+WARNING:Xst:2185 - "clock_module.v" line 47: Possible simulation mismatch on property <DLL_FREQUENCY_MODE> of instance <DCM_INST> set by attribute.
+WARNING:Xst:2185 - "clock_module.v" line 47: Possible simulation mismatch on property <DUTY_CYCLE_CORRECTION> of instance <DCM_INST> set by attribute.
+WARNING:Xst:2185 - "clock_module.v" line 47: Possible simulation mismatch on property <FACTORY_JF> of instance <DCM_INST> set by attribute.
+WARNING:Xst:2185 - "clock_module.v" line 47: Possible simulation mismatch on property <PHASE_SHIFT> of instance <DCM_INST> set by attribute.
+WARNING:Xst:2185 - "clock_module.v" line 47: Possible simulation mismatch on property <STARTUP_WAIT> of instance <DCM_INST> set by attribute.
+Module <clock_module> is correct for synthesis.
+ 
+    Set user-defined property "CAPACITANCE =  DONT_CARE" for instance <CLKIN_IBUFG_INST> in unit <clock_module>.
+    Set user-defined property "IBUF_DELAY_VALUE =  0" for instance <CLKIN_IBUFG_INST> in unit <clock_module>.
+    Set user-defined property "IOSTANDARD =  DEFAULT" for instance <CLKIN_IBUFG_INST> in unit <clock_module>.
+    Set user-defined property "DSS_MODE =  NONE" for instance <DCM_INST> in unit <clock_module>.
+    Set user-defined property "CLK_FEEDBACK =  1X" for instance <DCM_INST> in unit <clock_module>.
+    Set user-defined property "CLKDV_DIVIDE =  2.000000" for instance <DCM_INST> in unit <clock_module>.
+    Set user-defined property "CLKFX_DIVIDE =  1" for instance <DCM_INST> in unit <clock_module>.
+    Set user-defined property "CLKFX_MULTIPLY =  4" for instance <DCM_INST> in unit <clock_module>.
+    Set user-defined property "CLKIN_DIVIDE_BY_2 =  FALSE" for instance <DCM_INST> in unit <clock_module>.
+    Set user-defined property "CLKIN_PERIOD =  20.000000" for instance <DCM_INST> in unit <clock_module>.
+    Set user-defined property "CLKOUT_PHASE_SHIFT =  NONE" for instance <DCM_INST> in unit <clock_module>.
+    Set user-defined property "DESKEW_ADJUST =  SYSTEM_SYNCHRONOUS" for instance <DCM_INST> in unit <clock_module>.
+    Set user-defined property "DFS_FREQUENCY_MODE =  LOW" for instance <DCM_INST> in unit <clock_module>.
+    Set user-defined property "DLL_FREQUENCY_MODE =  LOW" for instance <DCM_INST> in unit <clock_module>.
+    Set user-defined property "DUTY_CYCLE_CORRECTION =  TRUE" for instance <DCM_INST> in unit <clock_module>.
+    Set user-defined property "FACTORY_JF =  C080" for instance <DCM_INST> in unit <clock_module>.
+    Set user-defined property "PHASE_SHIFT =  0" for instance <DCM_INST> in unit <clock_module>.
+    Set user-defined property "STARTUP_WAIT =  FALSE" for instance <DCM_INST> in unit <clock_module>.
+Analyzing module <bus_read>.
+	MY_ADDR = <u>0001
+Module <bus_read> is correct for synthesis.
+ 
+Analyzing module <bus_write>.
+	MY_ADDR = <u>0001
+Module <bus_write> is correct for synthesis.
+ 
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <bus_write>.
+    Related source file is "C:/workshops/2005/xfest/s3e_fund/lab2_solution/sources/bus_write.v".
+    Found 8-bit register for signal <my_register>.
+    Found 1-bit register for signal <xferack>.
+    Summary:
+	inferred   9 D-type flip-flop(s).
+Unit <bus_write> synthesized.
+
+
+Synthesizing Unit <bus_read>.
+    Related source file is "C:/workshops/2005/xfest/s3e_fund/lab2_solution/sources/bus_read.v".
+    Found 8-bit register for signal <sl_bus>.
+    Found 1-bit register for signal <xferack>.
+    Summary:
+	inferred   9 D-type flip-flop(s).
+Unit <bus_read> synthesized.
+
+
+Synthesizing Unit <clock_module>.
+    Related source file is "clock_module.v".
+Unit <clock_module> synthesized.
+
+
+Synthesizing Unit <top>.
+    Related source file is "C:/workshops/2005/xfest/s3e_fund/lab2_solution/sources/top.v".
+Unit <top> synthesized.
+
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Advanced RAM inference ...
+Advanced multiplier inference ...
+Advanced Registered AddSub inference ...
+Dynamic shift register inference ...
+
+=========================================================================
+HDL Synthesis Report
+
+Macro Statistics
+# Registers                        : 4
+ 1-bit register                    : 2
+ 8-bit register                    : 2
+
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+
+Optimizing unit <top> ...
+Loading device for application Rf_Device from file '3s100e.nph' in environment C:/Xilinx.
+
+Mapping all equations...
+Building and optimizing final netlist ...
+Found area constraint ratio of 100 (+ 5) on block top, actual ratio is 1.
+
+=========================================================================
+*                            Final Report                               *
+=========================================================================
+Final Results
+RTL Top Level Output File Name     : top.ngr
+Top Level Output File Name         : top
+Output Format                      : NGC
+Optimization Goal                  : Speed
+Keep Hierarchy                     : NO
+
+Design Statistics
+# IOs                              : 25
+
+Macro Statistics :
+# Registers                        : 4
+#      1-bit register              : 2
+#      8-bit register              : 2
+
+Cell Usage :
+# BELS                             : 9
+#      GND                         : 1
+#      INV                         : 2
+#      LUT2                        : 1
+#      LUT3                        : 1
+#      LUT4                        : 3
+#      VCC                         : 1
+# FlipFlops/Latches                : 18
+#      FDE                         : 8
+#      FDR                         : 10
+# Clock Buffers                    : 1
+#      BUFG                        : 1
+# IO Buffers                       : 25
+#      IBUF                        : 14
+#      IBUFG                       : 1
+#      OBUF                        : 10
+# DCMs                             : 1
+#      DCM                         : 1
+=========================================================================
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 3s100etq144-4 
+
+ Number of Slices:                      11  out of    960     1%  
+ Number of Slice Flip Flops:            18  out of   1920     0%  
+ Number of 4 input LUTs:                 5  out of   1920     0%  
+ Number of bonded IOBs:                 25  out of    108    23%  
+ Number of GCLKs:                        1  out of     24     4%  
+ Number of DCM_ADVs:                     1  out of      2    50%  
+
+
+=========================================================================
+TIMING REPORT
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+-----------------------------------+------------------------+-------+
+Clock Signal                       | Clock buffer(FF name)  | Load  |
+-----------------------------------+------------------------+-------+
+OPBClk_p                           | test/DCM_INST:CLK0     | 18    |
+-----------------------------------+------------------------+-------+
+
+Timing Summary:
+---------------
+Speed Grade: -4
+
+   Minimum period: 4.484ns (Maximum Frequency: 223.015MHz)
+   Minimum input arrival time before clock: 7.965ns
+   Maximum output required time after clock: 8.073ns
+   Maximum combinational path delay: No path found
+
+Timing Detail:
+--------------
+All values displayed in nanoseconds (ns)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'OPBClk_p'
+  Clock period: 4.484ns (frequency: 223.015MHz)
+  Total number of paths / destination ports: 26 / 26
+-------------------------------------------------------------------------
+Delay:               4.484ns (Levels of Logic = 1)
+  Source:            read_blk/xferack (FF)
+  Destination:       read_blk/sl_bus_4 (FF)
+  Source Clock:      OPBClk_p rising
+  Destination Clock: OPBClk_p rising
+
+  Data Path: read_blk/xferack to read_blk/sl_bus_4
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDR:C->Q              2   0.522   0.878  read_blk/xferack (read_blk/xferack)
+     LUT4:I3->O            9   0.753   1.124  read_blk/_n00002 (read_blk/_n0000)
+     FDR:R                     1.207          read_blk/xferack
+    ----------------------------------------
+    Total                      4.484ns (2.482ns logic, 2.002ns route)
+                                       (55.4% logic, 44.6% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'OPBClk_p'
+  Total number of paths / destination ports: 98 / 26
+-------------------------------------------------------------------------
+Offset:              7.965ns (Levels of Logic = 3)
+  Source:            OPB_ABus<2> (PAD)
+  Destination:       read_blk/sl_bus_4 (FF)
+  Destination Clock: OPBClk_p rising
+
+  Data Path: OPB_ABus<2> to read_blk/sl_bus_4
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     IBUF:I->O             1   1.930   1.047  OPB_ABus_2_IBUF (OPB_ABus_2_IBUF)
+     LUT3:I0->O            3   0.752   1.153  write_blk/_n00041_SW0 (N4)
+     LUT4:I0->O            9   0.752   1.124  read_blk/_n00002 (read_blk/_n0000)
+     FDR:R                     1.207          read_blk/xferack
+    ----------------------------------------
+    Total                      7.965ns (4.641ns logic, 3.324ns route)
+                                       (58.3% logic, 41.7% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'OPBClk_p'
+  Total number of paths / destination ports: 10 / 9
+-------------------------------------------------------------------------
+Offset:              8.073ns (Levels of Logic = 2)
+  Source:            read_blk/xferack (FF)
+  Destination:       Sln_xferAck (PAD)
+  Source Clock:      OPBClk_p rising
+
+  Data Path: read_blk/xferack to Sln_xferAck
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDR:C->Q              2   0.522   1.123  read_blk/xferack (read_blk/xferack)
+     LUT2:I0->O            1   0.752   0.801  Sln_xferAck1 (Sln_xferAck_OBUF)
+     OBUF:I->O                 4.875          Sln_xferAck_OBUF (Sln_xferAck)
+    ----------------------------------------
+    Total                      8.073ns (6.149ns logic, 1.924ns route)
+                                       (76.2% logic, 23.8% route)
+
+=========================================================================
+CPU : 5.84 / 6.10 s | Elapsed : 6.00 / 6.00 s
+ 
+--> 
+
+Total memory usage is 107112 kilobytes
+
+Number of errors   :    0 (   0 filtered)
+Number of warnings :   14 (   0 filtered)
+Number of infos    :    0 (   0 filtered)
+

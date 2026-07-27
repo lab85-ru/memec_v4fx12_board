@@ -1,0 +1,81 @@
+iMPACT Version: H.39
+
+iMPACT log file started on Wed Apr 20 15:59:59 2005
+
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 0378h.
+ ECP base address = 0778h.
+ ECP hardware is detected.
+Cable connection established.
+Connecting to cable (Parallel Port - LPT1) in ECP mode.
+Checking cable driver.
+ Driver xpc4drvr.sys version = 1.0.4.0. LPT base address = 0378h.
+ Cable Type = 1, Revision = 0.
+ Setting cable speed to 5 MHz.
+Cable connection established.
+// *** BATCH CMD : identify
+Identifying chain contents ....'1': : Manufacturer's ID =Xilinx xc4vfx12, Version : 8
+INFO:iMPACT:1777 - 
+   Reading c:/Xilinx_71/virtex4/data/xc4vfx12.bsd...
+INFO:iMPACT:501 - '1': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+'2': : Manufacturer's ID =Xilinx xcf08p, Version : 15
+INFO:iMPACT:1777 - 
+   Reading c:/Xilinx_71/xcfp/data/xcf08p.bsd...
+INFO:iMPACT:501 - '1': Added Device xcf08p successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+done.
+Validating chain...
+Boundary-scan chain validated successfully.
+Elapsed time =      1 sec.
+// *** BATCH CMD : identifyMPM
+Elapsed time =      0 sec.
+// *** BATCH CMD : setAttribute -position 2 -attr configFileName -value"implementation/download.bit"
+'2': Loading file 'implementation/download.bit' ...
+done.
+INFO:iMPACT:501 - '2': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : program -p 2 
+Validating chain...
+Boundary-scan chain validated successfully.
+'2':Programming  device...
+'2': Reading status register contents...
+CRC error                                         :         0
+Decryptor security set                            :         0
+DCM locked                                        :         1
+DCI matched                                       :         1
+End of startup signal from Startup block          :         1
+status of GTS_CFG_B                               :         1
+status of GWE                                     :         1
+status of GHIGH                                   :         1
+value or MODE pin M0                              :         0
+value or MODE pin M1                              :         0
+Value or MODE pin M2                              :         0
+Internal signal indicates when housecleanign is completed:         1
+Value driver in from INIT pad                     :         1
+Internal signal indicates that chip is configured :         1
+Value of DONE pin                                 :         1
+Indicates when ID value written does not match chip ID:         0
+Decryptor error Signal                            :         0
+System Monitor Over-Temperature Alarm             :         0
+INFO:iMPACT:2219 - Status register values:
+INFO:iMPACT - 0011 1111 0001 1110 0000 0000 0000 0000 
+done.
+INFO:iMPACT:579 - '2': Completed downloading bit file to device.
+INFO:iMPACT:580 - '2':Checking done pin ....done.
+'2': Programmed successfully.
+Elapsed time =      1 sec.
+// *** BATCH CMD : quit
+----------------------------------------------------------------------
+----------------------------------------------------------------------

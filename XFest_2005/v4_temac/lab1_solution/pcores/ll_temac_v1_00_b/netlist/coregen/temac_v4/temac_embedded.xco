@@ -1,0 +1,87 @@
+# Xilinx CORE Generator 6.3.02i; Cores Update # 4
+# Username = cborrelli
+# COREGenPath = C:\Xilinx\coregen
+# ProjectPath = H:\proj\gsrd\gsrd\edk_libs\gsrd_lib\pcores\ll_temac_v1_00_b\netlist\coregen\temac_v4
+# ExpandedProjectPath = H:\proj\gsrd\gsrd\edk_libs\gsrd_lib\pcores\ll_temac_v1_00_b\netlist\coregen\temac_v4
+# OverwriteFiles = True
+# Core name: temac_embedded
+# Number of Primitives in design: 0
+# Number of CLBs used in design cannot be determined when there is no RPMed logic
+# Number of Slices used in design cannot be determined when there is no RPMed logic
+# Number of LUT sites used in design: 0
+# Number of LUTs used in design: 0
+# Number of REG used in design: 0
+# Number of SRL16s used in design: 0
+# Number of Distributed RAM primitives used in design: 0
+# Number of Block Memories used in design: 0
+# Number of Dedicated Multipliers used in design: 0
+# Number of HU_SETs used: 0
+# 
+SET BusFormat = BusFormatAngleBracketNotRipped
+SET SimulationOutputProducts = Verilog
+SET XilinxFamily = Virtex4
+SET OutputOption = DesignFlow
+SET DesignFlow = Verilog
+SET FlowVendor = Other
+SET FormalVerification = None
+SELECT Embedded_Tri-mode_Ethernet_MAC_Wrapper Virtex4 Xilinx,_Inc. 1.0
+CSET rx_jumbo_frame_enable_emac1 = false
+CSET tx_vlan_enable_emac1 = false
+CSET rx_jumbo_frame_enable_emac0 = false
+CSET tx_vlan_enable_emac0 = false
+CSET emac1 = false
+CSET emac0 = true
+CSET tx_half_duplex_enable_emac1 = false
+CSET tx_half_duplex_enable_emac0 = false
+CSET phy_an_enable_emac1 = false
+CSET phy_an_enable_emac0 = false
+CSET host_type = Dcr
+CSET hdl = Verilog
+CSET tx_enable_emac1 = false
+CSET emac0_phy_interface = Gmii
+CSET tx_enable_emac0 = true
+CSET emac0_client_side_data_width = 8bit
+CSET rx_vlan_enable_emac1 = false
+CSET rx_vlan_enable_emac0 = false
+CSET emac1_mdio = false
+CSET phy_reset_emac1 = false
+CSET tx_inband_fcs_enable_emac1 = false
+CSET phy_reset_emac0 = false
+CSET address_filter_enable_emac1 = false
+CSET tx_inband_fcs_enable_emac0 = false
+CSET tx_jumbo_frame_enable_emac1 = false
+CSET address_filter_enable_emac0 = true
+CSET tx_jumbo_frame_enable_emac0 = false
+CSET rx_reset_emac1 = false
+CSET rx_reset_emac0 = false
+CSET emac1_client_side_data_width = 8bit
+CSET tx_flow_control_enable_emac1 = false
+CSET tx_flow_control_enable_emac0 = false
+CSET phy_powerdown_emac1 = false
+CSET phy_powerdown_emac0 = false
+CSET rx_half_duplex_enable_emac1 = false
+CSET phy_isolate_emac1 = false
+CSET rx_half_duplex_enable_emac0 = false
+CSET phy_isolate_emac0 = false
+CSET emac1_speed = 1000Mbps
+CSET emac0_mdio = true
+CSET emac0_speed = Tri_Speed
+CSET emac1_phy_interface = Gmii
+CSET phy_loopback_msb_emac1 = false
+CSET phy_loopback_msb_emac0 = false
+CSET component_name = temac_embedded
+CSET tx_reset_emac1 = false
+CSET unicast_address_emac1 = 000000000000
+CSET tx_ifg_adjust_enable_emac1 = false
+CSET tx_reset_emac0 = false
+CSET unicast_address_emac0 = 050403020100
+CSET tx_ifg_adjust_enable_emac0 = false
+CSET length_type_field_check_emac1 = false
+CSET length_type_field_check_emac0 = false
+CSET rx_inband_fcs_enable_emac1 = false
+CSET rx_flow_control_enable_emac1 = false
+CSET rx_inband_fcs_enable_emac0 = false
+CSET rx_flow_control_enable_emac0 = true
+CSET rx_enable_emac1 = false
+CSET rx_enable_emac0 = true
+GENERATE

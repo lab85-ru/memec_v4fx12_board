@@ -1,0 +1,1 @@
+xflow -p xc3s400-4pq208 -implement balanced.opt -config bitgen.opt waveform_generator_w_transposed_w_analog_clk_wrapper

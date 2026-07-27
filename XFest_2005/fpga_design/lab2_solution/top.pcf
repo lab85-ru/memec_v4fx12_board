@@ -1,0 +1,39 @@
+//! **************************************************************************
+// Written by: Map H.39 on Thu Mar 31 15:54:53 2005
+//! **************************************************************************
+
+SCHEMATIC START;
+COMP "reset_n" LOCATE = SITE "P10" LEVEL 1;
+COMP "OPBClk_p" LOCATE = SITE "P129" LEVEL 1;
+COMP "Sln_xferAck" LOCATE = SITE "P17" LEVEL 1;
+COMP "OPB_select" LOCATE = SITE "P6" LEVEL 1;
+COMP "locked_n" LOCATE = SITE "P20" LEVEL 1;
+COMP "OPB_ABus<0>" LOCATE = SITE "P12" LEVEL 1;
+COMP "OPB_ABus<1>" LOCATE = SITE "P18" LEVEL 1;
+COMP "OPB_ABus<2>" LOCATE = SITE "P24" LEVEL 1;
+COMP "OPB_ABus<3>" LOCATE = SITE "P29" LEVEL 1;
+TIMEGRP TS_my_register = BEL "write_blk/my_register_3" BEL
+        "write_blk/my_register_4" BEL "write_blk/my_register_5" BEL
+        "write_blk/my_register_6" BEL "write_blk/my_register_7" BEL
+        "write_blk/my_register_0" BEL "write_blk/my_register_1" BEL
+        "write_blk/my_register_2";
+TIMEGRP test_CLK0_BUF = BEL "write_blk/my_register_3" BEL
+        "write_blk/my_register_4" BEL "read_blk/sl_bus_4" BEL
+        "read_blk/sl_bus_5" BEL "read_blk/sl_bus_6" BEL "read_blk/xferack" BEL
+        "read_blk/sl_bus_7" BEL "read_blk/sl_bus_0" BEL "read_blk/sl_bus_1"
+        BEL "read_blk/sl_bus_2" BEL "read_blk/sl_bus_3" BEL
+        "write_blk/my_register_5" BEL "write_blk/my_register_6" BEL
+        "write_blk/xferack" BEL "write_blk/my_register_7" BEL
+        "write_blk/my_register_0" BEL "write_blk/my_register_1" BEL
+        "write_blk/my_register_2";
+TIMEGRP TS_sl_bus = BEL "read_blk/sl_bus_4" BEL "read_blk/sl_bus_5" BEL
+        "read_blk/sl_bus_6" BEL "read_blk/sl_bus_7" BEL "read_blk/sl_bus_0"
+        BEL "read_blk/sl_bus_1" BEL "read_blk/sl_bus_2" BEL
+        "read_blk/sl_bus_3";
+PIN test/DCM_INST_pins<20> = BEL "test/DCM_INST" PINNAME CLKIN;
+TIMEGRP OPBClk = PIN "test/DCM_INST_pins<20>";
+TS_OPBClk_p = PERIOD TIMEGRP "OPBClk" 20 ns HIGH 50%;
+TS_test_CLK0_BUF = PERIOD TIMEGRP "test_CLK0_BUF" TS_OPBClk_p HIGH 50%;
+OFFSET = IN 5 ns BEFORE COMP "OPBClk_p" TIMEGRP TS_my_register;
+OFFSET = OUT 5 ns AFTER COMP "OPBClk_p" TIMEGRP TS_sl_bus;
+SCHEMATIC END;

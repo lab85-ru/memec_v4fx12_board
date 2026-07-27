@@ -1,0 +1,18 @@
+V1 9
+FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/temp/waveform_generator_w_transposed_w_analog_chipscope.vhd 2005/04/10.00:48:07
+EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_CHIPSCOPE \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/temp/waveform_generator_w_transposed_w_analog_chipscope.vhd \
+      PB ieee/STD_LOGIC_1164 PB work/CONV_PKG
+AR work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_CHIPSCOPE/BEHAVIOR \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/temp/waveform_generator_w_transposed_w_analog_chipscope.vhd \
+      EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_CHIPSCOPE CP ILA CP ICON
+FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/temp/conv_pkg.vhd 2004/09/28.19:24:09
+PH work/CONV_PKG \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/temp/conv_pkg.vhd \
+      PB ieee/STD_LOGIC_1164 PH ieee/NUMERIC_STD
+PB work/CONV_PKG \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/temp/conv_pkg.vhd \
+      PH work/CONV_PKG
+PH work/CLOCK_PKG \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/temp/conv_pkg.vhd \
+      PB ieee/STD_LOGIC_1164

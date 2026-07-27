@@ -1,0 +1,5 @@
+AR waveform_generator_w_transposed_w_analog_chipscope behavior C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/temp/waveform_generator_w_transposed_w_analog_chipscope.vhd sub00/vhpl04
+PH clock_pkg NULL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/temp/conv_pkg.vhd sub00/vhpl02
+PH conv_pkg NULL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/temp/conv_pkg.vhd sub00/vhpl00
+EN waveform_generator_w_transposed_w_analog_chipscope NULL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/temp/waveform_generator_w_transposed_w_analog_chipscope.vhd sub00/vhpl03
+PB conv_pkg conv_pkg C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/temp/conv_pkg.vhd sub00/vhpl01

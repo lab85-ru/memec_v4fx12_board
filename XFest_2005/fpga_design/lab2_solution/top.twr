@@ -1,0 +1,379 @@
+--------------------------------------------------------------------------------
+Release 7.1.01i Trace H.39
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+C:/Xilinx/bin/nt/trce.exe -ise
+c:\workshops\2005\xfest\s3e_fund\lab2_solution\lab2_solution.ise -intstyle ise
+-e 3 -l 3 -s 4 -xml top top.ncd -o top.twr top.pcf
+
+
+Design file:              top.ncd
+Physical constraint file: top.pcf
+Device,speed:             xc3s100e,-4 (PREVIEW 1.11 2005-02-23)
+Report level:             error report
+
+Environment Variable      Effect 
+--------------------      ------ 
+NONE                      No environment variables were set
+--------------------------------------------------------------------------------
+
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths
+   option. All paths that are not constrained will be reported in the
+   unconstrained paths section(s) of the report.
+
+================================================================================
+Timing constraint: TS_OPBClk_p = PERIOD TIMEGRP "OPBClk" 20 ns HIGH 50%;
+
+ 0 items analyzed, 0 timing errors detected.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: TS_test_CLK0_BUF = PERIOD TIMEGRP "test_CLK0_BUF" TS_OPBClk_p HIGH 50%;
+
+ 26 items analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+ Minimum period is   5.921ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: OFFSET = IN 5 ns BEFORE COMP "OPBClk_p" TIMEGRP TS_my_register;
+
+ 48 items analyzed, 8 timing errors detected. (8 setup errors, 0 hold errors)
+ Minimum allowable offset is   7.637ns.
+--------------------------------------------------------------------------------
+Slack:                  -2.637ns (requirement - (data path - clock path - clock arrival + uncertainty))
+  Source:               OPB_ABus<2> (PAD)
+  Destination:          write_blk/my_register_2 (FF)
+  Destination Clock:    OPBClk rising at 0.000ns
+  Requirement:          5.000ns
+  Data Path Delay:      7.321ns (Levels of Logic = 3)
+  Clock Path Delay:     -0.316ns (Levels of Logic = 3)
+  Clock Uncertainty:    0.000ns
+
+  Data Path: OPB_ABus<2> to write_blk/my_register_2
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    P24.I                Tiopi                 1.939   OPB_ABus<2>
+                                                       OPB_ABus<2>
+                                                       OPB_ABus_2_IBUF
+    SLICE_X20Y24.G2      net (fanout=1)        1.687   OPB_ABus_2_IBUF
+    SLICE_X20Y24.Y       Tilo                  0.746   write_blk/_n0004
+                                                       write_blk/_n00041_SW0
+    SLICE_X20Y24.F4      net (fanout=3)        0.017   N4
+    SLICE_X20Y24.X       Tilo                  0.747   write_blk/_n0004
+                                                       write_blk/_n00042
+    P97.ICE              net (fanout=8)        1.459   write_blk/_n0004
+    P97.ICLK1            Tioiceck              0.726   OPB_DBus<2>
+                                                       write_blk/my_register_2
+    -------------------------------------------------  ---------------------------
+    Total                                      7.321ns (4.158ns logic, 3.163ns route)
+                                                       (56.8% logic, 43.2% route)
+
+  Clock Path: OPBClk_p to write_blk/my_register_2
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    P129.I               Tiopi                 1.551   OPBClk_p
+                                                       OPBClk_p
+                                                       test/CLKIN_IBUFG_INST
+    DCM_X0Y1.CLKIN       net (fanout=1)        1.021   test/CLKIN_IBUFG_OUT
+    DCM_X0Y1.CLK0        Tdcmino              -4.027   test/DCM_INST
+                                                       test/DCM_INST
+    BUFGMUX_X1Y11.I0     net (fanout=1)        0.255   test/CLK0_BUF
+    BUFGMUX_X1Y11.O      Tgi0o                 0.001   test/CLK0_BUFG_INST
+                                                       test/CLK0_BUFG_INST
+    P97.ICLK1            net (fanout=19)       0.883   OPBClk
+    -------------------------------------------------  ---------------------------
+    Total                                     -0.316ns (-2.475ns logic, 2.159ns route)
+
+--------------------------------------------------------------------------------
+Slack:                  -2.596ns (requirement - (data path - clock path - clock arrival + uncertainty))
+  Source:               OPB_ABus<2> (PAD)
+  Destination:          write_blk/my_register_3 (FF)
+  Destination Clock:    OPBClk rising at 0.000ns
+  Requirement:          5.000ns
+  Data Path Delay:      7.281ns (Levels of Logic = 3)
+  Clock Path Delay:     -0.315ns (Levels of Logic = 3)
+  Clock Uncertainty:    0.000ns
+
+  Data Path: OPB_ABus<2> to write_blk/my_register_3
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    P24.I                Tiopi                 1.939   OPB_ABus<2>
+                                                       OPB_ABus<2>
+                                                       OPB_ABus_2_IBUF
+    SLICE_X20Y24.G2      net (fanout=1)        1.687   OPB_ABus_2_IBUF
+    SLICE_X20Y24.Y       Tilo                  0.746   write_blk/_n0004
+                                                       write_blk/_n00041_SW0
+    SLICE_X20Y24.F4      net (fanout=3)        0.017   N4
+    SLICE_X20Y24.X       Tilo                  0.747   write_blk/_n0004
+                                                       write_blk/_n00042
+    P107.ICE             net (fanout=8)        1.419   write_blk/_n0004
+    P107.ICLK1           Tioiceck              0.726   OPB_DBus<3>
+                                                       write_blk/my_register_3
+    -------------------------------------------------  ---------------------------
+    Total                                      7.281ns (4.158ns logic, 3.123ns route)
+                                                       (57.1% logic, 42.9% route)
+
+  Clock Path: OPBClk_p to write_blk/my_register_3
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    P129.I               Tiopi                 1.551   OPBClk_p
+                                                       OPBClk_p
+                                                       test/CLKIN_IBUFG_INST
+    DCM_X0Y1.CLKIN       net (fanout=1)        1.021   test/CLKIN_IBUFG_OUT
+    DCM_X0Y1.CLK0        Tdcmino              -4.027   test/DCM_INST
+                                                       test/DCM_INST
+    BUFGMUX_X1Y11.I0     net (fanout=1)        0.255   test/CLK0_BUF
+    BUFGMUX_X1Y11.O      Tgi0o                 0.001   test/CLK0_BUFG_INST
+                                                       test/CLK0_BUFG_INST
+    P107.ICLK1           net (fanout=19)       0.884   OPBClk
+    -------------------------------------------------  ---------------------------
+    Total                                     -0.315ns (-2.475ns logic, 2.160ns route)
+
+--------------------------------------------------------------------------------
+Slack:                  -2.490ns (requirement - (data path - clock path - clock arrival + uncertainty))
+  Source:               OPB_ABus<2> (PAD)
+  Destination:          write_blk/my_register_5 (FF)
+  Destination Clock:    OPBClk rising at 0.000ns
+  Requirement:          5.000ns
+  Data Path Delay:      7.174ns (Levels of Logic = 3)
+  Clock Path Delay:     -0.316ns (Levels of Logic = 3)
+  Clock Uncertainty:    0.000ns
+
+  Data Path: OPB_ABus<2> to write_blk/my_register_5
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    P24.I                Tiopi                 1.939   OPB_ABus<2>
+                                                       OPB_ABus<2>
+                                                       OPB_ABus_2_IBUF
+    SLICE_X20Y24.G2      net (fanout=1)        1.687   OPB_ABus_2_IBUF
+    SLICE_X20Y24.Y       Tilo                  0.746   write_blk/_n0004
+                                                       write_blk/_n00041_SW0
+    SLICE_X20Y24.F4      net (fanout=3)        0.017   N4
+    SLICE_X20Y24.X       Tilo                  0.747   write_blk/_n0004
+                                                       write_blk/_n00042
+    P111.ICE             net (fanout=8)        1.312   write_blk/_n0004
+    P111.ICLK1           Tioiceck              0.726   OPB_DBus<5>
+                                                       write_blk/my_register_5
+    -------------------------------------------------  ---------------------------
+    Total                                      7.174ns (4.158ns logic, 3.016ns route)
+                                                       (58.0% logic, 42.0% route)
+
+  Clock Path: OPBClk_p to write_blk/my_register_5
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    P129.I               Tiopi                 1.551   OPBClk_p
+                                                       OPBClk_p
+                                                       test/CLKIN_IBUFG_INST
+    DCM_X0Y1.CLKIN       net (fanout=1)        1.021   test/CLKIN_IBUFG_OUT
+    DCM_X0Y1.CLK0        Tdcmino              -4.027   test/DCM_INST
+                                                       test/DCM_INST
+    BUFGMUX_X1Y11.I0     net (fanout=1)        0.255   test/CLK0_BUF
+    BUFGMUX_X1Y11.O      Tgi0o                 0.001   test/CLK0_BUFG_INST
+                                                       test/CLK0_BUFG_INST
+    P111.ICLK1           net (fanout=19)       0.883   OPBClk
+    -------------------------------------------------  ---------------------------
+    Total                                     -0.316ns (-2.475ns logic, 2.159ns route)
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: OFFSET = OUT 5 ns AFTER COMP "OPBClk_p" TIMEGRP TS_sl_bus;
+
+ 8 items analyzed, 8 timing errors detected.
+ Minimum allowable offset is   5.221ns.
+--------------------------------------------------------------------------------
+Slack:                  -0.221ns (requirement - (clock arrival + clock path + data path + uncertainty))
+  Source:               read_blk/sl_bus_2 (FF)
+  Destination:          Sln_DBus<2> (PAD)
+  Source Clock:         OPBClk rising at 0.000ns
+  Requirement:          5.000ns
+  Data Path Delay:      4.369ns (Levels of Logic = 0)
+  Clock Path Delay:     0.852ns (Levels of Logic = 3)
+  Clock Uncertainty:    0.000ns
+
+  Clock Path: OPBClk_p to read_blk/sl_bus_2
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    P129.I               Tiopi                 1.939   OPBClk_p
+                                                       OPBClk_p
+                                                       test/CLKIN_IBUFG_INST
+    DCM_X0Y1.CLKIN       net (fanout=1)        1.276   test/CLKIN_IBUFG_OUT
+    DCM_X0Y1.CLK0        Tdcmino              -3.723   test/DCM_INST
+                                                       test/DCM_INST
+    BUFGMUX_X1Y11.I0     net (fanout=1)        0.319   test/CLK0_BUF
+    BUFGMUX_X1Y11.O      Tgi0o                 0.001   test/CLK0_BUFG_INST
+                                                       test/CLK0_BUFG_INST
+    P106.OTCLK1          net (fanout=19)       1.040   OPBClk
+    -------------------------------------------------  ---------------------------
+    Total                                      0.852ns (-1.783ns logic, 2.635ns route)
+
+  Data Path: read_blk/sl_bus_2 to Sln_DBus<2>
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    P106.PAD             Tiockp                4.369   Sln_DBus<2>
+                                                       read_blk/sl_bus_2
+                                                       Sln_DBus_2_OBUF
+                                                       Sln_DBus<2>
+    -------------------------------------------------  ---------------------------
+    Total                                      4.369ns (4.369ns logic, 0.000ns route)
+                                                       (100.0% logic, 0.0% route)
+
+--------------------------------------------------------------------------------
+Slack:                  -0.221ns (requirement - (clock arrival + clock path + data path + uncertainty))
+  Source:               read_blk/sl_bus_5 (FF)
+  Destination:          Sln_DBus<5> (PAD)
+  Source Clock:         OPBClk rising at 0.000ns
+  Requirement:          5.000ns
+  Data Path Delay:      4.369ns (Levels of Logic = 0)
+  Clock Path Delay:     0.852ns (Levels of Logic = 3)
+  Clock Uncertainty:    0.000ns
+
+  Clock Path: OPBClk_p to read_blk/sl_bus_5
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    P129.I               Tiopi                 1.939   OPBClk_p
+                                                       OPBClk_p
+                                                       test/CLKIN_IBUFG_INST
+    DCM_X0Y1.CLKIN       net (fanout=1)        1.276   test/CLKIN_IBUFG_OUT
+    DCM_X0Y1.CLK0        Tdcmino              -3.723   test/DCM_INST
+                                                       test/DCM_INST
+    BUFGMUX_X1Y11.I0     net (fanout=1)        0.319   test/CLK0_BUF
+    BUFGMUX_X1Y11.O      Tgi0o                 0.001   test/CLK0_BUFG_INST
+                                                       test/CLK0_BUFG_INST
+    P105.OTCLK1          net (fanout=19)       1.040   OPBClk
+    -------------------------------------------------  ---------------------------
+    Total                                      0.852ns (-1.783ns logic, 2.635ns route)
+
+  Data Path: read_blk/sl_bus_5 to Sln_DBus<5>
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    P105.PAD             Tiockp                4.369   Sln_DBus<5>
+                                                       read_blk/sl_bus_5
+                                                       Sln_DBus_5_OBUF
+                                                       Sln_DBus<5>
+    -------------------------------------------------  ---------------------------
+    Total                                      4.369ns (4.369ns logic, 0.000ns route)
+                                                       (100.0% logic, 0.0% route)
+
+--------------------------------------------------------------------------------
+Slack:                  -0.220ns (requirement - (clock arrival + clock path + data path + uncertainty))
+  Source:               read_blk/sl_bus_0 (FF)
+  Destination:          Sln_DBus<0> (PAD)
+  Source Clock:         OPBClk rising at 0.000ns
+  Requirement:          5.000ns
+  Data Path Delay:      4.369ns (Levels of Logic = 0)
+  Clock Path Delay:     0.851ns (Levels of Logic = 3)
+  Clock Uncertainty:    0.000ns
+
+  Clock Path: OPBClk_p to read_blk/sl_bus_0
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    P129.I               Tiopi                 1.939   OPBClk_p
+                                                       OPBClk_p
+                                                       test/CLKIN_IBUFG_INST
+    DCM_X0Y1.CLKIN       net (fanout=1)        1.276   test/CLKIN_IBUFG_OUT
+    DCM_X0Y1.CLK0        Tdcmino              -3.723   test/DCM_INST
+                                                       test/DCM_INST
+    BUFGMUX_X1Y11.I0     net (fanout=1)        0.319   test/CLK0_BUF
+    BUFGMUX_X1Y11.O      Tgi0o                 0.001   test/CLK0_BUFG_INST
+                                                       test/CLK0_BUFG_INST
+    P98.OTCLK1           net (fanout=19)       1.039   OPBClk
+    -------------------------------------------------  ---------------------------
+    Total                                      0.851ns (-1.783ns logic, 2.634ns route)
+
+  Data Path: read_blk/sl_bus_0 to Sln_DBus<0>
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    P98.PAD              Tiockp                4.369   Sln_DBus<0>
+                                                       read_blk/sl_bus_0
+                                                       Sln_DBus_0_OBUF
+                                                       Sln_DBus<0>
+    -------------------------------------------------  ---------------------------
+    Total                                      4.369ns (4.369ns logic, 0.000ns route)
+                                                       (100.0% logic, 0.0% route)
+
+--------------------------------------------------------------------------------
+
+
+2 constraints not met.
+
+
+Data Sheet report:
+-----------------
+All values displayed in nanoseconds (ns)
+
+Setup/Hold to clock OPBClk_p
+------------+------------+------------+------------------+--------+
+            |  Setup to  |  Hold to   |                  |  Clock |
+Source      | clk (edge) | clk (edge) |Internal Clock(s) |  Phase |
+------------+------------+------------+------------------+--------+
+OPB_ABus<0> |    7.333(R)|   -3.874(R)|OPBClk            |   0.000|
+OPB_ABus<1> |    7.193(R)|   -3.763(R)|OPBClk            |   0.000|
+OPB_ABus<2> |    7.637(R)|   -4.118(R)|OPBClk            |   0.000|
+OPB_ABus<3> |    6.576(R)|   -3.268(R)|OPBClk            |   0.000|
+OPB_DBus<0> |    1.882(R)|    0.514(R)|OPBClk            |   0.000|
+OPB_DBus<1> |    1.882(R)|    0.515(R)|OPBClk            |   0.000|
+OPB_DBus<2> |    1.882(R)|    0.515(R)|OPBClk            |   0.000|
+OPB_DBus<3> |    1.881(R)|    0.516(R)|OPBClk            |   0.000|
+OPB_DBus<4> |    1.882(R)|    0.515(R)|OPBClk            |   0.000|
+OPB_DBus<5> |    1.882(R)|    0.514(R)|OPBClk            |   0.000|
+OPB_DBus<6> |    1.882(R)|    0.514(R)|OPBClk            |   0.000|
+OPB_DBus<7> |    1.882(R)|    0.514(R)|OPBClk            |   0.000|
+OPB_select  |    6.724(R)|   -3.386(R)|OPBClk            |   0.000|
+------------+------------+------------+------------------+--------+
+
+Clock OPBClk_p to Pad
+------------+------------+------------------+--------+
+            | clk (edge) |                  |  Clock |
+Destination | to PAD     |Internal Clock(s) |  Phase |
+------------+------------+------------------+--------+
+Sln_DBus<0> |    5.220(R)|OPBClk            |   0.000|
+Sln_DBus<1> |    5.220(R)|OPBClk            |   0.000|
+Sln_DBus<2> |    5.221(R)|OPBClk            |   0.000|
+Sln_DBus<3> |    5.220(R)|OPBClk            |   0.000|
+Sln_DBus<4> |    5.220(R)|OPBClk            |   0.000|
+Sln_DBus<5> |    5.221(R)|OPBClk            |   0.000|
+Sln_DBus<6> |    5.220(R)|OPBClk            |   0.000|
+Sln_DBus<7> |    5.220(R)|OPBClk            |   0.000|
+------------+------------+------------------+--------+
+
+Clock to Setup on destination clock OPBClk_p
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+OPBClk_p       |    5.921|         |         |         |
+---------------+---------+---------+---------+---------+
+
+
+Timing summary:
+---------------
+
+Timing errors: 16  Score: 21235
+
+Constraints cover 82 paths, 0 nets, and 62 connections
+
+Design statistics:
+   Minimum period:   5.921ns (Maximum frequency: 168.890MHz)
+   Minimum input required time before clock:   7.637ns
+   Minimum output required time after clock:   5.221ns
+
+
+Analysis completed Thu Mar 31 15:55:18 2005
+--------------------------------------------------------------------------------
+
+
+
+Peak Memory Usage: 100 MB

@@ -1,0 +1,35 @@
+Release 7.1i ngcbuild H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+Command Line: ngcbuild -intstyle silent
+C:\workshops\2005\xfest\v4_apu\lab2_solution\implementation\apu_fpu_0_wrapper\ap
+u_fpu_0_wrapper.ngc
+C:\workshops\2005\xfest\v4_apu\lab2_solution\implementation\apu_fpu_0_wrapper.ng
+c 
+
+Reading NGO file
+'C:/workshops/2005/xfest/v4_apu/lab2_solution/implementation/apu_fpu_0_wrapper/a
+pu_fpu_0_wrapper.ngc' ...
+Executing edif2ngd -noa "apu_fpu_sp_full.edf" "apu_fpu_sp_full.ngo"
+Release 7.1i - edif2ngd H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+INFO:NgdBuild - Release 7.1i edif2ngd H.38
+INFO:NgdBuild - Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+Writing module to "apu_fpu_sp_full.ngo"...
+Loading design module
+"C:\workshops\2005\xfest\v4_apu\lab2_solution\implementation\apu_fpu_0_wrapper\a
+pu_fpu_sp_full.ngo"...
+
+NGCBUILD Design Results Summary:
+  Number of errors:     0
+  Number of warnings:   0
+
+Total memory usage is 96924 kilobytes
+
+Writing NGC file
+"C:/workshops/2005/xfest/v4_apu/lab2_solution/implementation/apu_fpu_0_wrapper.n
+gc" ...
+
+Writing NGCBUILD log file
+"C:/workshops/2005/xfest/v4_apu/lab2_solution/implementation/apu_fpu_0_wrapper.b
+lc"...

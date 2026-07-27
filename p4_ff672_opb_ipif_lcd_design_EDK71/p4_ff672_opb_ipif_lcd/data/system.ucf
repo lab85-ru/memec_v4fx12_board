@@ -1,0 +1,31 @@
+CONFIG PROHIBIT = RAMB16_X0Y0;
+
+
+#------------------------------------------------------------------------------
+# Clock Period Constraints
+#------------------------------------------------------------------------------
+NET "SYS_CLK" PERIOD = 10.00;
+
+
+
+#------------------------------------------------------------------------------
+# IO Pad Location Constraints
+#------------------------------------------------------------------------------
+
+NET "sys_clk"     	LOC = D13;
+NET "system_reset"     	LOC = W12;
+NET  system_reset PULLUP;
+
+NET  lcd_en  LOC = F9;
+NET  lcd_rs  LOC = G9;
+NET  lcd_data<7>  LOC = H12;
+NET  lcd_data<6>  LOC = H13;
+NET  lcd_data<5>  LOC = G13;
+NET  lcd_data<4>  LOC = F12;
+NET  lcd_data<3>  LOC = D7;
+NET  lcd_data<2>  LOC = E12;
+NET  lcd_data<1>  LOC = D12;
+NET  lcd_data<0>  LOC = C12;
+
+
+

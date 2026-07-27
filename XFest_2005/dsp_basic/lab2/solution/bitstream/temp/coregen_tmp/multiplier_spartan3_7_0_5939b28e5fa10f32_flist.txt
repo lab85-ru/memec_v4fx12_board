@@ -1,0 +1,4 @@
+# Output products list for <multiplier_spartan3_7_0_5939b28e5fa10f32>
+multiplier_spartan3_7_0_5939b28e5fa10f32.edn
+multiplier_spartan3_7_0_5939b28e5fa10f32.xco
+multiplier_spartan3_7_0_5939b28e5fa10f32.xcp

@@ -1,0 +1,11 @@
+run
+-opt_level 2
+-opt_mode speed
+-ifmt MIXED
+-ifn apu_fpu_0_wrapper_xst.prj
+-top apu_fpu_0_wrapper
+-p xc4vfx12ff668-10
+-ofn ../implementation/apu_fpu_0_wrapper/apu_fpu_0_wrapper.ngc
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /

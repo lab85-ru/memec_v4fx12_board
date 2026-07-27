@@ -1,0 +1,468 @@
+Release 7.1i - xst H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+--> 
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Compilation
+  3) HDL Analysis
+  4) HDL Synthesis
+  5) Advanced HDL Synthesis
+     5.1) HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Final Report
+     7.1) Device utilization summary
+     7.2) TIMING REPORT
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input Format                       : MIXED
+Input File Name                    : "ppc405_0_wrapper_xst.prj"
+
+---- Target Parameters
+Target Device                      : xc4vfx12ff668-10
+Output File Name                   : "../implementation/ppc405_0_wrapper/ppc405_0_wrapper.ngc"
+
+---- Source Options
+Top Module Name                    : ppc405_0_wrapper
+
+---- Target Options
+Add IO Buffers                     : NO
+
+---- General Options
+Optimization Effort                : 2
+Optimization Goal                  : speed
+RTL Output                         : YES
+Hierarchy Separator                : /
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ppc405_virtex4_v1_00_a/hdl/vhdl/ppc405_virtex4.vhd" in Library ppc405_virtex4_v1_00_a.
+Entity <ppc405_virtex4> compiled.
+Entity <ppc405_virtex4> (Architecture <structure>) compiled.
+Compiling vhdl file "C:/workshops/2005/xfest/v4_apu/lab2_solution/synthesis/../hdl/ppc405_0_wrapper.vhd" in Library work.
+Entity <ppc405_0_wrapper> compiled.
+Entity <ppc405_0_wrapper> (Architecture <STRUCTURE>) compiled.
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+Analyzing Entity <ppc405_0_wrapper> (Architecture <STRUCTURE>).
+    Set user-defined property "X_CORE_INFO =  ppc405_virtex4_v1_00_a" for unit <ppc405_0_wrapper>.
+Instantiating component <ppc405_virtex4> from Library <ppc405_virtex4_v1_00_a>.
+Entity <ppc405_0_wrapper> analyzed. Unit <ppc405_0_wrapper> generated.
+
+Analyzing generic Entity <ppc405_virtex4> (Architecture <structure>).
+	C_IDCR_BASEADDR = <u>0100000000
+	C_IDCR_HIGHADDR = <u>0100001111
+	C_DISABLE_OPERAND_FORWARDING = 1
+	C_MMU_ENABLE = 1
+	C_DETERMINISTIC_MULT = 0
+	C_PLBSYNCBYPASS = 1
+	C_APU_CONTROL = <u>0000000000000001
+	C_APU_UDI_1 = <u>101000011000100110000011
+	C_APU_UDI_2 = <u>101000111000100110000011
+	C_APU_UDI_3 = <u>101001011000100111000011
+	C_APU_UDI_4 = <u>101001111000100111000011
+	C_APU_UDI_5 = <u>101010011000110000000011
+	C_APU_UDI_6 = <u>101010111000110000000011
+	C_APU_UDI_7 = <u>101011011000110001000011
+	C_APU_UDI_8 = <u>101011111000110001000011
+	C_PVR_HIGH = <u>0000
+	C_PVR_LOW = <u>0000
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ppc405_virtex4_v1_00_a/hdl/vhdl/ppc405_virtex4.vhd" line 615: Generating a Black Box for component <PPC405_ADV>.
+Entity <ppc405_virtex4> analyzed. Unit <ppc405_virtex4> generated.
+
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <ppc405_virtex4>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ppc405_virtex4_v1_00_a/hdl/vhdl/ppc405_virtex4.vhd".
+WARNING:Xst:647 - Input <PLBC405DCUWRBTERM> is never used.
+WARNING:Xst:647 - Input <PLBC405DCURDWDADDR<0>> is never used.
+WARNING:Xst:647 - Input <PLBC405ICUWRDACK> is never used.
+WARNING:Xst:647 - Input <PLBC405ICUREARBITRATE> is never used.
+WARNING:Xst:647 - Input <PLBC405ICURDBTERM> is never used.
+WARNING:Xst:647 - Input <PLBC405ICUSBUSYS> is never used.
+WARNING:Xst:647 - Input <PLBC405ICURDWDADDR<0>> is never used.
+WARNING:Xst:647 - Input <PLBC405DCUSBUSYS> is never used.
+WARNING:Xst:647 - Input <PLBC405ICUWRBTERM> is never used.
+WARNING:Xst:647 - Input <PLBC405ICUSERR> is never used.
+WARNING:Xst:647 - Input <PLBC405DCUREARBITRATE> is never used.
+WARNING:Xst:647 - Input <PLBC405DCUSSIZE<0>> is never used.
+WARNING:Xst:647 - Input <PLBC405DCURDBTERM> is never used.
+WARNING:Xst:647 - Input <PLBC405DCUSERR> is never used.
+WARNING:Xst:647 - Input <PLBC405ICUSSIZE<0>> is never used.
+Unit <ppc405_virtex4> synthesized.
+
+
+Synthesizing Unit <ppc405_0_wrapper>.
+    Related source file is "C:/workshops/2005/xfest/v4_apu/lab2_solution/synthesis/../hdl/ppc405_0_wrapper.vhd".
+Unit <ppc405_0_wrapper> synthesized.
+
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Advanced RAM inference ...
+MAC inference ...
+Advanced multiplier inference ...
+Advanced Registered AddSub inference ...
+DSP optimizations ...
+Dynamic shift register inference ...
+
+=========================================================================
+HDL Synthesis Report
+
+Found no macro
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+Loading device for application Rf_Device from file '4vfx12.nph' in environment c:/Xilinx_71.
+
+Optimizing unit <ppc405_0_wrapper> ...
+
+Mapping all equations...
+Building and optimizing final netlist ...
+
+=========================================================================
+*                            Final Report                               *
+=========================================================================
+Final Results
+RTL Top Level Output File Name     : ../implementation/ppc405_0_wrapper/ppc405_0_wrapper.ngr
+Top Level Output File Name         : ../implementation/ppc405_0_wrapper/ppc405_0_wrapper.ngc
+Output Format                      : ngc
+Optimization Goal                  : speed
+Keep Hierarchy                     : no
+
+Design Statistics
+# IOs                              : 1180
+
+Cell Usage :
+# BELS                             : 2
+#      GND                         : 1
+#      VCC                         : 1
+# Others                           : 1
+#      PPC405_ADV                  : 1
+=========================================================================
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 4vfx12ff668-10 
+
+ Number of bonded IOBs:               1180  out of    320   368% (*) 
+ Number of PPC405s:                      1  out of      1   100%  
+
+WARNING:Xst:1336 -  (*) More than 100% of Device resources are used
+
+
+=========================================================================
+TIMING REPORT
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+-----------------------------------+------------------------+-------+
+Clock Signal                       | Clock buffer(FF name)  | Load  |
+-----------------------------------+------------------------+-------+
+BRAMDSOCMCLK                       | NONE                   | 1     |
+BRAMISOCMCLK                       | NONE                   | 1     |
+CPMDCRCLK                          | NONE                   | 1     |
+CPMFCMCLK                          | NONE                   | 1     |
+PLBCLK                             | NONE                   | 1     |
+CPMC405CLOCK                       | NONE                   | 1     |
+JTGC405TCK                         | NONE                   | 1     |
+-----------------------------------+------------------------+-------+
+INFO:Xst:2169 - HDL ADVISOR - Some clock signals were not automatically buffered by XST with BUFG/BUFR resources. Please use the buffer_type constraint in order to insert these buffers to the clock signals to help prevent skew problems.
+
+Timing Summary:
+---------------
+Speed Grade: -10
+
+   Minimum period: No path found
+   Minimum input arrival time before clock: 1.020ns
+   Maximum output required time after clock: 2.800ns
+   Maximum combinational path delay: No path found
+
+Timing Detail:
+--------------
+All values displayed in nanoseconds (ns)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'BRAMDSOCMCLK'
+  Total number of paths / destination ports: 33 / 33
+-------------------------------------------------------------------------
+Offset:              0.690ns (Levels of Logic = 0)
+  Source:            BRAMDSOCMRDDBUS<31> (PAD)
+  Destination:       ppc405_0/PPC405_ADV_i (CPU)
+  Destination Clock: BRAMDSOCMCLK rising
+
+  Data Path: BRAMDSOCMRDDBUS<31> to ppc405_0/PPC405_ADV_i
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     PPC405_ADV:BRAMDSOCMRDDBUS31        0.690          ppc405_0/PPC405_ADV_i
+    ----------------------------------------
+    Total                      0.690ns (0.690ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'BRAMISOCMCLK'
+  Total number of paths / destination ports: 96 / 96
+-------------------------------------------------------------------------
+Offset:              0.690ns (Levels of Logic = 0)
+  Source:            BRAMISOCMRDDBUS<63> (PAD)
+  Destination:       ppc405_0/PPC405_ADV_i (CPU)
+  Destination Clock: BRAMISOCMCLK rising
+
+  Data Path: BRAMISOCMRDDBUS<63> to ppc405_0/PPC405_ADV_i
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     PPC405_ADV:BRAMISOCMRDDBUS63        0.690          ppc405_0/PPC405_ADV_i
+    ----------------------------------------
+    Total                      0.690ns (0.690ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'CPMDCRCLK'
+  Total number of paths / destination ports: 33 / 33
+-------------------------------------------------------------------------
+Offset:              1.020ns (Levels of Logic = 0)
+  Source:            EXTDCRDBUSIN<31> (PAD)
+  Destination:       ppc405_0/PPC405_ADV_i (CPU)
+  Destination Clock: CPMDCRCLK rising
+
+  Data Path: EXTDCRDBUSIN<31> to ppc405_0/PPC405_ADV_i
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     PPC405_ADV:EXTDCRDBUSIN31        1.020          ppc405_0/PPC405_ADV_i
+    ----------------------------------------
+    Total                      1.020ns (1.020ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'CPMFCMCLK'
+  Total number of paths / destination ports: 70 / 70
+-------------------------------------------------------------------------
+Offset:              0.690ns (Levels of Logic = 0)
+  Source:            FCMAPUCR<3> (PAD)
+  Destination:       ppc405_0/PPC405_ADV_i (CPU)
+  Destination Clock: CPMFCMCLK rising
+
+  Data Path: FCMAPUCR<3> to ppc405_0/PPC405_ADV_i
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     PPC405_ADV:FCMAPUCR3        0.690          ppc405_0/PPC405_ADV_i
+    ----------------------------------------
+    Total                      0.690ns (0.690ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'PLBCLK'
+  Total number of paths / destination ports: 139 / 139
+-------------------------------------------------------------------------
+Offset:              1.000ns (Levels of Logic = 0)
+  Source:            PLBC405DCUSSIZE<1> (PAD)
+  Destination:       ppc405_0/PPC405_ADV_i (CPU)
+  Destination Clock: PLBCLK rising
+
+  Data Path: PLBC405DCUSSIZE<1> to ppc405_0/PPC405_ADV_i
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     PPC405_ADV:PLBC405DCUSSIZE1        1.000          ppc405_0/PPC405_ADV_i
+    ----------------------------------------
+    Total                      1.000ns (1.000ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'CPMC405CLOCK'
+  Total number of paths / destination ports: 15 / 15
+-------------------------------------------------------------------------
+Offset:              0.690ns (Levels of Logic = 0)
+  Source:            CPMC405CORECLKINACTIVE (PAD)
+  Destination:       ppc405_0/PPC405_ADV_i (CPU)
+  Destination Clock: CPMC405CLOCK rising
+
+  Data Path: CPMC405CORECLKINACTIVE to ppc405_0/PPC405_ADV_i
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     PPC405_ADV:CPMC405CORECLKINACTIVE        0.690          ppc405_0/PPC405_ADV_i
+    ----------------------------------------
+    Total                      0.690ns (0.690ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'JTGC405TCK'
+  Total number of paths / destination ports: 4 / 4
+-------------------------------------------------------------------------
+Offset:              0.690ns (Levels of Logic = 0)
+  Source:            JTGC405BNDSCANTDO (PAD)
+  Destination:       ppc405_0/PPC405_ADV_i (CPU)
+  Destination Clock: JTGC405TCK rising
+
+  Data Path: JTGC405BNDSCANTDO to ppc405_0/PPC405_ADV_i
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     PPC405_ADV:JTGC405BNDSCANTDO        0.690          ppc405_0/PPC405_ADV_i
+    ----------------------------------------
+    Total                      0.690ns (0.690ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'BRAMISOCMCLK'
+  Total number of paths / destination ports: 38 / 38
+-------------------------------------------------------------------------
+Offset:              2.800ns (Levels of Logic = 0)
+  Source:            ppc405_0/PPC405_ADV_i (CPU)
+  Destination:       ISOCMDCRBRAMEVENEN (PAD)
+  Source Clock:      BRAMISOCMCLK rising
+
+  Data Path: ppc405_0/PPC405_ADV_i to ISOCMDCRBRAMEVENEN
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     PPC405_ADV:BRAMISOCMCLK->ISOCMDCRBRAMEVENEN    0   2.800   0.000  ppc405_0/PPC405_ADV_i (ISOCMDCRBRAMEVENEN)
+    ----------------------------------------
+    Total                      2.800ns (2.800ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'CPMFCMCLK'
+  Total number of paths / destination ports: 144 / 144
+-------------------------------------------------------------------------
+Offset:              2.000ns (Levels of Logic = 0)
+  Source:            ppc405_0/PPC405_ADV_i (CPU)
+  Destination:       APUFCMWRITEBACKOK (PAD)
+  Source Clock:      CPMFCMCLK rising
+
+  Data Path: ppc405_0/PPC405_ADV_i to APUFCMWRITEBACKOK
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     PPC405_ADV:CPMFCMCLK->APUFCMWRITEBACKOK    0   2.000   0.000  ppc405_0/PPC405_ADV_i (APUFCMWRITEBACKOK)
+    ----------------------------------------
+    Total                      2.000ns (2.000ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'CPMC405CLOCK'
+  Total number of paths / destination ports: 65 / 65
+-------------------------------------------------------------------------
+Offset:              2.300ns (Levels of Logic = 0)
+  Source:            ppc405_0/PPC405_ADV_i (CPU)
+  Destination:       C405RSTSYSRESETREQ (PAD)
+  Source Clock:      CPMC405CLOCK rising
+
+  Data Path: ppc405_0/PPC405_ADV_i to C405RSTSYSRESETREQ
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     PPC405_ADV:CPMC405CLOCK->C405RSTSYSRESETREQ    0   2.300   0.000  ppc405_0/PPC405_ADV_i (C405RSTSYSRESETREQ)
+    ----------------------------------------
+    Total                      2.300ns (2.300ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'CPMDCRCLK'
+  Total number of paths / destination ports: 44 / 44
+-------------------------------------------------------------------------
+Offset:              2.400ns (Levels of Logic = 0)
+  Source:            ppc405_0/PPC405_ADV_i (CPU)
+  Destination:       EXTDCRDBUSOUT<0> (PAD)
+  Source Clock:      CPMDCRCLK rising
+
+  Data Path: ppc405_0/PPC405_ADV_i to EXTDCRDBUSOUT<0>
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     PPC405_ADV:CPMDCRCLK->EXTDCRDBUSOUT0    0   2.400   0.000  ppc405_0/PPC405_ADV_i (EXTDCRDBUSOUT<0>)
+    ----------------------------------------
+    Total                      2.400ns (2.400ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'PLBCLK'
+  Total number of paths / destination ports: 150 / 150
+-------------------------------------------------------------------------
+Offset:              2.300ns (Levels of Logic = 0)
+  Source:            ppc405_0/PPC405_ADV_i (CPU)
+  Destination:       C405PLBDCUWRITETHRU (PAD)
+  Source Clock:      PLBCLK rising
+
+  Data Path: ppc405_0/PPC405_ADV_i to C405PLBDCUWRITETHRU
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     PPC405_ADV:PLBCLK->C405PLBDCUWRITETHRU    0   2.300   0.000  ppc405_0/PPC405_ADV_i (C405PLBDCUWRITETHRU)
+    ----------------------------------------
+    Total                      2.300ns (2.300ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'BRAMDSOCMCLK'
+  Total number of paths / destination ports: 40 / 40
+-------------------------------------------------------------------------
+Offset:              2.300ns (Levels of Logic = 0)
+  Source:            ppc405_0/PPC405_ADV_i (CPU)
+  Destination:       DSOCMBUSY (PAD)
+  Source Clock:      BRAMDSOCMCLK rising
+
+  Data Path: ppc405_0/PPC405_ADV_i to DSOCMBUSY
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     PPC405_ADV:BRAMDSOCMCLK->DSOCMBUSY    0   2.300   0.000  ppc405_0/PPC405_ADV_i (DSOCMBUSY)
+    ----------------------------------------
+    Total                      2.300ns (2.300ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'JTGC405TCK'
+  Total number of paths / destination ports: 7 / 7
+-------------------------------------------------------------------------
+Offset:              2.300ns (Levels of Logic = 0)
+  Source:            ppc405_0/PPC405_ADV_i (CPU)
+  Destination:       C405JTGSHIFTDR (PAD)
+  Source Clock:      JTGC405TCK rising
+
+  Data Path: ppc405_0/PPC405_ADV_i to C405JTGSHIFTDR
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     PPC405_ADV:JTGC405TCK->C405JTGSHIFTDR    0   2.300   0.000  ppc405_0/PPC405_ADV_i (C405JTGSHIFTDR)
+    ----------------------------------------
+    Total                      2.300ns (2.300ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+CPU : 25.84 / 26.06 s | Elapsed : 26.00 / 26.00 s
+ 
+--> 
+
+Total memory usage is 181524 kilobytes
+
+Number of errors   :    0 (   0 filtered)
+Number of warnings :   17 (   0 filtered)
+Number of infos    :    1 (   0 filtered)
+

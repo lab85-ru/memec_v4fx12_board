@@ -1,0 +1,83 @@
+
+bitinit version Xilinx EDK 7.1 Build EDK_H.10.4
+Copyright (c) Xilinx Inc. 2002.
+
+Parsing MHS File system.mhs...
+Sourcing tcl file
+C:/EDK71/hw/XilinxProcessorIPLib/pcores/microblaze_v4_00_a/data/microblaze_v2_1_
+0.tcl ...
+Sourcing tcl file
+C:/EDK71/hw/XilinxProcessorIPLib/pcores/opb_v20_v1_10_b/data/opb_v20_v2_1_0.tcl
+...
+Sourcing tcl file
+C:/EDK71/hw/XilinxProcessorIPLib/pcores/lmb_v10_v1_00_a/data/lmb_v10_v2_1_0.tcl
+...
+Sourcing tcl file
+C:/EDK71/hw/XilinxProcessorIPLib/pcores/lmb_bram_if_cntlr_v1_00_b/data/lmb_bram_
+if_cntlr_v2_1_0.tcl ...
+
+Overriding IP level properties ...
+microblaze (microblaze_0) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\microblaze_v4_00_a\data\microblaze_v2_1_
+0.mpd:59 - tool overriding c_family value virtex2 to 
+microblaze (microblaze_0) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\microblaze_v4_00_a\data\microblaze_v2_1_
+0.mpd:60 - tool overriding c_instance value microblaze to microblaze_0
+opb_mdm (debug_module) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_mdm_v2_00_a\data\opb_mdm_v2_1_0.mpd:
+37 - tool overriding c_family value virtex2 to 
+bram_block (lmb_bram) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1_
+0.mpd:38 - tool overriding c_family value virtex2 to 
+opb_gpio (leds_4bit) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_gpio_v3_01_b\data\opb_gpio_v2_1_0.mp
+d:37 - tool overriding c_family value virtex2 to 
+opb_gpio (led_7segment1) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_gpio_v3_01_b\data\opb_gpio_v2_1_0.mp
+d:37 - tool overriding c_family value virtex2 to 
+opb_gpio (led_7segment2) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_gpio_v3_01_b\data\opb_gpio_v2_1_0.mp
+d:37 - tool overriding c_family value virtex2 to 
+opb_gpio (push_buttons_2bit) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_gpio_v3_01_b\data\opb_gpio_v2_1_0.mp
+d:37 - tool overriding c_family value virtex2 to 
+opb_gpio (dip_switches_8bit) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_gpio_v3_01_b\data\opb_gpio_v2_1_0.mp
+d:37 - tool overriding c_family value virtex2 to 
+opb_timer (opb_timer_1) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_timer_v1_00_b\data\opb_timer_v2_1_0.
+mpd:31 - tool overriding c_family value virtex2 to 
+opb_intc (opb_intc_0) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_intc_v1_00_c\data\opb_intc_v2_1_0.mp
+d:32 - tool overriding c_family value virtex2 to 
+dcm_module (dcm_0) -
+C:\EDK71\hw\XilinxProcessorIPLib\pcores\dcm_module_v1_00_a\data\dcm_module_v2_1_
+0.mpd:55 - tool overriding c_family value virtex2 to 
+
+Performing IP level DRCs on properties...
+
+Running DRC Tcl procedures for OPTION IPLEVEL_DRC_PROC...
+Address Map for Processor microblaze_0
+  (0x00000000-0x0000ffff) dlmb_cntlr	dlmb
+  (0x00000000-0x0000ffff) ilmb_cntlr	ilmb
+  (0x80100000-0x8010ffff) opb_timer_1	mb_opb
+  (0x80110000-0x8011ffff) opb_intc_0	mb_opb
+  (0x80120000-0x8012ffff) debug_module	mb_opb
+  (0x80130000-0x8013ffff) RS232	mb_opb
+  (0x80140000-0x8014ffff) Push_Buttons_2Bit	mb_opb
+  (0x80150000-0x8015ffff) LEDs_4Bit	mb_opb
+  (0x80160000-0x8016ffff) LED_7Segment2	mb_opb
+  (0x80170000-0x8017ffff) LED_7Segment1	mb_opb
+  (0x80180000-0x8018ffff) DIP_Switches_8Bit	mb_opb
+
+Initializing Memory...
+Checking ELFs associated with MICROBLAZE instance microblaze_0 for overlap...
+
+
+Analyzing file Game/executable.elf...
+INFO:MDT - BRAM lmb_bram will be initialized with ELF of processor microblaze_0
+Running Data2Mem with the following command:
+data2mem -bm implementation/system_bd -bt implementation/system.bit  -bd
+Game/executable.elf tag lmb_bram  -o b implementation/download.bit 
+Memory Initialization completed successfully.
+

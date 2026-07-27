@@ -1,0 +1,54 @@
+#
+#     XILINX IS PROVIDING THIS DESIGN, CODE, OR INFORMATION "AS IS"
+#     SOLELY FOR USE IN DEVELOPING PROGRAMS AND SOLUTIONS FOR
+#     XILINX DEVICES.  BY PROVIDING THIS DESIGN, CODE, OR INFORMATION
+#     AS ONE POSSIBLE IMPLEMENTATION OF THIS FEATURE, APPLICATION
+#     OR STANDARD, XILINX IS MAKING NO REPRESENTATION THAT THIS
+#     IMPLEMENTATION IS FREE FROM ANY CLAIMS OF INFRINGEMENT,
+#     AND YOU ARE RESPONSIBLE FOR OBTAINING ANY RIGHTS YOU MAY REQUIRE
+#     FOR YOUR IMPLEMENTATION.  XILINX EXPRESSLY DISCLAIMS ANY
+#     WARRANTY WHATSOEVER WITH RESPECT TO THE ADEQUACY OF THE
+#     IMPLEMENTATION, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OR
+#     REPRESENTATIONS THAT THIS IMPLEMENTATION IS FREE FROM CLAIMS OF
+#     INFRINGEMENT, IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+#     FOR A PARTICULAR PURPOSE.
+#     
+#     (c) Copyright 2002 Xilinx, Inc.
+#     All rights reserved.
+#
+#------------------------------------------------------------------------------
+#
+# Constraints For Virtex II - Pro Design
+#
+#------------------------------------------------------------------------------
+
+#------------------------------------------------------------------------------
+# Timing Ignore Constraints
+#------------------------------------------------------------------------------
+
+#------------------------------------------------------------------------------
+# Clock Period Constraints
+#------------------------------------------------------------------------------
+
+# 100 MHz Ref Clk to DCM Produces PLB(1X), CPU(FX=3X)
+# (Over-Constrain Period by 250 ps to allow for Jitter, Skew, Noise, Etc)
+NET "SYS_CLK" PERIOD = 9.75;
+
+
+#------------------------------------------------------------------------------
+# Multicycle Path Constraints for DCR
+#------------------------------------------------------------------------------
+
+NET "SYS_CLK"     	LOC = B15;
+NET "system_reset"     	LOC = C14;
+NET  system_reset PULLUP;
+
+NET  leds<0>     LOC = D13 ;
+NET  leds<1>     LOC = D12 ;
+NET  leds<2>     LOC = C11 ;
+NET  leds<3>     LOC = D11 ;
+
+NET  rx  LOC = F1 | IOSTANDARD = LVCMOS33;
+NET  tx  LOC = A9 | IOSTANDARD = LVCMOS33;
+NET  rts  LOC = B9 | IOSTANDARD = LVCMOS33;
+

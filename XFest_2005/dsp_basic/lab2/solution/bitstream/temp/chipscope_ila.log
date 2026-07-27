@@ -1,0 +1,44 @@
+
+ChipScope Pro Core Generator
+  Version : 6.3.03i
+  Build   : 4.342.639
+
+
+Reading arguments from file C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/temp/ila.ut
+Warning: Arguments from file will override command line arguments
+
+Creating EDIF NetlistC:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream\ila.edn
+Component Name: ila
+Manufacturer ID: 1
+Core Type: 2
+Core Version: v6.3.2
+Device Family: Spartan3
+SRL16 Type: SRLC16/E
+RAM Type: 16384-bit block RAM
+Clock Edge Used for Sampling: rising edge
+RPM Usage: enabled
+Trigger Output Port: disabled
+Storage Qualification: disabled
+Data Same as Trigger: false
+Data Width: 24
+Data Depth: 4096
+Enable Gap Recording: false
+Enable Timestamp Recording: false
+Number of Trigger Ports: 1
+  Trigger Port 0 Width:12
+Number of Match Units: 1
+  Match Unit 0 Info:
+    Connection: Trigger Port 0
+    Type: Basic
+    Match Counter : disabled
+Trigger Sequencer Type : None
+External capture : disabled
+Force RPM Grid Usage: no
+
+Warning: EDIF Netlist being generated
+Processing: com.xilinx.ip.ila.ila
+Writing: C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream\ila.edn
+
+Post Processing EDIF netlist C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream\ila.edn
+
+Generating constraints file C:\My_Documents\Insight\DSP\XFEST_05\revisions\release_april_7\2005\xfest\dsp_basic\lab2\solution\bitstream\ila.ncf

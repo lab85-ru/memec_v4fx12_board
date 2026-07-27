@@ -1,0 +1,209 @@
+INFO:MDT - Create temparary xst project file:
+   D:\Data\ppc_espw_opb_mem_controller_custom_ip\pcores\opb_lcd_controller.prj
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/proc_commo
+n_pkg.vhd in Library proc_common_v2_00_a.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/family.vhd
+in Library proc_common_v2_00_a.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/or_muxcy.v
+hd in Library proc_common_v2_00_a.
+Entity <or_muxcy> (Architecture <implementation>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/or_gate.vh
+d in Library proc_common_v2_00_a.
+Entity <or_gate> (Architecture <imp>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/counter_bi
+t.vhd in Library proc_common_v2_00_a.
+Entity <counter_bit> (Architecture <imp>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/counter.vh
+d in Library proc_common_v2_00_a.
+Entity <Counter> (Architecture <imp>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/inferred_l
+ut4.vhd in Library proc_common_v2_00_a.
+Entity <inferred_lut4> (Architecture <implementation>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/srl_fifo2.
+vhd in Library proc_common_v2_00_a.
+Entity <srl_fifo2> (Architecture <imp>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/pf_counter
+_bit.vhd in Library proc_common_v2_00_a.
+Entity <pf_counter_bit> (Architecture <implementation>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/pf_counter
+.vhd in Library proc_common_v2_00_a.
+Entity <pf_counter> (Architecture <implementation>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/pf_counter
+_top.vhd in Library proc_common_v2_00_a.
+Entity <pf_counter_top> (Architecture <implementation>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/pf_occ_cou
+nter.vhd in Library proc_common_v2_00_a.
+Entity <pf_occ_counter> (Architecture <implementation>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/pf_occ_cou
+nter_top.vhd in Library proc_common_v2_00_a.
+Entity <pf_occ_counter_top> (Architecture <implementation>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/pf_adder_b
+it.vhd in Library proc_common_v2_00_a.
+Entity <pf_adder_bit> (Architecture <implementation>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/pf_adder.v
+hd in Library proc_common_v2_00_a.
+Entity <pf_adder> (Architecture <implementation>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/pf_dpram_s
+elect.vhd in Library proc_common_v2_00_a.
+Entity <pf_dpram_select> (Architecture <implementation>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/srl16_fifo
+.vhd in Library proc_common_v2_00_a.
+Entity <srl16_fifo> (Architecture <implementation>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/pselect.vh
+d in Library proc_common_v2_00_a.
+Entity <pselect> (Architecture <imp>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/valid_be.v
+hd in Library proc_common_v2_00_a.
+Entity <valid_be> (Architecture <implementation>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_r
+eg.vhd in Library proc_common_v2_00_a.
+Entity <ld_arith_reg> (Architecture <imp>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/mux_onehot
+.vhd in Library proc_common_v2_00_a.
+Entity <mux_onehot> (Architecture <imp>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/down_count
+er.vhd in Library proc_common_v2_00_a.
+Entity <down_counter> (Architecture <simulation>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ipif_pkg.v
+hd in Library proc_common_v2_00_a.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ipif_steer
+.vhd in Library proc_common_v2_00_a.
+Entity <IPIF_Steer> (Architecture <IMP>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/direct_pat
+h_cntr_ai.vhd in Library proc_common_v2_00_a.
+Entity <direct_path_cntr_ai> (Architecture <imp>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/interrupt_control_v1_00_a/hdl/vhdl/inte
+rrupt_control.vhd in Library interrupt_control_v1_00_a.
+Entity <interrupt_control> (Architecture <implementation>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/wrpfifo_v1_01_b/hdl/vhdl/pf_dly1_mux.vh
+d in Library wrpfifo_v1_01_b.
+Entity <pf_dly1_mux> (Architecture <implementation>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/wrpfifo_v1_01_b/hdl/vhdl/ipif_control_w
+r.vhd in Library wrpfifo_v1_01_b.
+Entity <ipif_control_wr> (Architecture <implementation>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/wrpfifo_v1_01_b/hdl/vhdl/wrpfifo_dp_cnt
+l.vhd in Library wrpfifo_v1_01_b.
+Entity <wrpfifo_dp_cntl> (Architecture <implementation>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/wrpfifo_v1_01_b/hdl/vhdl/wrpfifo_top.vh
+d in Library wrpfifo_v1_01_b.
+Entity <wrpfifo_top> (Architecture <implementation>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/rdpfifo_v1_01_b/hdl/vhdl/ipif_control_r
+d.vhd in Library rdpfifo_v1_01_b.
+Entity <ipif_control_rd> (Architecture <implementation>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/rdpfifo_v1_01_b/hdl/vhdl/rdpfifo_dp_cnt
+l.vhd in Library rdpfifo_v1_01_b.
+Entity <rdpfifo_dp_cntl> (Architecture <implementation>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/rdpfifo_v1_01_b/hdl/vhdl/rdpfifo_top.vh
+d in Library rdpfifo_v1_01_b.
+Entity <rdpfifo_top> (Architecture <implementation>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/opb_ipif_v3_01_a/hdl/vhdl/reset_mir.vhd
+in Library opb_ipif_v3_01_a.
+Entity <reset_mir> (Architecture <implementation>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/opb_ipif_v3_01_a/hdl/vhdl/brst_addr_cnt
+r.vhd in Library opb_ipif_v3_01_a.
+Entity <brst_addr_cntr> (Architecture <implementation>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/opb_ipif_v3_01_a/hdl/vhdl/opb_flex_addr
+_cntr.vhd in Library opb_ipif_v3_01_a.
+Entity <opb_flex_addr_cntr> (Architecture <implementation>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/opb_ipif_v3_01_a/hdl/vhdl/brst_addr_cnt
+r_reg.vhd in Library opb_ipif_v3_01_a.
+Entity <brst_addr_cntr_reg> (Architecture <implementation>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/opb_ipif_v3_01_a/hdl/vhdl/opb_be_gen.vh
+d in Library opb_ipif_v3_01_a.
+Entity <opb_be_gen> (Architecture <implementation>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/opb_ipif_v3_01_a/hdl/vhdl/srl_fifo3.vhd
+in Library opb_ipif_v3_01_a.
+Entity <srl_fifo3> (Architecture <imp>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/opb_ipif_v3_01_a/hdl/vhdl/write_buffer.
+vhd in Library opb_ipif_v3_01_a.
+Entity <write_buffer> (Architecture <implementation>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/opb_ipif_v3_01_a/hdl/vhdl/opb_bam.vhd
+in Library opb_ipif_v3_01_a.
+Entity <opb_bam> (Architecture <implementation>) compiled.
+Compiling vhdl file
+C:/EDK_63/hw/XilinxProcessorIPLib/pcores/opb_ipif_v3_01_a/hdl/vhdl/opb_ipif.vhd
+in Library opb_ipif_v3_01_a.
+Entity <opb_ipif> (Architecture <imp>) compiled.
+Compiling vhdl file
+D:/Data/ppc_espw_opb_mem_controller_custom_ip/pcores/opb_lcd_controller_v1_00_a/
+hdl/vhdl/user_logic.vhd in Library opb_lcd_controller_v1_00_a.
+Entity <user_logic> (Architecture <IMP>) compiled.
+Compiling vhdl file
+D:/Data/ppc_espw_opb_mem_controller_custom_ip/pcores/opb_lcd_controller_v1_00_a/
+hdl/vhdl/opb_lcd_controller.vhd in Library opb_lcd_controller_v1_00_a.
+Entity <opb_lcd_controller> (Architecture <IMP>) compiled.
+
+
+Analyzing HDL attributes ...
+INFO:MDT - IPTYPE set to value : PERIPHERAL
+INFO:MDT - IMP_NETLIST set to value : TRUE
+INFO:MDT - HDL set to value : VHDL
+
+Summary:
+
+  Logical library	: opb_lcd_controller_v1_00_a
+  Version		: 1.00.a
+  Bus interface(s)	: SOPB 
+
+The following sub-directories will be created in the pcores repository in your
+project:
+
+- opb_lcd_controller_v1_00_a\data
+- opb_lcd_controller_v1_00_a\hdl
+- opb_lcd_controller_v1_00_a\hdl\vhdl
+
+The following HDL source files will be copied into the
+opb_lcd_controller_v1_00_a\hdl\vhdl directory:
+
+- user_logic.vhd
+- opb_lcd_controller.vhd
+
+The following files will be created under the opb_lcd_controller_v1_00_a\data
+directory:
+
+- opb_lcd_controller_v2_1_0.mpd
+- opb_lcd_controller_v2_1_0.pao
+
+Thank you for using this Import Peripheral Wizard!
+

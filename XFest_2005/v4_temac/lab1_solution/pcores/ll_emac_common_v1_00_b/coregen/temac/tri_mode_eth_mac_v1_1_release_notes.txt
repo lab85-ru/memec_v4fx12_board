@@ -1,0 +1,72 @@
+COPYRIGHT (c) 2004 XILINX, INC.
+ALL RIGHTS RESERVED
+
+Core name            : Tri-Mode Ethernet MAC
+Version              : 1.1
+Release Date         : September 24, 2004
+File                 : tri_mode_eth_mac_v1_1_release_notes.txt 
+
+Revision History
+Date     By            Version   Change Description
+========================================================================
+09/2004  Xilinx, Inc.  1.1       First release 
+========================================================================
+
+INTRODUCTION
+
+RELEASE NOTES
+  1. Enhancements
+  2. Known Issues
+
+TECHNICAL SUPPORT
+
+========================================================================
+
+INTRODUCTION
+============
+
+Thank you for purchasing the Tri-Mode Ethernet MAC LogiCORE from Xilinx!
+The Xilinx Tri-Mode Ethernet MAC LogiCORE is a fully verified, 
+pre-implemented core.  To obtain the latest core updates and 
+documentation, please visit the Tri-Mode Ethernet MAC Lounge. 
+The lounge is accessible from the Tri-Mode Ethernet MAC product page:
+
+http://www.xilinx.com/systemio/temac/index.htm
+
+Please refer to the Tri-Mode Ethernet MAC Getting Started Guide for more 
+information on how to set up and use the Xilinx Tri-Mode Ethernet
+MAC solution.  This document contains the release notes for 
+Tri-Mode Ethernet MAC Version 1.1 which includes enhancements, 
+resolved issues and outstanding known issues.
+
+
+
+RELEASE NOTES
+=============
+
+This section lists the enhancements and known issues associated with this 
+release.
+
+1. Enhancements 
+
+   N/A (first release)
+
+2. Known Issues 
+
+   For a list of the current known issues with the Tri-Mode Ethernet
+   MAC v1.1 core, please refer to Answer Record 19882: 
+  
+   http://support.xilinx.com/xlnx/xil_ans_display.jsp?iLanguageID=1&iCountryID=1&getPagePath=19882  
+
+
+
+TECHNICAL SUPPORT
+=================
+The fastest method for obtaining specific technical support for the 
+Tri-Mode Ethernet MAC core is through the http://www.xilinx.com/support
+website. Questions are routed to a team of engineers with specific 
+expertise in using the Tri-Mode Ethernet MAC core. Xilinx will provide 
+technical support for use of this product as described in the Tri-Mode
+Ethernet MAC User Guide and the Tri-Mode Ethernet MAC Getting Started 
+Guide. Xilinx cannot guarantee timing, functionality, or support of this 
+product for designs that do not follow these guidelines.

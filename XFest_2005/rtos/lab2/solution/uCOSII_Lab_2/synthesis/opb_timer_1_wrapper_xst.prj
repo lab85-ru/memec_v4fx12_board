@@ -1,0 +1,14 @@
+VHDL proc_common_v1_00_b C:\EDK71\hw\XilinxProcessorIPLib\pcores\proc_common_v1_00_b/hdl/vhdl/family.vhd
+VHDL proc_common_v1_00_b C:\EDK71\hw\XilinxProcessorIPLib\pcores\proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd
+VHDL proc_common_v1_00_b C:\EDK71\hw\XilinxProcessorIPLib\pcores\proc_common_v1_00_b/hdl/vhdl/common_types_pkg.vhd
+VHDL proc_common_v1_00_b C:\EDK71\hw\XilinxProcessorIPLib\pcores\proc_common_v1_00_b/hdl/vhdl/pselect.vhd
+VHDL proc_common_v1_00_b C:\EDK71\hw\XilinxProcessorIPLib\pcores\proc_common_v1_00_b/hdl/vhdl/mux_onehot.vhd
+VHDL opb_timer_v1_00_b C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_timer_v1_00_b/hdl/vhdl/tc_types_be.vhd
+VHDL opb_timer_v1_00_b C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_timer_v1_00_b/hdl/vhdl/counter_bit.vhd
+VHDL opb_timer_v1_00_b C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_timer_v1_00_b/hdl/vhdl/counter.vhd
+VHDL opb_timer_v1_00_b C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_timer_v1_00_b/hdl/vhdl/count_module.vhd
+VHDL opb_timer_v1_00_b C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_timer_v1_00_b/hdl/vhdl/bus_interface.vhd
+VHDL opb_timer_v1_00_b C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_timer_v1_00_b/hdl/vhdl/timer_control.vhd
+VHDL opb_timer_v1_00_b C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_timer_v1_00_b/hdl/vhdl/tc_core.vhd
+VHDL opb_timer_v1_00_b C:\EDK71\hw\XilinxProcessorIPLib\pcores\opb_timer_v1_00_b/hdl/vhdl/opb_timer.vhd
+vhdl work ../hdl/opb_timer_1_wrapper.vhd

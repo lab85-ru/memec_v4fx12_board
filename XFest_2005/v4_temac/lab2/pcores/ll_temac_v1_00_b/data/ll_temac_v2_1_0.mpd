@@ -1,0 +1,123 @@
+###################################################################
+##
+## $xilinx_legal_disclaimer
+##
+###################################################################
+
+BEGIN ll_temac
+
+## Peripheral Options
+OPTION IPTYPE = PERIPHERAL
+OPTION IMP_NETLIST = TRUE
+OPTION HDL = VERILOG
+OPTION STYLE = MIX
+
+## Bus Interfaces
+BUS_INTERFACE BUS = SDCR, BUS_STD = DCR, BUS_TYPE = SLAVE
+BUS_INTERFACE BUS = LLTX, BUS_STD = TRANSPARENT, BUS_TYPE = UNDEF
+BUS_INTERFACE BUS = LLRX, BUS_STD = TRANSPARENT, BUS_TYPE = UNDEF
+BUS_INTERFACE BUS = EMACDCR, BUS_STD = TRANSPARENT, BUS_TYPE = UNDEF
+#BUS_INTERFACE BUS=SOPB, BUS_STD=OPB, BUS_TYPE=SLAVE
+
+## Generics for VHDL or Parameters for Verilog
+PARAMETER C_BASEADDR = 0b00_0000_0000, DT=std_logic_vector, BUS = SDCR, ASSIGNMENT=REQUIRE
+PARAMETER C_HIGHADDR = 0b00_0000_0011, DT=std_logic_vector, BUS = SDCR, ASSIGNMENT=REQUIRE
+
+PARAMETER C_USE_GMII = 0, DT=integer, RANGE=(0:1)
+PARAMETER C_USE_PCS_PMA = 0, DT=integer, RANGE=(0:1)
+PARAMETER C_USE_HARD_TEMAC = 0, DT=integer, RANGE=(0:1)
+PARAMETER C_USE_SOFT_TEMAC = 0, DT=integer, RANGE=(0:1)
+
+##############################################################################
+## Ports
+##############################################################################
+
+# Global ports
+PORT SYS_CLK          = "", DIR=I, SIGIS=CLK, ASSIGNMENT=REQUIRE
+PORT RESET            = "", DIR=I, SIGIS=RST, ASSIGNMENT=REQUIRE
+
+# DCR Interface
+PORT DCR_READ       = "DCR_Read", DIR = I, BUS=SDCR
+PORT DCR_WRITE      = "DCR_Write", DIR = I, BUS=SDCR
+PORT DCR_ACK        = "Sl_dcrAck", DIR = O, BUS=SDCR
+PORT DCR_RD_DBUS    = "Sl_dcrDBus", DIR = O, VEC=[0:31], BUS=SDCR
+PORT DCR_WR_DBUS    = "DCR_Sl_DBus", DIR = I, VEC=[0:31], BUS=SDCR
+PORT DCR_ABUS       = "DCR_ABus", DIR = I, VEC=[0:9], BUS=SDCR
+
+# Virtex-4 Embedded EMAC DCR Interface
+PORT DCREMACABUS    = DCREMACABUS, DIR = I, VEC = [8:9], BUS = EMACDCR
+PORT DCREMACCLK     = DCREMACCLK, DIR = I, BUS = EMACDCR
+PORT DCREMACDBUS    = DCREMACDBUS, DIR = I, VEC = [0:31], BUS = EMACDCR
+#PORT DCREMACENABLER = DCREMACENABLER, DIR = I, BUS = EMACDCR
+PORT DCREMACREAD    = DCREMACREAD, DIR = I, BUS = EMACDCR
+PORT DCREMACWRITE   = DCREMACWRITE, DIR = I, BUS = EMACDCR
+PORT EMACDCRACK     = EMACDCRACK, DIR = O, BUS = EMACDCR
+PORT EMACDCRDBUS    = EMACDCRDBUS, DIR = O, VEC = [0:31], BUS = EMACDCR
+
+# Transmit (DST) Local Link Interface
+PORT TX_DATA          = "LL_D", DIR = I, VEC=[31:0], BUS=LLRX
+PORT TX_REM           = "LL_Rem", DIR = I, VEC=[3:0], BUS=LLRX
+PORT TX_SOF_N         = "LL_SOF", DIR = I, BUS=LLRX
+PORT TX_EOF_N         = "LL_EOF", DIR = I, BUS=LLRX
+PORT TX_SOP_N         = "LL_SOP", DIR = I, BUS=LLRX
+PORT TX_EOP_N         = "LL_EOP", DIR = I, BUS=LLRX
+PORT TX_SRC_RDY_N     = "LL_Src_Rdy", DIR = I, BUS=LLRX
+PORT TX_DST_RDY_N     = "LL_Dst_Rdy", DIR = O, BUS=LLRX
+
+# Receive (SRC) Local Link Interface
+PORT RX_DATA          = "LL_D", DIR = O, VEC=[31:0], BUS=LLTX
+PORT RX_REM           = "LL_Rem", DIR = O, VEC=[3:0], BUS=LLTX
+PORT RX_SOF_N         = "LL_SOF", DIR = O, BUS=LLTX
+PORT RX_EOF_N         = "LL_EOF", DIR = O, BUS=LLTX
+PORT RX_SOP_N         = "LL_SOP", DIR = O, BUS=LLTX
+PORT RX_EOP_N         = "LL_EOP", DIR = O, BUS=LLTX
+PORT RX_SRC_RDY_N     = "LL_Src_Rdy", DIR = O, BUS=LLTX
+PORT RX_DST_RDY_N     = "LL_Dst_Rdy", DIR = I, BUS=LLTX
+
+# Virtex-II Pro MGT Signals
+PORT REFCLK         = "", DIR=I
+PORT REFCLK2        = "", DIR=I
+PORT BREFCLK        = "", DIR=I
+PORT BREFCLK2       = "", DIR=I
+PORT REFCLKSEL      = "", DIR=I
+PORT USERCLK        = "", DIR=I
+PORT USERCLK2       = "", DIR=I
+PORT DCM_LOCKED     = "", DIR=I
+PORT TXP            = "", DIR=O, IOB_STATE=BUF
+PORT TXN            = "", DIR=O, IOB_STATE=BUF
+PORT RXP            = "", DIR=I, IOB_STATE=BUF
+PORT RXN            = "", DIR=I, IOB_STATE=BUF
+
+# GMII Ethernet Signals
+PORT GTX_CLK        = "", DIR=I
+PORT GMII_COL       = "", DIR=I
+PORT GMII_CRS       = "", DIR=I
+PORT GMII_TXD       = "", DIR=O, VEC=[7:0]
+PORT GMII_TX_EN     = "", DIR=O
+PORT GMII_TX_ER     = "", DIR=O
+PORT GMII_TX_CLK    = "", DIR=O
+PORT MII_TX_CLK     = "", DIR=I
+PORT GMII_RXD       = "", DIR=I, VEC=[7:0]
+PORT GMII_RX_DV     = "", DIR=I
+PORT GMII_RX_ER     = "", DIR=I
+PORT GMII_RX_CLK    = "", DIR=I
+PORT PHY_RESET_N    = "", DIR=O
+
+# RGMII Specific Interface
+PORT RGMII_TXD      = "", DIR=O, VEC=[3:0]
+PORT RGMII_TX_CTL   = "", DIR=O
+PORT RGMII_TXC      = "", DIR=O
+PORT RGMII_RXD      = "", DIR=I, VEC[3:0]
+PORT RGMII_RX_CTL   = "", DIR=I
+PORT RGMII_RXC      = "", DIR=I
+
+# PHY Management Interface (MDIO)
+PORT MDC            = "", DIR=O
+PORT MDIO           = "", DIR=INOUT, ENABLE=SINGLE, THREE_STATE=TRUE
+
+# EMAC DCR Interrupt
+PORT DCRHOSTDONEIR  = "", DIR=O, SIGIS=INTERRUPT, SENSITIVITY=LEVEL_HIGH
+
+END
+
+

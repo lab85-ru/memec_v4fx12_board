@@ -1,0 +1,104 @@
+Starting:  /tools/packages/synplicity/synplify/7.5.1/solaris/mbin/synplify
+Version:   7.5.1     
+Date:      Fri Nov  5 21:52:29 2004
+Arguments: -pro
+ProductType: synplify_pro
+License: synplifypro from server xmask
+
+
+Running synthesis on checksum_investigation:rev_1
+
+log file: "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/synplify/rev_1/tx_emac_periph.srr"
+
+Running Verilog Compiler...
+Verilog Compiler Completed
+
+Verilog Compiler exited with errors
+Verilog Compiler: 1 error, 8 warnings, 2 notes
+
+Running synthesis on checksum_investigation:rev_1
+
+log file: "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/synplify/rev_1/tx_emac_periph.srr"
+
+Running Verilog Compiler...
+Verilog Compiler Completed
+
+Verilog Compiler: 0 errors, 7 warnings, 2 notes
+
+Running Mapper...
+Launching mapper in pro mode
+Mapper Completed with warnings
+
+Mapper: 0 errors, 8 warnings, 11 notes
+
+Total: 0 errors, 15 warnings, 13 notes
+FSM Viewer - register encodings from synthesized design are available
+
+Running synthesis on checksum_investigation:rev_1
+
+log file: "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/synplify/rev_1/tx_emac_periph.srr"
+
+Running Verilog Compiler...
+Verilog Compiler Completed
+
+Verilog Compiler: 0 errors, 9 warnings, 2 notes
+
+Running Mapper...
+Launching mapper in pro mode
+Mapper Completed with warnings
+
+Mapper: 0 errors, 8 warnings, 11 notes
+
+Total: 0 errors, 17 warnings, 13 notes
+Running synthesis on checksum_investigation:rev_1
+
+log file: "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/synplify/rev_1/tx_emac_periph.srr"
+
+Running Verilog Compiler...
+Verilog Compiler Completed
+
+Verilog Compiler: 0 errors, 8 warnings, 2 notes
+
+Running Mapper...
+Launching mapper in pro mode
+Mapper Completed with warnings
+
+Mapper: 0 errors, 8 warnings, 9 notes
+
+Total: 0 errors, 16 warnings, 11 notes
+FSM Viewer - register encodings from synthesized design are available
+
+Running synthesis on checksum_investigation:rev_1
+
+log file: "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/synplify/rev_1/tx_emac_periph.srr"
+
+Running Verilog Compiler...
+Verilog Compiler Completed
+
+Verilog Compiler: 0 errors, 8 warnings, 2 notes
+
+Running Mapper...
+Launching mapper in pro mode
+Mapper Completed with warnings
+
+Mapper: 0 errors, 8 warnings, 7 notes
+
+Total: 0 errors, 16 warnings, 9 notes
+Running synthesis on checksum_investigation:rev_1
+
+log file: "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/synplify/rev_1/tx_emac_periph.srr"
+
+Running Verilog Compiler...
+Verilog Compiler Completed
+
+Verilog Compiler: 0 errors, 8 warnings, 2 notes
+
+Running Mapper...
+Launching mapper in pro mode
+Mapper Completed with warnings
+
+Mapper: 0 errors, 8 warnings, 8 notes
+
+Total: 0 errors, 16 warnings, 10 notes
+exit status=0
+

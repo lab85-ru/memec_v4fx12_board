@@ -1,0 +1,23 @@
+microblaze_0
+RTOS_SOURCES = RTOS/src/myApp.c RTOS/src/bsp.c C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II/ucos_ii.c C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_dbg.c C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_a.s C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c 
+RTOS_HEADERS = RTOS/src/includes.h RTOS/src/os_cfg.h RTOS/src/bsp.h 
+RTOS_CC = mb-gcc
+RTOS_CC_SIZE = mb-size
+RTOS_CC_OPT = -O2
+RTOS_CFLAGS = 
+RTOS_CC_SEARCH = # -B
+RTOS_LIBPATH = -L./microblaze_0/lib/ # -L
+RTOS_INCLUDES = -I./microblaze_0/include/  -IRTOS/src/   -IUCOS-II -IUCOS-II-Microblaze 
+RTOS_LFLAGS = # -l
+RTOS_CC_PREPROC_FLAG = # -Wp,
+RTOS_CC_ASM_FLAG = # -Wa,
+RTOS_CC_LINKER_FLAG = # -Wl,
+RTOS_LINKER_SCRIPT = 
+RTOS_CC_DEBUG_FLAG =  -g 
+RTOS_CC_GLOBPTR_FLAG= # -mxl-gp-opt
+RTOS_MODE = executable
+RTOS_LIBG_OPT = -$(RTOS_MODE) microblaze_0
+RTOS_CC_SOFTMUL_FLAG= -mno-xl-soft-mul 
+RTOS_CC_START_ADDR_FLAG=  # -Wl,-defsym -Wl,_TEXT_START_ADDR=
+RTOS_CC_STACK_SIZE_FLAG=  # -Wl,-defsym -Wl,_STACK_SIZE=
+                  $(RTOS_CC_SOFTMUL_FLAG)  \

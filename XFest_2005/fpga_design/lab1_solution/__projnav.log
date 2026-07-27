@@ -1,0 +1,508 @@
+Project Navigator Auto-Make Log File
+-------------------------------------
+
+
+
+
+
+
+
+
+
+
+Started process "Synthesize".
+
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+Compiling verilog file "C:/workshops/2005/xfest/s3e_fund/lab1_solution/sources/bus_read.v"
+Module <bus_read> compiled
+Compiling verilog file "C:/workshops/2005/xfest/s3e_fund/lab1_solution/sources/bus_write.v"
+Module <bus_write> compiled
+Compiling verilog file "C:/workshops/2005/xfest/s3e_fund/lab1_solution/sources/top.v"
+Module <top> compiled
+No errors in compilation
+Analysis of file <"top.prj"> succeeded.
+ 
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+Analyzing top module <top>.
+	MY_ADDR = <u>0001
+Module <top> is correct for synthesis.
+ 
+Analyzing module <bus_read>.
+	MY_ADDR = <u>0001
+Module <bus_read> is correct for synthesis.
+ 
+Analyzing module <bus_write>.
+	MY_ADDR = <u>0001
+Module <bus_write> is correct for synthesis.
+ 
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <bus_write>.
+    Related source file is "C:/workshops/2005/xfest/s3e_fund/lab1_solution/sources/bus_write.v".
+    Found 8-bit register for signal <my_register>.
+    Found 1-bit register for signal <xferack>.
+    Summary:
+	inferred   9 D-type flip-flop(s).
+Unit <bus_write> synthesized.
+
+
+Synthesizing Unit <bus_read>.
+    Related source file is "C:/workshops/2005/xfest/s3e_fund/lab1_solution/sources/bus_read.v".
+    Found 8-bit register for signal <sl_bus>.
+    Found 1-bit register for signal <xferack>.
+    Summary:
+	inferred   9 D-type flip-flop(s).
+Unit <bus_read> synthesized.
+
+
+Synthesizing Unit <top>.
+    Related source file is "C:/workshops/2005/xfest/s3e_fund/lab1_solution/sources/top.v".
+Unit <top> synthesized.
+
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Advanced RAM inference ...
+Advanced multiplier inference ...
+Advanced Registered AddSub inference ...
+Dynamic shift register inference ...
+
+=========================================================================
+HDL Synthesis Report
+
+Macro Statistics
+# Registers                        : 4
+ 1-bit register                    : 2
+ 8-bit register                    : 2
+
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+
+Optimizing unit <top> ...
+Loading device for application Rf_Device from file '3s100e.nph' in environment C:/Xilinx.
+
+Mapping all equations...
+Building and optimizing final netlist ...
+Found area constraint ratio of 100 (+ 5) on block top, actual ratio is 1.
+
+=========================================================================
+*                            Final Report                               *
+=========================================================================
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 3s100etq144-4 
+
+ Number of Slices:                      11  out of    960     1%  
+ Number of Slice Flip Flops:            18  out of   1920     0%  
+ Number of 4 input LUTs:                 5  out of   1920     0%  
+ Number of bonded IOBs:                 24  out of    108    22%  
+ Number of GCLKs:                        1  out of     24     4%  
+
+
+=========================================================================
+TIMING REPORT
+
+
+Clock Information:
+------------------
+-----------------------------------+------------------------+-------+
+Clock Signal                       | Clock buffer(FF name)  | Load  |
+-----------------------------------+------------------------+-------+
+OPBClk                             | BUFGP                  | 18    |
+-----------------------------------+------------------------+-------+
+
+Timing Summary:
+---------------
+Speed Grade: -4
+
+   Minimum period: 4.503ns (Maximum Frequency: 222.074MHz)
+   Minimum input arrival time before clock: 7.721ns
+   Maximum output required time after clock: 8.073ns
+   Maximum combinational path delay: No path found
+
+=========================================================================
+
+
+
+
+Started process "Translate".
+
+
+Command Line: ngdbuild -intstyle ise -dd
+c:\workshops\2005\xfest\s3e_fund\lab1_solution/_ngo -nt timestamp -uc
+C:/workshops/2005/xfest/s3e_fund/lab1_solution/sources/constraints.ucf -p
+xc3s100e-tq144-4 top.ngc top.ngd 
+
+Reading NGO file 'C:/workshops/2005/xfest/s3e_fund/lab1_solution/top.ngc' ...
+
+Applying constraints in
+"C:/workshops/2005/xfest/s3e_fund/lab1_solution/sources/constraints.ucf" to the
+design...
+
+Checking timing specifications ...
+Checking expanded design ...
+
+NGDBUILD Design Results Summary:
+  Number of errors:     0
+  Number of warnings:   0
+
+Writing NGD file "top.ngd" ...
+
+Writing NGDBUILD log file "top.bld"...
+
+NGDBUILD done.
+
+
+
+
+Started process "Map".
+
+Using target part "3s100etq144-4".
+Mapping design into LUTs...
+Running directed packing...
+Running delay-based LUT packing...
+Running related packing...
+
+Design Summary:
+Number of errors:      0
+Number of warnings:    0
+Logic Utilization:
+  Number of Slice Flip Flops:           2 out of   1,920    1%
+  Number of 4 input LUTs:               5 out of   1,920    1%
+Logic Distribution:
+  Number of occupied Slices:                            5 out of     960    1%
+    Number of Slices containing only related logic:       5 out of       5  100%
+    Number of Slices containing unrelated logic:          0 out of       5    0%
+      *See NOTES below for an explanation of the effects of unrelated logic
+Total Number of 4 input LUTs:           5 out of   1,920    1%
+  Number of bonded IOBs:               24 out of     108   22%
+    IOB Flip Flops:                    16
+  Number of GCLKs:                     1 out of      24    4%
+
+Total equivalent gate count for design:  177
+Additional JTAG gate count for IOBs:  1,152
+Peak Memory Usage:  113 MB
+
+NOTES:
+
+   Related logic is defined as being logic that shares connectivity - e.g. two
+   LUTs are "related" if they share common inputs.  When assembling slices,
+   Map gives priority to combine logic that is related.  Doing so results in
+   the best timing performance.
+
+   Unrelated logic shares no connectivity.  Map will only begin packing
+   unrelated logic into a slice once 99% of the slices are occupied through
+   related logic packing.
+
+   Note that once logic distribution reaches the 99% level through related
+   logic packing, this does not mean the device is completely utilized.
+   Unrelated logic packing will then begin, continuing until all usable LUTs
+   and FFs are occupied.  Depending on your timing budget, increased levels of
+   unrelated logic packing may adversely affect the overall timing performance
+   of your design.
+
+Mapping completed.
+See MAP report file "top_map.mrp" for details.
+
+
+
+
+Started process "Place & Route".
+
+
+
+
+Constraints file: top.pcf.
+Loading device for application Rf_Device from file '3s100e.nph' in environment
+C:/Xilinx.
+   "top" is an NCD, version 3.1, device xc3s100e, package tq144, speed -4
+
+Initializing temperature to 85.000 Celsius. (default - Range: 0.000 to 85.000
+Celsius)
+Initializing voltage to 1.140 Volts. (default - Range: 1.140 to 1.260 Volts)
+
+
+Device speed data version:  "PREVIEW 1.11 2005-02-23".
+
+
+Device Utilization Summary:
+
+   Number of BUFGMUXs                  1 out of 24      4%
+   Number of External IBUFs           15 out of 108    13%
+      Number of LOCed IBUFs            7 out of 15     46%
+
+   Number of External IOBs             9 out of 80     11%
+      Number of LOCed IOBs             1 out of 9      11%
+
+   Number of Slices                    5 out of 960     1%
+      Number of SLICEMs                0 out of 480     0%
+
+
+
+Overall effort level (-ol):   Standard (set by user)
+Placer effort level (-pl):    Standard (set by user)
+Placer cost table entry (-t): 1
+Router effort level (-rl):    Standard (set by user)
+
+Starting initial Timing Analysis.  REAL time: 8 secs 
+Finished initial Timing Analysis.  REAL time: 8 secs 
+
+
+Starting Placer
+
+Phase 1.1
+Phase 1.1 (Checksum:9896f7) REAL time: 8 secs 
+
+Phase 2.31
+Phase 2.31 (Checksum:1312cfe) REAL time: 8 secs 
+
+Phase 3.2
+.
+
+
+Phase 3.2 (Checksum:1c9c37d) REAL time: 12 secs 
+
+Phase 4.30
+Phase 4.30 (Checksum:26259fc) REAL time: 12 secs 
+
+Phase 5.3
+Phase 5.3 (Checksum:2faf07b) REAL time: 13 secs 
+
+Phase 6.5
+Phase 6.5 (Checksum:39386fa) REAL time: 13 secs 
+
+Phase 7.8
+.
+.
+Phase 7.8 (Checksum:98e4d6) REAL time: 13 secs 
+
+Phase 8.5
+Phase 8.5 (Checksum:4c4b3f8) REAL time: 13 secs 
+
+Phase 9.18
+Phase 9.18 (Checksum:55d4a77) REAL time: 13 secs 
+
+Phase 10.5
+Phase 10.5 (Checksum:5f5e0f6) REAL time: 13 secs 
+
+Writing design to file top.ncd
+
+
+Total REAL time to Placer completion: 13 secs 
+Total CPU time to Placer completion: 12 secs 
+
+Starting Router
+
+Phase 1: 67 unrouted;       REAL time: 13 secs 
+
+Phase 2: 48 unrouted;       REAL time: 13 secs 
+
+Phase 3: 2 unrouted;       REAL time: 13 secs 
+
+Phase 4: 2 unrouted; (0)      REAL time: 13 secs 
+
+Phase 5: 2 unrouted; (0)      REAL time: 13 secs 
+
+Phase 6: 2 unrouted; (0)      REAL time: 13 secs 
+
+Phase 7: 0 unrouted; (0)      REAL time: 13 secs 
+
+Phase 8: 0 unrouted; (0)      REAL time: 13 secs 
+
+
+Total REAL time to Router completion: 13 secs 
+Total CPU time to Router completion: 13 secs 
+
+Generating "PAR" statistics.
+
+**************************
+Generating Clock Report
+**************************
+
++---------------------+--------------+------+------+------------+-------------+
+|        Clock Net    |   Resource   |Locked|Fanout|Net Skew(ns)|Max Delay(ns)|
++---------------------+--------------+------+------+------------+-------------+
+|        OPBClk_BUFGP | BUFGMUX_X2Y10| No   |   18 |  0.040     |  1.039      |
++---------------------+--------------+------+------+------------+-------------+
+
+Timing Score: 0
+
+Asterisk (*) preceding a constraint indicates it was not met.
+   This may be due to a setup or hold violation.
+
+--------------------------------------------------------------------------------
+  Constraint                                | Requested  | Actual     | Logic 
+                                            |            |            | Levels
+--------------------------------------------------------------------------------
+  TS_OPBClk = PERIOD TIMEGRP "OPBClk" 20 ns | 20.000ns   | 5.084ns    | 1    
+   HIGH 50%                                 |            |            |      
+--------------------------------------------------------------------------------
+
+
+All constraints were met.
+Generating Pad Report.
+
+All signals are completely routed.
+
+Total REAL time to PAR completion: 14 secs 
+Total CPU time to PAR completion: 14 secs 
+
+Peak Memory Usage:  101 MB
+
+Placement: Completed - No errors found.
+Routing: Completed - No errors found.
+Timing: Completed - No errors found.
+
+Number of error messages: 0
+Number of warning messages: 0
+Number of info messages: 0
+
+Writing design to file top.ncd
+
+
+
+PAR done!
+
+Started process "Generate Post-Place & Route Static Timing".
+
+Loading device for application Rf_Device from file '3s100e.nph' in environment
+C:/Xilinx.
+   "top" is an NCD, version 3.1, device xc3s100e, package tq144, speed -4
+
+Analysis completed Thu Mar 31 10:39:28 2005
+--------------------------------------------------------------------------------
+
+Generating Report ...
+
+Number of warnings: 0
+Total time: 8 secs 
+
+
+
+
+
+
+
+Started process "Generate Programming File".
+
+
+
+Project Navigator Auto-Make Log File
+-------------------------------------
+
+
+
+
+
+
+
+Started process "Generate Programming File".
+
+
+
+Project Navigator Auto-Make Log File
+-------------------------------------
+
+
+
+deleting "top.lso"
+deleting "top_summary.html"
+deleting "top.syr"
+deleting "top.prj"
+deleting "top.sprj"
+deleting "top.ana"
+deleting "top.stx"
+deleting "top.cmd_log"
+deleting "top.ngc"
+deleting "top.ngr"
+deleting "__projnav/ednTOngd_tcl.rsp"
+deleting ""c:\workshops\2005\xfest\s3e_fund\lab1_solution/_ngo""
+deleting "top.ngd"
+deleting "top_ngdbuild.nav"
+deleting "top.bld"
+deleting "C:/workshops/2005/xfest/s3e_fund/lab1_solution/sources/constraints.ucf.untf"
+deleting "top.cmd_log"
+deleting "top_summary.html"
+deleting "top_map.ncd"
+deleting "top.ngm"
+deleting "top.pcf"
+deleting "top.nc1"
+deleting "top.mrp"
+deleting "top_map.mrp"
+deleting "top.mdf"
+deleting "top.cmd_log"
+deleting "top_map.ngm"
+deleting "__projnav/ncdTOtwr_tcl.rsp"
+deleting "top.twr"
+deleting "top.twx"
+deleting "top.tsi"
+deleting "top.cmd_log"
+deleting "top_summary.html"
+deleting "__projnav/nc1TOncd_tcl.rsp"
+deleting "top.ncd"
+deleting "top.par"
+deleting "top.pad"
+deleting "top_pad.txt"
+deleting "top_pad.csv"
+deleting "top.pad_txt"
+deleting "top.dly"
+deleting "reportgen.log"
+deleting "top.xpi"
+deleting "top.grf"
+deleting "top.itr"
+deleting "top_last_par.ncd"
+deleting "top.placed_ncd_tracker"
+deleting "top.routed_ncd_tracker"
+deleting "top.cmd_log"
+deleting "__projnav/top_ncdTOut_tcl.rsp"
+deleting "__projnav/bitgen.rsp"
+deleting "bitgen.ut"
+deleting "top.ut"
+deleting "top.bgn"
+deleting "top.rbt"
+deleting "top.ll"
+deleting "top.msk"
+deleting "top.drc"
+deleting "top.nky"
+deleting "top.bit"
+deleting "top.bin"
+deleting "top.isc"
+deleting "top.cmd_log"
+deleting "__projnav/top_ncdTOut_tcl.rsp"
+deleting "__projnav/bitgen.rsp"
+deleting "bitgen.ut"
+deleting "top.ut"
+deleting "top.bgn"
+deleting "top.rbt"
+deleting "top.ll"
+deleting "top.msk"
+deleting "top.drc"
+deleting "top.nky"
+deleting "top.bit"
+deleting "top.bin"
+deleting "top.isc"
+deleting "top.cmd_log"
+deleting "top.prj"
+deleting "top.prj"
+deleting "__projnav/top.xst"
+deleting "./xst"
+deleting "__projnav/lab1_solution.gfl"
+deleting "__projnav/lab1_solution_flowplus.gfl"
+Finished cleaning up project
+

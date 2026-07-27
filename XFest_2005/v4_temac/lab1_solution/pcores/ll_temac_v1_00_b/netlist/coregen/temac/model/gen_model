@@ -1,0 +1,3 @@
+ngdbuild -sd ../ ../temac.edn
+netgen -ofmt verilog -sim temac.ngd
+echo "TODO: Add translate_off/on comments in the temac.v file."

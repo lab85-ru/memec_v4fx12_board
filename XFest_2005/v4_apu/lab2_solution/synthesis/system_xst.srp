@@ -1,0 +1,209 @@
+Release 7.1i - xst H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+--> 
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Compilation
+  3) HDL Analysis
+  4) HDL Synthesis
+  5) Advanced HDL Synthesis
+     5.1) HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Final Report
+     7.1) Device utilization summary
+     7.2) TIMING REPORT
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input Format                       : MIXED
+Input File Name                    : "system_xst.prj"
+
+---- Target Parameters
+Target Device                      : xc4vfx12ff668-10
+Output File Name                   : "../implementation/system.ngc"
+
+---- Source Options
+Top Module Name                    : system
+
+---- Target Options
+Add IO Buffers                     : NO
+
+---- General Options
+Optimization Effort                : 2
+Optimization Goal                  : speed
+RTL Output                         : YES
+Hierarchy Separator                : /
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+Compiling vhdl file "c:/workshops/2005/xfest/v4_apu/lab2_solution/synthesis/../hdl/system.vhd" in Library work.
+Entity <system> compiled.
+Entity <system> (Architecture <STRUCTURE>) compiled.
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+Analyzing Entity <system> (Architecture <STRUCTURE>).
+WARNING:Xst:766 - "c:/workshops/2005/xfest/v4_apu/lab2_solution/synthesis/../hdl/system.vhd" line 1937: Generating a Black Box for component <IBUF>.
+WARNING:Xst:766 - "c:/workshops/2005/xfest/v4_apu/lab2_solution/synthesis/../hdl/system.vhd" line 1943: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "c:/workshops/2005/xfest/v4_apu/lab2_solution/synthesis/../hdl/system.vhd" line 1949: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "c:/workshops/2005/xfest/v4_apu/lab2_solution/synthesis/../hdl/system.vhd" line 1955: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "c:/workshops/2005/xfest/v4_apu/lab2_solution/synthesis/../hdl/system.vhd" line 1961: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "c:/workshops/2005/xfest/v4_apu/lab2_solution/synthesis/../hdl/system.vhd" line 1967: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "c:/workshops/2005/xfest/v4_apu/lab2_solution/synthesis/../hdl/system.vhd" line 1973: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "c:/workshops/2005/xfest/v4_apu/lab2_solution/synthesis/../hdl/system.vhd" line 1979: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "c:/workshops/2005/xfest/v4_apu/lab2_solution/synthesis/../hdl/system.vhd" line 1985: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "c:/workshops/2005/xfest/v4_apu/lab2_solution/synthesis/../hdl/system.vhd" line 1991: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "c:/workshops/2005/xfest/v4_apu/lab2_solution/synthesis/../hdl/system.vhd" line 1997: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "c:/workshops/2005/xfest/v4_apu/lab2_solution/synthesis/../hdl/system.vhd" line 2003: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "c:/workshops/2005/xfest/v4_apu/lab2_solution/synthesis/../hdl/system.vhd" line 2009: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "c:/workshops/2005/xfest/v4_apu/lab2_solution/synthesis/../hdl/system.vhd" line 2015: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "c:/workshops/2005/xfest/v4_apu/lab2_solution/synthesis/../hdl/system.vhd" line 2021: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "c:/workshops/2005/xfest/v4_apu/lab2_solution/synthesis/../hdl/system.vhd" line 2027: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "c:/workshops/2005/xfest/v4_apu/lab2_solution/synthesis/../hdl/system.vhd" line 2033: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "c:/workshops/2005/xfest/v4_apu/lab2_solution/synthesis/../hdl/system.vhd" line 2039: Generating a Black Box for component <IBUF>.
+WARNING:Xst:766 - "c:/workshops/2005/xfest/v4_apu/lab2_solution/synthesis/../hdl/system.vhd" line 2045: Generating a Black Box for component <IBUF>.
+Entity <system> analyzed. Unit <system> generated.
+
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <system>.
+    Related source file is "c:/workshops/2005/xfest/v4_apu/lab2_solution/synthesis/../hdl/system.vhd".
+Unit <system> synthesized.
+
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Advanced RAM inference ...
+MAC inference ...
+Advanced multiplier inference ...
+Advanced Registered AddSub inference ...
+DSP optimizations ...
+Dynamic shift register inference ...
+
+=========================================================================
+HDL Synthesis Report
+
+Found no macro
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+Loading device for application Rf_Device from file '4vfx12.nph' in environment c:/Xilinx_71.
+
+Optimizing unit <system> ...
+
+Mapping all equations...
+Building and optimizing final netlist ...
+
+=========================================================================
+*                            Final Report                               *
+=========================================================================
+Final Results
+RTL Top Level Output File Name     : ../implementation/system.ngr
+Top Level Output File Name         : ../implementation/system.ngc
+Output Format                      : ngc
+Optimization Goal                  : speed
+Keep Hierarchy                     : no
+
+Design Statistics
+# IOs                              : 19
+
+Cell Usage :
+# BELS                             : 2
+#      GND                         : 1
+#      VCC                         : 1
+# IO Buffers                       : 19
+#      IBUF                        : 3
+#      OBUF                        : 16
+# Others                           : 14
+#      apu_fpu_0_wrapper           : 1
+#      dcm_0_wrapper               : 1
+#      fcb_v10_0_wrapper           : 1
+#      jtagppc_0_wrapper           : 1
+#      lcd_10bit_gpio_wrapper      : 1
+#      leds_4bit_wrapper           : 1
+#      opb_wrapper                 : 1
+#      plb2opb_wrapper             : 1
+#      plb_bram_if_cntlr_1_bram_wrapper: 1
+#      plb_bram_if_cntlr_1_wrapper : 1
+#      plb_wrapper                 : 1
+#      ppc405_0_wrapper            : 1
+#      reset_block_wrapper         : 1
+#      rs232_wrapper               : 1
+=========================================================================
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 4vfx12ff668-10 
+
+ Number of bonded IOBs:                 19  out of    320     5%  
+
+
+=========================================================================
+TIMING REPORT
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+No clock signals found in this design
+
+Timing Summary:
+---------------
+Speed Grade: -10
+
+   Minimum period: No path found
+   Minimum input arrival time before clock: No path found
+   Maximum output required time after clock: No path found
+   Maximum combinational path delay: 3.623ns
+
+Timing Detail:
+--------------
+All values displayed in nanoseconds (ns)
+
+=========================================================================
+Timing constraint: Default path analysis
+  Total number of paths / destination ports: 1922 / 1922
+-------------------------------------------------------------------------
+Delay:               3.623ns (Levels of Logic = 1)
+  Source:            rs232:TX (PAD)
+  Destination:       fpga_0_RS232_TX_pin (PAD)
+
+  Data Path: rs232:TX to fpga_0_RS232_TX_pin
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+    rs232_wrapper:TX       1   0.000   0.534  rs232 (fpga_0_RS232_TX)
+     OBUF:I->O                 3.089          obuf_1 (fpga_0_RS232_TX_pin)
+    ----------------------------------------
+    Total                      3.623ns (3.089ns logic, 0.534ns route)
+                                       (85.3% logic, 14.7% route)
+
+=========================================================================
+CPU : 17.83 / 17.98 s | Elapsed : 17.00 / 18.00 s
+ 
+--> 
+
+Total memory usage is 180948 kilobytes
+
+Number of errors   :    0 (   0 filtered)
+Number of warnings :   19 (   0 filtered)
+Number of infos    :    0 (   0 filtered)
+

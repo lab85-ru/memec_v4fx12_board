@@ -1,0 +1,20 @@
+Net sys_clk PERIOD = 10000 ps;
+
+NET "sys_clk"     	LOC = B15;
+NET "system_reset"     	LOC = C14;
+NET  system_reset PULLUP;
+
+NET  lcd_en  LOC = H4;
+NET  lcd_rs  LOC = H5;
+NET  lcd_data<7>  LOC = H3;	#LCD_DB0
+NET  lcd_data<6>  LOC = G4;
+NET  lcd_data<5>  LOC = G3;
+NET  lcd_data<4>  LOC = F3;
+NET  lcd_data<3>  LOC = F4;
+NET  lcd_data<2>  LOC = E3;
+NET  lcd_data<1>  LOC = E4;
+NET  lcd_data<0>  LOC = D3;	#LCD_DB7
+
+
+
+

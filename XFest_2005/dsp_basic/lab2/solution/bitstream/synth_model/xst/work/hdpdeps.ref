@@ -1,0 +1,432 @@
+V1 222
+FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/conv_pkg.vhd 2005/04/10.00:48:22
+PH work/CONV_PKG \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/conv_pkg.vhd \
+      PB ieee/STD_LOGIC_1164 PH ieee/NUMERIC_STD
+PB work/CONV_PKG \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/conv_pkg.vhd \
+      PH work/CONV_PKG
+PH work/CLOCK_PKG \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/conv_pkg.vhd \
+      PB ieee/STD_LOGIC_1164
+FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd 2005/04/10.00:48:22
+EN work/SRL17E \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PB work/CONV_PKG
+AR work/SRL17E/STRUCTURAL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/SRL17E    CP SRL16E         CP FDE
+EN work/SYNTH_REG \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PB work/CONV_PKG
+AR work/SYNTH_REG/STRUCTURAL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/SYNTH_REG CP SRL17E
+EN work/SYNTH_REG_REG \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PB work/CONV_PKG
+AR work/SYNTH_REG_REG/BEHAV \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/SYNTH_REG_REG
+EN work/SINGLE_REG_W_INIT \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PB work/CONV_PKG
+AR work/SINGLE_REG_W_INIT/STRUCTURAL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/SINGLE_REG_W_INIT CP FDRE   CP FDSE
+EN work/SYNTH_REG_W_INIT \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PB work/CONV_PKG
+AR work/SYNTH_REG_W_INIT/STRUCTURAL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/SYNTH_REG_W_INIT CP SINGLE_REG_W_INIT
+EN work/XLCLKPROBE \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PH work/CLOCK_PKG PB work/CONV_PKG
+AR work/XLCLKPROBE/BEHAVIOR \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/XLCLKPROBE
+EN work/XLSL2SLV \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PB ieee/STD_LOGIC_ARITH PB work/CONV_PKG
+AR work/XLSL2SLV/BEHAVIOR \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/XLSL2SLV
+EN work/XLSLV2SL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PB ieee/STD_LOGIC_ARITH PB work/CONV_PKG
+AR work/XLSLV2SL/BEHAVIOR \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/XLSLV2SL
+EN work/XLSLICER \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PH work/CLOCK_PKG PB work/CONV_PKG
+AR work/XLSLICER/BEHAVIOR \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/XLSLICER
+EN work/XLCAST \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PB work/CONV_PKG
+AR work/XLCAST/BEHAVIOR \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/XLCAST
+EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_CONCAT \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PH ieee/NUMERIC_STD PB work/CONV_PKG
+AR work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_CONCAT/STRUCTURAL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_CONCAT
+EN work/XLCONSTANT \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PB work/CONV_PKG
+AR work/XLCONSTANT/BEHAVIOR \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/XLCONSTANT
+EN work/CONVERT_FUNC_CALL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PB work/CONV_PKG
+AR work/CONVERT_FUNC_CALL/BEHAVIOR \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/CONVERT_FUNC_CALL
+EN work/XLCONVERT \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PB work/CONV_PKG
+AR work/XLCONVERT/BEHAVIOR \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/XLCONVERT CP CONVERT_FUNC_CALL CP SYNTH_REG
+EN work/XLINV \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PH ieee/NUMERIC_STD PB work/CONV_PKG
+AR work/XLINV/DATAFLOW \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/XLINV     CP SYNTH_REG
+EN work/XLREGISTER \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PB work/CONV_PKG
+AR work/XLREGISTER/BEHAVIOR \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/XLREGISTER CP SYNTH_REG_W_INIT
+EN work/XLSLICE \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PB ieee/STD_LOGIC_ARITH PB work/CONV_PKG
+AR work/XLSLICE/BEHAVIOR \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/XLSLICE
+EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_ADC1_P160_ANALOG1 \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PH work/CLOCK_PKG PB work/CONV_PKG
+AR work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_ADC1_P160_ANALOG1/STRUCTURAL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_ADC1_P160_ANALOG1 \
+      PH work/REINTERPRET PH work/V2SL_2  PH work/V2SL_1    PH work/V2SL_0 \
+      PH work/V2SL      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_CONCAT \
+      PH work/SL2V      PH work/LSBITS    PH work/CONCAT    CP WORK/XLCONSTANT \
+      PH work/CONSTANT1 PH work/CONSTANT2 PH work/CONSTANT4 CP WORK/XLCONVERT \
+      PH work/SL2V_0    PH work/CONVERT   CP WORK/XLINV     PH work/SL2V_1 \
+      PH work/SL2V_2    PH work/INVERTER  PH work/SL2V_3    PH work/SL2V_4 \
+      PH work/INVERTER1 CP WORK/XLSLICE   PH work/REGISTER  PH work/MSBIT \
+      CP WORK/XLREGISTER PH work/SL2V_7   PH work/SL2V_8    PH work/SL2V_9 \
+      PH work/REGISTER1 PH work/SL2V_5    PH work/SL2V_6    CP WORK/XLCAST \
+      CP WORK/XLSL2SLV  PH work/V2SL_3    PH work/V2SL_4    PH work/V2SL_6 \
+      PH work/V2SL_5    CP WORK/XLSLV2SL
+EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_PHASE_ACCUMULATOR \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PB work/CONV_PKG
+AR work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_PHASE_ACCUMULATOR/BEHAVIOR \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_PHASE_ACCUMULATOR \
+      CP ACCUMULATOR_SPARTAN3_7_0_2C941B68774EB9EA
+EN work/XLRELATIONAL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PH ieee/NUMERIC_STD PB work/CONV_PKG
+AR work/XLRELATIONAL/BEHAVIOR \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/XLRELATIONAL CP SYNTH_REG
+EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_PHASE_ACCUMULATOR_X_0 \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PH work/CLOCK_PKG PB work/CONV_PKG
+AR work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_PHASE_ACCUMULATOR_X_0/STRUCTURAL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_PHASE_ACCUMULATOR_X_0 \
+      PH work/PHASE_ACCUMULATOR CP WORK/XLCONSTANT PH work/CONSTANT \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_PHASE_ACCUMULATOR \
+      PH work/SL2V      PH work/SL2V_0    CP WORK/XLRELATIONAL PH work/SL2V_1 \
+      PH work/RELATIONAL CP WORK/XLSL2SLV PH work/V2SL      CP WORK/XLSLV2SL
+EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_WAVEFORM_STORAGE_ROM \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PB ieee/STD_LOGIC_ARITH PB work/CONV_PKG
+AR work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_WAVEFORM_STORAGE_ROM/BEHAVIOR \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_WAVEFORM_STORAGE_ROM \
+      CP SINGLE_PORT_BLOCK_MEMORY_SPARTAN3_6_1_FB2A50423C3E3C95 CP SYNTH_REG
+EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_ARBITRARY_WAVEFORM_GEN \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PH work/CLOCK_PKG PB work/CONV_PKG
+AR work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_ARBITRARY_WAVEFORM_GEN/STRUCTURAL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_ARBITRARY_WAVEFORM_GEN \
+      PH work/WAVEFORM_STORAGE_ROM \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_PHASE_ACCUMULATOR_X_0 \
+      PH work/PHASE_INCREMENT PH work/PHASE_ACCUMULATOR CP WORK/XLCONSTANT \
+      CP WORK/XLSL2SLV  PH work/SL2V      PH work/SL2V_0 \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_WAVEFORM_STORAGE_ROM
+EN work/DAC902_P160 \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PB ieee/STD_LOGIC_ARITH PB ieee/STD_LOGIC_UNSIGNED
+AR work/DAC902_P160/BEHAVIORAL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/DAC902_P160
+EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_DAC1_P160_ANALOG_BLACK_BOX_WRAPPER \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164
+AR work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_DAC1_P160_ANALOG_BLACK_BOX_WRAPPER/STRUCTURAL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_DAC1_P160_ANALOG_BLACK_BOX_WRAPPER \
+      CP DAC902_P160
+EN work/XLUSAMP \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PB work/CONV_PKG
+AR work/XLUSAMP/STRUCT \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/XLUSAMP   CP FDSE
+EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_DAC1_P160_ANALOG \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PH work/CLOCK_PKG PB work/CONV_PKG
+AR work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_DAC1_P160_ANALOG/STRUCTURAL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_DAC1_P160_ANALOG \
+      PH work/BLACK_BOX \
+      CP WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_DAC1_P160_ANALOG_BLACK_BOX_WRAPPER \
+      PH work/UP_SAMPLE CP WORK/XLUSAMP
+EN work/SYNTH_ADDSUB \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PH ieee/NUMERIC_STD PB work/CONV_PKG
+AR work/SYNTH_ADDSUB/BEHAVIOR \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/SYNTH_ADDSUB CP SYNTH_REG
+EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_ADDSUB \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PB ieee/STD_LOGIC_ARITH PB work/CONV_PKG
+AR work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_ADDSUB/BEHAVIOR \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_ADDSUB CP SYNTH_ADDSUB \
+      CP ADDER_SUBTRACTER_SPARTAN3_7_0_DD300A6A577A9D28 \
+      CP ADDER_SUBTRACTER_SPARTAN3_7_0_B0393B040A7A2239 \
+      CP ADDER_SUBTRACTER_SPARTAN3_7_0_6AEFB676AFF84104 \
+      CP ADDER_SUBTRACTER_SPARTAN3_7_0_286987786E60D22F \
+      CP ADDER_SUBTRACTER_SPARTAN3_7_0_A797869EF7C4506C \
+      CP ADDER_SUBTRACTER_SPARTAN3_7_0_BB1E2A0D283BBB20 \
+      CP ADDER_SUBTRACTER_SPARTAN3_7_0_03A79FB3FDD760F2 \
+      CP ADDER_SUBTRACTER_SPARTAN3_7_0_1F0A10888EFC3008 \
+      CP ADDER_SUBTRACTER_SPARTAN3_7_0_B9EA848F7E94E655 \
+      CP ADDER_SUBTRACTER_SPARTAN3_7_0_DC9BB285E32450CF \
+      CP ADDER_SUBTRACTER_SPARTAN3_7_0_DF333C257A586C56 CP SYNTH_REG
+EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_MULT \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PB ieee/STD_LOGIC_ARITH PB work/CONV_PKG
+AR work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_MULT/BEHAVIOR \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_MULT \
+      CP MULTIPLIER_SPARTAN3_7_0_5939B28E5FA10F32 CP SYNTH_REG
+EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PH work/CLOCK_PKG PB work/CONV_PKG
+AR work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM/STRUCTURAL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM PH work/OUT1 \
+      PH work/REGISTER  CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_ADDSUB \
+      PH work/MULT      PH work/SL2V      PH work/SL2V_0    PH work/ADDSUB \
+      CP WORK/XLCONSTANT PH work/CONSTANT \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_MULT PH work/SL2V_1 \
+      PH work/SL2V_2    CP WORK/XLREGISTER PH work/SL2V_3   PH work/SL2V_4 \
+      CP WORK/XLSL2SLV
+EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM1 \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PH work/CLOCK_PKG PB work/CONV_PKG
+AR work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM1/STRUCTURAL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM1 PH work/OUT1 \
+      PH work/REGISTER  CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_ADDSUB \
+      PH work/MULT      PH work/SL2V      PH work/SL2V_0    PH work/ADDSUB \
+      CP WORK/XLCONSTANT PH work/CONSTANT \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_MULT PH work/SL2V_1 \
+      PH work/SL2V_2    CP WORK/XLREGISTER PH work/SL2V_3   PH work/SL2V_4 \
+      CP WORK/XLSL2SLV
+EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM10 \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PH work/CLOCK_PKG PB work/CONV_PKG
+AR work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM10/STRUCTURAL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM10 PH work/OUT1 \
+      PH work/REGISTER  CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_ADDSUB \
+      PH work/MULT      PH work/SL2V      PH work/SL2V_0    PH work/ADDSUB \
+      CP WORK/XLCONSTANT PH work/CONSTANT \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_MULT PH work/SL2V_1 \
+      PH work/SL2V_2    CP WORK/XLREGISTER PH work/SL2V_3   PH work/SL2V_4 \
+      CP WORK/XLSL2SLV
+EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM2 \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PH work/CLOCK_PKG PB work/CONV_PKG
+AR work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM2/STRUCTURAL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM2 PH work/OUT1 \
+      PH work/REGISTER  CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_ADDSUB \
+      PH work/MULT      PH work/SL2V      PH work/SL2V_0    PH work/ADDSUB \
+      CP WORK/XLCONSTANT PH work/CONSTANT \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_MULT PH work/SL2V_1 \
+      PH work/SL2V_2    CP WORK/XLREGISTER PH work/SL2V_3   PH work/SL2V_4 \
+      CP WORK/XLSL2SLV
+EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM3 \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PH work/CLOCK_PKG PB work/CONV_PKG
+AR work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM3/STRUCTURAL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM3 PH work/OUT1 \
+      PH work/REGISTER  CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_ADDSUB \
+      PH work/MULT      PH work/SL2V      PH work/SL2V_0    PH work/ADDSUB \
+      CP WORK/XLCONSTANT PH work/CONSTANT \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_MULT PH work/SL2V_1 \
+      PH work/SL2V_2    CP WORK/XLREGISTER PH work/SL2V_3   PH work/SL2V_4 \
+      CP WORK/XLSL2SLV
+EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM4 \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PH work/CLOCK_PKG PB work/CONV_PKG
+AR work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM4/STRUCTURAL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM4 PH work/OUT1 \
+      PH work/REGISTER  CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_ADDSUB \
+      PH work/MULT      PH work/SL2V      PH work/SL2V_0    PH work/ADDSUB \
+      CP WORK/XLCONSTANT PH work/CONSTANT \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_MULT PH work/SL2V_1 \
+      PH work/SL2V_2    CP WORK/XLREGISTER PH work/SL2V_3   PH work/SL2V_4 \
+      CP WORK/XLSL2SLV
+EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM5 \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PH work/CLOCK_PKG PB work/CONV_PKG
+AR work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM5/STRUCTURAL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM5 PH work/OUT1 \
+      PH work/REGISTER  CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_ADDSUB \
+      PH work/MULT      PH work/SL2V      PH work/SL2V_0    PH work/ADDSUB \
+      CP WORK/XLCONSTANT PH work/CONSTANT \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_MULT PH work/SL2V_1 \
+      PH work/SL2V_2    CP WORK/XLREGISTER PH work/SL2V_3   PH work/SL2V_4 \
+      CP WORK/XLSL2SLV
+EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM6 \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PH work/CLOCK_PKG PB work/CONV_PKG
+AR work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM6/STRUCTURAL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM6 PH work/OUT1 \
+      PH work/REGISTER  CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_ADDSUB \
+      PH work/MULT      PH work/SL2V      PH work/SL2V_0    PH work/ADDSUB \
+      CP WORK/XLCONSTANT PH work/CONSTANT \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_MULT PH work/SL2V_1 \
+      PH work/SL2V_2    CP WORK/XLREGISTER PH work/SL2V_3   PH work/SL2V_4 \
+      CP WORK/XLSL2SLV
+EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM7 \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PH work/CLOCK_PKG PB work/CONV_PKG
+AR work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM7/STRUCTURAL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM7 PH work/OUT1 \
+      PH work/REGISTER  CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_ADDSUB \
+      PH work/MULT      PH work/SL2V      PH work/SL2V_0    PH work/ADDSUB \
+      CP WORK/XLCONSTANT PH work/CONSTANT \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_MULT PH work/SL2V_1 \
+      PH work/SL2V_2    CP WORK/XLREGISTER PH work/SL2V_3   PH work/SL2V_4 \
+      CP WORK/XLSL2SLV
+EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM8 \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PH work/CLOCK_PKG PB work/CONV_PKG
+AR work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM8/STRUCTURAL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM8 PH work/OUT1 \
+      PH work/REGISTER  CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_ADDSUB \
+      PH work/MULT      PH work/SL2V      PH work/SL2V_0    PH work/ADDSUB \
+      CP WORK/XLCONSTANT PH work/CONSTANT \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_MULT PH work/SL2V_1 \
+      PH work/SL2V_2    CP WORK/XLREGISTER PH work/SL2V_3   PH work/SL2V_4 \
+      CP WORK/XLSL2SLV
+EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM9 \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PH work/CLOCK_PKG PB work/CONV_PKG
+AR work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM9/STRUCTURAL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM9 \
+      PH work/REGISTER  CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_ADDSUB \
+      PH work/MULT      PH work/SL2V      PH work/SL2V_0    PH work/ADDSUB \
+      CP WORK/XLCONSTANT PH work/CONSTANT \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_MULT PH work/SL2V_1 \
+      PH work/SL2V_2    CP WORK/XLREGISTER PH work/SL2V_3   PH work/SL2V_4 \
+      CP WORK/XLSL2SLV
+EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_TRANSPOSED_FIR_11 \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PH work/CLOCK_PKG PB work/CONV_PKG
+AR work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_TRANSPOSED_FIR_11/STRUCTURAL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_TRANSPOSED_FIR_11 \
+      PH work/CONVERT   CP WORK/XLCONSTANT PH work/CONSTANT CP WORK/XLCONVERT \
+      PH work/SUBSYSTEM9 \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM \
+      PH work/SUBSYSTEM \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM1 \
+      PH work/SUBSYSTEM1 \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM10 \
+      PH work/SUBSYSTEM8 PH work/SUBSYSTEM10 \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM2 \
+      PH work/SUBSYSTEM2 \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM3 \
+      PH work/SUBSYSTEM3 \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM4 \
+      PH work/SUBSYSTEM4 \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM5 \
+      PH work/SUBSYSTEM5 \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM6 \
+      PH work/SUBSYSTEM6 \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM7 \
+      PH work/SUBSYSTEM7 \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM8 \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_SUBSYSTEM9
+EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      PB ieee/STD_LOGIC_1164 PH work/CLOCK_PKG PB work/CONV_PKG
+AR work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG/STRUCTURAL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_files.vhd \
+      EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG PH work/ADC1_P160_ANALOG1 \
+      PH work/DAC1_P160_ANALOG \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_ADC1_P160_ANALOG1 \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_ARBITRARY_WAVEFORM_GEN \
+      PH work/ARBITRARY_WAVEFORM_GEN \
+      CP WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_CHIPSCOPE \
+      PH work/TRANSPOSED_FIR_11 \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_DAC1_P160_ANALOG \
+      CP WORK/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_TRANSPOSED_FIR_11
+FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_clk_wrapper.vhd 2005/04/10.00:48:22
+EN work/XLCLOCKDRIVER \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_clk_wrapper.vhd \
+      PB ieee/STD_LOGIC_1164 PH ieee/NUMERIC_STD PB work/CONV_PKG
+AR work/XLCLOCKDRIVER/BEHAVIOR \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_clk_wrapper.vhd \
+      EN work/XLCLOCKDRIVER CP SYNTH_REG_W_INIT CP BUFG
+EN work/XLCLOCKGENERATOR \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_clk_wrapper.vhd \
+      PB ieee/STD_LOGIC_1164
+AR work/XLCLOCKGENERATOR/STRUCTURAL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_clk_wrapper.vhd \
+      EN work/XLCLOCKGENERATOR CP DCM     CP BUFGMUX        CP FDRE           CP BUFG
+EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_CLOCK_DRIVER \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_clk_wrapper.vhd \
+      PB ieee/STD_LOGIC_1164 PH work/CLOCK_PKG PB work/CONV_PKG
+AR work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_CLOCK_DRIVER/STRUCTURAL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_clk_wrapper.vhd \
+      EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_CLOCK_DRIVER \
+      CP XLCLOCKDRIVER
+EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_CLK_WRAPPER \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_clk_wrapper.vhd \
+      PB ieee/STD_LOGIC_1164 PH work/CLOCK_PKG PB work/CONV_PKG
+AR work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_CLK_WRAPPER/STRUCTURAL \
+      FL C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/synth_model/waveform_generator_w_transposed_w_analog_clk_wrapper.vhd \
+      EN work/WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_CLK_WRAPPER PH work/TOP \
+      CP WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG_CLOCK_DRIVER \
+      CP WAVEFORM_GENERATOR_W_TRANSPOSED_W_ANALOG CP XLCLKPROBE

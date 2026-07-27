@@ -1,0 +1,11 @@
+run
+-opt_level 2
+-opt_mode speed
+-ifmt MIXED
+-ifn fcb_v10_0_wrapper_xst.prj
+-top fcb_v10_0_wrapper
+-p xc4vfx12ff668-10
+-ofn ../implementation/fcb_v10_0_wrapper/fcb_v10_0_wrapper.ngc
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /

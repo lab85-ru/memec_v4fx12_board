@@ -1,0 +1,20 @@
+ppc405_0
+SW_FIR_FILTER_SOURCES = code/utillib.c code/fir_demo.c code/fir_filters.c code/gpio.c code/io_fmt_utils.c code/plotlib.c code/small_math.c code/stop_watch.c 
+SW_FIR_FILTER_HEADERS = code/fir_filters.h code/io_fmt_utils.h code/plotlib.h code/small_math.h 
+SW_FIR_FILTER_CC = powerpc-eabi-gcc
+SW_FIR_FILTER_CC_SIZE = powerpc-eabi-size
+SW_FIR_FILTER_CC_OPT = -O2
+SW_FIR_FILTER_CFLAGS = -mfpu=sp_full
+SW_FIR_FILTER_CC_SEARCH = # -B
+SW_FIR_FILTER_LIBPATH = -L./ppc405_0/lib/ # -L
+SW_FIR_FILTER_INCLUDES = -I./ppc405_0/include/  -Icode/ # -I
+SW_FIR_FILTER_LFLAGS = # -l
+SW_FIR_FILTER_CC_PREPROC_FLAG = # -Wp,
+SW_FIR_FILTER_CC_ASM_FLAG = # -Wa,
+SW_FIR_FILTER_CC_LINKER_FLAG = # -Wl,
+SW_FIR_FILTER_LINKER_SCRIPT = TestApp_Memory/src/TestApp_Memory_LinkScr
+SW_FIR_FILTER_CC_DEBUG_FLAG =  -g 
+SW_FIR_FILTER_CC_GLOBPTR_FLAG= # -msdata=eabi
+SW_FIR_FILTER_CC_START_ADDR_FLAG=  # -Wl,-defsym -Wl,_START_ADDR=
+SW_FIR_FILTER_CC_STACK_SIZE_FLAG=  # -Wl,-defsym -Wl,_STACK_SIZE=
+SW_FIR_FILTER_CC_HEAP_SIZE_FLAG=  # -Wl,-defsym -Wl,_HEAP_SIZE=

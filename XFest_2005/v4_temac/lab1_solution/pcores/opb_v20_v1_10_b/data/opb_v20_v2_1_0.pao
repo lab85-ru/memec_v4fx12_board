@@ -1,0 +1,73 @@
+################################################################################
+##
+## Copyright (c) 1995-2002 Xilinx, Inc.  All rights reserved.
+##
+## Xilinx, Inc.
+##
+## opb_v20.pao
+##
+## Peripheral Analyze Order
+##
+################################################################################
+
+lib proc_utils_v1_00_a  conv_funs_pkg
+
+lib proc_common_v1_00_a proc_common_pkg
+lib proc_common_v1_00_a srl_fifo
+lib proc_common_v1_00_a pselect
+lib proc_common_v1_00_a valid_be
+lib proc_common_v1_00_a ld_arith_reg
+
+lib proc_common_v1_00_b or_muxcy
+lib proc_common_v1_00_b or_gate
+
+lib opb_ipif_v1_23_a ipif_pkg
+lib opb_ipif_v1_23_a dma_sg_pkg
+lib opb_ipif_v1_23_a dma_sg_cmp
+lib opb_ipif_v1_23_a ctrl_reg
+lib opb_ipif_v1_23_a dma_sg
+lib opb_ipif_v1_23_a dma_sg_sim
+lib opb_ipif_v1_23_a dma_sg_blk
+lib opb_ipif_v1_23_a regdecode
+lib opb_ipif_v1_23_a sramdecode
+lib opb_ipif_v1_23_a addr_decode
+lib opb_ipif_v1_23_a interrupt_control
+lib opb_ipif_v1_23_a ipif_reset
+lib opb_ipif_v1_23_a reset_control
+lib opb_ipif_v1_23_a bus2ip_amux
+lib opb_ipif_v1_23_a ip2bus_srmux
+lib opb_ipif_v1_23_a ip2bus_srmux_blk
+lib opb_ipif_v1_23_a ip2bus_dmux
+lib opb_ipif_v1_23_a ip2bus_dmux_blk
+lib opb_ipif_v1_23_a slave_attachment
+lib opb_ipif_v1_23_a mst_attach
+lib opb_ipif_v1_23_a master_attachment
+lib opb_ipif_v1_23_a rdpfifo_dp_cntl
+lib opb_ipif_v1_23_a ipif_control_rd
+lib opb_ipif_v1_23_a rdpfifo_top
+lib opb_ipif_v1_23_a rdfifo
+lib opb_ipif_v1_23_a wrpfifo_dp_cntl
+lib opb_ipif_v1_23_a ipif_control_wr
+lib opb_ipif_v1_23_a wrpfifo_top
+lib opb_ipif_v1_23_a wrfifo
+lib opb_ipif_v1_23_a ipif
+lib opb_ipif_v1_23_a opb_ipif
+
+lib opb_arbiter_v1_02_d opb_arb_pkg
+lib opb_arbiter_v1_02_d mux_onehot
+lib opb_arbiter_v1_02_d or_bits
+lib opb_arbiter_v1_02_d or_muxcy
+lib opb_arbiter_v1_02_d or_gate
+lib opb_arbiter_v1_02_d onehot2encoded
+lib opb_arbiter_v1_02_d control_register_logic
+lib opb_arbiter_v1_02_d ipif_regonly_slave
+lib opb_arbiter_v1_02_d arb2bus_data_mux
+lib opb_arbiter_v1_02_d priority_reg
+lib opb_arbiter_v1_02_d priority_register_logic
+lib opb_arbiter_v1_02_d arbitration_logic
+lib opb_arbiter_v1_02_d park_lock_logic
+lib opb_arbiter_v1_02_d watchdog_timer
+lib opb_arbiter_v1_02_d opb_arbiter_core
+lib opb_arbiter_v1_02_d opb_arbiter
+
+lib opb_v20_v1_10_b     opb_v20

@@ -1,0 +1,26 @@
+14 cores copied from cache.
+no cores generated.
+done
+wrote config m-function
+wrote ./sysgeninterface.txt
+added clock wrapper around user top level
+wrote ./clkwrapperinterface.txt
+wrote ./waveform_generator_w_transposed_w_analog_clk_wrapper.xcf
+made testbench
+wrote xst_waveform_generator_w_transposed_w_analog.prj
+wrote xst_waveform_generator_w_transposed_w_analog.scr
+WARNING: File name is too long for Project Navigator - consider using the -8.3 option on pnnpl.pl
+wrote waveform_generator_w_transposed_w_analog_clk_wrapper.npl
+no testbench - quitting without generating anything
+corrected HDL file list for iface ./sysgeninterface
+wrote ../sysgeninterface.txt
+corrected HDL file list for iface ./clkwrapperinterface
+wrote ../clkwrapperinterface.txt
+bundled v files into 
+bundled vhd files into waveform_generator_w_transposed_w_analog_files.vhd
+WARNING: File name is too long for Project Navigator - consider using the -8.3 option on pnnpl.pl
+wrote waveform_generator_w_transposed_w_analog_clk_wrapper.npl
+no testbench - quitting without generating anything
+wrote xst_waveform_generator_w_transposed_w_analog.prj
+wrote xst_waveform_generator_w_transposed_w_analog.scr
+postnetlist.pl succeeded

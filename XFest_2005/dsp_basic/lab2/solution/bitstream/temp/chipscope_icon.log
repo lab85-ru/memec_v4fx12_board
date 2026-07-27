@@ -1,0 +1,26 @@
+
+ChipScope Pro Core Generator
+  Version : 6.3.03i
+  Build   : 4.342.639
+
+
+Reading arguments from file C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/temp/icon.ut
+Warning: Arguments from file will override command line arguments
+
+Creating EDIF Netlist C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream\icon.edn
+Component Name: icon
+Device Family: Spartan3
+Control port count: 1
+Enable BSCAN instance: true
+BSCAN chain: USER1
+Enable JTAG global clock buffer: true
+Enable unused BSCAN ports: false
+Force RPM Grid Usage: no
+
+Warning: EDIF Netlist being generated
+Processing: com.xilinx.ip.icon.icon
+Writing: C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream\icon.edn
+
+Post Processing EDIF netlist C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream\icon.edn
+
+Generating constraints file C:\My_Documents\Insight\DSP\XFEST_05\revisions\release_april_7\2005\xfest\dsp_basic\lab2\solution\bitstream\icon.ncf

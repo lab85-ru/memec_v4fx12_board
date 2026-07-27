@@ -1,0 +1,7 @@
+# Output products list for <temac_embedded>
+temac_embedded\temac_embedded.v
+temac_embedded\temac_embedded_top.v
+temac_embedded\temac_embedded_top_tb.v
+temac_embedded\xv4emac_l.h
+temac_embedded.xco
+temac_embedded.xcp

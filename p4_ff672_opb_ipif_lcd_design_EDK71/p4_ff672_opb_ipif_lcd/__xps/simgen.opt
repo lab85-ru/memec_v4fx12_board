@@ -1,0 +1,1 @@
+ -p virtex2p -lang vhdl    -pe ppc405_i ppc405_i/code/executable.elf -s mti

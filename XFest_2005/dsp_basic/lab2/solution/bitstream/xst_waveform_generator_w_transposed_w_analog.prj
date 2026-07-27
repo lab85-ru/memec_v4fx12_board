@@ -1,0 +1,3 @@
+vhdl work conv_pkg.vhd
+vhdl work waveform_generator_w_transposed_w_analog_files.vhd
+vhdl work waveform_generator_w_transposed_w_analog_clk_wrapper.vhd

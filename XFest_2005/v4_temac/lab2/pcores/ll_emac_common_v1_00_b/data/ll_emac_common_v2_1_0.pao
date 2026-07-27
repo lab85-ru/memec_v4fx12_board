@@ -1,0 +1,26 @@
+###################################################################
+##
+## $xilinx_legal_disclaimer
+##
+###################################################################
+
+lib ll_emac_common_v1_00_b ll_dst_if
+lib ll_emac_common_v1_00_b csum16
+lib ll_emac_common_v1_00_b shifter
+lib ll_emac_common_v1_00_b ll_src_if
+lib ll_emac_common_v1_00_b rx_data_capture
+lib ll_emac_common_v1_00_b rx_dmac_if
+lib ll_emac_common_v1_00_b rx_emac_if
+lib ll_emac_common_v1_00_b rx_emac_periph
+lib ll_emac_common_v1_00_b tx_csum_control
+lib ll_emac_common_v1_00_b tx_csum_gen
+lib ll_emac_common_v1_00_b tx_descriptor_capture
+lib ll_emac_common_v1_00_b tx_dmac_if
+lib ll_emac_common_v1_00_b tx_ctrl
+lib ll_emac_common_v1_00_b tx_emac_if
+lib ll_emac_common_v1_00_b tx_emac_periph
+lib ll_emac_common_v1_00_b opb_host
+lib ll_emac_common_v1_00_b hostInterface
+lib ll_emac_common_v1_00_b periph_dcr_if
+lib ll_emac_common_v1_00_b reset_control
+

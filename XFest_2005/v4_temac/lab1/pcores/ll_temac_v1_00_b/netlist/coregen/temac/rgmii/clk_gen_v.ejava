@@ -1,0 +1,159 @@
+<: boolean c_has_host = getBooleanValue("c_has_host"); :>
+<: boolean c_has_rgmii = getBooleanValue("c_has_rgmii"); :>
+<: boolean c_has_gmii = getBooleanValue("c_has_gmii"); :>
+<: boolean c_add_filter = getBooleanValue("c_add_filter"); :>
+<: boolean c_has_enables = getBooleanValue("c_has_enables"); :>
+<: String CompName = getComponentNameString(); :>
+<: String c_family = getStringValue("c_family"); :>
+<: setFileName("clk_gen"); :>
+<: setFileExtension(".v"); :>
+<: setOutputDirectory(CompName + "/implement/verilog"); :>
+//------------------------------------------------------------------------
+//-- Title      : Clock generator Top Level
+//-- Project    : Tri-Mode Ethernet MAC
+//------------------------------------------------------------------------
+//-- File       : clk_gen.v
+//-- Author     : Xilinx Inc.
+//------------------------------------------------------------------------
+//-- Copyright (c) 2004 Xilinx Inc.
+//------------------------------------------------------------------------
+//-- Description: This file contains the top level for the Tri-Mode 
+//--              Ethernet MAC clock module.
+<: if (c_has_gmii) { :>
+<: if (!(c_has_enables)) { :> 
+//--              4 clocks are generated. 
+//--              RX_CORE_CLK and TX_CORE_CLK operate at 125MHz at 1Gb/s, 
+//--              12.5MHz at 100Mb/s and 1.25MHz at 10Mb/s. These are used 
+//--              to clock the receiver and transmitter engines 
+//--              in the core. If present, the address filter is also 
+//--              clocked on RX_CORE_CLK. They are also intended to clock 
+//--              the users client logic.  
+//--              RX_GMII_MII_CLK and TX_GMII_MII_CLK operate at 125MHz at 
+//--              1Gb/s, 25MHz at 100Mb/s and 2.5MHz at 10Mb/s. These are 
+//--              used to clock the receiver and transmitter GMII and MII
+//--              interfaces.
+<: } else { :>
+//--              2 clocks are generated.   
+//--              RX_GMII_MII_CLK and TX_GMII_MII_CLK operate at 125MHz at 
+//--              1Gb/s, 25MHz at 100Mb/s and 2.5MHz at 10Mb/s. These are 
+//--              used to clock the receiver and transmitter GMII and MII
+//--              interfaces.
+//--              The user client interface is also clocked on these clocks
+//--              but, at 10/100 Mb/s, an enable signal is used to ensure 
+//--              that the 8-bit wide client data is only valid every 
+//--              second cycle. The enable is set high at 1000 Mb/s. 
+<: } :>
+<: } else if (c_has_rgmii) { :>
+<: if (!(c_has_enables)) { :> 
+//--              5 clocks are generated. 
+//--              RX_CORE_CLK and TX_CORE_CLK operate at 125MHz at 1Gb/s, 
+//--              12.5MHz at 100Mb/s and 1.25MHz at 10Mb/s. These are used 
+//--              to clock the receiver and transmitter engines 
+//--              in the core. If present, the address filter is also 
+//--              clocked on RX_CORE_CLK. They are also intended to clock 
+//--              the users client logic.  
+//--              RX_GMII_MII_CLK and TX_GMII_MII_CLK operate at 125MHz at 
+//--              1Gb/s, 25MHz at 100Mb/s and 2.5MHz at 10Mb/s. These are 
+//--              used to clock the receiver and transmitter GMII and MII
+//--              interfaces. A 90 degrees phase shifted version of the 
+//--              CLK input is also output (TX_GMII_MII_CLK90) to help 
+//--              produce the correct set-up and hold times at the 
+//--              transmitter output. 
+<: } else { :>
+//--              3 clocks are generated.   
+//--              RX_GMII_MII_CLK and TX_GMII_MII_CLK operate at 125MHz at 
+//--              1Gb/s, 25MHz at 100Mb/s and 2.5MHz at 10Mb/s. These are 
+//--              used to clock the receiver and transmitter GMII and MII
+//--              interfaces. A 90 degrees phase shifted version of the 
+//--              CLK input is also output (TX_GMII_MII_CLK90) to help 
+//--              produce the correct set-up and hold times at the 
+//--              transmitter output.
+//--              The user client interface is also clocked on the non-phase shifted 
+//--              clocks but, at 10/100 Mb/s, an enable signal is used to ensure 
+//--              that the 8-bit wide client data is only valid every 
+//--              second cycle. The enable is set high at 1000 Mb/s.
+<: }} :>
+
+module clk_gen (
+    reset,
+    speed_is_10_100,
+<: if (c_has_rgmii) { :>
+    speed_is_100,
+<: } :>
+    rx_clk,
+    clk,
+<: if (c_has_gmii) { :>
+    mii_tx_clk,
+<: } :>
+<: if (!(c_has_enables)) { :>
+    rx_core_clk,
+<: } :>
+    rx_gmii_mii_clk,
+<: if (!(c_has_enables)) { :>
+    tx_core_clk,
+<: } :>
+<: if (c_has_rgmii) { :>
+    tx_gmii_mii_clk90,
+<: } :>
+    tx_gmii_mii_clk
+    );
+  
+  input  reset;
+<: if (c_has_rgmii) { :>
+  input  speed_is_100;
+<: } :>
+  input  speed_is_10_100;
+  input  rx_clk;
+  input  clk;
+<: if (c_has_gmii) { :>
+  input  mii_tx_clk;
+<: } :>
+<: if (!(c_has_enables)) { :>
+  output rx_core_clk;
+<: } :>
+  output rx_gmii_mii_clk;
+<: if (!(c_has_enables)) { :>
+  output tx_core_clk;
+<: } :>
+<: if (c_has_rgmii) { :>
+  output tx_gmii_mii_clk90;
+<: } :>
+  output tx_gmii_mii_clk;
+
+  rx_clk_gen receive_clock(
+      .reset(reset),
+<: if ((!(c_has_enables)) || (c_family.equals("spartan3") || c_family.equals("virtex4")) || c_has_rgmii) { :>
+      .speed_is_10_100(speed_is_10_100),
+<: } :>
+      .rx_clk(rx_clk),
+<: if (!(c_has_enables)) { :>    
+      .rx_core_clk(rx_core_clk),
+<: } :>
+      .rx_gmii_mii_clk(rx_gmii_mii_clk));
+
+<: if (c_has_gmii) { :>
+  tx_clk_gen transmit_clock(
+      .reset(reset),
+      .clk(clk),
+      .mii_tx_clk(mii_tx_clk),
+      .speed_is_10_100(speed_is_10_100),
+<: if (!(c_has_enables)) { :>    
+      .tx_core_clk(tx_core_clk),
+<: } :>
+      .tx_gmii_mii_clk(tx_gmii_mii_clk)
+  );
+<: } else if (c_has_rgmii) { :>
+  tx_clk_gen transmit_clock(
+      .reset(reset),
+      .clk(clk),
+      .speed_is_10_100(speed_is_10_100),
+      .speed_is_100(speed_is_100),
+<: if (!(c_has_enables)) { :>    
+      .tx_core_clk(tx_core_clk),
+<: } :>
+      .tx_gmii_mii_clk(tx_gmii_mii_clk),
+      .tx_gmii_mii_clk90(tx_gmii_mii_clk90)
+  );
+<: } :>  
+
+endmodule

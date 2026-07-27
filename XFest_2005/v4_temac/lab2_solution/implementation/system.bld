@@ -1,0 +1,329 @@
+Release 7.1i ngdbuild H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+Command Line: ngdbuild -p xc4vfx12ff668-10 -nt timestamp -bm system.bmm -uc
+system.ucf
+C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/system.ngc
+system.ngd 
+
+Reading NGO file
+'C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/system.ngc' ...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/ll_temac_0_wrappe
+r.ngc"...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/plb_ll_if_0_wrapp
+er.ngc"...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/dcr_0_wrapper.ngc
+"...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/dcm_0_wrapper.ngc
+"...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/dcm_1_wrapper.ngc
+"...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/dcm_2_wrapper.ngc
+"...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/ppc405_0_wrapper.
+ngc"...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/jtagppc_0_wrapper
+.ngc"...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/proc_sys_reset_0_
+wrapper.ngc"...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/plb_wrapper.ngc".
+..
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/rs232_wrapper.ngc
+"...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/plb_bram_if_cntlr
+_1_wrapper.ngc"...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/plb_bram_if_cntlr
+_1_bram_wrapper.ngc"...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/ddr_sdram_32mx16_
+wrapper.ngc"...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/plb2opb_bridge_0_
+wrapper.ngc"...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/opb_v20_0_wrapper
+.ngc"...
+
+Applying constraints in "system.ucf" to the design...
+
+Checking timing specifications ...
+WARNING:XdmHelpers:793 - The TNM "OPB_Clk_DDR_SDRAM_32Mx16" drives the CLKIN pin
+   of DCM_ADV "dcm_1/dcm_1/DCM_ADV_INST". This TNM cannot be traced through the
+   DCM_ADV because it is not used in exactly one PERIOD specification. This TNM
+   is used in the following user groups and/or specifications:
+   TSCLK2CLK90_DDR_SDRAM_32Mx16=FROM OPB_Clk_DDR_SDRAM_32Mx16 TO
+Clk90_in_DDR_SDRAM_32Mx16 3083.250000 pS
+
+Processing BMM file ...
+
+Checking expanded design ...
+WARNING:NgdBuild:440 - FF primitive
+   'll_temac_0/ll_temac_0/tx_emac_periph_i/tx_csum_fifo_i/BU165' has unconnected
+   output pin
+WARNING:NgdBuild:440 - FF primitive
+   'll_temac_0/ll_temac_0/tx_emac_periph_i/tx_csum_fifo_i/BU370' has unconnected
+   output pin
+WARNING:NgdBuild:440 - FF primitive
+   'll_temac_0/ll_temac_0/tx_emac_periph_i/tx_fifo_i/BU512' has unconnected
+   output pin
+WARNING:NgdBuild:440 - FF primitive
+   'll_temac_0/ll_temac_0/tx_emac_periph_i/tx_fifo_i/BU771' has unconnected
+   output pin
+WARNING:NgdBuild:440 - FF primitive
+   'll_temac_0/ll_temac_0/rx_emac_periph_i/rx_fifo_i/BU512' has unconnected
+   output pin
+WARNING:NgdBuild:440 - FF primitive
+   'll_temac_0/ll_temac_0/rx_emac_periph_i/rx_fifo_i/BU757' has unconnected
+   output pin
+WARNING:NgdBuild:440 - FF primitive
+   'll_temac_0/ll_temac_0/rx_emac_periph_i/rx_fifo_i/BU809' has unconnected
+   output pin
+WARNING:NgdBuild:440 - FF primitive
+   'll_temac_0/ll_temac_0/rx_emac_periph_i/rx_status_fifo_i/BU157' has
+   unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'll_temac_0/ll_temac_0/rx_emac_periph_i/rx_status_fifo_i/BU354' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232/rs232/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_DECODER/I_B
+   KEND_CE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232/rs232/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_DECODER/I_B
+   KEND_CS_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232/rs232/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_DECODER/I_C
+   S_SIZE_REG2' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232/rs232/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_DECODER/I_A
+   DDR_S_H_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232/rs232/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_DECODER/I_A
+   DDR_S_H_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232/rs232/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_DECODER/I_A
+   DDR_S_H_REG2' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232/rs232/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_DECODER/I_C
+   S_SIZE_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232/rs232/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_DECODER/I_C
+   S_SIZE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232/rs232/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_DECODER/I_B
+   KEND_CE_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232/rs232/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_DECODER/I_B
+   KEND_WRCE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232/rs232/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_DECODER/I_B
+   KEND_RDCE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDR
+   ESS_COUNTER/I_SIZE_S_H_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDR
+   ESS_COUNTER/I_SIZE_S_H_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_CS_SIZE_REG2' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_CS_SIZE_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_CS_SIZE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_BKEND_WRCE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_BKEND_RDCE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_BKEND_CE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_ADDR_S_H_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_ADDR_S_H_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_ADDR_S_H_REG2' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM0REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM1REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM2REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM3REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM4REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM5REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM6REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM7REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM8REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM9REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM10REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM11REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM12REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM13REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM14REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM15REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/control/re
+   ad_blk/read_cnt/empty_blk/empty_flag_logic/almst_flag_blk/module_gen/2/carry_
+   gen/skip_one/spacer_fdce' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/control/wr
+   ite_blk/write_cnt/full_blk/full_flag_logic/almst_flag_blk/module_gen/2/carry_
+   gen/skip_one/spacer_fdce' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM0REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM1REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM2REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM3REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM4REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM5REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM6REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM7REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM8REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM9REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM10REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM11REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM12REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM13REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM14REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM15REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/control/re
+   ad_blk/read_cnt/empty_blk/empty_flag_logic/almst_flag_blk/module_gen/2/carry_
+   gen/skip_one/spacer_fdce' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/control/wr
+   ite_blk/write_cnt/full_blk/full_flag_logic/almst_flag_blk/module_gen/2/carry_
+   gen/skip_one/spacer_fdce' has unconnected output pin
+WARNING:NgdBuild:478 - clock net ddr_clk_90_n_s with clock driver
+   dcm_2/dcm_2/CLK270_BUFG_INST drives no clock pins
+WARNING:NgdBuild:478 - clock net clk_90_n_s with clock driver
+   dcm_1/dcm_1/CLK270_BUFG_INST drives no clock pins
+WARNING:NgdBuild:478 - clock net sys_clk_n_s with clock driver
+   dcm_1/dcm_1/CLK180_BUFG_INST drives no clock pins
+
+NGDBUILD Design Results Summary:
+  Number of errors:     0
+  Number of warnings:  71
+
+Total memory usage is 100668 kilobytes
+
+Writing NGD file "system.ngd" ...
+
+Writing NGDBUILD log file "system.bld"...

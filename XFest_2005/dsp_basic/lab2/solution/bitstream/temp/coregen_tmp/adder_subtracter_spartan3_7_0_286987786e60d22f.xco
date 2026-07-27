@@ -1,0 +1,54 @@
+# Xilinx CORE Generator 6.3.03i; Cores Update # 4
+# Username = llangloi
+# COREGenPath = C:\Xilinx\coregen
+# ProjectPath = C:\My_Documents\Insight\DSP\XFEST_05\templates\2005\xfest\dsp_basic\lab2\solution\bitstream\temp\coregen_tmp
+# ExpandedProjectPath = C:\My_Documents\Insight\DSP\XFEST_05\templates\2005\xfest\dsp_basic\lab2\solution\bitstream\temp\coregen_tmp
+# OverwriteFiles = True
+# Core name: adder_subtracter_spartan3_7_0_286987786e60d22f
+# Number of Primitives in design: 80
+# Number of CLBs used in design: 7
+# Number of Slices used in design: 14
+# Number of LUT sites used in design: 27
+# Number of LUTs used in design: 27
+# Number of REG used in design: 0
+# Number of SRL16s used in design: 0
+# Number of Distributed RAM primitives used in design: 0
+# Number of Block Memories used in design: 0
+# Number of Dedicated Multipliers used in design: 0
+# Number of HU_SETs used: 1
+# Huset "default" = (0, 0) to (1, 7) in CLBs
+# 
+SET BusFormat = BusFormatParen
+SET XilinxFamily = Spartan3
+SET OutputOption = OutputProducts
+SET FlowVendor = Other
+SET FormalVerification = None
+SET OutputProducts = ImpNetlist
+SET SimElabOptions = CreateNdf
+SELECT Adder_Subtracter Spartan3 Xilinx,_Inc. 7.0
+CSET async_init_value = 0
+CSET create_rpm = true
+CSET clock_enable = true
+CSET output_options = non_registered
+CSET overflow_output = false
+CSET port_b_constant = false
+CSET port_b_width = 27
+CSET port_a_width = 27
+CSET ce_overrides = sync_controls_override_ce
+CSET bypass_sense = active_high
+CSET port_a_sign = signed
+CSET ce_override_for_bypass = true
+CSET sync_init_value = 0
+CSET operation = add
+CSET latency = 0
+CSET port_b_sign = signed
+CSET component_name = adder_subtracter_spartan3_7_0_286987786e60d22f
+CSET asynchronous_settings = none
+CSET bypass = false
+CSET carry_borrow_input = false
+CSET carry_borrow_output = false
+CSET port_b_constant_value = 0
+CSET set_clear_priority = clear_overrides_set
+CSET output_width = 27
+CSET synchronous_settings = clear
+GENERATE

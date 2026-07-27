@@ -1,0 +1,22 @@
+##################################################################
+# Quixilica Floating-Point Co-Processor (QxFPU)
+# Task: Blackbox Description file
+#
+# Development Authority:
+# Real-Time Embedded Systems Group
+# QinetiQ ltd
+# St. Andrews Road, Malvern
+# Worcestershire, WR14 3PS. UK
+#
+# (c) Copyright QinetiQ ltd 2005
+#
+##################################################################
+
+C_FAMILY  C_FPU_TYPE  C_PRECISION FILES
+
+virtex4   lite        18bit       apu_fpu_18b_lite.edf
+virtex4   full        18bit       apu_fpu_18b_full.edf
+virtex4   lite        single 					apu_fpu_sp_lite.edf
+virtex4   full        single	     apu_fpu_sp_full.edf
+virtex4   lite        double      apu_fpu_dp_lite.edf
+virtex4   full        double      apu_fpu_dp_full.edf

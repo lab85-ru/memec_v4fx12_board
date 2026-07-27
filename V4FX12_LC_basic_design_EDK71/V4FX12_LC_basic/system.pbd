@@ -1,0 +1,344 @@
+PBD VERSION 1
+SCHEMATIC VERSION 6
+BEGIN SCHEMATIC
+    BEGIN ATTR DeviceFamilyName
+        DELETE all:0
+        EDITNAME all:0
+        EDITTRAIT all:0
+    END ATTR
+    ATTR MhsPort_sys_clk "sys_clk:sys_clk:*:Input:External:Normal:Rising"
+    ATTR MhsPort_TRSTNEG "TRSTNEG:TRSTNEG:*:Input:External:Normal:Rising"
+    ATTR MhsPort_HALTNEG "HALTNEG:HALTNEG:*:Input:External:Normal:Rising"
+    ATTR MhsPort_system_reset "system_reset:system_reset:*:Input:External:Normal:Rising"
+    ATTR MhsPort_rx "rx:rx:*:Input:External:Normal:Rising"
+    ATTR MhsPort_tx "tx:tx:*:Output:External:Normal:Rising"
+    ATTR MhsPort_rts "rts:net_gnd:*:Output:External:Normal:Rising"
+    ATTR MhsPort_leds "leds:leds:[0;3]:BiDirectional:External:Normal:Rising"
+    BEGIN NETLIST
+        BEGIN SIGNAL myplb
+            ATTR MpdName "plb_v34"
+            ATTR MpdHwVersion "1.01.a"
+        END SIGNAL
+        BEGIN SIGNAL myopb
+            ATTR MpdName "opb_v20"
+            ATTR MpdHwVersion "1.10.a"
+            ATTR MhsPort_OPB_Clk "OPB_Clk:sys_clk:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_SYS_Rst "SYS_Rst:sys_bus_reset:*:Input:Internal:Normal:Rising"
+        END SIGNAL
+        BEGIN SIGNAL porta
+            ATTR MpdName "Transparent"
+            ATTR MpdHwVersion "1.00.a"
+        END SIGNAL
+        BEGIN SIGNAL portb
+            ATTR MpdName "Transparent"
+            ATTR MpdHwVersion "1.00.a"
+        END SIGNAL
+        BEGIN BLOCKDEF PPC405_i
+            TIMESTAMP 2003 5 20 13 55 15
+            RECTANGLE N 32 0 96 96 
+            LINE N 0 32 32 32 
+            LINE N 0 64 32 64 
+        END BLOCKDEF
+        BEGIN BLOCKDEF myplbbram_cntlr
+            TIMESTAMP 2003 5 20 13 55 15
+            RECTANGLE N 32 0 96 96 
+            LINE N 0 32 32 32 
+            LINE N 0 64 32 64 
+        END BLOCKDEF
+        BEGIN BLOCKDEF myplbbram_cntlr1
+            TIMESTAMP 2003 5 20 13 55 15
+            RECTANGLE N 32 0 96 96 
+            LINE N 0 32 32 32 
+            LINE N 0 64 32 64 
+        END BLOCKDEF
+        BEGIN BLOCKDEF myintc
+            TIMESTAMP 2003 5 20 13 55 15
+            RECTANGLE N 32 0 96 64 
+            LINE N 0 32 32 32 
+        END BLOCKDEF
+        BEGIN BLOCKDEF mytimer
+            TIMESTAMP 2003 5 20 13 55 15
+            RECTANGLE N 32 0 96 64 
+            LINE N 0 32 32 32 
+        END BLOCKDEF
+        BEGIN BLOCKDEF myuart
+            TIMESTAMP 2003 5 20 13 55 15
+            RECTANGLE N 32 0 96 64 
+            LINE N 0 32 32 32 
+        END BLOCKDEF
+        BEGIN BLOCKDEF mygpio
+            TIMESTAMP 2003 5 20 13 55 15
+            RECTANGLE N 32 0 96 64 
+            LINE N 0 32 32 32 
+        END BLOCKDEF
+        BEGIN BLOCKDEF JTAG_CNTL
+            TIMESTAMP 2003 5 20 13 55 15
+            RECTANGLE N 32 0 96 64 
+        END BLOCKDEF
+        BEGIN BLOCKDEF reset_block
+            TIMESTAMP 2003 5 20 13 55 15
+            RECTANGLE N 32 0 96 64 
+        END BLOCKDEF
+        BEGIN BLOCKDEF bram1
+            TIMESTAMP 2003 5 20 13 55 15
+            RECTANGLE N 32 0 96 64 
+            LINE N 0 32 32 32 
+        END BLOCKDEF
+        BEGIN BLOCKDEF bram2
+            TIMESTAMP 2003 5 20 13 55 15
+            RECTANGLE N 32 0 96 64 
+            LINE N 0 32 32 32 
+        END BLOCKDEF
+        BEGIN BLOCKDEF myplb
+            TIMESTAMP 2003 5 20 13 55 15
+            RECTANGLE N 32 0 96 64 
+            LINE N 0 32 32 32 
+        END BLOCKDEF
+        BEGIN BLOCKDEF myplb2opb
+            TIMESTAMP 2003 5 20 13 55 15
+            RECTANGLE N 32 0 96 64 
+            LINE N 0 32 32 32 
+            LINE N 128 32 96 32 
+        END BLOCKDEF
+        BEGIN BLOCK PPC405_i PPC405_i
+            ATTR MpdName "ppc405"
+            ATTR MpdHwVersion "1.00.a"
+            ATTR MhsPort_CPMC405CLOCK "CPMC405CLOCK:sys_clk:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_PLBCLK "PLBCLK:sys_clk:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_CPMC405CORECLKINACTIVE "CPMC405CORECLKINACTIVE:net_gnd:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_CPMC405CPUCLKEN "CPMC405CPUCLKEN:net_vcc:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_CPMC405JTAGCLKEN "CPMC405JTAGCLKEN:net_vcc:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_CPMC405TIMERTICK "CPMC405TIMERTICK:net_vcc:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_CPMC405TIMERCLKEN "CPMC405TIMERCLKEN:net_vcc:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_MCPPCRST "MCPPCRST:net_vcc:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_TIEC405DISOPERANDFWD "TIEC405DISOPERANDFWD:net_vcc:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_C405RSTCHIPRESETREQ "C405RSTCHIPRESETREQ:C405RSTCHIPRESETREQ:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_C405RSTCORERESETREQ "C405RSTCORERESETREQ:C405RSTCORERESETREQ:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_C405RSTSYSRESETREQ "C405RSTSYSRESETREQ:C405RSTSYSRESETREQ:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_RSTC405RESETCHIP "RSTC405RESETCHIP:RSTC405RESETCHIP:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_RSTC405RESETCORE "RSTC405RESETCORE:RSTC405RESETCORE:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_RSTC405RESETSYS "RSTC405RESETSYS:RSTC405RESETSYS:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_TIEC405MMUEN "TIEC405MMUEN:net_gnd:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_EICC405EXTINPUTIRQ "EICC405EXTINPUTIRQ:interrupt:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_EICC405CRITINPUTIRQ "EICC405CRITINPUTIRQ:net_gnd:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_JTGC405TCK "JTGC405TCK:JTGC405TCK:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_JTGC405TDI "JTGC405TDI:JTGC405TDI:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_JTGC405TMS "JTGC405TMS:JTGC405TMS:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_JTGC405TRSTNEG "JTGC405TRSTNEG:JTGC405TRSTNEG:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_C405JTGTDO "C405JTGTDO:C405JTGTDO:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_C405JTGTDOEN "C405JTGTDOEN:C405JTGTDOEN:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_DBGC405DEBUGHALT "DBGC405DEBUGHALT:DBGC405DEBUGHALT:*:Input:Internal:Normal:Rising"
+            ATTR MpdSymbolInstructions "W64:H64:L=DPLB,IPLB:T:R:B"
+            PIN DPLB myplb
+            PIN IPLB myplb
+        END BLOCK
+        BEGIN BLOCK myplb2opb myplb2opb
+            ATTR MpdName "plb2opb_bridge"
+            ATTR MpdHwVersion "1.00.a"
+            ATTR C_NUM_ADDR_RNG "1"
+            ATTR C_CLK_ASYNC "0"
+            ATTR C_DCR_INTFCE "0"
+            ATTR C_RNG0_BASEADDR "0xFFFE0000"
+            ATTR C_RNG0_HIGHADDR "0xFFFEFFFF"
+            ATTR MpdSymbolInstructions "W64:H64:L=SPLB:T:R=MOPB:B"
+            PIN SPLB myplb
+            PIN MOPB myopb
+        END BLOCK
+        BEGIN BLOCK myplbbram_cntlr myplbbram_cntlr
+            ATTR MpdName "plb_bram_if_cntlr"
+            ATTR MpdHwVersion "1.00.a"
+            ATTR C_BASEADDR "0xFFFF0000"
+            ATTR C_HIGHADDR "0xFFFF3FFF"
+            ATTR MpdSymbolInstructions "W64:H64:L=PORTA,SPLB:T:R:B"
+            PIN PORTA porta
+            PIN SPLB myplb
+        END BLOCK
+        BEGIN BLOCK myplbbram_cntlr1 myplbbram_cntlr1
+            ATTR MpdName "plb_bram_if_cntlr"
+            ATTR MpdHwVersion "1.00.a"
+            ATTR C_BASEADDR "0xFFFFC000"
+            ATTR C_HIGHADDR "0xFFFFFFFF"
+            ATTR MpdSymbolInstructions "W64:H64:L=PORTA,SPLB:T:R:B"
+            PIN PORTA portb
+            PIN SPLB myplb
+        END BLOCK
+        BEGIN BLOCK myintc myintc
+            ATTR MpdName "opb_intc"
+            ATTR MpdHwVersion "1.00.b"
+            ATTR C_BASEADDR "0xFFFE0400"
+            ATTR C_HIGHADDR "0xFFFE04ff"
+            ATTR MhsPort_Irq "Irq:interrupt:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_Intr "Intr:timer1:*:Input:Internal:Normal:Rising"
+            ATTR MpdSymbolInstructions "W64:H64:L=SOPB:T:R:B"
+            PIN SOPB myopb
+        END BLOCK
+        BEGIN BLOCK mytimer mytimer
+            ATTR MpdName "opb_timer"
+            ATTR MpdHwVersion "1.00.b"
+            ATTR C_BASEADDR "0xFFFE0800"
+            ATTR C_HIGHADDR "0xFFFE08ff"
+            ATTR MhsPort_Interrupt "Interrupt:timer1:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_CaptureTrig0 "CaptureTrig0:net_gnd:*:Input:Internal:Normal:Rising"
+            ATTR MpdSymbolInstructions "W64:H64:L=SOPB:T:R:B"
+            PIN SOPB myopb
+        END BLOCK
+        BEGIN BLOCK myuart myuart
+            ATTR MpdName "opb_uartlite"
+            ATTR MpdHwVersion "1.00.b"
+            ATTR C_CLK_FREQ "100000000"
+            ATTR C_BAUDRATE "38400"
+            ATTR C_USE_PARITY "0"
+            ATTR C_BASEADDR "0xfffe0200"
+            ATTR C_HIGHADDR "0xfffe02ff"
+            ATTR MhsPort_RX "RX:rx:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_TX "TX:tx:*:Input:Internal:Normal:Rising"
+            ATTR MpdSymbolInstructions "W64:H64:L=SOPB:T:R:B"
+            PIN SOPB myopb
+        END BLOCK
+        BEGIN BLOCK mygpio mygpio
+            ATTR MpdName "opb_gpio"
+            ATTR MpdHwVersion "1.00.a"
+            ATTR C_GPIO_WIDTH "4"
+            ATTR C_BASEADDR "0xfffe0100"
+            ATTR C_HIGHADDR "0xfffe01ff"
+            ATTR MhsPort_GPIO_IO "GPIO_IO:leds:*:Input:Internal:Normal:Rising"
+            ATTR MpdSymbolInstructions "W64:H64:L=SOPB:T:R:B"
+            PIN SOPB myopb
+        END BLOCK
+        BEGIN BLOCK myplb myplb
+            ATTR MpdName "plb_v34"
+            ATTR MpdHwVersion "1.01.a"
+            ATTR C_DCR_INTFCE "0"
+            ATTR MhsPort_PLB_Clk "PLB_Clk:sys_clk:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_SYS_Rst "SYS_Rst:sys_bus_reset:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_M_busLock "M_busLock:net_gnd:*:Input:Internal:Normal:Rising"
+            ATTR MpdSymbolInstructions "W64:H64:L=plb_v34:T:R:B"
+            PIN plb_v34 myplb
+        END BLOCK
+        BEGIN BLOCK JTAG_CNTL JTAG_CNTL
+            ATTR MpdName "jtagppc_cntlr"
+            ATTR MpdHwVersion "1.00.a"
+            ATTR MhsPort_DBGC405DEBUGHALT "DBGC405DEBUGHALT:DBGC405DEBUGHALT:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_JTGC405TRSTNEG "JTGC405TRSTNEG:JTGC405TRSTNEG:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_JTGC405TCK "JTGC405TCK:JTGC405TCK:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_JTGC405TDI "JTGC405TDI:JTGC405TDI:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_JTGC405TMS "JTGC405TMS:JTGC405TMS:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_C405JTGTDO "C405JTGTDO:C405JTGTDO:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_C405JTGTDOEN "C405JTGTDOEN:C405JTGTDOEN:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_RSTC405RESETSYS "RSTC405RESETSYS:RSTC405RESETSYS:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_TRSTNEG "TRSTNEG:TRSTNEG:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_HALTNEG "HALTNEG:HALTNEG:*:Input:Internal:Normal:Rising"
+            ATTR MpdSymbolInstructions "W64:H64:L:T:R:B"
+        END BLOCK
+        BEGIN BLOCK reset_block reset_block
+            ATTR MpdName "proc_sys_reset"
+            ATTR MpdHwVersion "1.00.a"
+            ATTR C_EXT_RST_WIDTH "4"
+            ATTR C_EXT_RESET_HIGH "0"
+            ATTR C_AUX_RST_WIDTH "1"
+            ATTR MhsPort_Slowest_sync_clk "Slowest_sync_clk:sys_clk:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_Ext_Reset_In "Ext_Reset_In:system_reset:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_Chip_Reset_Req "Chip_Reset_Req:C405RSTCHIPRESETREQ:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_Core_Reset_Req "Core_Reset_Req:C405RSTCORERESETREQ:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_System_Reset_Req "System_Reset_Req:C405RSTSYSRESETREQ:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_Rstc405resetchip "Rstc405resetchip:RSTC405RESETCHIP:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_Rstc405resetcore "Rstc405resetcore:RSTC405RESETCORE:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_Rstc405resetsys "Rstc405resetsys:RSTC405RESETSYS:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_Bus_Struct_Reset "Bus_Struct_Reset:sys_bus_reset:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_Dcm_locked "Dcm_locked:net_vcc:*:Input:Internal:Normal:Rising"
+            ATTR MpdSymbolInstructions "W64:H64:L:T:R:B"
+        END BLOCK
+        BEGIN BLOCK bram1 bram1
+            ATTR MpdName "bram_block"
+            ATTR MpdHwVersion "1.00.a"
+            ATTR MpdSymbolInstructions "W64:H64:L=PORTA:T:R:B"
+            PIN PORTA porta
+        END BLOCK
+        BEGIN BLOCK bram2 bram2
+            ATTR MpdName "bram_block"
+            ATTR MpdHwVersion "1.00.a"
+            ATTR MpdSymbolInstructions "W64:H64:L=PORTA:T:R:B"
+            PIN PORTA portb
+        END BLOCK
+    END NETLIST
+    BEGIN SHEET 1 1056 1008
+        BEGIN BRANCH myplb
+            WIRE 48 48 48 128
+            WIRE 48 128 48 224
+            WIRE 48 224 80 224
+            WIRE 48 224 48 256
+            WIRE 48 256 80 256
+            WIRE 48 256 48 352
+            WIRE 48 352 80 352
+            WIRE 48 352 48 480
+            WIRE 48 480 464 480
+            WIRE 48 480 48 608
+            WIRE 48 608 48 960
+            WIRE 48 608 656 608
+            WIRE 48 128 80 128
+            BEGIN DISPLAY 48 48 ATTR Name
+                ALIGNMENT HARD-BCENTER
+            END DISPLAY
+            BEGIN DISPLAY 48 960 ATTR Name
+                ALIGNMENT HARD-TCENTER
+            END DISPLAY
+        END BRANCH
+        BEGIN BRANCH myopb
+            WIRE 208 352 240 352
+            WIRE 240 352 272 352
+            WIRE 240 352 240 704
+            WIRE 240 704 272 704
+            WIRE 240 704 240 800
+            WIRE 240 800 272 800
+            WIRE 240 800 240 896
+            WIRE 240 896 240 960
+            WIRE 240 896 272 896
+            WIRE 240 48 240 352
+            BEGIN DISPLAY 240 48 ATTR Name
+                ALIGNMENT HARD-BCENTER
+            END DISPLAY
+            BEGIN DISPLAY 240 960 ATTR Name
+                ALIGNMENT HARD-TCENTER
+            END DISPLAY
+        END BRANCH
+        BEGIN BRANCH porta
+            WIRE 432 48 432 352
+            WIRE 432 352 432 448
+            WIRE 432 448 432 960
+            WIRE 432 448 464 448
+            WIRE 432 352 464 352
+            BEGIN DISPLAY 432 48 ATTR Name
+                ALIGNMENT HARD-BCENTER
+            END DISPLAY
+            BEGIN DISPLAY 432 960 ATTR Name
+                ALIGNMENT HARD-TCENTER
+            END DISPLAY
+        END BRANCH
+        BEGIN BRANCH portb
+            WIRE 624 48 624 352
+            WIRE 624 352 624 576
+            WIRE 624 576 624 960
+            WIRE 624 576 656 576
+            WIRE 624 352 656 352
+            BEGIN DISPLAY 624 48 ATTR Name
+                ALIGNMENT HARD-BCENTER
+            END DISPLAY
+            BEGIN DISPLAY 624 960 ATTR Name
+                ALIGNMENT HARD-TCENTER
+            END DISPLAY
+        END BRANCH
+        INSTANCE PPC405_i 80 192 R0
+        INSTANCE myplb2opb 80 320 R0
+        INSTANCE myplbbram_cntlr 464 416 R0
+        INSTANCE myplbbram_cntlr1 656 544 R0
+        INSTANCE myintc 272 320 R0
+        INSTANCE mytimer 272 672 R0
+        INSTANCE myuart 272 768 R0
+        INSTANCE mygpio 272 864 R0
+        INSTANCE myplb 80 96 R0
+        INSTANCE JTAG_CNTL 848 320 R0
+        INSTANCE reset_block 848 416 R0
+        INSTANCE bram1 464 320 R0
+        INSTANCE bram2 656 320 R0
+    END SHEET
+END SCHEMATIC

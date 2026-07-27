@@ -1,0 +1,9 @@
+-p
+xc4vfx12ff668-10
+-lang
+verilog
+-lp
+sw_services/liblwip/contrib/ports/
+-st
+xst
+system.mhs

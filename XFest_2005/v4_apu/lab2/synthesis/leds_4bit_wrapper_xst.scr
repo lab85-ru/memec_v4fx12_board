@@ -1,0 +1,11 @@
+run
+-opt_level 2
+-opt_mode speed
+-ifmt MIXED
+-ifn leds_4bit_wrapper_xst.prj
+-top leds_4bit_wrapper
+-p xc4vfx12ff668-10
+-ofn ../implementation/leds_4bit_wrapper/leds_4bit_wrapper.ngc
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /

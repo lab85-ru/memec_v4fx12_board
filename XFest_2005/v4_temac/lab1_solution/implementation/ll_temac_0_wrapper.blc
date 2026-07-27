@@ -1,0 +1,60 @@
+Release 7.1i ngcbuild H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+Command Line: ngcbuild -intstyle silent
+C:\workshops\2005\xfest\v4_temac\lab1\implementation\ll_temac_0_wrapper\ll_temac
+_0_wrapper.ngc
+C:\workshops\2005\xfest\v4_temac\lab1\implementation\ll_temac_0_wrapper.ngc 
+
+Reading NGO file
+'C:/workshops/2005/xfest/v4_temac/lab1/implementation/ll_temac_0_wrapper/ll_tema
+c_0_wrapper.ngc' ...
+Executing edif2ngd -noa "tx_csum_fifo.edn" "tx_csum_fifo.ngo"
+Release 7.1i - edif2ngd H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+INFO:NgdBuild - Release 7.1i edif2ngd H.38
+INFO:NgdBuild - Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+Writing module to "tx_csum_fifo.ngo"...
+Loading design module
+"C:\workshops\2005\xfest\v4_temac\lab1\implementation\ll_temac_0_wrapper\tx_csum
+_fifo.ngo"...
+Executing edif2ngd -noa "tx_fifo.edn" "tx_fifo.ngo"
+Release 7.1i - edif2ngd H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+INFO:NgdBuild - Release 7.1i edif2ngd H.38
+INFO:NgdBuild - Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+Writing module to "tx_fifo.ngo"...
+Loading design module
+"C:\workshops\2005\xfest\v4_temac\lab1\implementation\ll_temac_0_wrapper\tx_fifo
+.ngo"...
+Executing edif2ngd -noa "rx_fifo.edn" "rx_fifo.ngo"
+Release 7.1i - edif2ngd H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+INFO:NgdBuild - Release 7.1i edif2ngd H.38
+INFO:NgdBuild - Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+Writing module to "rx_fifo.ngo"...
+Loading design module
+"C:\workshops\2005\xfest\v4_temac\lab1\implementation\ll_temac_0_wrapper\rx_fifo
+.ngo"...
+Executing edif2ngd -noa "rx_status_fifo.edn" "rx_status_fifo.ngo"
+Release 7.1i - edif2ngd H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+INFO:NgdBuild - Release 7.1i edif2ngd H.38
+INFO:NgdBuild - Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+Writing module to "rx_status_fifo.ngo"...
+Loading design module
+"C:\workshops\2005\xfest\v4_temac\lab1\implementation\ll_temac_0_wrapper\rx_stat
+us_fifo.ngo"...
+
+NGCBUILD Design Results Summary:
+  Number of errors:     0
+  Number of warnings:   0
+
+Total memory usage is 76444 kilobytes
+
+Writing NGC file
+"C:/workshops/2005/xfest/v4_temac/lab1/implementation/ll_temac_0_wrapper.ngc"
+...
+
+Writing NGCBUILD log file
+"C:/workshops/2005/xfest/v4_temac/lab1/implementation/ll_temac_0_wrapper.blc"...

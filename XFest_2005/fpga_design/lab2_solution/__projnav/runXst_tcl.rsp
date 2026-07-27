@@ -1,0 +1,1 @@
+set allSynthModules {clock_module.MOD bus_read.MOD bus_write.MOD top.MOD}

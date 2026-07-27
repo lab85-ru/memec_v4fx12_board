@@ -1,0 +1,11 @@
+run
+-opt_level 2
+-opt_mode speed
+-ifmt MIXED
+-ifn ppc405_0_wrapper_xst.prj
+-top ppc405_0_wrapper
+-p xc4vfx12ff668-10
+-ofn ../implementation/ppc405_0_wrapper/ppc405_0_wrapper.ngc
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /

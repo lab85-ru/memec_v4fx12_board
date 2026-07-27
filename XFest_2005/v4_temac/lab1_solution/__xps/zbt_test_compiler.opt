@@ -1,0 +1,21 @@
+ppc405_0
+ZBT_TEST_SOURCES = temac_test/src/ll_temac_driver.c temac_test/src/websrv.c 
+ZBT_TEST_HEADERS = temac_test/src/ll_temac_driver.h temac_test/src/xgpemac_l.h 
+ZBT_TEST_CC = powerpc-eabi-gcc
+ZBT_TEST_CC_SIZE = powerpc-eabi-size
+ZBT_TEST_CC_OPT = -O2
+ZBT_TEST_CFLAGS = 
+ZBT_TEST_CC_SEARCH = # -B
+ZBT_TEST_LIBPATH = -L./ppc405_0/lib/ # -L
+ZBT_TEST_INCLUDES = -I./ppc405_0/include/  -Itemac_test/src/ # -I
+ZBT_TEST_LFLAGS = # -l
+ZBT_TEST_CC_PREPROC_FLAG = # -Wp,
+ZBT_TEST_CC_ASM_FLAG = # -Wa,
+ZBT_TEST_CC_LINKER_FLAG = # -Wl,
+ZBT_TEST_LINKER_SCRIPT = temac_test/src/ddr_linker_script
+ZBT_TEST_CC_DEBUG_FLAG =  -g 
+ZBT_TEST_CC_PROFILE_FLAG = # -pg
+ZBT_TEST_CC_GLOBPTR_FLAG= # -msdata=eabi
+ZBT_TEST_CC_START_ADDR_FLAG=  # -Wl,-defsym -Wl,_START_ADDR=
+ZBT_TEST_CC_STACK_SIZE_FLAG=  # -Wl,-defsym -Wl,_STACK_SIZE=
+ZBT_TEST_CC_HEAP_SIZE_FLAG=  # -Wl,-defsym -Wl,_HEAP_SIZE=

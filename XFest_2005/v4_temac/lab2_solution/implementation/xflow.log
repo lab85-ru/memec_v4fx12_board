@@ -1,0 +1,723 @@
+Release 7.1i Xflow H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+xflow.exe -wd implementation -p xc4vfx12ff668-10 -implement fast_runtime.opt
+system.ngc  
+
+Using Flow File:
+C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/fpga.flw 
+Using Option File(s): 
+ C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/fast_runtime.opt 
+
+Creating Script File ... 
+
+#----------------------------------------------#
+# Starting program ngdbuild
+# ngdbuild -p xc4vfx12ff668-10 -nt timestamp -bm system.bmm
+C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/system.ngc -uc
+system.ucf system.ngd 
+#----------------------------------------------#
+Release 7.1i - ngdbuild H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+Command Line: ngdbuild -p xc4vfx12ff668-10 -nt timestamp -bm system.bmm -uc
+system.ucf
+C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/system.ngc
+system.ngd 
+
+Reading NGO file
+'C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/system.ngc' ...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/ll_temac_0_wrappe
+r.ngc"...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/plb_ll_if_0_wrapp
+er.ngc"...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/dcr_0_wrapper.ngc
+"...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/dcm_0_wrapper.ngc
+"...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/dcm_1_wrapper.ngc
+"...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/dcm_2_wrapper.ngc
+"...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/ppc405_0_wrapper.
+ngc"...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/jtagppc_0_wrapper
+.ngc"...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/proc_sys_reset_0_
+wrapper.ngc"...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/plb_wrapper.ngc".
+..
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/rs232_wrapper.ngc
+"...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/plb_bram_if_cntlr
+_1_wrapper.ngc"...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/plb_bram_if_cntlr
+_1_bram_wrapper.ngc"...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/ddr_sdram_32mx16_
+wrapper.ngc"...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/plb2opb_bridge_0_
+wrapper.ngc"...
+Loading design module
+"C:/workshops/2005/xfest/v4_temac/lab2_solution/implementation/opb_v20_0_wrapper
+.ngc"...
+
+Applying constraints in "system.ucf" to the design...
+
+Checking timing specifications ...
+WARNING:XdmHelpers:793 - The TNM "OPB_Clk_DDR_SDRAM_32Mx16" drives the CLKIN pin
+   of DCM_ADV "dcm_1/dcm_1/DCM_ADV_INST". This TNM cannot be traced through the
+   DCM_ADV because it is not used in exactly one PERIOD specification. This TNM
+   is used in the following user groups and/or specifications:
+   TSCLK2CLK90_DDR_SDRAM_32Mx16=FROM OPB_Clk_DDR_SDRAM_32Mx16 TO
+Clk90_in_DDR_SDRAM_32Mx16 3083.250000 pS
+
+Processing BMM file ...
+
+Checking expanded design ...
+WARNING:NgdBuild:440 - FF primitive
+   'll_temac_0/ll_temac_0/tx_emac_periph_i/tx_csum_fifo_i/BU165' has unconnected
+   output pin
+WARNING:NgdBuild:440 - FF primitive
+   'll_temac_0/ll_temac_0/tx_emac_periph_i/tx_csum_fifo_i/BU370' has unconnected
+   output pin
+WARNING:NgdBuild:440 - FF primitive
+   'll_temac_0/ll_temac_0/tx_emac_periph_i/tx_fifo_i/BU512' has unconnected
+   output pin
+WARNING:NgdBuild:440 - FF primitive
+   'll_temac_0/ll_temac_0/tx_emac_periph_i/tx_fifo_i/BU771' has unconnected
+   output pin
+WARNING:NgdBuild:440 - FF primitive
+   'll_temac_0/ll_temac_0/rx_emac_periph_i/rx_fifo_i/BU512' has unconnected
+   output pin
+WARNING:NgdBuild:440 - FF primitive
+   'll_temac_0/ll_temac_0/rx_emac_periph_i/rx_fifo_i/BU757' has unconnected
+   output pin
+WARNING:NgdBuild:440 - FF primitive
+   'll_temac_0/ll_temac_0/rx_emac_periph_i/rx_fifo_i/BU809' has unconnected
+   output pin
+WARNING:NgdBuild:440 - FF primitive
+   'll_temac_0/ll_temac_0/rx_emac_periph_i/rx_status_fifo_i/BU157' has
+   unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'll_temac_0/ll_temac_0/rx_emac_periph_i/rx_status_fifo_i/BU354' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232/rs232/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_DECODER/I_B
+   KEND_CE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232/rs232/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_DECODER/I_B
+   KEND_CS_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232/rs232/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_DECODER/I_C
+   S_SIZE_REG2' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232/rs232/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_DECODER/I_A
+   DDR_S_H_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232/rs232/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_DECODER/I_A
+   DDR_S_H_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232/rs232/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_DECODER/I_A
+   DDR_S_H_REG2' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232/rs232/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_DECODER/I_C
+   S_SIZE_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232/rs232/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_DECODER/I_C
+   S_SIZE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232/rs232/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_DECODER/I_B
+   KEND_CE_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232/rs232/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_DECODER/I_B
+   KEND_WRCE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232/rs232/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_DECODER/I_B
+   KEND_RDCE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDR
+   ESS_COUNTER/I_SIZE_S_H_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDR
+   ESS_COUNTER/I_SIZE_S_H_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_CS_SIZE_REG2' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_CS_SIZE_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_CS_SIZE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_BKEND_WRCE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_BKEND_RDCE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_BKEND_CE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_ADDR_S_H_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_ADDR_S_H_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_ADDR_S_H_REG2' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM0REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM1REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM2REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM3REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM4REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM5REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM6REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM7REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM8REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM9REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM10REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM11REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM12REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM13REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM14REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM15REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/control/re
+   ad_blk/read_cnt/empty_blk/empty_flag_logic/almst_flag_blk/module_gen/2/carry_
+   gen/skip_one/spacer_fdce' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I0/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/control/wr
+   ite_blk/write_cnt/full_blk/full_flag_logic/almst_flag_blk/module_gen/2/carry_
+   gen/skip_one/spacer_fdce' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM0REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM1REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM2REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM3REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM4REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM5REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM6REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM7REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM8REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM9REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM10REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM11REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM12REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM13REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM14REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distme
+   m/dist_mem/DPRAM/DPRAM0/DPRAM15REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/control/re
+   ad_blk/read_cnt/empty_blk/empty_flag_logic/almst_flag_blk/module_gen/2/carry_
+   gen/skip_one/spacer_fdce' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I1/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/control/wr
+   ite_blk/write_cnt/full_blk/full_flag_logic/almst_flag_blk/module_gen/2/carry_
+   gen/skip_one/spacer_fdce' has unconnected output pin
+WARNING:NgdBuild:478 - clock net ddr_clk_90_n_s with clock driver
+   dcm_2/dcm_2/CLK270_BUFG_INST drives no clock pins
+WARNING:NgdBuild:478 - clock net clk_90_n_s with clock driver
+   dcm_1/dcm_1/CLK270_BUFG_INST drives no clock pins
+WARNING:NgdBuild:478 - clock net sys_clk_n_s with clock driver
+   dcm_1/dcm_1/CLK180_BUFG_INST drives no clock pins
+
+NGDBUILD Design Results Summary:
+  Number of errors:     0
+  Number of warnings:  71
+
+Writing NGD file "system.ngd" ...
+
+Writing NGDBUILD log file "system.bld"...
+
+NGDBUILD done.
+
+
+
+#----------------------------------------------#
+# Starting program map
+# map -o system_map.ncd -pr b system.ngd system.pcf 
+#----------------------------------------------#
+Release 7.1i - Map H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+Using target part "4vfx12ff668-10".
+Mapping design into LUTs...
+Writing file system_map.ngm...
+Running directed packing...
+Running delay-based LUT packing...
+Running related packing...
+Writing design file "system_map.ncd"...
+
+Design Summary:
+Number of errors:      0
+Number of warnings:    7
+Logic Utilization:
+  Number of Slice Flip Flops:       2,660 out of  10,944   24%
+  Number of 4 input LUTs:           3,121 out of  10,944   28%
+Logic Distribution:
+  Number of occupied Slices:                        2,604 out of   5,472   47%
+    Number of Slices containing only related logic:   2,604 out of   2,604  100%
+    Number of Slices containing unrelated logic:          0 out of   2,604    0%
+      *See NOTES below for an explanation of the effects of unrelated logic
+Total Number 4 input LUTs:          3,591 out of  10,944   32%
+  Number used as logic:              3,121
+  Number used as a route-thru:         136
+  Number used for Dual Port RAMs:      272
+    (Two LUTs used per Dual Port RAM)
+  Number used as Shift registers:       62
+  Number of bonded IOBs:               76 out of     320   23%
+  Number of BUFG/BUFGCTRLs:            12 out of      32   37%
+    Number used as BUFGs:               12
+    Number used as BUFGCTRLs:            0
+  Number of FIFO16/RAMB16s:            34 out of      36   94%
+    Number used as FIFO16s:              0
+    Number used as RAMB16s:             34
+  Number of DCM_ADVs:                   3 out of       4   75%
+  Number of PPC405_ADVs:                1 out of       1  100%
+  Number of EMACs:                      1 out of       1  100%
+  Number of JTAGPPCs:                   1 out of       1  100%
+
+Total equivalent gate count for design:  65,592
+Additional JTAG gate count for IOBs:  3,648
+Peak Memory Usage:  219 MB
+
+NOTES:
+
+   Related logic is defined as being logic that shares connectivity - e.g. two
+   LUTs are "related" if they share common inputs.  When assembling slices,
+   Map gives priority to combine logic that is related.  Doing so results in
+   the best timing performance.
+
+   Unrelated logic shares no connectivity.  Map will only begin packing
+   unrelated logic into a slice once 99% of the slices are occupied through
+   related logic packing.
+
+   Note that once logic distribution reaches the 99% level through related
+   logic packing, this does not mean the device is completely utilized.
+   Unrelated logic packing will then begin, continuing until all usable LUTs
+   and FFs are occupied.  Depending on your timing budget, increased levels of
+   unrelated logic packing may adversely affect the overall timing performance
+   of your design.
+
+Mapping completed.
+See MAP report file "system_map.mrp" for details.
+
+
+
+#----------------------------------------------#
+# Starting program par
+# par -w -ol high system_map.ncd system.ncd system.pcf 
+#----------------------------------------------#
+Release 7.1i - par H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+
+
+Constraints file: system.pcf.
+Loading device for application Rf_Device from file '4vfx12.nph' in environment
+c:/Xilinx_71.
+   "system" is an NCD, version 3.1, device xc4vfx12, package ff668, speed -10
+This design is using the default stepping level (major silicon revision) for
+this device (0). Unless your design is targeted at devices of this stepping
+level, it is recommended that you explicitly specify the stepping level of the
+parts you will be using. This will allow the tools to take advantage of any
+available performance and functional enhancements for this device. The latest
+stepping level for this device is '1'. Additional information on "stepping
+level" is available at support.xilinx.com.
+
+Initializing temperature to 85.000 Celsius. (default - Range: 0.000 to 85.000
+Celsius)
+Initializing voltage to 1.425 Volts. (default - Range: 1.425 to 1.575 Volts)
+
+
+Device speed data version:  "ADVANCED 1.52 2005-01-22".
+
+
+Device Utilization Summary:
+
+   Number of BUFGs                    12 out of 32     37%
+   Number of DCM_ADVs                  4 out of 4     100%
+   Number of EMACs                     1 out of 1     100%
+   Number of ILOGICs                  27 out of 320     8%
+   Number of External IOBs            76 out of 320    23%
+      Number of LOCed IOBs            76 out of 76    100%
+
+   Number of JTAGPPCs                  1 out of 1     100%
+   Number of OLOGICs                  55 out of 320    17%
+   Number of PMVs                      1 out of 1     100%
+   Number of PPC405_ADVs               1 out of 1     100%
+   Number of RAMB16s                  34 out of 36     94%
+   Number of Slices                 2604 out of 5472   47%
+      Number of SLICEMs              175 out of 2736    6%
+
+
+
+Overall effort level (-ol):   High (set by user)
+Placer effort level (-pl):    High (set by user)
+Placer cost table entry (-t): 1
+Router effort level (-rl):    High (set by user)
+
+Starting initial Timing Analysis.  REAL time: 13 secs 
+Finished initial Timing Analysis.  REAL time: 13 secs 
+
+WARNING:Par:276 - The signal XIL_ML_UNUSED_DCM_CLKFX_1 has no load
+WARNING:Par:276 - The signal XIL_ML_UNUSED_DCM_CLKOUT_1 has no load
+
+Starting Placer
+
+Phase 1.1
+Phase 1.1 (Checksum:9959e3) REAL time: 14 secs 
+
+Phase 2.31
+Phase 2.31 (Checksum:1312cfe) REAL time: 14 secs 
+
+Phase 3.2
+......
+..........
+
+
+Phase 3.2 (Checksum:98ab97) REAL time: 35 secs 
+
+.........................................................................................................
+Phase 4.30
+Phase 4.30 (Checksum:26259fc) REAL time: 44 secs 
+
+Phase 5.3
+Phase 5.3 (Checksum:2faf07b) REAL time: 44 secs 
+
+Phase 6.5
+Phase 6.5 (Checksum:39386fa) REAL time: 45 secs 
+
+Phase 7.8
+..........................................................................................................................................................................................................................
+..........................................................................................................
+.........................................................................
+............................................
+..........................................................................................................................................................................
+Phase 7.8 (Checksum:be5d66) REAL time: 1 mins 37 secs 
+
+Phase 8.5
+Phase 8.5 (Checksum:4c4b3f8) REAL time: 1 mins 37 secs 
+
+Phase 9.18
+Phase 9.18 (Checksum:55d4a77) REAL time: 1 mins 51 secs 
+
+Phase 10.27
+Phase 10.27 (Checksum:5f5e0f6) REAL time: 1 mins 52 secs 
+
+Phase 11.5
+Phase 11.5 (Checksum:68e7775) REAL time: 1 mins 53 secs 
+
+Writing design to file system.ncd
+
+
+Total REAL time to Placer completion: 2 mins 4 secs 
+Total CPU time to Placer completion: 2 mins 3 secs 
+
+Starting Router
+
+Phase 1: 20949 unrouted;       REAL time: 2 mins 4 secs 
+
+Phase 2: 17130 unrouted;       REAL time: 2 mins 11 secs 
+
+Phase 3: 5607 unrouted;       REAL time: 2 mins 18 secs 
+
+Phase 4: 5607 unrouted; (0)      REAL time: 2 mins 18 secs 
+
+Phase 5: 5612 unrouted; (0)      REAL time: 2 mins 20 secs 
+
+Phase 6: 5612 unrouted; (0)      REAL time: 2 mins 20 secs 
+
+Phase 7: 0 unrouted; (0)      REAL time: 2 mins 26 secs 
+
+Phase 8: 0 unrouted; (0)      REAL time: 2 mins 33 secs 
+
+Phase 9: 0 unrouted; (0)      REAL time: 2 mins 44 secs 
+
+Total REAL time to Router completion: 2 mins 45 secs 
+Total CPU time to Router completion: 2 mins 45 secs 
+
+Generating "PAR" statistics.
+
+**************************
+Generating Clock Report
+**************************
+
++---------------------+--------------+------+------+------------+-------------+
+|        Clock Net    |   Resource   |Locked|Fanout|Net Skew(ns)|Max Delay(ns)|
++---------------------+--------------+------+------+------------+-------------+
+|plb_bram_if_cntlr_1_ |              |      |      |            |             |
+|       port_BRAM_Clk |BUFGCTRL_X0Y21| No   | 1728 |  0.281     |  3.451      |
++---------------------+--------------+------+------+------------+-------------+
+|        ddr_clk_90_s |BUFGCTRL_X0Y30| No   |   67 |  0.194     |  3.421      |
++---------------------+--------------+------+------+------------+-------------+
+|ll_temac_0/ll_temac_ |              |      |      |            |             |
+|          0/tx_clk_i |BUFGCTRL_X0Y24| No   |   91 |  0.168     |  3.360      |
++---------------------+--------------+------+------+------------+-------------+
+|ll_temac_0/ll_temac_ |              |      |      |            |             |
+|          0/rx_clk_i |BUFGCTRL_X0Y26| No   |   99 |  0.197     |  3.351      |
++---------------------+--------------+------+------+------------+-------------+
+|            clk_90_s |BUFGCTRL_X0Y13| No   |    4 |  0.012     |  3.434      |
++---------------------+--------------+------+------+------------+-------------+
+|ll_temac_0/ll_temac_ |              |      |      |            |             |
+| 0/rx_gmii_mii_clk_i |BUFGCTRL_X0Y28| No   |   11 |  0.101     |  3.354      |
++---------------------+--------------+------+------+------------+-------------+
+|ll_temac_0/ll_temac_ |              |      |      |            |             |
+| 0/tx_gmii_mii_clk_i |BUFGCTRL_X0Y23| No   |   12 |  0.070     |  3.418      |
++---------------------+--------------+------+------+------------+-------------+
+|       gtx_clk_BUFGP |BUFGCTRL_X0Y19| No   |    1 |  0.000     |  3.357      |
++---------------------+--------------+------+------+------------+-------------+
+|    mii_tx_clk_BUFGP |BUFGCTRL_X0Y29| No   |    1 |  0.000     |  3.351      |
++---------------------+--------------+------+------+------------+-------------+
+|            mdc_OBUF |         Local|      |    2 |  0.000     |  1.836      |
++---------------------+--------------+------+------+------------+-------------+
+|jtagppc_0_0_JTGC405T |              |      |      |            |             |
+|                  CK |         Local|      |    1 |  0.000     |  1.513      |
++---------------------+--------------+------+------+------------+-------------+
+
+Timing Score: 0
+
+Asterisk (*) preceding a constraint indicates it was not met.
+   This may be due to a setup or hold violation.
+
+--------------------------------------------------------------------------------
+  Constraint                                | Requested  | Actual     | Logic 
+                                            |            |            | Levels
+--------------------------------------------------------------------------------
+  NET "sys_clk_in_IBUF" PERIOD = 10 ns HIGH | N/A        | N/A        | N/A  
+   50%                                      |            |            |      
+--------------------------------------------------------------------------------
+  PERIOD analysis for net "dcm_0/dcm_0/CLKF | 13.333ns   | 11.197ns   | 6    
+  X_BUF" derived from  NET "sys_clk_in_IBUF |            |            |      
+  " PERIOD = 10 ns HIGH 50%                 |            |            |      
+--------------------------------------------------------------------------------
+  PERIOD analysis for net "dcm_1/dcm_1/CLK9 | N/A        | N/A        | N/A  
+  0_BUF" derived from  NET "sys_clk_in_IBUF |            |            |      
+  " PERIOD = 10 ns HIGH 50%                 |            |            |      
+--------------------------------------------------------------------------------
+  NET "bufgp_4/IBUFG" PERIOD = 8 ns HIGH 50 | N/A        | N/A        | N/A  
+  %                                         |            |            |      
+--------------------------------------------------------------------------------
+  TSCLK2CLK90_DDR_SDRAM_32Mx16 = MAXDELAY F | 3.083ns    | 2.922ns    | 0    
+  ROM TIMEGRP         "OPB_Clk_DDR_SDRAM_32 |            |            |      
+  Mx16" TO TIMEGRP "Clk90_in_DDR_SDRAM_32Mx |            |            |      
+  16"         3.08325 ns                    |            |            |      
+--------------------------------------------------------------------------------
+  TS_rx_clk = PERIOD TIMEGRP "rx_clock" 8 n | 8.000ns    | 4.413ns    | 0    
+  s HIGH 50%                                |            |            |      
+--------------------------------------------------------------------------------
+  TS_rx_clk_core = PERIOD TIMEGRP "rx_clock | 8.000ns    | 6.856ns    | 10   
+  _core" 8 ns HIGH 50%                      |            |            |      
+--------------------------------------------------------------------------------
+  TS_tx_clk = PERIOD TIMEGRP "tx_clock" 8 n | N/A        | N/A        | N/A  
+  s HIGH 50%                                |            |            |      
+--------------------------------------------------------------------------------
+  TS_tx_clk_gmii = PERIOD TIMEGRP "tx_clock | N/A        | N/A        | N/A  
+  _gmii" 8 ns HIGH 50%                      |            |            |      
+--------------------------------------------------------------------------------
+  TS_tx_clk_core = PERIOD TIMEGRP "tx_clock | 8.000ns    | 7.349ns    | 4    
+  _core" 8 ns HIGH 50%                      |            |            |      
+--------------------------------------------------------------------------------
+
+
+All constraints were met.
+INFO:Timing:2761 - N/A entries in the Constraints list may indicate that the
+   constraint does not cover any paths or that it has no requested value.
+Generating Pad Report.
+
+All signals are completely routed.
+
+Total REAL time to PAR completion: 2 mins 48 secs 
+Total CPU time to PAR completion: 2 mins 48 secs 
+
+Peak Memory Usage:  235 MB
+
+Placement: Completed - No errors found.
+Routing: Completed - No errors found.
+Timing: Completed - No errors found.
+
+Number of error messages: 0
+Number of warning messages: 2
+Number of info messages: 0
+
+Writing design to file system.ncd
+
+
+
+PAR done!
+
+
+
+#----------------------------------------------#
+# Starting program post_par_trce
+# trce -e 5 -xml system.twx system.ncd system.pcf 
+#----------------------------------------------#
+Release 7.1i - Trace H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+
+Loading device for application Rf_Device from file '4vfx12.nph' in environment
+c:/Xilinx_71.
+   "system" is an NCD, version 3.1, device xc4vfx12, package ff668, speed -10
+This design is using the default stepping level (major silicon revision) for
+this device (0). Unless your design is targeted at devices of this stepping
+level, it is recommended that you explicitly specify the stepping level of the
+parts you will be using. This will allow the tools to take advantage of any
+available performance and functional enhancements for this device. The latest
+stepping level for this device is '1'. Additional information on "stepping
+level" is available at support.xilinx.com.
+--------------------------------------------------------------------------------
+Release 7.1i Trace H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+trce -e 5 -xml system.twx system.ncd system.pcf
+
+
+Design file:              system.ncd
+Physical constraint file: system.pcf
+Device,speed:             xc4vfx12,-10 (ADVANCED 1.52 2005-01-22, STEPPING level
+0)
+Report level:             error report, limited to 5 items per constraint
+--------------------------------------------------------------------------------
+
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths
+   option. All paths that are not constrained will be reported in the
+   unconstrained paths section(s) of the report.
+
+
+Timing summary:
+---------------
+
+Timing errors: 0  Score: 0
+
+Constraints cover 65803 paths, 0 nets, and 17850 connections
+
+Design statistics:
+   Minimum period:  11.197ns (Maximum frequency:  89.310MHz)
+   Maximum path delay from/to any node:   2.922ns
+
+
+Analysis completed Tue Apr 05 13:43:33 2005
+--------------------------------------------------------------------------------
+
+Generating Report ...
+
+Number of warnings: 0
+Number of info messages: 1
+Total time: 15 secs 
+
+

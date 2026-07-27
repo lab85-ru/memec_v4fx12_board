@@ -1,0 +1,41 @@
+fsm_options -device {state[5:0]}
+
+define_state C_IDLE 000001 {/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_csum_control.v} 113 4 113 9
+state_output C_IDLE {state[0]} 1
+
+define_state C_CALC 000010 {/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_csum_control.v} 117 4 117 9
+state_output C_CALC {state[1]} 1
+
+define_state C_WAIT_CSUM0_VLD 000100 {/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_csum_control.v} 120 4 120 19
+state_output C_WAIT_CSUM0_VLD {state[2]} 1
+
+define_state C_FINAL_ACC 001000 {/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_csum_control.v} 123 4 123 14
+state_output C_FINAL_ACC {state[3]} 1
+
+define_state C_WAIT_FINAL_VLD 010000 {/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_csum_control.v} 126 4 126 19
+state_output C_WAIT_FINAL_VLD {state[4]} 1
+
+define_state C_WRITE_CSUM 100000 {/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_csum_control.v} 129 4 129 15
+state_output C_WRITE_CSUM {state[5]} 1
+
+define_transition C_WAIT_FINAL_VLD C_WRITE_CSUM {RESET,CSUM_FINAL_VLD,CSUM0_VLD,un1_next_state,START_CALC = 01---}
+define_transition C_IDLE C_WRITE_CSUM {RESET,CSUM_FINAL_VLD,CSUM0_VLD,un1_next_state,START_CALC = 0--10}
+define_transition C_WAIT_FINAL_VLD C_WAIT_FINAL_VLD {RESET,CSUM_FINAL_VLD,CSUM0_VLD,un1_next_state,START_CALC = 00---}
+define_transition C_FINAL_ACC C_WAIT_FINAL_VLD {RESET,CSUM_FINAL_VLD,CSUM0_VLD,un1_next_state,START_CALC = 0----}
+define_transition C_WAIT_CSUM0_VLD C_FINAL_ACC {RESET,CSUM_FINAL_VLD,CSUM0_VLD,un1_next_state,START_CALC = 0-1--}
+define_transition C_WAIT_CSUM0_VLD C_WAIT_CSUM0_VLD {RESET,CSUM_FINAL_VLD,CSUM0_VLD,un1_next_state,START_CALC = 0-0--}
+define_transition C_CALC C_WAIT_CSUM0_VLD {RESET,CSUM_FINAL_VLD,CSUM0_VLD,un1_next_state,START_CALC = 0--1-}
+define_transition C_CALC C_CALC {RESET,CSUM_FINAL_VLD,CSUM0_VLD,un1_next_state,START_CALC = 0--0-}
+define_transition C_IDLE C_CALC {RESET,CSUM_FINAL_VLD,CSUM0_VLD,un1_next_state,START_CALC = 0---1}
+define_transition C_WRITE_CSUM C_IDLE {RESET,CSUM_FINAL_VLD,CSUM0_VLD,un1_next_state,START_CALC = -----}
+define_transition C_WAIT_FINAL_VLD C_IDLE {RESET,CSUM_FINAL_VLD,CSUM0_VLD,un1_next_state,START_CALC = 1----}
+define_transition C_FINAL_ACC C_IDLE {RESET,CSUM_FINAL_VLD,CSUM0_VLD,un1_next_state,START_CALC = 1----}
+define_transition C_WAIT_CSUM0_VLD C_IDLE {RESET,CSUM_FINAL_VLD,CSUM0_VLD,un1_next_state,START_CALC = 1----}
+define_transition C_CALC C_IDLE {RESET,CSUM_FINAL_VLD,CSUM0_VLD,un1_next_state,START_CALC = 1----}
+define_transition C_IDLE C_IDLE {RESET,CSUM_FINAL_VLD,CSUM0_VLD,un1_next_state,START_CALC = 1----}
+define_transition C_IDLE C_IDLE {RESET,CSUM_FINAL_VLD,CSUM0_VLD,un1_next_state,START_CALC = ---00}
+fsm_options -SRSPath {/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/synplify/rev_1/tx_emac_periph.srs}
+fsm_options -SRSTime 1100048654
+fsm_options -FSMPath {tx_dmac_if_i.tx_csum_gen.tx_csum_control_i.state[5:0]}
+fsm_options -view {ScratchLib.cell37.netlist|i:state[5:0]}
+fsm_options -ID {710201021}

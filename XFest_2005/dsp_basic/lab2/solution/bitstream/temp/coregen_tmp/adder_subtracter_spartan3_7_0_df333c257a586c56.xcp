@@ -1,0 +1,28 @@
+# Xilinx CORE Generator 6.3.03i; Cores Update # 4
+SELECT Adder_Subtracter Spartan3 Xilinx,_Inc. 7.0
+CSET async_init_value = 0
+CSET create_rpm = true
+CSET clock_enable = true
+CSET output_options = non_registered
+CSET overflow_output = false
+CSET port_b_constant = false
+CSET port_b_width = 35
+CSET port_a_width = 35
+CSET ce_overrides = sync_controls_override_ce
+CSET bypass_sense = active_high
+CSET port_a_sign = signed
+CSET ce_override_for_bypass = true
+CSET sync_init_value = 0
+CSET operation = add
+CSET latency = 0
+CSET port_b_sign = signed
+CSET component_name = adder_subtracter_spartan3_7_0_df333c257a586c56
+CSET asynchronous_settings = none
+CSET bypass = false
+CSET carry_borrow_input = false
+CSET carry_borrow_output = false
+CSET port_b_constant_value = 0
+CSET set_clear_priority = clear_overrides_set
+CSET output_width = 35
+CSET synchronous_settings = clear
+GENERATE

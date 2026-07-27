@@ -1,0 +1,21 @@
+WARNING:DesignRules:367 - Netcheck: Loadless. Net
+   top/transposed_fir_11/subsystem4/mult/core_instance0/N60481 has no load.
+WARNING:DesignRules:367 - Netcheck: Loadless. Net
+   top/transposed_fir_11/subsystem/mult/core_instance0/N60481 has no load.
+WARNING:DesignRules:367 - Netcheck: Loadless. Net
+   top/transposed_fir_11/subsystem1/mult/core_instance0/N60481 has no load.
+WARNING:DesignRules:367 - Netcheck: Loadless. Net
+   top/transposed_fir_11/subsystem7/mult/core_instance0/N60481 has no load.
+WARNING:DesignRules:367 - Netcheck: Loadless. Net
+   top/transposed_fir_11/subsystem2/mult/core_instance0/N60481 has no load.
+WARNING:DesignRules:367 - Netcheck: Loadless. Net
+   top/transposed_fir_11/subsystem8/mult/core_instance0/N60481 has no load.
+WARNING:DesignRules:367 - Netcheck: Loadless. Net
+   top/transposed_fir_11/subsystem10/mult/core_instance0/N60481 has no load.
+WARNING:DesignRules:367 - Netcheck: Loadless. Net
+   top/transposed_fir_11/subsystem6/mult/core_instance0/N60481 has no load.
+WARNING:DesignRules:367 - Netcheck: Loadless. Net
+   top/transposed_fir_11/subsystem3/mult/core_instance0/N60481 has no load.
+WARNING:DesignRules:367 - Netcheck: Loadless. Net
+   top/transposed_fir_11/subsystem9/mult/core_instance0/N60481 has no load.
+DRC detected 0 errors and 10 warnings.

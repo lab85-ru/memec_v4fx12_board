@@ -1,0 +1,177 @@
+Release 7.1i par H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+RWRIGHT-DLT::  Fri Mar 18 16:11:04 2005
+
+par -w -ol std system_map.ncd system.ncd system.pcf 
+
+
+Constraints file: system.pcf.
+Loading device for application Rf_Device from file '3s1500.nph' in environment
+C:/Xilinx71.
+   "system" is an NCD, version 3.1, device xc3s1500, package fg676, speed -4
+
+Initializing temperature to 85.000 Celsius. (default - Range: 0.000 to 85.000
+Celsius)
+Initializing voltage to 1.140 Volts. (default - Range: 1.140 to 1.260 Volts)
+
+
+Device speed data version:  "PRODUCTION 1.35 2005-01-22".
+
+
+Device Utilization Summary:
+
+   Number of BSCANs                    1 out of 1     100%
+   Number of BUFGMUXs                  3 out of 8      37%
+   Number of DCMs                      1 out of 4      25%
+   Number of External IOBs            32 out of 487     6%
+      Number of LOCed IOBs            32 out of 32    100%
+
+   Number of MULT18X18s                3 out of 32      9%
+   Number of RAMB16s                  32 out of 32    100%
+   Number of Slices                 1579 out of 13312  11%
+      Number of SLICEMs              298 out of 6656    4%
+
+
+
+Overall effort level (-ol):   Standard (set by user)
+Placer effort level (-pl):    Standard (set by user)
+Placer cost table entry (-t): 1
+Router effort level (-rl):    Standard (set by user)
+
+Starting initial Timing Analysis.  REAL time: 4 secs 
+Finished initial Timing Analysis.  REAL time: 4 secs 
+
+
+Starting Placer
+
+Phase 1.1
+Phase 1.1 (Checksum:990867) REAL time: 7 secs 
+
+Phase 2.31
+Phase 2.31 (Checksum:1312cfe) REAL time: 7 secs 
+
+Phase 3.2
+
+
+
+Phase 3.2 (Checksum:1c9c37d) REAL time: 10 secs 
+
+Phase 4.8
+...............................................
+.......
+Phase 4.8 (Checksum:c74443) REAL time: 14 secs 
+
+Phase 5.5
+Phase 5.5 (Checksum:2faf07b) REAL time: 14 secs 
+
+Phase 6.18
+Phase 6.18 (Checksum:39386fa) REAL time: 16 secs 
+
+Phase 7.5
+Phase 7.5 (Checksum:42c1d79) REAL time: 16 secs 
+
+Writing design to file system.ncd
+
+
+Total REAL time to Placer completion: 18 secs 
+Total CPU time to Placer completion: 15 secs 
+
+Starting Router
+
+Phase 1: 12577 unrouted;       REAL time: 18 secs 
+
+Phase 2: 11105 unrouted;       REAL time: 19 secs 
+
+Phase 3: 3680 unrouted;       REAL time: 22 secs 
+
+Phase 4: 3680 unrouted; (21941)      REAL time: 23 secs 
+
+Phase 5: 3676 unrouted; (0)      REAL time: 24 secs 
+
+Phase 6: 3676 unrouted; (0)      REAL time: 24 secs 
+
+Phase 7: 0 unrouted; (0)      REAL time: 53 secs 
+
+Phase 8: 0 unrouted; (0)      REAL time: 55 secs 
+
+
+Total REAL time to Router completion: 56 secs 
+Total CPU time to Router completion: 54 secs 
+
+Generating "PAR" statistics.
+
+**************************
+Generating Clock Report
+**************************
+
++---------------------+--------------+------+------+------------+-------------+
+|        Clock Net    |   Resource   |Locked|Fanout|Net Skew(ns)|Max Delay(ns)|
++---------------------+--------------+------+------+------------+-------------+
+|  dlmb_port_BRAM_Clk |      BUFGMUX2| No   | 1089 |  0.539     |  1.277      |
++---------------------+--------------+------+------+------------+-------------+
+|           DBG_CLK_s |      BUFGMUX7| No   |  138 |  0.376     |  1.221      |
++---------------------+--------------+------+------+------------+-------------+
+|debug_module/bscan_u |              |      |      |            |             |
+|               pdate |         Local|      |    1 |  0.000     |  1.002      |
++---------------------+--------------+------+------+------------+-------------+
+
+
+   The Delay Summary Report
+
+
+The NUMBER OF SIGNALS NOT COMPLETELY ROUTED for this design is: 0
+
+   The AVERAGE CONNECTION DELAY for this design is:        1.962
+   The MAXIMUM PIN DELAY IS:                              11.852
+   The AVERAGE CONNECTION DELAY on the 10 WORST NETS is:  10.906
+
+   Listing Pin Delays by value: (nsec)
+
+    d < 2.00   < d < 4.00  < d < 6.00  < d < 8.00  < d < 12.00  d >= 12.00
+   ---------   ---------   ---------   ---------   ---------   ---------
+        8018        2952         649         433         171           0
+
+Timing Score: 0
+
+Asterisk (*) preceding a constraint indicates it was not met.
+   This may be due to a setup or hold violation.
+
+--------------------------------------------------------------------------------
+  Constraint                                | Requested  | Actual     | Logic 
+                                            |            |            | Levels
+--------------------------------------------------------------------------------
+  NET "dcm_clk_s" PERIOD = 13.333 ns HIGH 5 | N/A        | N/A        | N/A  
+  0%                                        |            |            |      
+--------------------------------------------------------------------------------
+  PERIOD analysis for net "dcm_0/dcm_0/CLKD | 19.999ns   | 19.542ns   | 5    
+  V_BUF" derived from  NET "dcm_clk_s" PERI |            |            |      
+  OD = 13.333 ns HIGH 50%                   |            |            |      
+--------------------------------------------------------------------------------
+
+
+All constraints were met.
+INFO:Timing:2761 - N/A entries in the Constraints list may indicate that the
+   constraint does not cover any paths or that it has no requested value.
+Generating Pad Report.
+
+All signals are completely routed.
+
+Total REAL time to PAR completion: 1 mins 
+Total CPU time to PAR completion: 57 secs 
+
+Peak Memory Usage:  173 MB
+
+Placement: Completed - No errors found.
+Routing: Completed - No errors found.
+Timing: Completed - No errors found.
+
+Number of error messages: 0
+Number of warning messages: 0
+Number of info messages: 0
+
+Writing design to file system.ncd
+
+
+
+PAR done!

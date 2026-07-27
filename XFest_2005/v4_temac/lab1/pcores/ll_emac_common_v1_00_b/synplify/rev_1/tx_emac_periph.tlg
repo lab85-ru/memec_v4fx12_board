@@ -1,0 +1,87 @@
+Selecting top level module TX_EMAC_PERIPH
+Synthesizing module LL_DST_IF
+	C_DWIDTH=32'b00000000000000000000000000100000
+	C_LOG2_BYTES=32'b00000000000000000000000000000010
+	C_REGISTER_DATA=1'b1
+   Generated name = LL_DST_IF_32_2_1
+@W: CL169 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/ll_dst_if.v":99:4:99:9|Pruning Register sof_n_r 
+
+Synthesizing module SHIFTER
+	C_DWIDTH=32'b00000000000000000000000000001000
+   Generated name = SHIFTER_8
+Synthesizing module TX_DESCRIPTOR_CAPTURE
+	C_DWIDTH=32'b00000000000000000000000000100000
+	C_CSUM_START_MASK_WIDTH=32'b00000000000000000000000000000100
+	C_TX_CONTROL_WIDTH=32'b00000000000000000000000000001000
+	C_CSUM_INS_OFFSET_WIDTH=32'b00000000000000000000000000001010
+	C_CSUM_INIT_VALUE_WIDTH=32'b00000000000000000000000000010000
+	C_CSUM_START_OFFSET_WIDTH=32'b00000000000000000000000000001010
+   Generated name = TX_DESCRIPTOR_CAPTURE_32_4_8_10_16_10
+Synthesizing module CSUM16
+Synthesizing module FDRSE
+Synthesizing module TX_CSUM_CONTROL
+@N: CL201 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_csum_control.v":102:0:102:5|Trying to extract state machine for register state
+Extracted state machine for register state
+State machine has 6 reachable states with original encodings of:
+   000001
+   000010
+   000100
+   001000
+   010000
+   100000
+@W: CL159 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_csum_control.v":42:32:42:41|Input CSUM_WRACK is unused
+Synthesizing module TX_CSUM_GEN
+	C_DWIDTH=32'b00000000000000000000000000100000
+	C_REMWIDTH=32'b00000000000000000000000000000100
+	C_LOG2REMWIDTH=32'b00000000000000000000000000000010
+	C_TX_CONTROL_WIDTH=32'b00000000000000000000000000001000
+	C_CSUM_INS_OFFSET_WIDTH=32'b00000000000000000000000000001010
+	C_CSUM_INIT_VALUE_WIDTH=32'b00000000000000000000000000010000
+	C_CSUM_START_OFFSET_WIDTH=32'b00000000000000000000000000001010
+   Generated name = TX_CSUM_GEN_32_4_2_8_10_16_10
+Synthesizing module TX_DMAC_IF
+	C_DWIDTH=32'b00000000000000000000000000100000
+	C_REMWIDTH=32'b00000000000000000000000000000100
+	C_LOG2REMWIDTH=32'b00000000000000000000000000000010
+	C_TX_CONTROL_WIDTH=32'b00000000000000000000000000001000
+	C_CSUM_INS_OFFSET_WIDTH=32'b00000000000000000000000000001010
+	C_CSUM_INIT_VALUE_WIDTH=32'b00000000000000000000000000010000
+	C_CSUM_START_OFFSET_WIDTH=32'b00000000000000000000000000001010
+   Generated name = TX_DMAC_IF_32_4_2_8_10_16_10
+Synthesizing module tx_csum_fifo
+Synthesizing module tx_fifo
+Synthesizing module TX_CTRL
+	C_USE_SOFT_GEMAC=1'b1
+	C_USE_HARD_TEMAC=1'b0
+	C_USE_SOFT_TEMAC=1'b0
+	C_TX_STAT_WIDTH=32'b00000000000000000000000000011101
+	IDLE=6'b000001
+	READ_FIRST_WORD=6'b000010
+	START_TRANSMIT=6'b000100
+	WAIT_FOR_TX_ACK=6'b001000
+	STREAM=6'b010000
+	CLEANUP=6'b100000
+   Generated name = TX_CTRL_1_0_0_29_1_2_4_8_16_32
+@N: CL201 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_ctrl.v":130:0:130:5|Trying to extract state machine for register state
+Extracted state machine for register state
+State machine has 6 reachable states with original encodings of:
+   000001
+   000010
+   000100
+   001000
+   010000
+   100000
+@W: CL159 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_ctrl.v":60:30:60:42|Input TX_RETRANSMIT is unused
+@W: CL159 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_ctrl.v":61:30:61:41|Input TX_COLLISION is unused
+@W: CL159 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_ctrl.v":67:32:67:51|Input TX_STATISTICS_VECTOR is unused
+@W: CL159 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_ctrl.v":68:30:68:48|Input TX_STATISTICS_VALID is unused
+Synthesizing module TX_EMAC_IF
+	C_DWIDTH=32'b00000000000000000000000000100000
+	C_REMWIDTH=32'b00000000000000000000000000000100
+	C_USE_SOFT_GEMAC=1'b1
+	C_USE_HARD_TEMAC=1'b0
+	C_USE_SOFT_TEMAC=1'b0
+	C_TX_STAT_WIDTH=32'b00000000000000000000000000011101
+	C_REG_TX_DATA=1'b0
+   Generated name = TX_EMAC_IF_32_4_1_0_0_29_0
+Synthesizing module TX_EMAC_PERIPH

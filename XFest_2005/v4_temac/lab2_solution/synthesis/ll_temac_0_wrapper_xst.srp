@@ -1,0 +1,1372 @@
+Release 7.1i - xst H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+--> 
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Compilation
+  3) HDL Analysis
+  4) HDL Synthesis
+  5) Advanced HDL Synthesis
+     5.1) HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Final Report
+     7.1) Device utilization summary
+     7.2) TIMING REPORT
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input Format                       : MIXED
+Input File Name                    : "ll_temac_0_wrapper_xst.prj"
+
+---- Target Parameters
+Target Device                      : xc4vfx12ff668-10
+Output File Name                   : "../implementation/ll_temac_0_wrapper/ll_temac_0_wrapper.ngc"
+
+---- Source Options
+Top Module Name                    : ll_temac_0_wrapper
+
+---- Target Options
+Add IO Buffers                     : NO
+
+---- General Options
+Optimization Effort                : 2
+Optimization Goal                  : speed
+RTL Output                         : YES
+Hierarchy Separator                : /
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/ll_dst_if.v"
+Module <LL_DST_IF> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/csum16.v"
+Module <CSUM16> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/shifter.v"
+Module <SHIFTER> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/reset_control.v"
+Module <reset_control> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/ll_src_if.v"
+Module <LL_SRC_IF> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/rx_fifo.v"
+Module <rx_fifo> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/rx_status_fifo.v"
+Module <rx_status_fifo> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/rx_data_capture.v"
+Module <RX_DATA_CAPTURE> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/rx_dmac_if.v"
+Module <RX_DMAC_IF> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/rx_emac_if.v"
+Module <RX_EMAC_IF> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/rx_emac_periph.v"
+Module <RX_EMAC_PERIPH> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/tx_fifo.v"
+Module <tx_fifo> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/tx_csum_fifo.v"
+Module <tx_csum_fifo> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/tx_csum_control.v"
+Module <TX_CSUM_CONTROL> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/tx_csum_gen.v"
+Module <TX_CSUM_GEN> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/tx_descriptor_capture.v"
+Module <TX_DESCRIPTOR_CAPTURE> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/tx_dmac_if.v"
+Module <TX_DMAC_IF> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/tx_ctrl.v"
+Module <TX_CTRL> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/tx_emac_if.v"
+Module <TX_EMAC_IF> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/tx_emac_periph.v"
+Module <TX_EMAC_PERIPH> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/periph_dcr_if.v"
+Module <PERIPH_DCR_IF> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/hostInterface.v"
+Module <hostInterface> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_temac_v1_00_b/hdl/verilog/clk_half.v"
+Module <clk_half> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_temac_v1_00_b/hdl/verilog/tx_clk_gen.v"
+Module <tx_clk_gen> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_temac_v1_00_b/hdl/verilog/rx_clk_gen.v"
+Module <rx_clk_gen> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_temac_v1_00_b/hdl/verilog/clk_gen.v"
+Module <clk_gen> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_temac_v1_00_b/hdl/verilog/temac.v"
+Module <temac> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_temac_v1_00_b/hdl/verilog/temac_embedded.v"
+Module <temac_embedded> compiled
+Compiling verilog file "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_temac_v1_00_b/hdl/verilog/ll_temac.v"
+Module <ll_temac> compiled
+Compiling verilog file "../hdl/ll_temac_0_wrapper.v"
+Module <ll_temac_0_wrapper> compiled
+No errors in compilation
+Analysis of file <"ll_temac_0_wrapper_xst.prj"> succeeded.
+ 
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+WARNING:HDLCompilers:259 - "../hdl/ll_temac_0_wrapper.v" line 210 Connection to input port 'RGMII_RXD' does not match port size
+Analyzing top module <ll_temac_0_wrapper>.
+Module <ll_temac_0_wrapper> is correct for synthesis.
+ 
+Analyzing module <ll_temac>.
+	C_DWIDTH = 32
+	C_REMWIDTH = 4
+	C_LOG2REMWIDTH = 2
+	C_TX_CONTROL_WIDTH = 8
+	C_TX_CSUM_INS_OFFSET_WIDTH = 10
+	C_TX_CSUM_INIT_VALUE_WIDTH = 16
+	C_TX_CSUM_START_OFFSET_WIDTH = 10
+	C_BASEADDR = <u>00000000000000000000000000110000
+	C_HIGHADDR = <u>00000000000000000000000000110011
+	C_USE_GMII = 1
+	C_USE_PCS_PMA = 0
+	C_USE_HARD_TEMAC = 1
+	C_USE_SOFT_TEMAC = 0
+Module <ll_temac> is correct for synthesis.
+ 
+    Set user-defined property "DDR_CLK_EDGE =  OPPOSITE_EDGE" for instance <use_hard_temac_i.gmii_tx_clk_ddr> in unit <ll_temac>.
+    Set user-defined property "INIT =  0" for instance <use_hard_temac_i.gmii_tx_clk_ddr> in unit <ll_temac>.
+    Set user-defined property "SRTYPE =  SYNC" for instance <use_hard_temac_i.gmii_tx_clk_ddr> in unit <ll_temac>.
+Analyzing module <TX_EMAC_PERIPH>.
+	C_DWIDTH = 32
+	C_REMWIDTH = 4
+	C_LOG2REMWIDTH = 2
+	C_TX_CONTROL_WIDTH = 8
+	C_CSUM_INS_OFFSET_WIDTH = 10
+	C_CSUM_INIT_VALUE_WIDTH = 16
+	C_CSUM_START_OFFSET_WIDTH = 10
+	C_USE_SOFT_GEMAC = 0
+	C_USE_HARD_TEMAC = 0
+	C_USE_SOFT_TEMAC = 1
+	C_TX_STAT_WIDTH = 32
+Module <TX_EMAC_PERIPH> is correct for synthesis.
+ 
+Analyzing module <TX_DMAC_IF>.
+	C_DWIDTH = 32
+	C_REMWIDTH = 4
+	C_LOG2REMWIDTH = 2
+	C_TX_CONTROL_WIDTH = 8
+	C_CSUM_INS_OFFSET_WIDTH = 10
+	C_CSUM_INIT_VALUE_WIDTH = 16
+	C_CSUM_START_OFFSET_WIDTH = 10
+Module <TX_DMAC_IF> is correct for synthesis.
+ 
+Analyzing module <LL_DST_IF>.
+	C_DWIDTH = 32
+	C_LOG2_BYTES = 2
+	C_REGISTER_DATA = <u>0
+	TDLY = 0
+WARNING:Xst:916 - "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/ll_dst_if.v" line 76: Delay is ignored for synthesis.
+WARNING:Xst:916 - "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/ll_dst_if.v" line 78: Delay is ignored for synthesis.
+WARNING:Xst:916 - "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/ll_dst_if.v" line 84: Delay is ignored for synthesis.
+WARNING:Xst:916 - "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/ll_dst_if.v" line 86: Delay is ignored for synthesis.
+WARNING:Xst:916 - "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/ll_dst_if.v" line 92: Delay is ignored for synthesis.
+WARNING:Xst:915 - Message (916) is reported only 5 times for each module.
+Module <LL_DST_IF> is correct for synthesis.
+ 
+Analyzing module <TX_DESCRIPTOR_CAPTURE>.
+	C_DWIDTH = 32
+	C_CSUM_START_MASK_WIDTH = 4
+	C_TX_CONTROL_WIDTH = 8
+	C_CSUM_INS_OFFSET_WIDTH = 10
+	C_CSUM_INIT_VALUE_WIDTH = 16
+	C_CSUM_START_OFFSET_WIDTH = 10
+Module <TX_DESCRIPTOR_CAPTURE> is correct for synthesis.
+ 
+Analyzing module <SHIFTER>.
+	C_DWIDTH = 8
+Module <SHIFTER> is correct for synthesis.
+ 
+Analyzing module <TX_CSUM_GEN>.
+	C_DWIDTH = 32
+	C_REMWIDTH = 4
+	C_LOG2REMWIDTH = 2
+	C_TX_CONTROL_WIDTH = 8
+	C_CSUM_INS_OFFSET_WIDTH = 10
+	C_CSUM_INIT_VALUE_WIDTH = 16
+	C_CSUM_START_OFFSET_WIDTH = 10
+Module <TX_CSUM_GEN> is correct for synthesis.
+ 
+Analyzing module <CSUM16>.
+Module <CSUM16> is correct for synthesis.
+ 
+Analyzing module <TX_CSUM_CONTROL>.
+	C_DWIDTH = 32
+	C_REMWIDTH = 4
+	C_IDLE = <u>000001
+	C_CALC = <u>000010
+	C_WAIT_CSUM0_VLD = <u>000100
+	C_FINAL_ACC = <u>001000
+	C_WAIT_FINAL_VLD = <u>010000
+	C_WRITE_CSUM = <u>100000
+Module <TX_CSUM_CONTROL> is correct for synthesis.
+ 
+    Set user-defined property "INIT =  0" for instance <start_en_ff> in unit <TX_CSUM_CONTROL>.
+Analyzing module <tx_csum_fifo>.
+Generating a Black Box for module <tx_csum_fifo>.
+ 
+Analyzing module <tx_fifo>.
+Generating a Black Box for module <tx_fifo>.
+ 
+Analyzing module <TX_EMAC_IF>.
+	C_DWIDTH = 32
+	C_REMWIDTH = 4
+	C_USE_SOFT_GEMAC = 0
+	C_USE_HARD_TEMAC = 0
+	C_USE_SOFT_TEMAC = 1
+	C_TX_STAT_WIDTH = 32
+	C_REG_TX_DATA = <u>0
+Module <TX_EMAC_IF> is correct for synthesis.
+ 
+Analyzing module <TX_CTRL>.
+	C_USE_SOFT_GEMAC = 0
+	C_USE_HARD_TEMAC = 0
+	C_USE_SOFT_TEMAC = 1
+	C_TX_STAT_WIDTH = 32
+	IDLE = <u>000001
+	READ_FIRST_WORD = <u>000010
+	START_TRANSMIT = <u>000100
+	WAIT_FOR_TX_ACK = <u>001000
+	STREAM = <u>010000
+	CLEANUP = <u>100000
+Module <TX_CTRL> is correct for synthesis.
+ 
+Analyzing module <RX_EMAC_PERIPH>.
+	C_DWIDTH = 32
+	C_REMWIDTH = 4
+	C_LOG2REMWIDTH = 2
+	C_USE_SOFT_GEMAC = 0
+	C_USE_HARD_TEMAC = 1
+	C_USE_SOFT_TEMAC = 0
+	C_RX_STAT_WIDTH = 27
+Module <RX_EMAC_PERIPH> is correct for synthesis.
+ 
+Analyzing module <RX_EMAC_IF>.
+	C_DWIDTH = 32
+	C_REMWIDTH = 4
+	C_LOG2REMWIDTH = 2
+	C_USE_SOFT_GEMAC = 0
+	C_USE_HARD_TEMAC = 1
+	C_USE_SOFT_TEMAC = 0
+	C_RX_STAT_WIDTH = 27
+	C_IDLE = <u>00001
+	C_RX_FRAME = <u>00010
+	C_TRUNCATED = <u>00100
+	C_WAIT_CSUM_VLD = <u>01000
+	C_WRITE_STATUS = <u>10000
+Module <RX_EMAC_IF> is correct for synthesis.
+ 
+Analyzing module <RX_DATA_CAPTURE>.
+Module <RX_DATA_CAPTURE> is correct for synthesis.
+ 
+Analyzing module <rx_fifo>.
+Generating a Black Box for module <rx_fifo>.
+ 
+Analyzing module <rx_status_fifo>.
+Generating a Black Box for module <rx_status_fifo>.
+ 
+Analyzing module <RX_DMAC_IF>.
+	C_DWIDTH = 32
+	C_REMWIDTH = 4
+	C_LOG2REMWIDTH = 2
+	C_IDLE = <u>000001
+	C_READ_STAT = <u>000010
+	C_EVAL_STAT = <u>000100
+	C_DROP_FRAME = <u>001000
+	C_RECORD_EVNT = <u>010000
+	C_DMA_FRAME = <u>100000
+Module <RX_DMAC_IF> is correct for synthesis.
+ 
+Analyzing module <LL_SRC_IF>.
+	C_DWIDTH = 32
+	C_REMWIDTH = 4
+	C_LOG2REMWIDTH = 2
+Module <LL_SRC_IF> is correct for synthesis.
+ 
+Analyzing module <PERIPH_DCR_IF>.
+	C_DCR_BASE_ADDR = <u>00000000000000000000000000110000
+Module <PERIPH_DCR_IF> is correct for synthesis.
+ 
+Analyzing module <reset_control>.
+	C_RWIDTH = 2
+Module <reset_control> is correct for synthesis.
+ 
+Analyzing module <temac_embedded>.
+Module <temac_embedded> is correct for synthesis.
+ 
+"C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_temac_v1_00_b/hdl/verilog/clk_half.v" line 24: Cannot find <reg1_out> in module <clk_half>, property <ASYNC_REG> with Value <TRUE> is ignored.
+    Set user-defined property "X_CORE_INFO =  ll_temac_v1_00_b" for unit <ll_temac_0_wrapper>.
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+INFO:Xst:1304 - Contents of register <footer_data<25>> in unit <RX_DMAC_IF> never changes during circuit operation. The register is replaced by logic.
+INFO:Xst:1304 - Contents of register <footer_data<24>> in unit <RX_DMAC_IF> never changes during circuit operation. The register is replaced by logic.
+INFO:Xst:1304 - Contents of register <footer_data<23>> in unit <RX_DMAC_IF> never changes during circuit operation. The register is replaced by logic.
+INFO:Xst:1304 - Contents of register <footer_data<22>> in unit <RX_DMAC_IF> never changes during circuit operation. The register is replaced by logic.
+INFO:Xst:1304 - Contents of register <footer_data<21>> in unit <RX_DMAC_IF> never changes during circuit operation. The register is replaced by logic.
+INFO:Xst:1304 - Contents of register <footer_data<20>> in unit <RX_DMAC_IF> never changes during circuit operation. The register is replaced by logic.
+INFO:Xst:1304 - Contents of register <footer_data<19>> in unit <RX_DMAC_IF> never changes during circuit operation. The register is replaced by logic.
+INFO:Xst:1304 - Contents of register <footer_data<18>> in unit <RX_DMAC_IF> never changes during circuit operation. The register is replaced by logic.
+INFO:Xst:1304 - Contents of register <footer_data<17>> in unit <RX_DMAC_IF> never changes during circuit operation. The register is replaced by logic.
+INFO:Xst:1304 - Contents of register <footer_data<16>> in unit <RX_DMAC_IF> never changes during circuit operation. The register is replaced by logic.
+
+Synthesizing Unit <LL_SRC_IF>.
+    Related source file is "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/ll_src_if.v".
+    Found 1-bit register for signal <SOP_N>.
+    Found 1-bit register for signal <HEADER>.
+    Found 1-bit register for signal <SRC_RDY_N>.
+    Found 1-bit register for signal <IDLE>.
+    Found 1-bit register for signal <FOOTER>.
+    Found 1-bit register for signal <EOF_N>.
+    Found 4-bit register for signal <REM>.
+    Found 1-bit register for signal <EOP_N>.
+    Found 1-bit register for signal <PAYLOAD>.
+    Found 1-bit register for signal <SOF_N>.
+    Found 32-bit register for signal <DATA>.
+    Found 4-bit shifter logical right for signal <$n0002> created at line 129.
+    Found 1-bit register for signal <cleanup>.
+    Found 1-bit register for signal <ns_sof_n>.
+    Found 1-bit register for signal <ns_sop_n>.
+    Found 1-bit register for signal <sof_pre_r>.
+    Summary:
+	inferred  49 D-type flip-flop(s).
+	inferred   1 Combinational logic shifter(s).
+Unit <LL_SRC_IF> synthesized.
+
+
+Synthesizing Unit <RX_DATA_CAPTURE>.
+    Related source file is "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/rx_data_capture.v".
+    Found 32-bit register for signal <RXF_DATA>.
+    Found 1-bit register for signal <RXF_DATA_VALID>.
+    Found 1-bit register for signal <RXF_SOF>.
+    Found 2-bit shifter logical left for signal <$n0004>.
+    Found 1-bit register for signal <capture_en_r>.
+    Found 1-bit register for signal <csum_valid_r>.
+    Found 2-bit up counter for signal <data_byte_counter>.
+    Found 2-bit register for signal <data_byte_counter_r>.
+    Found 1-bit register for signal <rx_data_valid_r>.
+    Summary:
+	inferred   1 Counter(s).
+	inferred  39 D-type flip-flop(s).
+	inferred   1 Combinational logic shifter(s).
+Unit <RX_DATA_CAPTURE> synthesized.
+
+
+Synthesizing Unit <RX_DMAC_IF>.
+    Related source file is "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/rx_dmac_if.v".
+WARNING:Xst:647 - Input <RXF_EMPTY> is never used.
+WARNING:Xst:647 - Input <RXF_SOF> is never used.
+WARNING:Xst:646 - Signal <shift_reg<4:0>> is assigned but never used.
+    Found finite state machine <FSM_0> for signal <state>.
+    -----------------------------------------------------------------------
+    | States             | 6                                              |
+    | Transitions        | 12                                             |
+    | Inputs             | 6                                              |
+    | Outputs            | 5                                              |
+    | Clock              | CLK (rising_edge)                              |
+    | Reset              | RESET (positive)                               |
+    | Reset type         | synchronous                                    |
+    | Reset State        | 000001                                         |
+    | Encoding           | automatic                                      |
+    | Implementation     | automatic                                      |
+    -----------------------------------------------------------------------
+    Found 16-bit adder for signal <$n0012> created at line 269.
+    Found 1-bit 4-to-1 multiplexer for signal <$n0013> created at line 286.
+    Found 1-bit 4-to-1 multiplexer for signal <$n0014> created at line 286.
+    Found 1-bit 4-to-1 multiplexer for signal <$n0015> created at line 286.
+    Found 1-bit 4-to-1 multiplexer for signal <$n0016> created at line 286.
+    Found 1-bit 4-to-1 multiplexer for signal <$n0017> created at line 286.
+    Found 1-bit 4-to-1 multiplexer for signal <$n0018> created at line 286.
+    Found 1-bit 4-to-1 multiplexer for signal <$n0019> created at line 286.
+    Found 1-bit 4-to-1 multiplexer for signal <$n0020> created at line 286.
+    Found 1-bit 4-to-1 multiplexer for signal <$n0021> created at line 286.
+    Found 1-bit 4-to-1 multiplexer for signal <$n0022> created at line 286.
+    Found 1-bit 4-to-1 multiplexer for signal <$n0023> created at line 286.
+    Found 1-bit 4-to-1 multiplexer for signal <$n0024> created at line 286.
+    Found 1-bit 4-to-1 multiplexer for signal <$n0025> created at line 286.
+    Found 1-bit 4-to-1 multiplexer for signal <$n0026> created at line 286.
+    Found 1-bit 4-to-1 multiplexer for signal <$n0027> created at line 286.
+    Found 1-bit 4-to-1 multiplexer for signal <$n0028> created at line 286.
+    Found 3-bit 4-to-1 multiplexer for signal <$n0042> created at line 269.
+    Found 16-bit adder for signal <$n0043> created at line 329.
+    Found 16-bit adder for signal <$n0044> created at line 328.
+    Found 16-bit register for signal <bad_frame_count>.
+    Found 1-bit register for signal <bad_frame_saturated>.
+    Found 1-bit register for signal <eoh_i>.
+    Found 1-bit register for signal <eop_i>.
+    Found 6-bit register for signal <footer_data<31:26>>.
+    Found 16-bit register for signal <footer_data<15:0>>.
+    Found 16-bit register for signal <frame_length>.
+    Found 1-bit register for signal <inc_bad_frame_count>.
+    Found 1-bit register for signal <inc_truncated_count>.
+    Found 32-bit register for signal <payload_data>.
+    Found 2-bit register for signal <rem_enc_i>.
+    Found 2-bit register for signal <rem_enc_r>.
+    Found 1-bit register for signal <rxf_ack_r>.
+    Found 1-bit register for signal <rxf_rden_r0>.
+    Found 1-bit register for signal <rxf_rden_r1>.
+    Found 1-bit register for signal <sof_pre_i>.
+    Found 16-bit register for signal <truncated_count>.
+    Found 1-bit register for signal <truncated_saturated>.
+    Summary:
+	inferred   1 Finite State Machine(s).
+	inferred 116 D-type flip-flop(s).
+	inferred   3 Adder/Subtractor(s).
+	inferred  19 Multiplexer(s).
+Unit <RX_DMAC_IF> synthesized.
+
+
+Synthesizing Unit <RX_EMAC_IF>.
+    Related source file is "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/rx_emac_if.v".
+WARNING:Xst:647 - Input <RX_GOOD_FRAME> is never used.
+WARNING:Xst:647 - Input <RX_BAD_FRAME> is never used.
+WARNING:Xst:646 - Signal <stat_vector_r<26:24>> is assigned but never used.
+WARNING:Xst:646 - Signal <stat_vector_r<22>> is assigned but never used.
+WARNING:Xst:646 - Signal <stat_vector_r<20:3>> is assigned but never used.
+WARNING:Xst:646 - Signal <rx_data_valid_negedge> is assigned but never used.
+    Found finite state machine <FSM_1> for signal <state>.
+    -----------------------------------------------------------------------
+    | States             | 5                                              |
+    | Transitions        | 14                                             |
+    | Inputs             | 8                                              |
+    | Outputs            | 3                                              |
+    | Clock              | RX_CLK (rising_edge)                           |
+    | Reset              | RESET (positive)                               |
+    | Reset type         | synchronous                                    |
+    | Reset State        | 00001                                          |
+    | Encoding           | automatic                                      |
+    | Implementation     | automatic                                      |
+    -----------------------------------------------------------------------
+    Found 1-bit register for signal <TRUNCATED>.
+    Found 27-bit 4-to-1 multiplexer for signal <$n0003> created at line 199.
+    Found 1-bit register for signal <rx_data_valid_r>.
+    Found 1-bit register for signal <rxf_almost_full_r>.
+    Found 1-bit register for signal <rxf_full_r>.
+    Found 1-bit register for signal <stat_full_r>.
+    Found 27-bit register for signal <stat_vector_r>.
+    Found 1-bit register for signal <stat_vld>.
+    Summary:
+	inferred   1 Finite State Machine(s).
+	inferred  33 D-type flip-flop(s).
+	inferred  27 Multiplexer(s).
+Unit <RX_EMAC_IF> synthesized.
+
+
+Synthesizing Unit <TX_CTRL>.
+    Related source file is "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/tx_ctrl.v".
+WARNING:Xst:647 - Input <TX_COLLISION> is never used.
+WARNING:Xst:647 - Input <TX_RETRANSMIT> is never used.
+WARNING:Xst:647 - Input <TX_STATISTICS_VECTOR> is never used.
+WARNING:Xst:647 - Input <TX_STATISTICS_VALID> is never used.
+    Found finite state machine <FSM_2> for signal <state>.
+    -----------------------------------------------------------------------
+    | States             | 6                                              |
+    | Transitions        | 11                                             |
+    | Inputs             | 5                                              |
+    | Outputs            | 6                                              |
+    | Clock              | TX_CLK (rising_edge)                           |
+    | Reset              | RESET (positive)                               |
+    | Reset type         | synchronous                                    |
+    | Reset State        | 000001                                         |
+    | Encoding           | automatic                                      |
+    | Implementation     | automatic                                      |
+    -----------------------------------------------------------------------
+    Found 1-bit register for signal <TX_DATA_VALID>.
+    Found 2-bit comparator equal for signal <$n0000> created at line 117.
+    Found 2-bit up counter for signal <data_byte_counter>.
+    Found 10-bit down counter for signal <offset_counter>.
+    Found 1-bit register for signal <offset_z>.
+    Found 1-bit register for signal <offset_z_q>.
+    Summary:
+	inferred   1 Finite State Machine(s).
+	inferred   2 Counter(s).
+	inferred   3 D-type flip-flop(s).
+	inferred   1 Comparator(s).
+Unit <TX_CTRL> synthesized.
+
+
+Synthesizing Unit <TX_CSUM_CONTROL>.
+    Related source file is "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/tx_csum_control.v".
+WARNING:Xst:647 - Input <CSUM_WRACK> is never used.
+    Found finite state machine <FSM_3> for signal <state>.
+    -----------------------------------------------------------------------
+    | States             | 6                                              |
+    | Transitions        | 13                                             |
+    | Inputs             | 5                                              |
+    | Outputs            | 7                                              |
+    | Clock              | CLK (rising_edge)                              |
+    | Reset              | RESET (positive)                               |
+    | Reset type         | synchronous                                    |
+    | Reset State        | 000001                                         |
+    | Encoding           | automatic                                      |
+    | Implementation     | automatic                                      |
+    -----------------------------------------------------------------------
+    Summary:
+	inferred   1 Finite State Machine(s).
+Unit <TX_CSUM_CONTROL> synthesized.
+
+
+Synthesizing Unit <CSUM16>.
+    Related source file is "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/csum16.v".
+    Found 17-bit adder for signal <$n0000> created at line 50.
+    Found 17-bit adder for signal <$n0001>.
+    Found 17-bit register for signal <checksum_i>.
+    Summary:
+	inferred  17 D-type flip-flop(s).
+	inferred   2 Adder/Subtractor(s).
+Unit <CSUM16> synthesized.
+
+
+Synthesizing Unit <SHIFTER>.
+    Related source file is "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/shifter.v".
+WARNING:Xst:1780 - Signal <SHIFTER_LOGIC/i> is never used or assigned.
+WARNING:Xst:1780 - Signal <OUTPUT_GEN/j> is never used or assigned.
+    Found 8-bit register for signal <barrel_shifter>.
+Unit <SHIFTER> synthesized.
+
+
+Synthesizing Unit <TX_CSUM_GEN>.
+    Related source file is "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/tx_csum_gen.v".
+    Found 16-bit register for signal <CSUM>.
+    Found 1-bit register for signal <CSUM_FINAL_VLD>.
+    Summary:
+	inferred  17 D-type flip-flop(s).
+Unit <TX_CSUM_GEN> synthesized.
+
+
+Synthesizing Unit <TX_DESCRIPTOR_CAPTURE>.
+    Related source file is "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/tx_descriptor_capture.v".
+WARNING:Xst:647 - Input <DIN<31:26>> is never used.
+WARNING:Xst:646 - Signal <s<7:6>> is assigned but never used.
+WARNING:Xst:646 - Signal <s<2:0>> is assigned but never used.
+    Found 16-bit register for signal <CSUM_INIT_VALUE>.
+    Found 10-bit register for signal <CSUM_INSERT_OFFSET>.
+    Found 4-bit register for signal <CSUM_START_MASK>.
+    Found 8-bit register for signal <TX_CONTROL>.
+    Found 4-bit 4-to-1 multiplexer for signal <$n0005> created at line 154.
+    Found 10-bit subtractor for signal <$n0006> created at line 109.
+    Found 10-bit register for signal <csum_start_offset>.
+    Found 1-bit register for signal <start_calc_r>.
+    Summary:
+	inferred  49 D-type flip-flop(s).
+	inferred   1 Adder/Subtractor(s).
+	inferred   4 Multiplexer(s).
+Unit <TX_DESCRIPTOR_CAPTURE> synthesized.
+
+
+Synthesizing Unit <LL_DST_IF>.
+    Related source file is "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/ll_dst_if.v".
+    Found 1-bit register for signal <footer_envelope>.
+    Found 1-bit register for signal <header_envelope>.
+    Found 1-bit register for signal <payload_envelope>.
+    Summary:
+	inferred   3 D-type flip-flop(s).
+Unit <LL_DST_IF> synthesized.
+
+
+Synthesizing Unit <TX_EMAC_IF>.
+    Related source file is "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/tx_emac_if.v".
+WARNING:Xst:647 - Input <FIFO_DATA<35>> is never used.
+WARNING:Xst:647 - Input <FIFO_CSUM<35:27>> is never used.
+    Found 8-bit 4-to-1 multiplexer for signal <$n0001> created at line 137.
+    Found 8-bit register for signal <csum_data_byte>.
+    Found 1-bit register for signal <data_sel_q>.
+    Found 8-bit register for signal <fifo_data_byte>.
+    Summary:
+	inferred  17 D-type flip-flop(s).
+	inferred   8 Multiplexer(s).
+Unit <TX_EMAC_IF> synthesized.
+
+
+Synthesizing Unit <TX_DMAC_IF>.
+    Related source file is "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/tx_dmac_if.v".
+WARNING:Xst:646 - Signal <tx_control<7:2>> is assigned but never used.
+WARNING:Xst:646 - Signal <footer_vld> is assigned but never used.
+WARNING:Xst:646 - Signal <payload_state> is assigned but never used.
+Unit <TX_DMAC_IF> synthesized.
+
+
+Synthesizing Unit <temac_embedded>.
+    Related source file is "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_temac_v1_00_b/hdl/verilog/temac_embedded.v".
+WARNING:Xst:646 - Signal <client_rx_data_0_i<15:8>> is assigned but never used.
+Unit <temac_embedded> synthesized.
+
+
+Synthesizing Unit <reset_control>.
+    Related source file is "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/reset_control.v".
+    Found 2-bit register for signal <mac_reset_r>.
+    Found 2-bit register for signal <periph_rx_reset_r>.
+    Found 2-bit register for signal <periph_sys_reset_r>.
+    Found 2-bit register for signal <periph_tx_reset_r>.
+    Found 2-bit register for signal <phy_reset_r>.
+    Found 2-bit register for signal <reset_r>.
+    Summary:
+	inferred  12 D-type flip-flop(s).
+Unit <reset_control> synthesized.
+
+
+Synthesizing Unit <PERIPH_DCR_IF>.
+    Related source file is "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/periph_dcr_if.v".
+WARNING:Xst:646 - Signal <dcr_base_addr<8:9>> is assigned but never used.
+    Found 1-bit register for signal <XGP_STATUS_WE>.
+    Found 32-bit register for signal <XGP_CONTROL>.
+    Found 1-bit register for signal <DCR_ACK>.
+    Found 1-bit register for signal <XGP_RX_TRUNCATED_CNT_WE>.
+    Found 1-bit 4-to-1 multiplexer for signal <$n0005> created at line 133.
+    Found 1-bit 4-to-1 multiplexer for signal <$n0006> created at line 133.
+    Found 32-bit 4-to-1 multiplexer for signal <$n0007> created at line 164.
+    Found 10-bit register for signal <dcr_abus_q>.
+    Found 1-bit register for signal <dcr_read_q>.
+    Found 1-bit register for signal <dcr_read_qq>.
+    Found 32-bit register for signal <dcr_wr_dbus_q>.
+    Found 1-bit register for signal <dcr_write_q>.
+    Found 1-bit register for signal <dcr_write_qq>.
+    Found 32-bit register for signal <read_data_q>.
+    Found 1-bit register for signal <read_data_sel>.
+    Found 1-bit register for signal <wr_strobe>.
+    Summary:
+	inferred 115 D-type flip-flop(s).
+	inferred  34 Multiplexer(s).
+Unit <PERIPH_DCR_IF> synthesized.
+
+
+Synthesizing Unit <RX_EMAC_PERIPH>.
+    Related source file is "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/rx_emac_periph.v".
+WARNING:Xst:646 - Signal <rx_status_fifo_dout<35:22>> is assigned but never used.
+Unit <RX_EMAC_PERIPH> synthesized.
+
+
+Synthesizing Unit <TX_EMAC_PERIPH>.
+    Related source file is "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_emac_common_v1_00_b/hdl/verilog/tx_emac_periph.v".
+Unit <TX_EMAC_PERIPH> synthesized.
+
+
+Synthesizing Unit <ll_temac>.
+    Related source file is "C:\workshops\2005\xfest\v4_temac\lab2\pcores\ll_temac_v1_00_b/hdl/verilog/ll_temac.v".
+WARNING:Xst:647 - Input <RGMII_RX_CTL> is never used.
+WARNING:Xst:647 - Input <USERCLK2> is never used.
+WARNING:Xst:647 - Input <BREFCLK2> is never used.
+WARNING:Xst:647 - Input <RGMII_RXC> is never used.
+WARNING:Xst:647 - Input <REFCLKSEL> is never used.
+WARNING:Xst:647 - Input <RGMII_RXD> is never used.
+WARNING:Xst:647 - Input <RXN> is never used.
+WARNING:Xst:647 - Input <RXP> is never used.
+WARNING:Xst:1305 - Output <RGMII_TX_CTL> is never assigned. Tied to value 0.
+WARNING:Xst:647 - Input <REFCLK> is never used.
+WARNING:Xst:1305 - Output <RGMII_TXC> is never assigned. Tied to value 0.
+WARNING:Xst:1305 - Output <RGMII_TXD> is never assigned. Tied to value 0000.
+WARNING:Xst:1305 - Output <TXN> is never assigned. Tied to value 0.
+WARNING:Xst:1305 - Output <TXP> is never assigned. Tied to value 0.
+WARNING:Xst:647 - Input <BREFCLK> is never used.
+WARNING:Xst:647 - Input <REFCLK2> is never used.
+WARNING:Xst:647 - Input <USERCLK> is never used.
+WARNING:Xst:647 - Input <DCM_LOCKED> is never used.
+WARNING:Xst:646 - Signal <pause_val_i> is assigned but never used.
+WARNING:Xst:1780 - Signal <host_req> is never used or assigned.
+WARNING:Xst:646 - Signal <xgp_control<3:14>> is assigned but never used.
+WARNING:Xst:1780 - Signal <speedis100_i> is never used or assigned.
+WARNING:Xst:1780 - Signal <gmii_rx_clk_bufg_i> is never used or assigned.
+WARNING:Xst:1780 - Signal <host_clk> is never used or assigned.
+WARNING:Xst:646 - Signal <pause_req_i> is assigned but never used.
+WARNING:Xst:1780 - Signal <host_wr_data> is never used or assigned.
+WARNING:Xst:1780 - Signal <speedis10100_i> is never used or assigned.
+WARNING:Xst:1780 - Signal <host_addr> is never used or assigned.
+WARNING:Xst:646 - Signal <sys_reset> is assigned but never used.
+WARNING:Xst:646 - Signal <dcr_base_addr> is assigned but never used.
+WARNING:Xst:1780 - Signal <host_miim_rdy> is never used or assigned.
+WARNING:Xst:1780 - Signal <host_miim_sel> is never used or assigned.
+WARNING:Xst:1780 - Signal <host_rd_data> is never used or assigned.
+WARNING:Xst:1780 - Signal <host_opcode> is never used or assigned.
+    Found 1-bit register for signal <emac0clientrxstatsvld_r>.
+    Found 1-bit register for signal <gmii_rx_dv_r>.
+    Found 1-bit register for signal <gmii_rx_er_r>.
+    Found 8-bit register for signal <gmii_rxd_r>.
+    Found 1-bit register for signal <gmii_tx_en_r>.
+    Found 1-bit register for signal <gmii_tx_er_r>.
+    Found 8-bit register for signal <gmii_txd_r>.
+    Found 1-bit register for signal <mdc_r>.
+    Found 1-bit register for signal <mdio_i_r>.
+    Found 1-bit register for signal <mdio_o_r>.
+    Found 1-bit register for signal <mdio_t_r>.
+    Found 1-bit register for signal <rx_statistics_valid_v4emac>.
+    Found 28-bit register for signal <rx_statistics_vector_v4emac>.
+    Found 1-bit register for signal <xgp_control_bit15_r>.
+    Summary:
+	inferred  55 D-type flip-flop(s).
+Unit <ll_temac> synthesized.
+
+
+Synthesizing Unit <ll_temac_0_wrapper>.
+    Related source file is "../hdl/ll_temac_0_wrapper.v".
+Unit <ll_temac_0_wrapper> synthesized.
+
+INFO:Xst:1767 - HDL ADVISOR - Resource sharing has identified that some arithmetic operations in this design can share the same physical resources for reduced device utilization. For improved clock frequency you may try to disable resource sharing.
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Advanced RAM inference ...
+MAC inference ...
+Advanced multiplier inference ...
+Advanced Registered AddSub inference ...
+DSP optimizations ...
+Analyzing FSM <FSM_3> for best encoding.
+Optimizing FSM <FSM_3> on signal <state[1:6]> with one-hot encoding.
+--------------------
+ State  | Encoding
+--------------------
+ 000001 | 000001
+ 000010 | 000010
+ 100000 | 000100
+ 000100 | 001000
+ 001000 | 010000
+ 010000 | 100000
+--------------------
+Analyzing FSM <FSM_2> for best encoding.
+Optimizing FSM <FSM_2> on signal <state[1:6]> with speed1 encoding.
+--------------------
+ State  | Encoding
+--------------------
+ 000001 | 100000
+ 000010 | 010000
+ 000100 | 001000
+ 001000 | 000100
+ 010000 | 000010
+ 100000 | 000001
+--------------------
+Analyzing FSM <FSM_1> for best encoding.
+Optimizing FSM <FSM_1> on signal <state[1:3]> with sequential encoding.
+-------------------
+ State | Encoding
+-------------------
+ 00001 | 000
+ 00010 | 001
+ 01000 | 010
+ 00100 | 011
+ 10000 | 100
+-------------------
+Analyzing FSM <FSM_0> for best encoding.
+Optimizing FSM <FSM_0> on signal <state[1:3]> with sequential encoding.
+--------------------
+ State  | Encoding
+--------------------
+ 000001 | 000
+ 000010 | 001
+ 000100 | 010
+ 100000 | 011
+ 001000 | 100
+ 010000 | 101
+--------------------
+Dynamic shift register inference ...
+
+=========================================================================
+HDL Synthesis Report
+
+Macro Statistics
+# FSMs                             : 4
+# Adders/Subtractors               : 10
+ 10-bit subtractor                 : 1
+ 16-bit adder                      : 3
+ 17-bit adder                      : 6
+# Counters                         : 3
+ 10-bit down counter               : 1
+ 2-bit up counter                  : 2
+# Registers                        : 177
+ 1-bit register                    : 147
+ 10-bit register                   : 3
+ 16-bit register                   : 5
+ 17-bit register                   : 3
+ 2-bit register                    : 3
+ 27-bit register                   : 1
+ 28-bit register                   : 1
+ 32-bit register                   : 5
+ 4-bit register                    : 2
+ 8-bit register                    : 7
+# Comparators                      : 1
+ 2-bit comparator equal            : 1
+# Multiplexers                     : 23
+ 1-bit 4-to-1 multiplexer          : 18
+ 27-bit 4-to-1 multiplexer         : 1
+ 3-bit 4-to-1 multiplexer          : 1
+ 32-bit 4-to-1 multiplexer         : 1
+ 4-bit 4-to-1 multiplexer          : 1
+ 8-bit 4-to-1 multiplexer          : 1
+# Logic shifters                   : 2
+ 2-bit shifter logical left        : 1
+ 4-bit shifter logical right       : 1
+
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+WARNING:Xst:1291 - FF/Latch <TX_CONTROL_6> is unconnected in block <tx_descriptor_capture>.
+WARNING:Xst:1291 - FF/Latch <TX_CONTROL_4> is unconnected in block <tx_descriptor_capture>.
+WARNING:Xst:1291 - FF/Latch <TX_CONTROL_5> is unconnected in block <tx_descriptor_capture>.
+WARNING:Xst:1291 - FF/Latch <TX_CONTROL_3> is unconnected in block <tx_descriptor_capture>.
+WARNING:Xst:1291 - FF/Latch <TX_CONTROL_7> is unconnected in block <tx_descriptor_capture>.
+WARNING:Xst:1291 - FF/Latch <TX_CONTROL_2> is unconnected in block <tx_descriptor_capture>.
+WARNING:Xst:1291 - FF/Latch <XGP_STATUS_WE> is unconnected in block <emac_periph_dcr_i>.
+WARNING:Xst:1291 - FF/Latch <stat_vector_r_26> is unconnected in block <RX_EMAC_IF>.
+WARNING:Xst:1291 - FF/Latch <stat_vector_r_3> is unconnected in block <RX_EMAC_IF>.
+WARNING:Xst:1291 - FF/Latch <stat_vector_r_4> is unconnected in block <RX_EMAC_IF>.
+WARNING:Xst:1291 - FF/Latch <stat_vector_r_5> is unconnected in block <RX_EMAC_IF>.
+WARNING:Xst:1291 - FF/Latch <stat_vector_r_6> is unconnected in block <RX_EMAC_IF>.
+WARNING:Xst:1291 - FF/Latch <stat_vector_r_7> is unconnected in block <RX_EMAC_IF>.
+WARNING:Xst:1291 - FF/Latch <stat_vector_r_8> is unconnected in block <RX_EMAC_IF>.
+WARNING:Xst:1291 - FF/Latch <stat_vector_r_9> is unconnected in block <RX_EMAC_IF>.
+WARNING:Xst:1291 - FF/Latch <stat_vector_r_10> is unconnected in block <RX_EMAC_IF>.
+WARNING:Xst:1291 - FF/Latch <stat_vector_r_11> is unconnected in block <RX_EMAC_IF>.
+WARNING:Xst:1291 - FF/Latch <stat_vector_r_12> is unconnected in block <RX_EMAC_IF>.
+WARNING:Xst:1291 - FF/Latch <stat_vector_r_13> is unconnected in block <RX_EMAC_IF>.
+WARNING:Xst:1291 - FF/Latch <stat_vector_r_14> is unconnected in block <RX_EMAC_IF>.
+WARNING:Xst:1291 - FF/Latch <stat_vector_r_15> is unconnected in block <RX_EMAC_IF>.
+WARNING:Xst:1291 - FF/Latch <stat_vector_r_16> is unconnected in block <RX_EMAC_IF>.
+WARNING:Xst:1291 - FF/Latch <stat_vector_r_17> is unconnected in block <RX_EMAC_IF>.
+WARNING:Xst:1291 - FF/Latch <stat_vector_r_18> is unconnected in block <RX_EMAC_IF>.
+WARNING:Xst:1291 - FF/Latch <stat_vector_r_19> is unconnected in block <RX_EMAC_IF>.
+WARNING:Xst:1291 - FF/Latch <stat_vector_r_20> is unconnected in block <RX_EMAC_IF>.
+WARNING:Xst:1291 - FF/Latch <stat_vector_r_22> is unconnected in block <RX_EMAC_IF>.
+WARNING:Xst:1291 - FF/Latch <stat_vector_r_24> is unconnected in block <RX_EMAC_IF>.
+WARNING:Xst:1291 - FF/Latch <stat_vector_r_25> is unconnected in block <RX_EMAC_IF>.
+WARNING:Xst:1710 - FF/Latch  <REM_3> (without init value) has a constant value of 0 in block <LL_SRC_IF>.
+Loading device for application Rf_Device from file '4vfx12.nph' in environment c:/Xilinx_71.
+
+Optimizing unit <ll_temac_0_wrapper> ...
+
+Optimizing unit <TX_EMAC_IF> ...
+
+Optimizing unit <RX_EMAC_IF> ...
+
+Optimizing unit <TX_DESCRIPTOR_CAPTURE> ...
+
+Optimizing unit <RX_DATA_CAPTURE> ...
+
+Optimizing unit <PERIPH_DCR_IF> ...
+
+Optimizing unit <RX_DMAC_IF> ...
+
+Optimizing unit <TX_CTRL> ...
+
+Optimizing unit <LL_DST_IF> ...
+
+Optimizing unit <CSUM16> ...
+
+Optimizing unit <TX_CSUM_CONTROL> ...
+
+Optimizing unit <LL_SRC_IF> ...
+
+Optimizing unit <ll_temac> ...
+
+Optimizing unit <TX_CSUM_GEN> ...
+
+Mapping all equations...
+WARNING:Xst:1291 - FF/Latch <ll_temac_0/rx_statistics_vector_v4emac_27> is unconnected in block <ll_temac_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <ll_temac_0/rx_statistics_vector_v4emac_3> is unconnected in block <ll_temac_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <ll_temac_0/rx_statistics_vector_v4emac_4> is unconnected in block <ll_temac_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <ll_temac_0/rx_statistics_vector_v4emac_5> is unconnected in block <ll_temac_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <ll_temac_0/rx_statistics_vector_v4emac_6> is unconnected in block <ll_temac_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <ll_temac_0/rx_statistics_vector_v4emac_10> is unconnected in block <ll_temac_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <ll_temac_0/rx_statistics_vector_v4emac_11> is unconnected in block <ll_temac_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <ll_temac_0/rx_statistics_vector_v4emac_12> is unconnected in block <ll_temac_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <ll_temac_0/rx_statistics_vector_v4emac_13> is unconnected in block <ll_temac_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <ll_temac_0/rx_statistics_vector_v4emac_17> is unconnected in block <ll_temac_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <ll_temac_0/rx_statistics_vector_v4emac_18> is unconnected in block <ll_temac_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <ll_temac_0/rx_statistics_vector_v4emac_19> is unconnected in block <ll_temac_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <ll_temac_0/rx_statistics_vector_v4emac_20> is unconnected in block <ll_temac_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <ll_temac_0/rx_statistics_vector_v4emac_24> is unconnected in block <ll_temac_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <ll_temac_0/rx_statistics_vector_v4emac_25> is unconnected in block <ll_temac_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <ll_temac_0/rx_statistics_vector_v4emac_26> is unconnected in block <ll_temac_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_descriptor_capture/TX_CONTROL_6> is unconnected in block <ll_temac_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_descriptor_capture/TX_CONTROL_4> is unconnected in block <ll_temac_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_descriptor_capture/TX_CONTROL_5> is unconnected in block <ll_temac_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_descriptor_capture/TX_CONTROL_3> is unconnected in block <ll_temac_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_descriptor_capture/TX_CONTROL_7> is unconnected in block <ll_temac_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_descriptor_capture/TX_CONTROL_2> is unconnected in block <ll_temac_0_wrapper>.
+WARNING:Xst:1291 - FF/Latch <ll_temac_0/emac_periph_dcr_i/XGP_STATUS_WE> is unconnected in block <ll_temac_0_wrapper>.
+Building and optimizing final netlist ...
+Register <ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_data_capture_i/rx_data_valid_r> equivalent to <ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_data_valid_r> has been removed
+FlipFlop ll_temac_0/rx_emac_periph_i/rx_dmac_if_i/m_ll_if_i/FOOTER has been replicated 1 time(s)
+FlipFlop ll_temac_0/rx_emac_periph_i/rx_dmac_if_i/m_ll_if_i/HEADER has been replicated 1 time(s)
+FlipFlop ll_temac_0/rx_emac_periph_i/rx_dmac_if_i/m_ll_if_i/PAYLOAD has been replicated 1 time(s)
+FlipFlop ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_data_capture_i/RXF_DATA_VALID has been replicated 1 time(s)
+FlipFlop ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_csum_gen/tx_csum_control_i/state_FFd2 has been replicated 2 time(s)
+FlipFlop ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_descriptor_capture/start_calc_r has been replicated 4 time(s)
+
+=========================================================================
+*                            Final Report                               *
+=========================================================================
+Final Results
+RTL Top Level Output File Name     : ../implementation/ll_temac_0_wrapper/ll_temac_0_wrapper.ngr
+Top Level Output File Name         : ../implementation/ll_temac_0_wrapper/ll_temac_0_wrapper.ngc
+Output Format                      : ngc
+Optimization Goal                  : speed
+Keep Hierarchy                     : no
+
+Design Statistics
+# IOs                              : 286
+
+Macro Statistics :
+# Registers                        : 175
+#      1-bit register              : 145
+#      10-bit register             : 3
+#      16-bit register             : 5
+#      17-bit register             : 3
+#      2-bit register              : 5
+#      27-bit register             : 1
+#      28-bit register             : 1
+#      32-bit register             : 5
+#      4-bit register              : 2
+#      8-bit register              : 5
+# Counters                         : 1
+#      10-bit down counter         : 1
+# Multiplexers                     : 23
+#      1-bit 4-to-1 multiplexer    : 18
+#      27-bit 4-to-1 multiplexer   : 1
+#      3-bit 4-to-1 multiplexer    : 1
+#      32-bit 4-to-1 multiplexer   : 1
+#      4-bit 4-to-1 multiplexer    : 1
+#      8-bit 4-to-1 multiplexer    : 1
+# Logic shifters                   : 2
+#      2-bit shifter logical left  : 1
+#      4-bit shifter logical right : 1
+# Adders/Subtractors               : 10
+#      10-bit subtractor           : 1
+#      16-bit adder                : 3
+#      17-bit adder                : 6
+
+Cell Usage :
+# BELS                             : 1020
+#      GND                         : 1
+#      INV                         : 12
+#      LUT1                        : 44
+#      LUT1_L                      : 46
+#      LUT2                        : 62
+#      LUT2_D                      : 5
+#      LUT2_L                      : 24
+#      LUT3                        : 175
+#      LUT3_D                      : 6
+#      LUT3_L                      : 45
+#      LUT4                        : 203
+#      LUT4_D                      : 9
+#      LUT4_L                      : 59
+#      MUXCY                       : 158
+#      MUXF5                       : 14
+#      VCC                         : 1
+#      XORCY                       : 156
+# FlipFlops/Latches                : 571
+#      FD                          : 108
+#      FD_1                        : 1
+#      FDC                         : 22
+#      FDE                         : 167
+#      FDP                         : 10
+#      FDR                         : 67
+#      FDRE                        : 165
+#      FDRS                        : 4
+#      FDRSE                       : 13
+#      FDS                         : 4
+#      FDSE                        : 10
+# Clock Buffers                    : 4
+#      BUFG                        : 4
+# Others                           : 6
+#      EMAC                        : 1
+#      ODDR                        : 1
+#      rx_fifo                     : 1
+#      rx_status_fifo              : 1
+#      tx_csum_fifo                : 1
+#      tx_fifo                     : 1
+=========================================================================
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 4vfx12ff668-10 
+
+ Number of Slices:                     422  out of   5472     7%  
+ Number of Slice Flip Flops:           571  out of  10944     5%  
+ Number of 4 input LUTs:               678  out of  10944     6%  
+ Number of bonded IOBs:                286  out of    320    89%  
+ Number of GCLKs:                        4  out of     32    12%  
+ Number of EMACs:                        1  out of      1   100%  
+
+
+=========================================================================
+TIMING REPORT
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+----------------------------------------------------------------------+------------------------+-------+
+Clock Signal                                                          | Clock buffer(FF name)  | Load  |
+----------------------------------------------------------------------+------------------------+-------+
+GMII_RX_CLK                                                           | BUFG                   | 11    |
+ll_temac_0/use_hard_temac_i_temac_0/v4_emac:EMAC0CLIENTTXGMIIMIICLKOUT| BUFG                   | 11    |
+ll_temac_0/use_hard_temac_i_temac_0/v4_emac:EMAC0CLIENTRXCLIENTCLKOUT | BUFG                   | 89    |
+ll_temac_0/mdc_r:Q                                                    | NONE                   | 1     |
+ll_temac_0/use_hard_temac_i_temac_0/v4_emac:EMAC0CLIENTTXCLIENTCLKOUT | BUFG                   | 42    |
+SYS_CLK                                                               | NONE                   | 422   |
+XST_GND:G                                                             | NONE                   | 1     |
+GTX_CLK                                                               | NONE                   | 1     |
+----------------------------------------------------------------------+------------------------+-------+
+INFO:Xst:2169 - HDL ADVISOR - Some clock signals were not automatically buffered by XST with BUFG/BUFR resources. Please use the buffer_type constraint in order to insert these buffers to the clock signals to help prevent skew problems.
+
+Timing Summary:
+---------------
+Speed Grade: -10
+
+   Minimum period: 6.336ns (Maximum Frequency: 157.833MHz)
+   Minimum input arrival time before clock: 5.582ns
+   Maximum output required time after clock: 3.474ns
+   Maximum combinational path delay: 2.510ns
+
+Timing Detail:
+--------------
+All values displayed in nanoseconds (ns)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'll_temac_0/use_hard_temac_i_temac_0/v4_emac:EMAC0CLIENTRXCLIENTCLKOUT'
+  Clock period: 5.222ns (frequency: 191.501MHz)
+  Total number of paths / destination ports: 3730 / 128
+-------------------------------------------------------------------------
+Delay:               5.222ns (Levels of Logic = 19)
+  Source:            ll_temac_0/use_hard_temac_i_temac_0/v4_emac (UNKNOWN)
+  Destination:       ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/checksum_i_16 (FF)
+  Source Clock:      ll_temac_0/use_hard_temac_i_temac_0/v4_emac:EMAC0CLIENTRXCLIENTCLKOUT rising
+  Destination Clock: ll_temac_0/use_hard_temac_i_temac_0/v4_emac:EMAC0CLIENTRXCLIENTCLKOUT rising
+
+  Data Path: ll_temac_0/use_hard_temac_i_temac_0/v4_emac to ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/checksum_i_16
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     EMAC:CLIENTEMAC0RXCLIENTCLKIN->EMAC0CLIENTRXDVLD   24   1.500   1.062  ll_temac_0/use_hard_temac_i_temac_0/v4_emac (ll_temac_0/rx_data_valid_i)
+     LUT4_D:I3->O          1   0.195   0.609  ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_data_capture_i/CSUM_EN<0>2 (ll_temac_0/rx_emac_periph_i/rx_emac_if_i/csum_en<0>)
+     LUT3_L:I2->LO         2   0.195   0.000  ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<0>lut (ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/N5)
+     MUXCY:S->O            1   0.366   0.000  ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<0>cy (ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<0>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<1>cy (ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<1>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<2>cy (ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<2>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<3>cy (ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<3>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<4>cy (ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<4>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<5>cy (ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<5>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<6>cy (ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<6>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<7>cy (ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<7>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<8>cy (ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<8>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<9>cy (ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<9>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<10>cy (ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<10>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<11>cy (ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<11>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<12>cy (ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<12>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<13>cy (ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<13>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<14>cy (ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<14>_cyo)
+     MUXCY:CI->O           0   0.044   0.000  ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<15>cy (ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<15>_cyo)
+     XORCY:CI->O           1   0.360   0.000  ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/CSUM16__n0000<16>_xor (ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/_n0000<16>)
+     FDR:D                     0.268          ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_csum16_i/checksum_i_16
+    ----------------------------------------
+    Total                      5.222ns (3.551ns logic, 1.670ns route)
+                                       (68.0% logic, 32.0% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'SYS_CLK'
+  Clock period: 6.336ns (frequency: 157.833MHz)
+  Total number of paths / destination ports: 11208 / 791
+-------------------------------------------------------------------------
+Delay:               6.336ns (Levels of Logic = 8)
+  Source:            ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/ll_dst_if_i/header_envelope (FF)
+  Destination:       ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_csum_gen/csum16_upper_i/checksum_i_16 (FF)
+  Source Clock:      SYS_CLK rising
+  Destination Clock: SYS_CLK rising
+
+  Data Path: ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/ll_dst_if_i/header_envelope to ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_csum_gen/csum16_upper_i/checksum_i_16
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FD:C->Q               3   0.360   0.625  ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/ll_dst_if_i/header_envelope (ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/ll_dst_if_i/header_envelope)
+     LUT3_D:I2->O          5   0.195   0.572  ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/ll_dst_if_i/HEADER_STATE1 (ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/header_state)
+     LUT4:I3->O            2   0.195   0.730  ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/ll_dst_if_i/PAYLOAD_VLD1_1 (ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/ll_dst_if_i/PAYLOAD_VLD1)
+     LUT2_D:I1->O          2   0.195   0.627  ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_descriptor_capture/START_CALC11 (ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/start_calc)
+     LUT4:I2->O            1   0.195   0.712  ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_csum_gen/csum16_upper_i/_n00251 (ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_csum_gen/csum16_upper_i/_n0003<15>)
+     LUT2_L:I1->LO         1   0.195   0.000  ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_csum_gen/csum16_upper_i/CSUM16__n0000<15>lut (ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_csum_gen/csum16_upper_i/N20)
+     MUXCY:S->O            0   0.366   0.000  ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_csum_gen/csum16_upper_i/CSUM16__n0000<15>cy (ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_csum_gen/csum16_upper_i/CSUM16__n0000<15>_cyo)
+     XORCY:CI->O           1   0.360   0.547  ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_csum_gen/csum16_upper_i/CSUM16__n0000<16>_xor (ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_csum_gen/csum16_upper_i/_n0000<16>)
+     LUT4_L:I3->LO         1   0.195   0.000  ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_csum_gen/csum16_upper_i/checksum_i_161 (N746)
+     FD:D                      0.268          ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_csum_gen/csum16_upper_i/checksum_i_16
+    ----------------------------------------
+    Total                      6.336ns (2.524ns logic, 3.812ns route)
+                                       (39.8% logic, 60.2% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'll_temac_0/use_hard_temac_i_temac_0/v4_emac:EMAC0CLIENTTXCLIENTCLKOUT'
+  Clock period: 4.014ns (frequency: 249.144MHz)
+  Total number of paths / destination ports: 330 / 93
+-------------------------------------------------------------------------
+Delay:               4.014ns (Levels of Logic = 3)
+  Source:            ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/state_FFd4 (FF)
+  Destination:       ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/offset_counter_2 (FF)
+  Source Clock:      ll_temac_0/use_hard_temac_i_temac_0/v4_emac:EMAC0CLIENTTXCLIENTCLKOUT rising
+  Destination Clock: ll_temac_0/use_hard_temac_i_temac_0/v4_emac:EMAC0CLIENTTXCLIENTCLKOUT rising
+
+  Data Path: ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/state_FFd4 to ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/offset_counter_2
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDRSE:C->Q            4   0.360   0.727  ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/state_FFd4 (ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/state_FFd4)
+     LUT4:I1->O            3   0.195   0.781  ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/data_byte_counter_en1 (ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/data_byte_counter_en)
+     LUT4_L:I0->LO         1   0.195   0.278  ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/_n001827 (CHOICE793)
+     LUT2:I1->O           10   0.195   0.678  ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/_n001835 (ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/_n0018)
+     FDRSE:CE                  0.605          ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/offset_counter_0
+    ----------------------------------------
+    Total                      4.014ns (1.550ns logic, 2.464ns route)
+                                       (38.6% logic, 61.4% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'GMII_RX_CLK'
+  Clock period: 1.260ns (frequency: 793.651MHz)
+  Total number of paths / destination ports: 10 / 10
+-------------------------------------------------------------------------
+Delay:               1.260ns (Levels of Logic = 0)
+  Source:            ll_temac_0/gmii_rxd_r_7 (FF)
+  Destination:       ll_temac_0/use_hard_temac_i_temac_0/v4_emac (UNKNOWN)
+  Source Clock:      GMII_RX_CLK rising
+  Destination Clock: GMII_RX_CLK rising
+
+  Data Path: ll_temac_0/gmii_rxd_r_7 to ll_temac_0/use_hard_temac_i_temac_0/v4_emac
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q              0   0.360   0.000  ll_temac_0/gmii_rxd_r_7 (ll_temac_0/gmii_rxd_r_7)
+     EMAC:PHYEMAC0RXD7         0.900          ll_temac_0/use_hard_temac_i_temac_0/v4_emac
+    ----------------------------------------
+    Total                      1.260ns (1.260ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'GMII_RX_CLK'
+  Total number of paths / destination ports: 12 / 12
+-------------------------------------------------------------------------
+Offset:              0.900ns (Levels of Logic = 0)
+  Source:            GMII_COL (PAD)
+  Destination:       ll_temac_0/use_hard_temac_i_temac_0/v4_emac (UNKNOWN)
+  Destination Clock: GMII_RX_CLK rising
+
+  Data Path: GMII_COL to ll_temac_0/use_hard_temac_i_temac_0/v4_emac
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     EMAC:PHYEMAC0COL          0.900          ll_temac_0/use_hard_temac_i_temac_0/v4_emac
+    ----------------------------------------
+    Total                      0.900ns (0.900ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'll_temac_0/mdc_r:Q'
+  Total number of paths / destination ports: 1 / 1
+-------------------------------------------------------------------------
+Offset:              0.268ns (Levels of Logic = 0)
+  Source:            MDIO_I (PAD)
+  Destination:       ll_temac_0/mdio_i_r (FF)
+  Destination Clock: ll_temac_0/mdc_r:Q falling
+
+  Data Path: MDIO_I to ll_temac_0/mdio_i_r
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FD_1:D                    0.268          ll_temac_0/mdio_i_r
+    ----------------------------------------
+    Total                      0.268ns (0.268ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'SYS_CLK'
+  Total number of paths / destination ports: 3383 / 379
+-------------------------------------------------------------------------
+Offset:              5.582ns (Levels of Logic = 8)
+  Source:            TX_SOF_N (PAD)
+  Destination:       ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_csum_gen/csum16_upper_i/checksum_i_16 (FF)
+  Destination Clock: SYS_CLK rising
+
+  Data Path: TX_SOF_N to ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_csum_gen/csum16_upper_i/checksum_i_16
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     LUT3_D:I0->O          5   0.195   0.572  ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/ll_dst_if_i/HEADER_STATE1 (ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/header_state)
+     LUT4:I3->O            2   0.195   0.730  ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/ll_dst_if_i/PAYLOAD_VLD1_1 (ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/ll_dst_if_i/PAYLOAD_VLD1)
+     LUT2_D:I1->O          2   0.195   0.627  ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_descriptor_capture/START_CALC11 (ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/start_calc)
+     LUT4:I2->O            1   0.195   0.712  ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_csum_gen/csum16_upper_i/_n00251 (ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_csum_gen/csum16_upper_i/_n0003<15>)
+     LUT2_L:I1->LO         1   0.195   0.000  ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_csum_gen/csum16_upper_i/CSUM16__n0000<15>lut (ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_csum_gen/csum16_upper_i/N20)
+     MUXCY:S->O            0   0.366   0.000  ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_csum_gen/csum16_upper_i/CSUM16__n0000<15>cy (ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_csum_gen/csum16_upper_i/CSUM16__n0000<15>_cyo)
+     XORCY:CI->O           1   0.360   0.547  ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_csum_gen/csum16_upper_i/CSUM16__n0000<16>_xor (ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_csum_gen/csum16_upper_i/_n0000<16>)
+     LUT4_L:I3->LO         1   0.195   0.000  ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_csum_gen/csum16_upper_i/checksum_i_161 (N746)
+     FD:D                      0.268          ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/tx_csum_gen/csum16_upper_i/checksum_i_16
+    ----------------------------------------
+    Total                      5.582ns (2.395ns logic, 3.187ns route)
+                                       (42.9% logic, 57.1% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'll_temac_0/use_hard_temac_i_temac_0/v4_emac:EMAC0CLIENTTXCLIENTCLKOUT'
+  Total number of paths / destination ports: 189 / 42
+-------------------------------------------------------------------------
+Offset:              2.548ns (Levels of Logic = 12)
+  Source:            ll_temac_0/tx_emac_periph_i/tx_csum_fifo_i:rd_ack (PAD)
+  Destination:       ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/offset_counter_9 (FF)
+  Destination Clock: ll_temac_0/use_hard_temac_i_temac_0/v4_emac:EMAC0CLIENTTXCLIENTCLKOUT rising
+
+  Data Path: ll_temac_0/tx_emac_periph_i/tx_csum_fifo_i:rd_ack to ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/offset_counter_9
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+    tx_csum_fifo:rd_ack   13   0.000   0.959  ll_temac_0/tx_emac_periph_i/tx_csum_fifo_i (ll_temac_0/tx_emac_periph_i/csum_rdack)
+     LUT1:I0->O            1   0.195   0.000  ll_temac_0/tx_emac_periph_i/csum_rdack_rt (ll_temac_0/tx_emac_periph_i/csum_rdack_rt)
+     MUXCY:S->O            1   0.366   0.000  ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/offset_counter_inst_cy_0 (ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/offset_counter_inst_cy_0)
+     MUXCY:CI->O           1   0.044   0.000  ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/offset_counter_inst_cy_1 (ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/offset_counter_inst_cy_1)
+     MUXCY:CI->O           1   0.044   0.000  ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/offset_counter_inst_cy_2 (ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/offset_counter_inst_cy_2)
+     MUXCY:CI->O           1   0.044   0.000  ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/offset_counter_inst_cy_3 (ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/offset_counter_inst_cy_3)
+     MUXCY:CI->O           1   0.044   0.000  ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/offset_counter_inst_cy_4 (ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/offset_counter_inst_cy_4)
+     MUXCY:CI->O           1   0.044   0.000  ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/offset_counter_inst_cy_5 (ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/offset_counter_inst_cy_5)
+     MUXCY:CI->O           1   0.044   0.000  ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/offset_counter_inst_cy_6 (ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/offset_counter_inst_cy_6)
+     MUXCY:CI->O           1   0.044   0.000  ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/offset_counter_inst_cy_7 (ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/offset_counter_inst_cy_7)
+     MUXCY:CI->O           1   0.044   0.000  ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/offset_counter_inst_cy_8 (ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/offset_counter_inst_cy_8)
+     MUXCY:CI->O           0   0.044   0.000  ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/offset_counter_inst_cy_9 (ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/offset_counter_inst_cy_9)
+     XORCY:CI->O           1   0.360   0.000  ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/offset_counter_inst_sum_9 (ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/offset_counter_inst_sum_9)
+     FDRSE:D                   0.268          ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/offset_counter_9
+    ----------------------------------------
+    Total                      2.548ns (1.589ns logic, 0.959ns route)
+                                       (62.4% logic, 37.6% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'll_temac_0/use_hard_temac_i_temac_0/v4_emac:EMAC0CLIENTRXCLIENTCLKOUT'
+  Total number of paths / destination ports: 3 / 3
+-------------------------------------------------------------------------
+Offset:              0.802ns (Levels of Logic = 0)
+  Source:            ll_temac_0/rx_emac_periph_i/rx_status_fifo_i:full (PAD)
+  Destination:       ll_temac_0/rx_emac_periph_i/rx_emac_if_i/stat_full_r (FF)
+  Destination Clock: ll_temac_0/use_hard_temac_i_temac_0/v4_emac:EMAC0CLIENTRXCLIENTCLKOUT rising
+
+  Data Path: ll_temac_0/rx_emac_periph_i/rx_status_fifo_i:full to ll_temac_0/rx_emac_periph_i/rx_emac_if_i/stat_full_r
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+    rx_status_fifo:full    1   0.000   0.534  ll_temac_0/rx_emac_periph_i/rx_status_fifo_i (ll_temac_0/rx_emac_periph_i/status_full)
+     FDR:D                     0.268          ll_temac_0/rx_emac_periph_i/rx_emac_if_i/stat_full_r
+    ----------------------------------------
+    Total                      0.802ns (0.268ns logic, 0.534ns route)
+                                       (33.4% logic, 66.6% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'SYS_CLK'
+  Total number of paths / destination ports: 153 / 113
+-------------------------------------------------------------------------
+Offset:              3.474ns (Levels of Logic = 2)
+  Source:            ll_temac_0/rx_emac_periph_i/rx_dmac_if_i/m_ll_if_i/PAYLOAD (FF)
+  Destination:       ll_temac_0/rx_emac_periph_i/rx_fifo_i:rd_en (PAD)
+  Source Clock:      SYS_CLK rising
+
+  Data Path: ll_temac_0/rx_emac_periph_i/rx_dmac_if_i/m_ll_if_i/PAYLOAD to ll_temac_0/rx_emac_periph_i/rx_fifo_i:rd_en
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDRE:C->Q            37   0.360   1.426  ll_temac_0/rx_emac_periph_i/rx_dmac_if_i/m_ll_if_i/PAYLOAD (ll_temac_0/rx_emac_periph_i/rx_dmac_if_i/m_ll_if_i/PAYLOAD)
+     LUT2:I0->O            1   0.195   0.765  ll_temac_0/rx_emac_periph_i/rx_dmac_if_i/RXF_RDEN0 (CHOICE684)
+     LUT4:I0->O            1   0.195   0.534  ll_temac_0/rx_emac_periph_i/rx_dmac_if_i/RXF_RDEN21 (ll_temac_0/rx_emac_periph_i/rxf_rden)
+    rx_fifo:rd_en              0.000          ll_temac_0/rx_emac_periph_i/rx_fifo_i
+    ----------------------------------------
+    Total                      3.474ns (0.750ns logic, 2.724ns route)
+                                       (21.6% logic, 78.4% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'll_temac_0/use_hard_temac_i_temac_0/v4_emac:EMAC0CLIENTTXGMIIMIICLKOUT'
+  Total number of paths / destination ports: 11 / 11
+-------------------------------------------------------------------------
+Offset:              0.584ns (Levels of Logic = 0)
+  Source:            ll_temac_0/use_hard_temac_i.gmii_tx_clk_ddr (UNKNOWN)
+  Destination:       GMII_TX_CLK (PAD)
+  Source Clock:      ll_temac_0/use_hard_temac_i_temac_0/v4_emac:EMAC0CLIENTTXGMIIMIICLKOUT rising
+
+  Data Path: ll_temac_0/use_hard_temac_i.gmii_tx_clk_ddr to GMII_TX_CLK
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     ODDR:C->Q             0   0.584   0.000  ll_temac_0/use_hard_temac_i.gmii_tx_clk_ddr (GMII_TX_CLK)
+    ----------------------------------------
+    Total                      0.584ns (0.584ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'll_temac_0/use_hard_temac_i_temac_0/v4_emac:EMAC0CLIENTTXCLIENTCLKOUT'
+  Total number of paths / destination ports: 5 / 2
+-------------------------------------------------------------------------
+Offset:              2.594ns (Levels of Logic = 2)
+  Source:            ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/data_byte_counter_0 (FF)
+  Destination:       ll_temac_0/tx_emac_periph_i/tx_fifo_i:rd_en (PAD)
+  Source Clock:      ll_temac_0/use_hard_temac_i_temac_0/v4_emac:EMAC0CLIENTTXCLIENTCLKOUT rising
+
+  Data Path: ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/data_byte_counter_0 to ll_temac_0/tx_emac_periph_i/tx_fifo_i:rd_en
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDRE:C->Q            29   0.360   1.235  ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/data_byte_counter_0 (ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/data_byte_counter_0)
+     LUT4:I2->O            1   0.195   0.609  ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/TX_FIFO_RDEN1 (ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/N2)
+     LUT3:I2->O            0   0.195   0.000  ll_temac_0/tx_emac_periph_i/tx_emac_if/tx_ctrl_i/TX_FIFO_RDEN2 (ll_temac_0/tx_emac_periph_i/data_rden)
+    tx_fifo:rd_en              0.000          ll_temac_0/tx_emac_periph_i/tx_fifo_i
+    ----------------------------------------
+    Total                      2.594ns (0.750ns logic, 1.844ns route)
+                                       (28.9% logic, 71.1% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'll_temac_0/use_hard_temac_i_temac_0/v4_emac:EMAC0CLIENTRXCLIENTCLKOUT'
+  Total number of paths / destination ports: 68 / 60
+-------------------------------------------------------------------------
+Offset:              2.975ns (Levels of Logic = 1)
+  Source:            ll_temac_0/use_hard_temac_i_temac_0/v4_emac (UNKNOWN)
+  Destination:       ll_temac_0/rx_emac_periph_i/rx_fifo_i:din<34> (PAD)
+  Source Clock:      ll_temac_0/use_hard_temac_i_temac_0/v4_emac:EMAC0CLIENTRXCLIENTCLKOUT rising
+
+  Data Path: ll_temac_0/use_hard_temac_i_temac_0/v4_emac to ll_temac_0/rx_emac_periph_i/rx_fifo_i:din<34>
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     EMAC:CLIENTEMAC0RXCLIENTCLKIN->EMAC0CLIENTRXDVLD   24   1.500   1.280  ll_temac_0/use_hard_temac_i_temac_0/v4_emac (ll_temac_0/rx_data_valid_i)
+     LUT3:I0->O            0   0.195   0.000  ll_temac_0/rx_emac_periph_i/rx_emac_if_i/rx_data_capture_i/RXF_REM_ENC<1>1 (ll_temac_0/rx_emac_periph_i/_n0000<33>)
+    rx_fifo:din<33>            0.000          ll_temac_0/rx_emac_periph_i/rx_fifo_i
+    ----------------------------------------
+    Total                      2.975ns (1.695ns logic, 1.280ns route)
+                                       (57.0% logic, 43.0% route)
+
+=========================================================================
+Timing constraint: Default path analysis
+  Total number of paths / destination ports: 93 / 77
+-------------------------------------------------------------------------
+Delay:               2.510ns (Levels of Logic = 2)
+  Source:            TX_SRC_RDY_N (PAD)
+  Destination:       ll_temac_0/tx_emac_periph_i/tx_fifo_i:wr_en (PAD)
+
+  Data Path: TX_SRC_RDY_N to ll_temac_0/tx_emac_periph_i/tx_fifo_i:wr_en
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     LUT3_D:I0->O          3   0.195   0.625  ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/_n00001_SW0 (N620)
+     LUT4_D:I2->O         53   0.195   1.265  ll_temac_0/tx_emac_periph_i/tx_dmac_if_i/ll_dst_if_i/PAYLOAD_VLD1 (ll_temac_0/tx_emac_periph_i/data_wren)
+    tx_fifo:wr_en              0.000          ll_temac_0/tx_emac_periph_i/tx_fifo_i
+    ----------------------------------------
+    Total                      2.510ns (0.621ns logic, 1.889ns route)
+                                       (24.7% logic, 75.3% route)
+
+=========================================================================
+CPU : 30.06 / 30.22 s | Elapsed : 30.00 / 30.00 s
+ 
+--> 
+
+Total memory usage is 182740 kilobytes
+
+Number of errors   :    0 (   0 filtered)
+Number of warnings :  121 (   0 filtered)
+Number of infos    :   12 (   0 filtered)
+

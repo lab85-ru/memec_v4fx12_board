@@ -1,0 +1,11 @@
+-batch 
+-top opb_lcd_controller 
+-ver 1.00.a 
+-dir D:\Data\ppc_espw_opb_mem_controller_custom_ip 
+-lang vhdl 
+-bus opb s 
+-regn 1 32 
+-xps 
+-ise 
+-bfmsim 
+-driver 

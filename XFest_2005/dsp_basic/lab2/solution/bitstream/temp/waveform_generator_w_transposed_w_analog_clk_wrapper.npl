@@ -1,0 +1,73 @@
+JDF G
+//
+// Created by System Generator v6.3.p04    Sun Apr 10 00:48:21 2005
+//
+// Note: This file is produced automatically, and will be overwritten the next
+// time you press "Generate" in System Generator.
+//
+PROJECT waveform_generator_w_transposed_w_analog_clk_wrapper
+DESIGN waveform_generator_w_transposed_w_analog_clk_wrapper Normal
+DEVFAM spartan3
+DEVFAMTIME 0
+DEVICE xc3s400
+DEVICETIME 0
+DEVPKG pq208
+DEVPKGTIME 0
+DEVSPEED -4
+DEVSPEEDTIME 0
+DEVTOPLEVELMODULETYPE HDL
+DEVGENERATEDSIMULATIONMODEL VHDL
+DEVSYNTHESISTOOL XST (VHDL/Verilog)
+SYNTHESISTOOLTIME 0
+SOURCE conv_pkg.vhd
+SOURCE synth_reg.vhd
+SOURCE synth_reg_w_init.vhd
+SOURCE xlclkprobe.vhd
+SOURCE xlclockdriver.vhd
+SOURCE xlclockgenerator.vhd
+SOURCE xlsl2slv.vhd
+SOURCE xlslv2sl.vhd
+SOURCE xlslicer.vhd
+SOURCE xlcast.vhd
+SOURCE waveform_generator_w_transposed_w_analog_concat.vhd
+SOURCE xlconstant.vhd
+SOURCE xlconvert.vhd
+SOURCE xlinv.vhd
+SOURCE xlregister.vhd
+SOURCE xlslice.vhd
+SOURCE waveform_generator_w_transposed_w_analog_adc1_p160_analog1.vhd
+SOURCE waveform_generator_w_transposed_w_analog_phase_accumulator.vhd
+SOURCE xlrelational.vhd
+SOURCE waveform_generator_w_transposed_w_analog_phase_accumulator_x_0.vhd
+SOURCE waveform_generator_w_transposed_w_analog_waveform_storage_rom.vhd
+SOURCE waveform_generator_w_transposed_w_analog_arbitrary_waveform_gen.vhd
+SOURCE DAC902.vhd
+SOURCE waveform_generator_w_transposed_w_analog_dac1_p160_analog_black_box_wrapper.vhd
+SOURCE xlusamp.vhd
+SOURCE waveform_generator_w_transposed_w_analog_dac1_p160_analog.vhd
+SOURCE synth_addsub.vhd
+SOURCE waveform_generator_w_transposed_w_analog_addsub.vhd
+SOURCE waveform_generator_w_transposed_w_analog_mult.vhd
+SOURCE waveform_generator_w_transposed_w_analog_subsystem.vhd
+SOURCE waveform_generator_w_transposed_w_analog_subsystem1.vhd
+SOURCE waveform_generator_w_transposed_w_analog_subsystem10.vhd
+SOURCE waveform_generator_w_transposed_w_analog_subsystem2.vhd
+SOURCE waveform_generator_w_transposed_w_analog_subsystem3.vhd
+SOURCE waveform_generator_w_transposed_w_analog_subsystem4.vhd
+SOURCE waveform_generator_w_transposed_w_analog_subsystem5.vhd
+SOURCE waveform_generator_w_transposed_w_analog_subsystem6.vhd
+SOURCE waveform_generator_w_transposed_w_analog_subsystem7.vhd
+SOURCE waveform_generator_w_transposed_w_analog_subsystem8.vhd
+SOURCE waveform_generator_w_transposed_w_analog_subsystem9.vhd
+SOURCE waveform_generator_w_transposed_w_analog_transposed_fir_11.vhd
+SOURCE waveform_generator_w_transposed_w_analog.vhd
+SOURCE waveform_generator_w_transposed_w_analog_clock_driver.vhd
+SOURCE waveform_generator_w_transposed_w_analog_clk_wrapper.vhd
+[STRATEGY-LIST]
+Normal=True, 0
+[Normal]
+NetlistDoNotWriteNcf=leovhd, spartan3, VHDL.t_synthesize, 0, True
+p_xstWriteTimingConstraints=xstvhd, spartan3, Schematic.t_synthesize, 0, True
+p_xstBusDelimiter=xstvhd, virtex2, VHDL.t_synthesize, 0, ()
+xilxMapPackRegInto=xstvhd, spartan3, Implementation.t_placeAndRouteDes, 0, For Inputs and Outputs
+_SynthConstraintsFile=xstvhd, spartan3, Synthesis.t_synthesize, 0, .\waveform_generator_w_transposed_w_analog_clk_wrapper.xcf

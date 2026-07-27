@@ -1,0 +1,3 @@
+VHDL common_v1_00_a C:\EDK_71\hw\XilinxProcessorIPLib\pcores\common_v1_00_a/hdl/vhdl/family.vhd
+VHDL apu_fpu_v1_00_a C:\workshops\2005\xfest\v4_apu\lab2_solution\pcores\apu_fpu_v1_00_a/hdl/vhdl/apu_fpu.vhd
+vhdl work ../hdl/apu_fpu_0_wrapper.vhd

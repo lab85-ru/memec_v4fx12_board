@@ -1,0 +1,5 @@
+-compname=icon
+-outputdirectory=C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream
+-numports=1
+-bscanchain=1
+-devicefamily=spartan3

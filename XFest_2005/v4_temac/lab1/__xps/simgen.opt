@@ -1,0 +1,1 @@
+ -p virtex4 -lang verilog    -pe ppc405_0 dcr_test/dcr_test.elf -s mti

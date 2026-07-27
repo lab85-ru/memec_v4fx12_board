@@ -1,0 +1,16 @@
+##################################################################
+# Quixilica Floating-Point Co-Processor (QxFPU)
+# Task: Peripheral Analyze Order
+#
+# Development Authority:
+# Real-Time Embedded Systems Group
+# QinetiQ ltd
+# St. Andrews Road, Malvern
+# Worcestershire, WR14 3PS. UK
+#
+# (c) Copyright QinetiQ ltd 2005
+#
+##################################################################
+
+lib common_v1_00_a family
+lib apu_fpu_v1_00_a apu_fpu

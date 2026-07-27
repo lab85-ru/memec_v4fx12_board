@@ -1,0 +1,21 @@
+ppc405_0
+EMACTEST_SOURCES = sw/temac_test/temac_test.c 
+EMACTEST_HEADERS = sw/temac_test/ll_temac_driver.h sw/temac_test/xgpemac_l.h 
+EMACTEST_CC = powerpc-eabi-gcc
+EMACTEST_CC_SIZE = powerpc-eabi-size
+EMACTEST_CC_OPT = -O0
+EMACTEST_CFLAGS = 
+EMACTEST_CC_SEARCH = # -B
+EMACTEST_LIBPATH = -L./ppc405_0/lib/ # -L
+EMACTEST_INCLUDES = -I./ppc405_0/include/  -Isw/temac_test/ # -I
+EMACTEST_LFLAGS = # -l
+EMACTEST_CC_PREPROC_FLAG = # -Wp,
+EMACTEST_CC_ASM_FLAG = # -Wa,
+EMACTEST_CC_LINKER_FLAG = # -Wl,
+EMACTEST_LINKER_SCRIPT = sw/temac_test/ddr_linker_script
+EMACTEST_CC_DEBUG_FLAG =  -g 
+EMACTEST_CC_PROFILE_FLAG = # -pg
+EMACTEST_CC_GLOBPTR_FLAG= # -msdata=eabi
+EMACTEST_CC_START_ADDR_FLAG=  # -Wl,-defsym -Wl,_START_ADDR=
+EMACTEST_CC_STACK_SIZE_FLAG=  # -Wl,-defsym -Wl,_STACK_SIZE=
+EMACTEST_CC_HEAP_SIZE_FLAG=  # -Wl,-defsym -Wl,_HEAP_SIZE=

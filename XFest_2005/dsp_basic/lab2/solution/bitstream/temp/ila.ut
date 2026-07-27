@@ -1,0 +1,12 @@
+-compname=ila
+-outputdirectory=C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream
+-quiet
+-datadepth=4096
+-datawidth=24
+-numtrigports=1
+-trigportwidth0=12
+-mtrigport0=0
+-mtype0=0
+-nummatchunits=1
+-devicefamily=spartan3
+-srl16type=2

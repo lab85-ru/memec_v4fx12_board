@@ -1,0 +1,665 @@
+Release 6.3.03i - ngdbuild G.38
+Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+
+Command Line: ngdbuild -p xc3s400-4pq208 -nt timestamp -intstyle xflow
+C:\My_Documents\Insight\DSP\XFEST_05\revisions\release_april_7\2005\xfest\dsp_ba
+sic\lab2\solution\bitstream\xflow/waveform_generator_w_transposed_w_analog_clk_w
+rapper.ngc waveform_generator_w_transposed_w_analog_clk_wrapper.ngd 
+
+Reading NGO file
+"C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_b
+asic/lab2/solution/bitstream/xflow/waveform_generator_w_transposed_w_analog_clk_
+wrapper.ngc" ...
+Reading component libraries for design expansion...
+Launcher: Executing edif2ngd -noa
+"adder_subtracter_spartan3_7_0_1f0a10888efc3008.edn"
+"adder_subtracter_spartan3_7_0_1f0a10888efc3008.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Writing the design to "adder_subtracter_spartan3_7_0_1f0a10888efc3008.ngo"...
+Loading design module
+"C:\My_Documents\Insight\DSP\XFEST_05\revisions\release_april_7\2005\xfest\dsp_b
+asic\lab2\solution\bitstream\xflow\adder_subtracter_spartan3_7_0_1f0a10888efc300
+8.ngo"...
+C_ADDSUB_V7_0, Coregen 6.3.03i_ip4
+Launcher: Executing edif2ngd -noa
+"adder_subtracter_spartan3_7_0_df333c257a586c56.edn"
+"adder_subtracter_spartan3_7_0_df333c257a586c56.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Writing the design to "adder_subtracter_spartan3_7_0_df333c257a586c56.ngo"...
+Loading design module
+"C:\My_Documents\Insight\DSP\XFEST_05\revisions\release_april_7\2005\xfest\dsp_b
+asic\lab2\solution\bitstream\xflow\adder_subtracter_spartan3_7_0_df333c257a586c5
+6.ngo"...
+C_ADDSUB_V7_0, Coregen 6.3.03i_ip4
+Loading design module
+"C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_b
+asic/lab2/solution/bitstream/xflow/waveform_generator_w_transposed_w_analog_chip
+scope.ngc"...
+Launcher: Executing edif2ngd -noa "icon.edn" "icon.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Reading NCF file "icon.ncf"...
+Writing the design to "icon.ngo"...
+Loading design module
+"C:\My_Documents\Insight\DSP\XFEST_05\revisions\release_april_7\2005\xfest\dsp_b
+asic\lab2\solution\bitstream\xflow\icon.ngo"...
+null
+Launcher: Executing edif2ngd -noa "ila.edn" "ila.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Reading NCF file "ila.ncf"...
+Writing the design to "ila.ngo"...
+Loading design module
+"C:\My_Documents\Insight\DSP\XFEST_05\revisions\release_april_7\2005\xfest\dsp_b
+asic\lab2\solution\bitstream\xflow\ila.ngo"...
+null
+Launcher: Executing edif2ngd -noa
+"adder_subtracter_spartan3_7_0_b0393b040a7a2239.edn"
+"adder_subtracter_spartan3_7_0_b0393b040a7a2239.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Writing the design to "adder_subtracter_spartan3_7_0_b0393b040a7a2239.ngo"...
+Loading design module
+"C:\My_Documents\Insight\DSP\XFEST_05\revisions\release_april_7\2005\xfest\dsp_b
+asic\lab2\solution\bitstream\xflow\adder_subtracter_spartan3_7_0_b0393b040a7a223
+9.ngo"...
+C_ADDSUB_V7_0, Coregen 6.3.03i_ip4
+Launcher: Executing edif2ngd -noa
+"adder_subtracter_spartan3_7_0_dc9bb285e32450cf.edn"
+"adder_subtracter_spartan3_7_0_dc9bb285e32450cf.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Writing the design to "adder_subtracter_spartan3_7_0_dc9bb285e32450cf.ngo"...
+Loading design module
+"C:\My_Documents\Insight\DSP\XFEST_05\revisions\release_april_7\2005\xfest\dsp_b
+asic\lab2\solution\bitstream\xflow\adder_subtracter_spartan3_7_0_dc9bb285e32450c
+f.ngo"...
+C_ADDSUB_V7_0, Coregen 6.3.03i_ip4
+Launcher: Executing edif2ngd -noa
+"adder_subtracter_spartan3_7_0_bb1e2a0d283bbb20.edn"
+"adder_subtracter_spartan3_7_0_bb1e2a0d283bbb20.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Writing the design to "adder_subtracter_spartan3_7_0_bb1e2a0d283bbb20.ngo"...
+Loading design module
+"C:\My_Documents\Insight\DSP\XFEST_05\revisions\release_april_7\2005\xfest\dsp_b
+asic\lab2\solution\bitstream\xflow\adder_subtracter_spartan3_7_0_bb1e2a0d283bbb2
+0.ngo"...
+C_ADDSUB_V7_0, Coregen 6.3.03i_ip4
+Launcher: Executing edif2ngd -noa
+"single_port_block_memory_spartan3_6_1_fb2a50423c3e3c95.edn"
+"single_port_block_memory_spartan3_6_1_fb2a50423c3e3c95.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Writing the design to
+"single_port_block_memory_spartan3_6_1_fb2a50423c3e3c95.ngo"...
+Loading design module
+"C:\My_Documents\Insight\DSP\XFEST_05\revisions\release_april_7\2005\xfest\dsp_b
+asic\lab2\solution\bitstream\xflow\single_port_block_memory_spartan3_6_1_fb2a504
+23c3e3c95.ngo"...
+blkmemsp_v6_1, Coregen 6.3.03i_ip4
+Launcher: Executing edif2ngd -noa
+"accumulator_spartan3_7_0_2c941b68774eb9ea.edn"
+"accumulator_spartan3_7_0_2c941b68774eb9ea.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Writing the design to "accumulator_spartan3_7_0_2c941b68774eb9ea.ngo"...
+Loading design module
+"C:\My_Documents\Insight\DSP\XFEST_05\revisions\release_april_7\2005\xfest\dsp_b
+asic\lab2\solution\bitstream\xflow\accumulator_spartan3_7_0_2c941b68774eb9ea.ngo
+"...
+C_ACCUM_V7_0, Coregen 6.3.03i_ip4
+Launcher: Executing edif2ngd -noa "multiplier_spartan3_7_0_5939b28e5fa10f32.edn"
+"multiplier_spartan3_7_0_5939b28e5fa10f32.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Writing the design to "multiplier_spartan3_7_0_5939b28e5fa10f32.ngo"...
+Loading design module
+"C:\My_Documents\Insight\DSP\XFEST_05\revisions\release_april_7\2005\xfest\dsp_b
+asic\lab2\solution\bitstream\xflow\multiplier_spartan3_7_0_5939b28e5fa10f32.ngo"
+...
+mult_gen_v7_0, Coregen 6.3.03i_ip4
+mult_gen_v7_0, Coregen 6.3.03i_ip4
+mult_gen_v7_0, Coregen 6.3.03i_ip4
+mult_gen_v7_0, Coregen 6.3.03i_ip4
+Launcher: Executing edif2ngd -noa
+"adder_subtracter_spartan3_7_0_286987786e60d22f.edn"
+"adder_subtracter_spartan3_7_0_286987786e60d22f.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Writing the design to "adder_subtracter_spartan3_7_0_286987786e60d22f.ngo"...
+Loading design module
+"C:\My_Documents\Insight\DSP\XFEST_05\revisions\release_april_7\2005\xfest\dsp_b
+asic\lab2\solution\bitstream\xflow\adder_subtracter_spartan3_7_0_286987786e60d22
+f.ngo"...
+C_ADDSUB_V7_0, Coregen 6.3.03i_ip4
+mult_gen_v7_0, Coregen 6.3.03i_ip4
+Launcher: Executing edif2ngd -noa
+"adder_subtracter_spartan3_7_0_b9ea848f7e94e655.edn"
+"adder_subtracter_spartan3_7_0_b9ea848f7e94e655.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Writing the design to "adder_subtracter_spartan3_7_0_b9ea848f7e94e655.ngo"...
+Loading design module
+"C:\My_Documents\Insight\DSP\XFEST_05\revisions\release_april_7\2005\xfest\dsp_b
+asic\lab2\solution\bitstream\xflow\adder_subtracter_spartan3_7_0_b9ea848f7e94e65
+5.ngo"...
+C_ADDSUB_V7_0, Coregen 6.3.03i_ip4
+mult_gen_v7_0, Coregen 6.3.03i_ip4
+mult_gen_v7_0, Coregen 6.3.03i_ip4
+mult_gen_v7_0, Coregen 6.3.03i_ip4
+mult_gen_v7_0, Coregen 6.3.03i_ip4
+mult_gen_v7_0, Coregen 6.3.03i_ip4
+Launcher: Executing edif2ngd -noa
+"adder_subtracter_spartan3_7_0_a797869ef7c4506c.edn"
+"adder_subtracter_spartan3_7_0_a797869ef7c4506c.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Writing the design to "adder_subtracter_spartan3_7_0_a797869ef7c4506c.ngo"...
+Loading design module
+"C:\My_Documents\Insight\DSP\XFEST_05\revisions\release_april_7\2005\xfest\dsp_b
+asic\lab2\solution\bitstream\xflow\adder_subtracter_spartan3_7_0_a797869ef7c4506
+c.ngo"...
+C_ADDSUB_V7_0, Coregen 6.3.03i_ip4
+Launcher: Executing edif2ngd -noa
+"adder_subtracter_spartan3_7_0_6aefb676aff84104.edn"
+"adder_subtracter_spartan3_7_0_6aefb676aff84104.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Writing the design to "adder_subtracter_spartan3_7_0_6aefb676aff84104.ngo"...
+Loading design module
+"C:\My_Documents\Insight\DSP\XFEST_05\revisions\release_april_7\2005\xfest\dsp_b
+asic\lab2\solution\bitstream\xflow\adder_subtracter_spartan3_7_0_6aefb676aff8410
+4.ngo"...
+C_ADDSUB_V7_0, Coregen 6.3.03i_ip4
+Launcher: Executing edif2ngd -noa
+"adder_subtracter_spartan3_7_0_03a79fb3fdd760f2.edn"
+"adder_subtracter_spartan3_7_0_03a79fb3fdd760f2.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Writing the design to "adder_subtracter_spartan3_7_0_03a79fb3fdd760f2.ngo"...
+Loading design module
+"C:\My_Documents\Insight\DSP\XFEST_05\revisions\release_april_7\2005\xfest\dsp_b
+asic\lab2\solution\bitstream\xflow\adder_subtracter_spartan3_7_0_03a79fb3fdd760f
+2.ngo"...
+C_ADDSUB_V7_0, Coregen 6.3.03i_ip4
+Launcher: Executing edif2ngd -noa
+"adder_subtracter_spartan3_7_0_dd300a6a577a9d28.edn"
+"adder_subtracter_spartan3_7_0_dd300a6a577a9d28.ngo"
+INFO:NgdBuild - Release 6.3.03i - edif2ngd G.38
+INFO:NgdBuild - Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+Writing the design to "adder_subtracter_spartan3_7_0_dd300a6a577a9d28.ngo"...
+Loading design module
+"C:\My_Documents\Insight\DSP\XFEST_05\revisions\release_april_7\2005\xfest\dsp_b
+asic\lab2\solution\bitstream\xflow\adder_subtracter_spartan3_7_0_dd300a6a577a9d2
+8.ngo"...
+C_ADDSUB_V7_0, Coregen 6.3.03i_ip4
+mult_gen_v7_0, Coregen 6.3.03i_ip4
+
+Checking timing specifications ...
+Checking expanded design ...
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem9/mult/core_instance0/BU259' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem9/mult/core_instance0/BU261' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem9/mult/core_instance0/BU441' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem9/mult/core_instance0/BU443' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem9/mult/core_instance0/BU623' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem9/mult/core_instance0/BU625' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem9/mult/core_instance0/BU805' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem9/mult/core_instance0/BU807' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem9/mult/core_instance0/BU987' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem9/mult/core_instance0/BU989' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem9/mult/core_instance0/BU1169' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem9/mult/core_instance0/BU1171' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem8/mult/core_instance0/BU259' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem8/mult/core_instance0/BU261' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem8/mult/core_instance0/BU441' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem8/mult/core_instance0/BU443' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem8/mult/core_instance0/BU623' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem8/mult/core_instance0/BU625' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem8/mult/core_instance0/BU805' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem8/mult/core_instance0/BU807' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem8/mult/core_instance0/BU987' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem8/mult/core_instance0/BU989' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem8/mult/core_instance0/BU1169' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem8/mult/core_instance0/BU1171' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem7/mult/core_instance0/BU259' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem7/mult/core_instance0/BU261' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem7/mult/core_instance0/BU441' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem7/mult/core_instance0/BU443' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem7/mult/core_instance0/BU623' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem7/mult/core_instance0/BU625' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem7/mult/core_instance0/BU805' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem7/mult/core_instance0/BU807' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem7/mult/core_instance0/BU987' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem7/mult/core_instance0/BU989' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem7/mult/core_instance0/BU1169' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem7/mult/core_instance0/BU1171' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem6/mult/core_instance0/BU259' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem6/mult/core_instance0/BU261' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem6/mult/core_instance0/BU441' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem6/mult/core_instance0/BU443' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem6/mult/core_instance0/BU623' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem6/mult/core_instance0/BU625' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem6/mult/core_instance0/BU805' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem6/mult/core_instance0/BU807' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem6/mult/core_instance0/BU987' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem6/mult/core_instance0/BU989' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem6/mult/core_instance0/BU1169' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem6/mult/core_instance0/BU1171' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem5/mult/core_instance0/BU259' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem5/mult/core_instance0/BU261' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem5/mult/core_instance0/BU441' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem5/mult/core_instance0/BU443' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem5/mult/core_instance0/BU623' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem5/mult/core_instance0/BU625' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem5/mult/core_instance0/BU805' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem5/mult/core_instance0/BU807' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem5/mult/core_instance0/BU987' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem5/mult/core_instance0/BU989' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem5/mult/core_instance0/BU1169' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem5/mult/core_instance0/BU1171' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem1/mult/core_instance0/BU259' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem1/mult/core_instance0/BU261' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem1/mult/core_instance0/BU441' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem1/mult/core_instance0/BU443' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem1/mult/core_instance0/BU623' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem1/mult/core_instance0/BU625' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem1/mult/core_instance0/BU805' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem1/mult/core_instance0/BU807' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem1/mult/core_instance0/BU987' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem1/mult/core_instance0/BU989' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem1/mult/core_instance0/BU1169' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem1/mult/core_instance0/BU1171' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem10/mult/core_instance0/BU259' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem10/mult/core_instance0/BU261' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem10/mult/core_instance0/BU441' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem10/mult/core_instance0/BU443' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem10/mult/core_instance0/BU623' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem10/mult/core_instance0/BU625' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem10/mult/core_instance0/BU805' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem10/mult/core_instance0/BU807' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem10/mult/core_instance0/BU987' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem10/mult/core_instance0/BU989' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem10/mult/core_instance0/BU1169' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem10/mult/core_instance0/BU1171' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem2/mult/core_instance0/BU259' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem2/mult/core_instance0/BU261' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem2/mult/core_instance0/BU441' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem2/mult/core_instance0/BU443' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem2/mult/core_instance0/BU623' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem2/mult/core_instance0/BU625' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem2/mult/core_instance0/BU805' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem2/mult/core_instance0/BU807' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem2/mult/core_instance0/BU987' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem2/mult/core_instance0/BU989' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem2/mult/core_instance0/BU1169' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem2/mult/core_instance0/BU1171' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem3/mult/core_instance0/BU259' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem3/mult/core_instance0/BU261' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem3/mult/core_instance0/BU441' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem3/mult/core_instance0/BU443' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem3/mult/core_instance0/BU623' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem3/mult/core_instance0/BU625' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem3/mult/core_instance0/BU805' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem3/mult/core_instance0/BU807' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem3/mult/core_instance0/BU987' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem3/mult/core_instance0/BU989' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem3/mult/core_instance0/BU1169' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem3/mult/core_instance0/BU1171' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem4/mult/core_instance0/BU259' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem4/mult/core_instance0/BU261' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem4/mult/core_instance0/BU441' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem4/mult/core_instance0/BU443' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem4/mult/core_instance0/BU623' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem4/mult/core_instance0/BU625' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem4/mult/core_instance0/BU805' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem4/mult/core_instance0/BU807' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem4/mult/core_instance0/BU987' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem4/mult/core_instance0/BU989' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem4/mult/core_instance0/BU1169' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem4/mult/core_instance0/BU1171' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem/mult/core_instance0/BU259' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem/mult/core_instance0/BU261' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem/mult/core_instance0/BU441' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem/mult/core_instance0/BU443' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem/mult/core_instance0/BU623' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem/mult/core_instance0/BU625' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem/mult/core_instance0/BU805' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem/mult/core_instance0/BU807' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem/mult/core_instance0/BU987' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem/mult/core_instance0/BU989' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem/mult/core_instance0/BU1169' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem/mult/core_instance0/BU1171' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem9/register_x_0/synth_reg_inst/reg_comp1/fdre_
+   comp0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem9/register_x_0/synth_reg_inst/reg_comp1/fdre_
+   comp1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem9/register_x_0/synth_reg_inst/reg_comp1/fdre_
+   comp2' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem9/register_x_0/synth_reg_inst/reg_comp1/fdre_
+   comp3' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem9/register_x_0/synth_reg_inst/reg_comp1/fdre_
+   comp4' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem9/register_x_0/synth_reg_inst/reg_comp1/fdre_
+   comp5' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem9/register_x_0/synth_reg_inst/reg_comp1/fdre_
+   comp6' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem9/register_x_0/synth_reg_inst/reg_comp1/fdre_
+   comp7' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem9/register_x_0/synth_reg_inst/reg_comp1/fdre_
+   comp8' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem9/register_x_0/synth_reg_inst/reg_comp1/fdre_
+   comp9' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'top/transposed_fir_11/subsystem9/register_x_0/synth_reg_inst/reg_comp1/fdre_
+   comp10' has unconnected output pin
+WARNING:NgdBuild:454 - logical net 'top/chipscope/control(35)' has no load
+WARNING:NgdBuild:454 - logical net 'top/chipscope/control(34)' has no load
+WARNING:NgdBuild:454 - logical net 'top/chipscope/control(33)' has no load
+WARNING:NgdBuild:454 - logical net 'top/chipscope/control(32)' has no load
+WARNING:NgdBuild:454 - logical net 'top/chipscope/control(31)' has no load
+WARNING:NgdBuild:454 - logical net 'top/chipscope/control(30)' has no load
+WARNING:NgdBuild:454 - logical net 'top/chipscope/control(29)' has no load
+WARNING:NgdBuild:454 - logical net 'top/chipscope/control(28)' has no load
+WARNING:NgdBuild:454 - logical net 'top/chipscope/control(27)' has no load
+WARNING:NgdBuild:454 - logical net 'top/chipscope/control(26)' has no load
+WARNING:NgdBuild:454 - logical net 'top/chipscope/control(25)' has no load
+WARNING:NgdBuild:454 - logical net 'top/chipscope/control(24)' has no load
+WARNING:NgdBuild:454 - logical net 'top/chipscope/control(23)' has no load
+WARNING:NgdBuild:454 - logical net 'top/chipscope/control(22)' has no load
+WARNING:NgdBuild:454 - logical net 'top/chipscope/control(21)' has no load
+WARNING:NgdBuild:454 - logical net 'top/chipscope/control(19)' has no load
+WARNING:NgdBuild:454 - logical net 'top/chipscope/control(18)' has no load
+WARNING:NgdBuild:454 - logical net 'top/chipscope/control(17)' has no load
+WARNING:NgdBuild:454 - logical net 'top/chipscope/control(16)' has no load
+WARNING:NgdBuild:454 - logical net 'top/chipscope/control(15)' has no load
+WARNING:NgdBuild:454 - logical net 'top/chipscope/control(11)' has no load
+WARNING:NgdBuild:454 - logical net 'top/chipscope/control(10)' has no load
+WARNING:NgdBuild:454 - logical net 'top/chipscope/control(7)' has no load
+
+NGDBUILD Design Results Summary:
+  Number of errors:     0
+  Number of warnings: 166
+
+Total memory usage is 55204 kilobytes
+
+Writing NGD file "waveform_generator_w_transposed_w_analog_clk_wrapper.ngd" ...
+
+Writing NGDBUILD log file
+"waveform_generator_w_transposed_w_analog_clk_wrapper.bld"...

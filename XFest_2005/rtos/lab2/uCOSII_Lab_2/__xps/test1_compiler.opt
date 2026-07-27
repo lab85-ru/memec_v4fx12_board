@@ -1,0 +1,23 @@
+microblaze_0
+TEST1_SOURCES = test1/src/bsp.c test1/src/myApp.c uCOS-II/ucos_ii.c uCOS-II-MicroBlaze/os_cpu_a.s uCOS-II-MicroBlaze/os_cpu_c.c uCOS-II-MicroBlaze/os_dbg.c 
+TEST1_HEADERS = test1/src/bsp.h test1/src/includes.h test1/src/os_cfg.h 
+TEST1_CC = mb-gcc
+TEST1_CC_SIZE = mb-size
+TEST1_CC_OPT = -O2
+TEST1_CFLAGS = 
+TEST1_CC_SEARCH = # -B
+TEST1_LIBPATH = -L./microblaze_0/lib/ # -L
+TEST1_INCLUDES = -I./microblaze_0/include/  -Itest1/src/   -IUCOS-II -IUCOS-II-Microblaze 
+TEST1_LFLAGS = # -l
+TEST1_CC_PREPROC_FLAG = # -Wp,
+TEST1_CC_ASM_FLAG = # -Wa,
+TEST1_CC_LINKER_FLAG = # -Wl,
+TEST1_LINKER_SCRIPT = 
+TEST1_CC_DEBUG_FLAG =  -g 
+TEST1_CC_GLOBPTR_FLAG= # -mxl-gp-opt
+TEST1_MODE = executable
+TEST1_LIBG_OPT = -$(TEST1_MODE) microblaze_0
+TEST1_CC_SOFTMUL_FLAG= -mno-xl-soft-mul 
+TEST1_CC_START_ADDR_FLAG=  # -Wl,-defsym -Wl,_TEXT_START_ADDR=
+TEST1_CC_STACK_SIZE_FLAG=  # -Wl,-defsym -Wl,_STACK_SIZE=
+                  $(TEST1_CC_SOFTMUL_FLAG)  \

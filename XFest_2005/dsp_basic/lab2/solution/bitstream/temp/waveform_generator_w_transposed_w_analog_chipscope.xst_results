@@ -1,0 +1,173 @@
+Release 6.3.03i - xst G.38
+Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+--> 
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Compilation
+  3) HDL Analysis
+  4) HDL Synthesis
+  5) Advanced HDL Synthesis
+     5.1) HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Final Report
+     7.1) Device utilization summary
+     7.2) TIMING REPORT
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input File Name                    : xst_waveform_generator_w_transposed_w_analog_chipscope.prj
+Input Format                       : mixed
+
+---- Target Parameters
+Output File Name                   : waveform_generator_w_transposed_w_analog_chipscope.ngc
+Output Format                      : NGC
+Target Device                      : xc2v40-6fg256
+
+---- Source Options
+Entity Name                        : waveform_generator_w_transposed_w_analog_chipscope
+Top Module Name                    : waveform_generator_w_transposed_w_analog_chipscope
+
+---- Target Options
+Add IO Buffers                     : NO
+
+---- General Options
+Keep Hierarchy                     : NO
+Bus Delimiter                      : ()
+Hierarchy Separator                : /
+
+=========================================================================
+
+WARNING:Xst:29 - Optimization Effort not specified
+The following parameters have been added:
+Optimization Goal                  : SPEED
+Optimization Effort                : 1
+
+=========================================================================
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+Compiling vhdl file C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/temp/conv_pkg.vhd in Library work.
+Compiling vhdl file C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/temp/waveform_generator_w_transposed_w_analog_chipscope.vhd in Library work.
+Entity <waveform_generator_w_transposed_w_analog_chipscope> (Architecture <behavior>) compiled.
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+Analyzing Entity <waveform_generator_w_transposed_w_analog_chipscope> (Architecture <behavior>).
+WARNING:Xst:37 - Unknown property "syn_noprune".
+WARNING:Xst:37 - Unknown property "syn_noprune".
+WARNING:Xst:37 - Unknown property "syn_noprune".
+Entity <waveform_generator_w_transposed_w_analog_chipscope> analyzed. Unit <waveform_generator_w_transposed_w_analog_chipscope> generated.
+
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <waveform_generator_w_transposed_w_analog_chipscope>.
+    Related source file is C:/My_Documents/Insight/DSP/XFEST_05/revisions/release_april_7/2005/xfest/dsp_basic/lab2/solution/bitstream/temp/waveform_generator_w_transposed_w_analog_chipscope.vhd.
+WARNING:Xst:647 - Input <clr> is never used.
+WARNING:Xst:647 - Input <ce> is never used.
+Unit <waveform_generator_w_transposed_w_analog_chipscope> synthesized.
+
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Advanced RAM inference ...
+Advanced multiplier inference ...
+Advanced Registered AddSub inference ...
+Dynamic shift register inference ...
+
+=========================================================================
+HDL Synthesis Report
+
+Found no macro
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+
+Optimizing unit <waveform_generator_w_transposed_w_analog_chipscope> ...
+Loading device for application Xst from file '2v40.nph' in environment C:/Xilinx.
+
+Mapping all equations...
+Building and optimizing final netlist ...
+
+=========================================================================
+*                            Final Report                               *
+=========================================================================
+Final Results
+Top Level Output File Name         : waveform_generator_w_transposed_w_analog_chipscope.ngc
+Output Format                      : NGC
+Optimization Goal                  : SPEED
+Keep Hierarchy                     : NO
+
+Design Statistics
+# IOs                              : 39
+
+Cell Usage :
+# Others                           : 2
+#      icon                        : 1
+#      ila                         : 1
+=========================================================================
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 2v40fg256-6 
+
+
+
+=========================================================================
+TIMING REPORT
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+No clock signals found in this design
+
+Timing Summary:
+---------------
+Speed Grade: -6
+
+   Minimum period: No path found
+   Minimum input arrival time before clock: No path found
+   Maximum output required time after clock: No path found
+   Maximum combinational path delay: 0.000ns
+
+Timing Detail:
+--------------
+All values displayed in nanoseconds (ns)
+
+-------------------------------------------------------------------------
+Timing constraint: Default path analysis
+Delay:               0.000ns (Levels of Logic = 0)
+  Source:            clk (PAD)
+  Destination:       i_ila:clk (PAD)
+
+  Data Path: clk to i_ila:clk
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+    ila:clk                    0.000          i_ila
+    ----------------------------------------
+    Total                      0.000ns (0.000ns logic, 0.000ns route)
+
+=========================================================================
+CPU : 2.90 / 3.56 s | Elapsed : 3.00 / 4.00 s
+ 
+--> 
+
+Total memory usage is 63640 kilobytes
+
+

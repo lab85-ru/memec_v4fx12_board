@@ -1,0 +1,91 @@
+# xst flow : RunXST
+top_summary.html
+# xst flow : RunXST
+top_summary.html
+# XAW : View HDL Source (Verilog)
+clock_module.v
+xaw2verilog.log
+# XST (Creating Lso File) : 
+top.lso
+# xst flow : RunXST
+top_summary.html
+# xst flow : RunXST
+top.syr
+top.prj
+top.sprj
+top.ana
+top.stx
+top.cmd_log
+top.ngc
+top.ngr
+# Implmentation : Translate
+__projnav/ednTOngd_tcl.rsp
+"c:\workshops\2005\xfest\s3e_fund\lab2_solution/_ngo"
+top.ngd
+top_ngdbuild.nav
+top.bld
+C:/workshops/2005/xfest/s3e_fund/lab2_solution/sources/constraints.ucf.untf
+top.cmd_log
+# Implementation : Map
+top_summary.html
+# Implementation : Map
+top_map.ncd
+top.ngm
+top.pcf
+top.nc1
+top.mrp
+top_map.mrp
+top.mdf
+top.cmd_log
+MAP_NO_GUIDE_FILE_CPF "top"
+top_map.ngm
+# Implmentation : Post-Place & Route Timing
+__projnav/ncdTOtwr_tcl.rsp
+top.twr
+top.twx
+top.tsi
+top.cmd_log
+# Implementation : Place & Route
+top_summary.html
+# Implmentation : Place & Route
+__projnav/nc1TOncd_tcl.rsp
+top.ncd
+top.par
+top.pad
+top_pad.txt
+top_pad.csv
+top.pad_txt
+top.dly
+reportgen.log
+top.xpi
+top.grf
+top.itr
+top_last_par.ncd
+top.placed_ncd_tracker
+top.routed_ncd_tracker
+top.cmd_log
+PAR_NO_GUIDE_FILE_CPF "top"
+# Generate Programming File
+__projnav/top_ncdTOut_tcl.rsp
+__projnav/bitgen.rsp
+bitgen.ut
+top.ut
+# Generate Programming File
+top.bgn
+top.rbt
+top.ll
+top.msk
+top.drc
+top.nky
+top.bit
+top.bin
+top.isc
+top.cmd_log
+# XAW : PDCL (jhdparse)
+__projnav/clock_module_jhdparse_tcl.rsp
+# xst flow : RunXST
+top_summary.html
+# xst flow : RunXST
+top_summary.html
+# Implementation : Analyze Power (XPower)
+top.cxt

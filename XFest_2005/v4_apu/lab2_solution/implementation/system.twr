@@ -1,0 +1,71 @@
+--------------------------------------------------------------------------------
+Release 7.1i Trace H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+trce -e 3 -xml system.twx system.ncd system.pcf
+
+
+Design file:              system.ncd
+Physical constraint file: system.pcf
+Device,speed:             xc4vfx12,-10 (ADVANCED 1.52 2005-01-22, STEPPING level 0)
+Report level:             error report
+
+Environment Variable      Effect 
+--------------------      ------ 
+NONE                      No environment variables were set
+--------------------------------------------------------------------------------
+
+INFO:Timing:2698 - No timing constraints found, doing default enumeration.
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths
+   option. All paths that are not constrained will be reported in the
+   unconstrained paths section(s) of the report.
+
+
+Data Sheet report:
+-----------------
+All values displayed in nanoseconds (ns)
+
+Setup/Hold to clock sys_clk_pin
+-------------------+------------+------------+---------------------------------+--------+
+                   |  Setup to  |  Hold to   |                                 |  Clock |
+Source             | clk (edge) | clk (edge) |Internal Clock(s)                |  Phase |
+-------------------+------------+------------+---------------------------------+--------+
+fpga_0_RS232_RX_pin|    0.755(R)|   -0.294(R)|plb_bram_if_cntlr_1_port_BRAM_Clk|   0.000|
+-------------------+------------+------------+---------------------------------+--------+
+
+Clock sys_clk_pin to Pad
+---------------------------------------+------------+---------------------------------+--------+
+                                       | clk (edge) |                                 |  Clock |
+Destination                            | to PAD     |Internal Clock(s)                |  Phase |
+---------------------------------------+------------+---------------------------------+--------+
+fpga_0_LCD_10Bit_GPIO_GPIO_d_out_pin<0>|    4.309(R)|plb_bram_if_cntlr_1_port_BRAM_Clk|   0.000|
+fpga_0_LCD_10Bit_GPIO_GPIO_d_out_pin<1>|    4.306(R)|plb_bram_if_cntlr_1_port_BRAM_Clk|   0.000|
+fpga_0_LCD_10Bit_GPIO_GPIO_d_out_pin<2>|    4.300(R)|plb_bram_if_cntlr_1_port_BRAM_Clk|   0.000|
+fpga_0_LCD_10Bit_GPIO_GPIO_d_out_pin<3>|    4.300(R)|plb_bram_if_cntlr_1_port_BRAM_Clk|   0.000|
+fpga_0_LCD_10Bit_GPIO_GPIO_d_out_pin<4>|    4.294(R)|plb_bram_if_cntlr_1_port_BRAM_Clk|   0.000|
+fpga_0_LCD_10Bit_GPIO_GPIO_d_out_pin<5>|    4.301(R)|plb_bram_if_cntlr_1_port_BRAM_Clk|   0.000|
+fpga_0_LCD_10Bit_GPIO_GPIO_d_out_pin<6>|    4.301(R)|plb_bram_if_cntlr_1_port_BRAM_Clk|   0.000|
+fpga_0_LCD_10Bit_GPIO_GPIO_d_out_pin<7>|    4.303(R)|plb_bram_if_cntlr_1_port_BRAM_Clk|   0.000|
+fpga_0_LCD_10Bit_GPIO_GPIO_d_out_pin<8>|    4.303(R)|plb_bram_if_cntlr_1_port_BRAM_Clk|   0.000|
+fpga_0_LCD_10Bit_GPIO_GPIO_d_out_pin<9>|    4.309(R)|plb_bram_if_cntlr_1_port_BRAM_Clk|   0.000|
+fpga_0_LEDs_4Bit_GPIO_d_out_pin<0>     |    4.042(R)|plb_bram_if_cntlr_1_port_BRAM_Clk|   0.000|
+fpga_0_LEDs_4Bit_GPIO_d_out_pin<1>     |    4.034(R)|plb_bram_if_cntlr_1_port_BRAM_Clk|   0.000|
+fpga_0_LEDs_4Bit_GPIO_d_out_pin<2>     |    4.039(R)|plb_bram_if_cntlr_1_port_BRAM_Clk|   0.000|
+fpga_0_LEDs_4Bit_GPIO_d_out_pin<3>     |    4.039(R)|plb_bram_if_cntlr_1_port_BRAM_Clk|   0.000|
+fpga_0_RS232_TX_pin                    |    4.311(R)|plb_bram_if_cntlr_1_port_BRAM_Clk|   0.000|
+---------------------------------------+------------+---------------------------------+--------+
+
+Clock to Setup on destination clock sys_clk_pin
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+sys_clk_pin    |   11.784|    1.053|    1.314|         |
+---------------+---------+---------+---------+---------+
+
+Analysis completed Tue Apr 05 19:36:20 2005
+--------------------------------------------------------------------------------
+
+
+
+Peak Memory Usage: 229 MB

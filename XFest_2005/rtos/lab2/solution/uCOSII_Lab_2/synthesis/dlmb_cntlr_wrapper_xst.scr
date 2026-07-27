@@ -1,0 +1,11 @@
+run
+-opt_level 2
+-opt_mode speed
+-ifmt MIXED
+-ifn dlmb_cntlr_wrapper_xst.prj
+-top dlmb_cntlr_wrapper
+-p xc3s1500fg676-4
+-ofn ../implementation/dlmb_cntlr_wrapper/dlmb_cntlr_wrapper.ngc
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /

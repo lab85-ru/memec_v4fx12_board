@@ -1,0 +1,80 @@
+
+
+
+
+# Global period constraint
+NET "clk" TNM_NET = "clk_4479df16";
+TIMESPEC "TS_clk_4479df16" = PERIOD "clk_4479df16" 20.0 ns HIGH 50 %;
+
+# ce_2_4479df16_group and inner group constraint
+Net "ce_2_sg*" TNM_NET = "ce_2_4479df16_group";
+TIMESPEC "TS_ce_2_4479df16_group_to_ce_2_4479df16_group" = FROM "ce_2_4479df16_group" TO "ce_2_4479df16_group" 40.0 ns;
+
+# Offset in constraints
+
+# Offset out constraints
+NET "p160_adc1_clk" OFFSET = OUT : 20.0 : AFTER "clk";
+NET "p160_adc1_clk" FAST;
+NET "p160_dac1_clk" OFFSET = OUT : 20.0 : AFTER "clk";
+NET "p160_dac1_clk" FAST;
+NET "p160_dac1_clk_180" OFFSET = OUT : 20.0 : AFTER "clk";
+NET "p160_dac1_clk_180" FAST;
+NET "p160_dac1_data(0)" OFFSET = OUT : 40.0 : AFTER "clk";
+NET "p160_dac1_data(0)" FAST;
+NET "p160_dac1_data(1)" OFFSET = OUT : 40.0 : AFTER "clk";
+NET "p160_dac1_data(1)" FAST;
+NET "p160_dac1_data(2)" OFFSET = OUT : 40.0 : AFTER "clk";
+NET "p160_dac1_data(2)" FAST;
+NET "p160_dac1_data(3)" OFFSET = OUT : 40.0 : AFTER "clk";
+NET "p160_dac1_data(3)" FAST;
+NET "p160_dac1_data(4)" OFFSET = OUT : 40.0 : AFTER "clk";
+NET "p160_dac1_data(4)" FAST;
+NET "p160_dac1_data(5)" OFFSET = OUT : 40.0 : AFTER "clk";
+NET "p160_dac1_data(5)" FAST;
+NET "p160_dac1_data(6)" OFFSET = OUT : 40.0 : AFTER "clk";
+NET "p160_dac1_data(6)" FAST;
+NET "p160_dac1_data(7)" OFFSET = OUT : 40.0 : AFTER "clk";
+NET "p160_dac1_data(7)" FAST;
+NET "p160_dac1_data(8)" OFFSET = OUT : 40.0 : AFTER "clk";
+NET "p160_dac1_data(8)" FAST;
+NET "p160_dac1_data(9)" OFFSET = OUT : 40.0 : AFTER "clk";
+NET "p160_dac1_data(9)" FAST;
+NET "p160_dac1_data(10)" OFFSET = OUT : 40.0 : AFTER "clk";
+NET "p160_dac1_data(10)" FAST;
+NET "p160_dac1_data(11)" OFFSET = OUT : 40.0 : AFTER "clk";
+NET "p160_dac1_data(11)" FAST;
+
+# Loc constraints
+NET "clk" LOC = "P184";
+NET "p160_adc1_data(11)" LOC = "P189";
+NET "p160_adc1_data(10)" LOC = "P190";
+NET "p160_adc1_data(9)" LOC = "P191";
+NET "p160_adc1_data(8)" LOC = "P194";
+NET "p160_adc1_data(7)" LOC = "P196";
+NET "p160_adc1_data(6)" LOC = "P197";
+NET "p160_adc1_data(5)" LOC = "P198";
+NET "p160_adc1_data(4)" LOC = "P199";
+NET "p160_adc1_data(3)" LOC = "P200";
+NET "p160_adc1_data(2)" LOC = "P203";
+NET "p160_adc1_data(1)" LOC = "P204";
+NET "p160_adc1_data(0)" LOC = "P205";
+NET "p160_adc1_clk" LOC = "P2";
+NET "p160_adc1_fssel" LOC = "P187";
+NET "p160_adc1_oen" LOC = "P154";
+NET "p160_adc1_refsel" LOC = "P155";
+NET "p160_dac1_clk" LOC = "P40";
+NET "p160_dac1_clk_180" LOC = "P67";
+NET "p160_dac1_data(11)" LOC = "P42";
+NET "p160_dac1_data(10)" LOC = "P43";
+NET "p160_dac1_data(9)" LOC = "P44";
+NET "p160_dac1_data(8)" LOC = "P45";
+NET "p160_dac1_data(7)" LOC = "P46";
+NET "p160_dac1_data(6)" LOC = "P48";
+NET "p160_dac1_data(5)" LOC = "P50";
+NET "p160_dac1_data(4)" LOC = "P51";
+NET "p160_dac1_data(3)" LOC = "P52";
+NET "p160_dac1_data(2)" LOC = "P57";
+NET "p160_dac1_data(1)" LOC = "P58";
+NET "p160_dac1_data(0)" LOC = "P61";
+NET "p160_dac1_pd" LOC = "P65";
+NET "p160_dac1_refselect" LOC = "P64";

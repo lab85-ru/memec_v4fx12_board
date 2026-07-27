@@ -1,0 +1,9 @@
+###################################################################
+##
+## $xilinx_legal_disclaimer
+##
+###################################################################
+
+Files
+################################################################################
+ll_emac_common_v1_00_b:rx_fifo.edn, ll_emac_common_v1_00_b:rx_status_fifo.edn, ll_emac_common_v1_00_b:tx_csum_fifo.edn, ll_emac_common_v1_00_b:tx_fifo.edn, ll_emac_common_v1_00_b:hostInterface.edf, temac.edn, temac_trimac_gen_1.ngc, ila.edn, icon.edn

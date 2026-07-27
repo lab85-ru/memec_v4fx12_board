@@ -1,0 +1,4 @@
+# Output products list for <accumulator_spartan3_7_0_2c941b68774eb9ea>
+accumulator_spartan3_7_0_2c941b68774eb9ea.edn
+accumulator_spartan3_7_0_2c941b68774eb9ea.xco
+accumulator_spartan3_7_0_2c941b68774eb9ea.xcp

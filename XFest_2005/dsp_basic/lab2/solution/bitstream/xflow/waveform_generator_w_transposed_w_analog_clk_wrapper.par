@@ -1,0 +1,274 @@
+Release 6.3.03i Par G.38
+Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+
+LLANGLOIS-ILT::  Sun Apr 10 00:53:19 2005
+
+
+par -w -ol std -intstyle xflow
+waveform_generator_w_transposed_w_analog_clk_wrapper_map.ncd
+waveform_generator_w_transposed_w_analog_clk_wrapper.ncd
+waveform_generator_w_transposed_w_analog_clk_wrapper.pcf 
+
+
+Constraints file: waveform_generator_w_transposed_w_analog_clk_wrapper.pcf
+
+Loading device database for application Par from file
+"waveform_generator_w_transposed_w_analog_clk_wrapper_map.ncd".
+   "waveform_generator_w_transposed_w_analog_clk_wrapper" is an NCD, version
+2.38, device xc3s400, package pq208, speed -4
+Loading device for application Par from file '3s400.nph' in environment
+C:/Xilinx.
+Device speed data version:  PRODUCTION 1.35 2004-11-11.
+
+
+Resolved that IOB <clk> must be placed at site P184.
+Resolved that IOB <p160_dac1_pd> must be placed at site P65.
+Resolved that IOB <p160_dac1_refselect> must be placed at site P64.
+Resolved that IOB <p160_adc1_data(0)> must be placed at site P205.
+Resolved that IOB <p160_adc1_data(1)> must be placed at site P204.
+Resolved that IOB <p160_adc1_data(2)> must be placed at site P203.
+Resolved that IOB <p160_adc1_data(3)> must be placed at site P200.
+Resolved that IOB <p160_adc1_data(4)> must be placed at site P199.
+Resolved that IOB <p160_adc1_data(5)> must be placed at site P198.
+Resolved that IOB <p160_adc1_data(6)> must be placed at site P197.
+Resolved that IOB <p160_adc1_data(7)> must be placed at site P196.
+Resolved that IOB <p160_adc1_data(8)> must be placed at site P194.
+Resolved that IOB <p160_adc1_data(9)> must be placed at site P191.
+Resolved that IOB <p160_dac1_data(10)> must be placed at site P43.
+Resolved that IOB <p160_dac1_data(11)> must be placed at site P42.
+Resolved that IOB <p160_dac1_data(0)> must be placed at site P61.
+Resolved that IOB <p160_dac1_data(1)> must be placed at site P58.
+Resolved that IOB <p160_dac1_data(2)> must be placed at site P57.
+Resolved that IOB <p160_dac1_data(3)> must be placed at site P52.
+Resolved that IOB <p160_dac1_data(4)> must be placed at site P51.
+Resolved that IOB <p160_dac1_data(5)> must be placed at site P50.
+Resolved that IOB <p160_dac1_data(6)> must be placed at site P48.
+Resolved that IOB <p160_dac1_data(7)> must be placed at site P46.
+Resolved that IOB <p160_dac1_data(8)> must be placed at site P45.
+Resolved that IOB <p160_dac1_data(9)> must be placed at site P44.
+Resolved that IOB <p160_adc1_clk> must be placed at site P2.
+Resolved that IOB <p160_adc1_oen> must be placed at site P154.
+Resolved that IOB <p160_dac1_clk_180> must be placed at site P67.
+Resolved that IOB <p160_dac1_clk> must be placed at site P40.
+Resolved that IOB <p160_adc1_refsel> must be placed at site P155.
+Resolved that IOB <p160_adc1_data(10)> must be placed at site P190.
+Resolved that IOB <p160_adc1_data(11)> must be placed at site P189.
+Resolved that IOB <p160_adc1_fssel> must be placed at site P187.
+
+
+Device utilization summary:
+
+   Number of External IOBs            33 out of 141    23%
+      Number of LOCed External IOBs   33 out of 33    100%
+
+   Number of RAMB16s                   8 out of 16     50%
+   Number of Slices                 1525 out of 3584   42%
+      Number of SLICEMs               58 out of 1792    3%
+
+   Number of BSCANs                    1 out of 1     100%
+   Number of BUFGMUXs                  2 out of 8      25%
+
+
+
+Overall effort level (-ol):   Standard (set by user)
+Placer effort level (-pl):    Standard (set by user)
+Placer cost table entry (-t): 1
+Router effort level (-rl):    Standard (set by user)
+
+Starting initial Timing Analysis.  REAL time: 2 secs 
+WARNING:Timing:2666 - Constraint ignored: PATH "FROM U_CLK TO D_CLK"  TIG ;
+Finished initial Timing Analysis.  REAL time: 6 secs 
+
+WARNING:Par:276 - The signal
+   top/transposed_fir_11/subsystem4/mult/core_instance0/N60481 has no load
+WARNING:Par:276 - The signal
+   top/transposed_fir_11/subsystem/mult/core_instance0/N60481 has no load
+WARNING:Par:276 - The signal
+   top/transposed_fir_11/subsystem1/mult/core_instance0/N60481 has no load
+WARNING:Par:276 - The signal
+   top/transposed_fir_11/subsystem7/mult/core_instance0/N60481 has no load
+WARNING:Par:276 - The signal
+   top/transposed_fir_11/subsystem2/mult/core_instance0/N60481 has no load
+WARNING:Par:276 - The signal
+   top/transposed_fir_11/subsystem8/mult/core_instance0/N60481 has no load
+WARNING:Par:276 - The signal
+   top/transposed_fir_11/subsystem10/mult/core_instance0/N60481 has no load
+WARNING:Par:276 - The signal
+   top/transposed_fir_11/subsystem6/mult/core_instance0/N60481 has no load
+WARNING:Par:276 - The signal
+   top/transposed_fir_11/subsystem3/mult/core_instance0/N60481 has no load
+WARNING:Par:276 - The signal
+   top/transposed_fir_11/subsystem9/mult/core_instance0/N60481 has no load
+
+Phase 1.1
+Phase 1.1 (Checksum:98d840) REAL time: 7 secs 
+
+.
+Phase 3.8
+........................................
+.
+Phase 3.8 (Checksum:b7e1ab) REAL time: 12 secs 
+
+Phase 4.5
+Phase 4.5 (Checksum:26259fc) REAL time: 12 secs 
+
+Phase 5.18
+Phase 5.18 (Checksum:2faf07b) REAL time: 15 secs 
+
+Writing design to file waveform_generator_w_transposed_w_analog_clk_wrapper.ncd.
+
+Total REAL time to Placer completion: 16 secs 
+Total CPU time to Placer completion: 14 secs 
+
+
+Phase 1: 9804 unrouted;       REAL time: 16 secs 
+
+Phase 2: 7352 unrouted;       REAL time: 18 secs 
+
+Phase 3: 2526 unrouted;       REAL time: 20 secs 
+
+Phase 4: 2526 unrouted; (0)      REAL time: 21 secs 
+
+Phase 5: 2526 unrouted; (0)      REAL time: 21 secs 
+
+Phase 6: 2526 unrouted; (0)      REAL time: 21 secs 
+
+Phase 7: 0 unrouted; (0)      REAL time: 26 secs 
+
+Total REAL time to Router completion: 27 secs 
+Total CPU time to Router completion: 25 secs 
+
+Generating "par" statistics.
+
+**************************
+Generating Clock Report
+**************************
+
++-------------------------+----------+------+------+------------+-------------+
+|        Clock Net        | Resource |Locked|Fanout|Net Skew(ns)|Max Delay(ns)|
++-------------------------+----------+------+------+------------+-------------+
+|         clk_BUFGP       |  BUFGMUX7| No   | 1298 |  0.059     |  1.073      |
++-------------------------+----------+------+------+------------+-------------+
+|top/chipscope/control(0) |  BUFGMUX3| No   |   75 |  0.020     |  1.034      |
++-------------------------+----------+------+------+------------+-------------+
+|top/chipscope/i_icon_for |          |      |      |            |             |
+|        _syn/iupdate_out |   Local  |      |    1 |  0.000     |  2.849      |
++-------------------------+----------+------+------+------------+-------------+
+
+
+   The Delay Summary Report
+
+   The SCORE FOR THIS DESIGN is: 320
+
+
+The NUMBER OF SIGNALS NOT COMPLETELY ROUTED for this design is: 0
+
+   The AVERAGE CONNECTION DELAY for this design is:        1.581
+   The MAXIMUM PIN DELAY IS:                               9.056
+   The AVERAGE CONNECTION DELAY on the 10 WORST NETS is:   8.088
+
+   Listing Pin Delays by value: (nsec)
+
+    d < 2.00   < d < 4.00  < d < 6.00  < d < 8.00  < d < 10.00  d >= 10.00
+   ---------   ---------   ---------   ---------   ---------   ---------
+        7732        1379         475         196          22           0
+
+Timing Score: 0
+
+Asterisk (*) preceding a constraint indicates it was not met.
+   This may be due to a setup or hold violation.
+
+--------------------------------------------------------------------------------
+  Constraint                                | Requested  | Actual     | Logic 
+                                            |            |            | Levels
+--------------------------------------------------------------------------------
+  TS_J_TO_J = MAXDELAY FROM TIMEGRP "J_CLK" | 30.000ns   | 11.712ns   | 2    
+   TO TIMEGRP "J_CLK" 30 nS                 |            |            |      
+--------------------------------------------------------------------------------
+  TS_U_TO_J = MAXDELAY FROM TIMEGRP "U_CLK" | 15.000ns   | 4.223ns    | 1    
+   TO TIMEGRP "J_CLK" 15 nS                 |            |            |      
+--------------------------------------------------------------------------------
+  TS_U_TO_U = MAXDELAY FROM TIMEGRP "U_CLK" | 15.000ns   | 1.707ns    | 0    
+   TO TIMEGRP "U_CLK" 15 nS                 |            |            |      
+--------------------------------------------------------------------------------
+  PATH "FROM U_CLK TO D_CLK"  TIG           | N/A        | N/A        | N/A  
+--------------------------------------------------------------------------------
+  PATH "FROM J_CLK TO D_CLK"  TIG           | N/A        | 7.364ns    | 2    
+--------------------------------------------------------------------------------
+  PATH "FROM D_CLK TO J_CLK"  TIG           | N/A        | 6.384ns    | 5    
+--------------------------------------------------------------------------------
+  TS_clk_4479df16 = PERIOD TIMEGRP "clk_447 | 20.000ns   | 11.197ns   | 1    
+  9df16"  20 nS   HIGH 50.000000 %          |            |            |      
+--------------------------------------------------------------------------------
+  TS_ce_2_4479df16_group_to_ce_2_4479df16_g | 40.000ns   | 14.018ns   | 7    
+  roup = MAXDELAY FROM TIMEGRP  "ce_2_4479d |            |            |      
+  f16_group" TO TIMEGRP "ce_2_4479df16_grou |            |            |      
+  p" 40 nS                                  |            |            |      
+--------------------------------------------------------------------------------
+  COMP "p160_dac1_data(11)" OFFSET = OUT 40 | 40.000ns   | 5.535ns    | 1    
+   nS  AFTER COMP "clk"                     |            |            |      
+--------------------------------------------------------------------------------
+  COMP "p160_dac1_data(5)" OFFSET = OUT 40  | 40.000ns   | 6.219ns    | 1    
+  nS  AFTER COMP "clk"                      |            |            |      
+--------------------------------------------------------------------------------
+  COMP "p160_dac1_data(6)" OFFSET = OUT 40  | 40.000ns   | 6.511ns    | 1    
+  nS  AFTER COMP "clk"                      |            |            |      
+--------------------------------------------------------------------------------
+  COMP "p160_dac1_data(4)" OFFSET = OUT 40  | 40.000ns   | 6.860ns    | 1    
+  nS  AFTER COMP "clk"                      |            |            |      
+--------------------------------------------------------------------------------
+  COMP "p160_dac1_data(1)" OFFSET = OUT 40  | 40.000ns   | 7.470ns    | 1    
+  nS  AFTER COMP "clk"                      |            |            |      
+--------------------------------------------------------------------------------
+  COMP "p160_dac1_data(9)" OFFSET = OUT 40  | 40.000ns   | 6.216ns    | 1    
+  nS  AFTER COMP "clk"                      |            |            |      
+--------------------------------------------------------------------------------
+  COMP "p160_dac1_data(2)" OFFSET = OUT 40  | 40.000ns   | 6.298ns    | 1    
+  nS  AFTER COMP "clk"                      |            |            |      
+--------------------------------------------------------------------------------
+  COMP "p160_dac1_data(10)" OFFSET = OUT 40 | 40.000ns   | 5.535ns    | 1    
+   nS  AFTER COMP "clk"                     |            |            |      
+--------------------------------------------------------------------------------
+  COMP "p160_dac1_clk" OFFSET = OUT 20 nS   | 20.000ns   | 4.480ns    | 0    
+  AFTER COMP "clk"                          |            |            |      
+--------------------------------------------------------------------------------
+  COMP "p160_adc1_clk" OFFSET = OUT 20 nS   | 20.000ns   | 5.543ns    | 1    
+  AFTER COMP "clk"                          |            |            |      
+--------------------------------------------------------------------------------
+  COMP "p160_dac1_data(0)" OFFSET = OUT 40  | 40.000ns   | 6.644ns    | 1    
+  nS  AFTER COMP "clk"                      |            |            |      
+--------------------------------------------------------------------------------
+  COMP "p160_dac1_clk_180" OFFSET = OUT 20  | 20.000ns   | 4.480ns    | 0    
+  nS  AFTER COMP "clk"                      |            |            |      
+--------------------------------------------------------------------------------
+  COMP "p160_dac1_data(7)" OFFSET = OUT 40  | 40.000ns   | 6.362ns    | 1    
+  nS  AFTER COMP "clk"                      |            |            |      
+--------------------------------------------------------------------------------
+  COMP "p160_dac1_data(8)" OFFSET = OUT 40  | 40.000ns   | 5.500ns    | 1    
+  nS  AFTER COMP "clk"                      |            |            |      
+--------------------------------------------------------------------------------
+  COMP "p160_dac1_data(3)" OFFSET = OUT 40  | 40.000ns   | 6.895ns    | 1    
+  nS  AFTER COMP "clk"                      |            |            |      
+--------------------------------------------------------------------------------
+
+
+All constraints were met.
+INFO:Timing:2761 - N/A entries in the Constraints list may indicate that the
+   constraint does not cover any paths or that it has no requested value.
+Generating Pad Report.
+
+All signals are completely routed.
+
+Total REAL time to PAR completion: 30 secs 
+Total CPU time to PAR completion: 27 secs 
+
+Peak Memory Usage:  123 MB
+
+Placement: Completed - No errors found.
+Routing: Completed - No errors found.
+Timing: Completed - No errors found.
+
+Writing design to file waveform_generator_w_transposed_w_analog_clk_wrapper.ncd.
+
+
+PAR done.

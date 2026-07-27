@@ -1,0 +1,16 @@
+To generate a bit file through EDK, a "Full System Hardware Evaluation" 
+license of the Tri-mode Ethernet MAC must be obtained from Xilinx.
+
+  www.xilinx.com/ipcenter/ipevaluation/1ge_mac_evaluation.htm#full_system_eval
+
+Follow the instructions on this web page to obtain the license and necessary 
+ISE updates.
+
+Coregen is used to generate the netlist for the Tri-mode Ethernet MAC 
+LogiCORE.  Be sure to configure the core as shown in Figure 33 of XAPP536.  
+
+After the core is generated, copy the resulting temac.edn and 
+temac_temac_gen_1.ngc files into the following directory:
+
+  gsrd/edk_libs/gsrd_lib/pcores/ll_teac_v1_00_b/netlist/
+

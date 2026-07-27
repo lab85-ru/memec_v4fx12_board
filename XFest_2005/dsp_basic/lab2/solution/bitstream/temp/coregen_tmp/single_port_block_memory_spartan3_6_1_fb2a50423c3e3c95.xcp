@@ -1,0 +1,19 @@
+# Xilinx CORE Generator 6.3.03i; Cores Update # 4
+SELECT Single_Port_Block_Memory Spartan3 Xilinx,_Inc. 6.1
+CSET width = 12
+CSET port_configuration = Read_Only
+CSET init_pin = FALSE
+CSET enable_pin = TRUE
+CSET depth = 200
+CSET has_limit_data_pitch = FALSE
+CSET coefficient_file = single_port_block_memory_spartan3_6_1_fb2a50423c3e3c95.coe
+CSET handshaking_pins = FALSE
+CSET write_mode = Read_After_Write
+CSET additional_output_pipe_stages = 0
+CSET global_init_value = 0
+CSET init_value = 0
+CSET register_inputs = FALSE
+CSET component_name = single_port_block_memory_spartan3_6_1_fb2a50423c3e3c95
+CSET load_init_file = TRUE
+CSET limit_data_pitch = 18
+GENERATE

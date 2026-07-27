@@ -1,0 +1,8 @@
+run
+-ifn xst_ver.prj
+-ifmt mixed
+-ofn temac_top
+-top temac_top
+-p virtex2p
+-iobuf no
+-keep_hierarchy yes

@@ -1,0 +1,27 @@
+//! **************************************************************************
+// Written by: Map H.38 on Tue Apr 05 19:35:00 2005
+//! **************************************************************************
+
+SCHEMATIC START;
+COMP "fpga_0_LCD_10Bit_GPIO_GPIO_d_out_pin<0>" LOCATE = SITE "H4" LEVEL 1;
+COMP "fpga_0_LCD_10Bit_GPIO_GPIO_d_out_pin<1>" LOCATE = SITE "H5" LEVEL 1;
+COMP "fpga_0_LCD_10Bit_GPIO_GPIO_d_out_pin<2>" LOCATE = SITE "D3" LEVEL 1;
+COMP "fpga_0_LCD_10Bit_GPIO_GPIO_d_out_pin<3>" LOCATE = SITE "E4" LEVEL 1;
+COMP "fpga_0_LCD_10Bit_GPIO_GPIO_d_out_pin<4>" LOCATE = SITE "E3" LEVEL 1;
+COMP "fpga_0_LCD_10Bit_GPIO_GPIO_d_out_pin<5>" LOCATE = SITE "F4" LEVEL 1;
+COMP "fpga_0_LCD_10Bit_GPIO_GPIO_d_out_pin<6>" LOCATE = SITE "F3" LEVEL 1;
+COMP "fpga_0_LCD_10Bit_GPIO_GPIO_d_out_pin<7>" LOCATE = SITE "G3" LEVEL 1;
+COMP "fpga_0_LCD_10Bit_GPIO_GPIO_d_out_pin<8>" LOCATE = SITE "G4" LEVEL 1;
+COMP "fpga_0_LCD_10Bit_GPIO_GPIO_d_out_pin<9>" LOCATE = SITE "H3" LEVEL 1;
+COMP "sys_clk_pin" LOCATE = SITE "B15" LEVEL 1;
+COMP "sys_rst_pin" LOCATE = SITE "C14" LEVEL 1;
+COMP "fpga_0_RS232_req_to_send_pin" LOCATE = SITE "B9" LEVEL 1;
+COMP "fpga_0_RS232_RX_pin" LOCATE = SITE "F1" LEVEL 1;
+COMP "fpga_0_RS232_TX_pin" LOCATE = SITE "A9" LEVEL 1;
+COMP "fpga_0_LEDs_4Bit_GPIO_d_out_pin<0>" LOCATE = SITE "D13" LEVEL 1;
+COMP "fpga_0_LEDs_4Bit_GPIO_d_out_pin<1>" LOCATE = SITE "D12" LEVEL 1;
+COMP "fpga_0_LEDs_4Bit_GPIO_d_out_pin<2>" LOCATE = SITE "C11" LEVEL 1;
+COMP "fpga_0_LEDs_4Bit_GPIO_d_out_pin<3>" LOCATE = SITE "D11" LEVEL 1;
+PIN sys_rst_pin_pins<0> = BEL "sys_rst_pin" PINNAME PAD;
+PIN "sys_rst_pin_pins<0>" TIG;
+SCHEMATIC END;

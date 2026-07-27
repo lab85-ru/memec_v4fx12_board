@@ -1,0 +1,494 @@
+
+SETPROJECT ./
+SET BusFormat = BusFormatParen
+SET XilinxFamily = Spartan3
+SET OutputOption = OutputProducts
+SET FlowVendor = Other
+SET FormalVerification = None
+SET OutputProducts = ImpNetlist
+SET SimElabOptions = CreateNdf
+SELECT Accumulator Spartan3 Xilinx,_Inc. 7.0
+CSET async_init_value = 0
+CSET asynchronous_settings = none
+CSET bypass = false
+CSET bypass_sense = active_high
+CSET carry_borrow_input = false
+CSET carry_borrow_output = false
+CSET ce_override_for_bypass = true
+CSET ce_overrides = sync_controls_override_ce
+CSET clock_enable = true
+CSET create_rpm = false
+CSET operation = add
+CSET output_options = registered
+CSET output_width = 8
+CSET overflow_output = false
+CSET port_a_feedback_scaling = 0
+CSET port_b_constant = false
+CSET port_b_constant_value = 0
+CSET port_b_sign = unsigned
+CSET port_b_width = 6
+CSET saturate = false
+CSET set_clear_priority = clear_overrides_set
+CSET sync_init_value = 0
+CSET synchronous_settings = clear
+CSET component_name = accumulator_spartan3_7_0_2c941b68774eb9ea
+GENERATE
+
+SETPROJECT ./
+SET BusFormat = BusFormatParen
+SET XilinxFamily = Spartan3
+SET OutputOption = OutputProducts
+SET FlowVendor = Other
+SET FormalVerification = None
+SET OutputProducts = ImpNetlist
+SET SimElabOptions = CreateNdf
+SELECT Adder_Subtracter Spartan3 Xilinx,_Inc. 7.0
+CSET async_init_value = 0
+CSET asynchronous_settings = none
+CSET bypass = false
+CSET bypass_sense = active_high
+CSET carry_borrow_input = false
+CSET carry_borrow_output = false
+CSET ce_override_for_bypass = true
+CSET ce_overrides = sync_controls_override_ce
+CSET clock_enable = true
+CSET create_rpm = true
+CSET latency = 0
+CSET operation = add
+CSET output_options = non_registered
+CSET output_width = 30
+CSET overflow_output = false
+CSET port_a_sign = signed
+CSET port_a_width = 30
+CSET port_b_constant = false
+CSET port_b_constant_value = 0
+CSET port_b_sign = signed
+CSET port_b_width = 30
+CSET set_clear_priority = clear_overrides_set
+CSET sync_init_value = 0
+CSET synchronous_settings = clear
+CSET component_name = adder_subtracter_spartan3_7_0_03a79fb3fdd760f2
+GENERATE
+
+SETPROJECT ./
+SET BusFormat = BusFormatParen
+SET XilinxFamily = Spartan3
+SET OutputOption = OutputProducts
+SET FlowVendor = Other
+SET FormalVerification = None
+SET OutputProducts = ImpNetlist
+SET SimElabOptions = CreateNdf
+SELECT Adder_Subtracter Spartan3 Xilinx,_Inc. 7.0
+CSET async_init_value = 0
+CSET asynchronous_settings = none
+CSET bypass = false
+CSET bypass_sense = active_high
+CSET carry_borrow_input = false
+CSET carry_borrow_output = false
+CSET ce_override_for_bypass = true
+CSET ce_overrides = sync_controls_override_ce
+CSET clock_enable = true
+CSET create_rpm = true
+CSET latency = 0
+CSET operation = add
+CSET output_options = non_registered
+CSET output_width = 31
+CSET overflow_output = false
+CSET port_a_sign = signed
+CSET port_a_width = 31
+CSET port_b_constant = false
+CSET port_b_constant_value = 0
+CSET port_b_sign = signed
+CSET port_b_width = 31
+CSET set_clear_priority = clear_overrides_set
+CSET sync_init_value = 0
+CSET synchronous_settings = clear
+CSET component_name = adder_subtracter_spartan3_7_0_1f0a10888efc3008
+GENERATE
+
+SETPROJECT ./
+SET BusFormat = BusFormatParen
+SET XilinxFamily = Spartan3
+SET OutputOption = OutputProducts
+SET FlowVendor = Other
+SET FormalVerification = None
+SET OutputProducts = ImpNetlist
+SET SimElabOptions = CreateNdf
+SELECT Adder_Subtracter Spartan3 Xilinx,_Inc. 7.0
+CSET async_init_value = 0
+CSET asynchronous_settings = none
+CSET bypass = false
+CSET bypass_sense = active_high
+CSET carry_borrow_input = false
+CSET carry_borrow_output = false
+CSET ce_override_for_bypass = true
+CSET ce_overrides = sync_controls_override_ce
+CSET clock_enable = true
+CSET create_rpm = true
+CSET latency = 0
+CSET operation = add
+CSET output_options = non_registered
+CSET output_width = 27
+CSET overflow_output = false
+CSET port_a_sign = signed
+CSET port_a_width = 27
+CSET port_b_constant = false
+CSET port_b_constant_value = 0
+CSET port_b_sign = signed
+CSET port_b_width = 27
+CSET set_clear_priority = clear_overrides_set
+CSET sync_init_value = 0
+CSET synchronous_settings = clear
+CSET component_name = adder_subtracter_spartan3_7_0_286987786e60d22f
+GENERATE
+
+SETPROJECT ./
+SET BusFormat = BusFormatParen
+SET XilinxFamily = Spartan3
+SET OutputOption = OutputProducts
+SET FlowVendor = Other
+SET FormalVerification = None
+SET OutputProducts = ImpNetlist
+SET SimElabOptions = CreateNdf
+SELECT Adder_Subtracter Spartan3 Xilinx,_Inc. 7.0
+CSET async_init_value = 0
+CSET asynchronous_settings = none
+CSET bypass = false
+CSET bypass_sense = active_high
+CSET carry_borrow_input = false
+CSET carry_borrow_output = false
+CSET ce_override_for_bypass = true
+CSET ce_overrides = sync_controls_override_ce
+CSET clock_enable = true
+CSET create_rpm = true
+CSET latency = 0
+CSET operation = add
+CSET output_options = non_registered
+CSET output_width = 34
+CSET overflow_output = false
+CSET port_a_sign = signed
+CSET port_a_width = 34
+CSET port_b_constant = false
+CSET port_b_constant_value = 0
+CSET port_b_sign = signed
+CSET port_b_width = 34
+CSET set_clear_priority = clear_overrides_set
+CSET sync_init_value = 0
+CSET synchronous_settings = clear
+CSET component_name = adder_subtracter_spartan3_7_0_6aefb676aff84104
+GENERATE
+
+SETPROJECT ./
+SET BusFormat = BusFormatParen
+SET XilinxFamily = Spartan3
+SET OutputOption = OutputProducts
+SET FlowVendor = Other
+SET FormalVerification = None
+SET OutputProducts = ImpNetlist
+SET SimElabOptions = CreateNdf
+SELECT Adder_Subtracter Spartan3 Xilinx,_Inc. 7.0
+CSET async_init_value = 0
+CSET asynchronous_settings = none
+CSET bypass = false
+CSET bypass_sense = active_high
+CSET carry_borrow_input = false
+CSET carry_borrow_output = false
+CSET ce_override_for_bypass = true
+CSET ce_overrides = sync_controls_override_ce
+CSET clock_enable = true
+CSET create_rpm = true
+CSET latency = 0
+CSET operation = add
+CSET output_options = non_registered
+CSET output_width = 28
+CSET overflow_output = false
+CSET port_a_sign = signed
+CSET port_a_width = 28
+CSET port_b_constant = false
+CSET port_b_constant_value = 0
+CSET port_b_sign = signed
+CSET port_b_width = 28
+CSET set_clear_priority = clear_overrides_set
+CSET sync_init_value = 0
+CSET synchronous_settings = clear
+CSET component_name = adder_subtracter_spartan3_7_0_a797869ef7c4506c
+GENERATE
+
+SETPROJECT ./
+SET BusFormat = BusFormatParen
+SET XilinxFamily = Spartan3
+SET OutputOption = OutputProducts
+SET FlowVendor = Other
+SET FormalVerification = None
+SET OutputProducts = ImpNetlist
+SET SimElabOptions = CreateNdf
+SELECT Adder_Subtracter Spartan3 Xilinx,_Inc. 7.0
+CSET async_init_value = 0
+CSET asynchronous_settings = none
+CSET bypass = false
+CSET bypass_sense = active_high
+CSET carry_borrow_input = false
+CSET carry_borrow_output = false
+CSET ce_override_for_bypass = true
+CSET ce_overrides = sync_controls_override_ce
+CSET clock_enable = true
+CSET create_rpm = true
+CSET latency = 0
+CSET operation = add
+CSET output_options = non_registered
+CSET output_width = 26
+CSET overflow_output = false
+CSET port_a_sign = signed
+CSET port_a_width = 26
+CSET port_b_constant = false
+CSET port_b_constant_value = 0
+CSET port_b_sign = signed
+CSET port_b_width = 26
+CSET set_clear_priority = clear_overrides_set
+CSET sync_init_value = 0
+CSET synchronous_settings = clear
+CSET component_name = adder_subtracter_spartan3_7_0_b0393b040a7a2239
+GENERATE
+
+SETPROJECT ./
+SET BusFormat = BusFormatParen
+SET XilinxFamily = Spartan3
+SET OutputOption = OutputProducts
+SET FlowVendor = Other
+SET FormalVerification = None
+SET OutputProducts = ImpNetlist
+SET SimElabOptions = CreateNdf
+SELECT Adder_Subtracter Spartan3 Xilinx,_Inc. 7.0
+CSET async_init_value = 0
+CSET asynchronous_settings = none
+CSET bypass = false
+CSET bypass_sense = active_high
+CSET carry_borrow_input = false
+CSET carry_borrow_output = false
+CSET ce_override_for_bypass = true
+CSET ce_overrides = sync_controls_override_ce
+CSET clock_enable = true
+CSET create_rpm = true
+CSET latency = 0
+CSET operation = add
+CSET output_options = non_registered
+CSET output_width = 32
+CSET overflow_output = false
+CSET port_a_sign = signed
+CSET port_a_width = 32
+CSET port_b_constant = false
+CSET port_b_constant_value = 0
+CSET port_b_sign = signed
+CSET port_b_width = 32
+CSET set_clear_priority = clear_overrides_set
+CSET sync_init_value = 0
+CSET synchronous_settings = clear
+CSET component_name = adder_subtracter_spartan3_7_0_b9ea848f7e94e655
+GENERATE
+
+SETPROJECT ./
+SET BusFormat = BusFormatParen
+SET XilinxFamily = Spartan3
+SET OutputOption = OutputProducts
+SET FlowVendor = Other
+SET FormalVerification = None
+SET OutputProducts = ImpNetlist
+SET SimElabOptions = CreateNdf
+SELECT Adder_Subtracter Spartan3 Xilinx,_Inc. 7.0
+CSET async_init_value = 0
+CSET asynchronous_settings = none
+CSET bypass = false
+CSET bypass_sense = active_high
+CSET carry_borrow_input = false
+CSET carry_borrow_output = false
+CSET ce_override_for_bypass = true
+CSET ce_overrides = sync_controls_override_ce
+CSET clock_enable = true
+CSET create_rpm = true
+CSET latency = 0
+CSET operation = add
+CSET output_options = non_registered
+CSET output_width = 29
+CSET overflow_output = false
+CSET port_a_sign = signed
+CSET port_a_width = 29
+CSET port_b_constant = false
+CSET port_b_constant_value = 0
+CSET port_b_sign = signed
+CSET port_b_width = 29
+CSET set_clear_priority = clear_overrides_set
+CSET sync_init_value = 0
+CSET synchronous_settings = clear
+CSET component_name = adder_subtracter_spartan3_7_0_bb1e2a0d283bbb20
+GENERATE
+
+SETPROJECT ./
+SET BusFormat = BusFormatParen
+SET XilinxFamily = Spartan3
+SET OutputOption = OutputProducts
+SET FlowVendor = Other
+SET FormalVerification = None
+SET OutputProducts = ImpNetlist
+SET SimElabOptions = CreateNdf
+SELECT Adder_Subtracter Spartan3 Xilinx,_Inc. 7.0
+CSET async_init_value = 0
+CSET asynchronous_settings = none
+CSET bypass = false
+CSET bypass_sense = active_high
+CSET carry_borrow_input = false
+CSET carry_borrow_output = false
+CSET ce_override_for_bypass = true
+CSET ce_overrides = sync_controls_override_ce
+CSET clock_enable = true
+CSET create_rpm = true
+CSET latency = 0
+CSET operation = add
+CSET output_options = non_registered
+CSET output_width = 33
+CSET overflow_output = false
+CSET port_a_sign = signed
+CSET port_a_width = 33
+CSET port_b_constant = false
+CSET port_b_constant_value = 0
+CSET port_b_sign = signed
+CSET port_b_width = 33
+CSET set_clear_priority = clear_overrides_set
+CSET sync_init_value = 0
+CSET synchronous_settings = clear
+CSET component_name = adder_subtracter_spartan3_7_0_dc9bb285e32450cf
+GENERATE
+
+SETPROJECT ./
+SET BusFormat = BusFormatParen
+SET XilinxFamily = Spartan3
+SET OutputOption = OutputProducts
+SET FlowVendor = Other
+SET FormalVerification = None
+SET OutputProducts = ImpNetlist
+SET SimElabOptions = CreateNdf
+SELECT Adder_Subtracter Spartan3 Xilinx,_Inc. 7.0
+CSET async_init_value = 0
+CSET asynchronous_settings = none
+CSET bypass = false
+CSET bypass_sense = active_high
+CSET carry_borrow_input = false
+CSET carry_borrow_output = false
+CSET ce_override_for_bypass = true
+CSET ce_overrides = sync_controls_override_ce
+CSET clock_enable = true
+CSET create_rpm = true
+CSET latency = 0
+CSET operation = add
+CSET output_options = non_registered
+CSET output_width = 25
+CSET overflow_output = false
+CSET port_a_sign = signed
+CSET port_a_width = 25
+CSET port_b_constant = false
+CSET port_b_constant_value = 0
+CSET port_b_sign = signed
+CSET port_b_width = 25
+CSET set_clear_priority = clear_overrides_set
+CSET sync_init_value = 0
+CSET synchronous_settings = clear
+CSET component_name = adder_subtracter_spartan3_7_0_dd300a6a577a9d28
+GENERATE
+
+SETPROJECT ./
+SET BusFormat = BusFormatParen
+SET XilinxFamily = Spartan3
+SET OutputOption = OutputProducts
+SET FlowVendor = Other
+SET FormalVerification = None
+SET OutputProducts = ImpNetlist
+SET SimElabOptions = CreateNdf
+SELECT Adder_Subtracter Spartan3 Xilinx,_Inc. 7.0
+CSET async_init_value = 0
+CSET asynchronous_settings = none
+CSET bypass = false
+CSET bypass_sense = active_high
+CSET carry_borrow_input = false
+CSET carry_borrow_output = false
+CSET ce_override_for_bypass = true
+CSET ce_overrides = sync_controls_override_ce
+CSET clock_enable = true
+CSET create_rpm = true
+CSET latency = 0
+CSET operation = add
+CSET output_options = non_registered
+CSET output_width = 35
+CSET overflow_output = false
+CSET port_a_sign = signed
+CSET port_a_width = 35
+CSET port_b_constant = false
+CSET port_b_constant_value = 0
+CSET port_b_sign = signed
+CSET port_b_width = 35
+CSET set_clear_priority = clear_overrides_set
+CSET sync_init_value = 0
+CSET synchronous_settings = clear
+CSET component_name = adder_subtracter_spartan3_7_0_df333c257a586c56
+GENERATE
+
+SETPROJECT ./
+SET BusFormat = BusFormatParen
+SET XilinxFamily = Spartan3
+SET OutputOption = OutputProducts
+SET FlowVendor = Other
+SET FormalVerification = None
+SET OutputProducts = ImpNetlist
+SET SimElabOptions = CreateNdf
+SELECT Multiplier Spartan3 Xilinx,_Inc. 7.0
+CSET ce_overrides = SCLR_Overrides_CE
+CSET clk_cycles_per_input = 1
+CSET clock_enable = true
+CSET create_rpm = true
+CSET memory_type = Distributed_Memory
+CSET multiplier_construction = Use_LUTs
+CSET multiplier_type = Parallel
+CSET nd = false
+CSET output_hold_register = false
+CSET output_options = Non_Registered
+CSET output_width = 24
+CSET pipelined = Maximum
+CSET port_a_data = Signed
+CSET port_a_width = 12
+CSET port_b_data = Signed
+CSET port_b_width = 12
+CSET rdy = false
+CSET register_input = false
+CSET rfd = false
+CSET style = Rectangular_Shape
+CSET synchronous_clear = true
+CSET component_name = multiplier_spartan3_7_0_5939b28e5fa10f32
+GENERATE
+
+SETPROJECT ./
+SET BusFormat = BusFormatParen
+SET XilinxFamily = Spartan3
+SET OutputOption = OutputProducts
+SET FlowVendor = Other
+SET FormalVerification = None
+SET OutputProducts = ImpNetlist
+SET SimElabOptions = CreateNdf
+SELECT Single_Port_Block_Memory Spartan3 Xilinx,_Inc. 6.1
+CSET additional_output_pipe_stages = 0
+CSET coefficient_file = [
+  MEMORY_INITIALIZATION_RADIX = 16;
+  MEMORY_INITIALIZATION_VECTOR = 27A, 40E, 42E, 2DA, A0, E66, D11, D31, EC4, 13C, 3B5, 547, 565, 40E, 1D1, F93, E3B, E57, FE6, 25A, 4CE, 65B, 673, 517, 2D4, 91, F32, F47, CF, 33C, 5A9, 72E, 73F, 5DB, 390, 145, FDE, FEA, 16A, 3CE, 631, 7AE, 7B5, 648, 3F3, 19E, 2E, 30, 1A6, 400, 659, 7CC, 7C9, 652, 3F3, 194, 19, 12, 17D, 3CE, 61D, 786, 77A, 5F8, 390, 127, FA4, F93, F5, 33C, 583, 6E3, 6CE, 544, 2D4, 63, ED7, EBF, 1A, 25A, 499, 5F3, 5D7, 447, 1D1, F5A, DC9, DAB, F01, 13C, 378, 4CD, 4AD, 31A, A0, E26, C92, C72, DC6, 0, 23A, 38E, 36E, 1DA, F60, CE6, B53, B33, C88, EC4, FF, 255, 237, A6, E2F, BB9, A29, A0D, B67, DA6, FE6, 141, 129, F9D, D2C, ABC, 932, 91D, A7D, CC4, F0B, 6D, 5C, ED9, C70, A08, 886, 87A, 9E3, C32, E83, FEE, FE7, E6C, C0D, 9AE, 837, 834, 9A7, C00, E5A, FD0, FD2, E62, C0D, 9B8, 84B, 852, 9CF, C32, E96, 16, 22, EBB, C70, A25, 8C1, 8D2, A57, CC4, F31, B9, CE, F6F, D2C, AE9, 98D, 9A5, B32, DA6, 1A, 1A9, 1C5, 6D, E2F, BF2, A9B, AB9, C4B, EC4, 13C, 2CF, 2EF, 19A, F60, D26, BD2, BF2, D86, 0;
+]
+CSET depth = 200
+CSET enable_pin = TRUE
+CSET global_init_value = 0
+CSET handshaking_pins = FALSE
+CSET has_limit_data_pitch = FALSE
+CSET init_pin = FALSE
+CSET init_value = 0
+CSET limit_data_pitch = 18
+CSET load_init_file = TRUE
+CSET port_configuration = Read_Only
+CSET register_inputs = FALSE
+CSET width = 12
+CSET write_mode = Read_After_Write
+CSET component_name = single_port_block_memory_spartan3_6_1_fb2a50423c3e3c95
+GENERATE

@@ -1,0 +1,23 @@
+microblaze_0
+NO_RTOS_SOURCES = No_RTOS/src/myApp.c No_RTOS/src/bsp.c 
+NO_RTOS_HEADERS = No_RTOS/src/bsp.h 
+NO_RTOS_CC = mb-gcc
+NO_RTOS_CC_SIZE = mb-size
+NO_RTOS_CC_OPT = -O2
+NO_RTOS_CFLAGS = 
+NO_RTOS_CC_SEARCH = # -B
+NO_RTOS_LIBPATH = -L./microblaze_0/lib/ # -L
+NO_RTOS_INCLUDES = -I./microblaze_0/include/  -INo_RTOS/src/ # -I
+NO_RTOS_LFLAGS = # -l
+NO_RTOS_CC_PREPROC_FLAG = # -Wp,
+NO_RTOS_CC_ASM_FLAG = # -Wa,
+NO_RTOS_CC_LINKER_FLAG = # -Wl,
+NO_RTOS_LINKER_SCRIPT = 
+NO_RTOS_CC_DEBUG_FLAG = # -[g|gstabs]
+NO_RTOS_CC_GLOBPTR_FLAG= # -mxl-gp-opt
+NO_RTOS_MODE = executable
+NO_RTOS_LIBG_OPT = -$(NO_RTOS_MODE) microblaze_0
+NO_RTOS_CC_SOFTMUL_FLAG= -mno-xl-soft-mul 
+NO_RTOS_CC_START_ADDR_FLAG=  # -Wl,-defsym -Wl,_TEXT_START_ADDR=
+NO_RTOS_CC_STACK_SIZE_FLAG=  # -Wl,-defsym -Wl,_STACK_SIZE=
+                  $(NO_RTOS_CC_SOFTMUL_FLAG)  \

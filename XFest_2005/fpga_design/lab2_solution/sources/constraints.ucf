@@ -1,0 +1,46 @@
+NET "OPBClk_p" TNM_NET = "OPBClk";
+TIMESPEC "TS_OPBClk_p" = PERIOD "OPBClk" 20 ns HIGH 50 %;
+
+NET "OPBClk_p" LOC = "P129";
+
+NET "OPB_select" LOC = "P6";
+NET "OPB_select"	PULLUP;
+#NET "OPB_RNW" LOC = "P12";
+#NET "OPB_RNW"		PULLUP;
+
+NET "reset_n" LOC = P12;
+NET "reset_n" PULLUP;
+
+NET "locked_n" LOC = P22;
+
+NET "Sln_xferAck" LOC = "P21";
+
+NET "OPB_ABus<0>" LOC = "P18";
+NET "OPB_ABus<0>"	PULLUP;
+NET "OPB_ABus<1>" LOC = "P31";
+NET "OPB_ABus<1>"	PULLUP;
+NET "OPB_ABus<2>" LOC = "P24";
+NET "OPB_ABus<2>"	PULLUP;
+NET "OPB_ABus<3>" LOC = "P36";
+NET "OPB_ABus<3>"	PULLUP;
+
+INST "write_blk/my_register_3" TNM = "TS_my_register";
+INST "write_blk/my_register_4" TNM = "TS_my_register";
+INST "write_blk/my_register_5" TNM = "TS_my_register";
+INST "write_blk/my_register_6" TNM = "TS_my_register";
+INST "write_blk/my_register_7" TNM = "TS_my_register";
+INST "write_blk/my_register_0" TNM = "TS_my_register";
+INST "write_blk/my_register_1" TNM = "TS_my_register";
+INST "write_blk/my_register_2" TNM = "TS_my_register";
+
+INST "read_blk/sl_bus_4" TNM = "TS_sl_bus";
+INST "read_blk/sl_bus_5" TNM = "TS_sl_bus";
+INST "read_blk/sl_bus_6" TNM = "TS_sl_bus";
+INST "read_blk/sl_bus_7" TNM = "TS_sl_bus";
+INST "read_blk/sl_bus_0" TNM = "TS_sl_bus";
+INST "read_blk/sl_bus_1" TNM = "TS_sl_bus";
+INST "read_blk/sl_bus_2" TNM = "TS_sl_bus";
+INST "read_blk/sl_bus_3" TNM = "TS_sl_bus";
+
+OFFSET = IN 5 ns BEFORE "OPBClk_p" TIMEGRP  "TS_my_register"  ;
+OFFSET = OUT 5 ns AFTER "OPBClk_p" TIMEGRP  "TS_sl_bus"  ;

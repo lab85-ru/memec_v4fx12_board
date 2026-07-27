@@ -1,0 +1,57 @@
+#Please do not modify this file by hand
+XmpVersion: 7.1
+IntStyle: default
+MHS File: system.mhs
+MSS File: system.mss
+NPL File: projnav/system.ise
+Architecture: spartan3
+Device: xc3s1500
+Package: fg676
+SpeedGrade: -4
+UseProjNav: 0
+AddToNPL: 0
+PNImportBitFile: 
+PNImportBmmFile: 
+UserCmd1: 
+UserCmd1Type: 0
+UserCmd2: 
+UserCmd2Type: 0
+SynProj: xst
+ReloadPbde: 0
+MainMhsEditor: 0
+InsertNoPads: 0
+HdlLang: VHDL
+Simulator: mti
+SimModel: BEHAVIORAL
+SimXLib: 
+SimEdkLib: 
+MixLangSim: 1
+UcfFile: data/system.ucf
+Processor: microblaze_0
+BootLoop: 0
+XmdStub: 0
+SwProj: Game
+Processor: microblaze_0
+Executable: Game/executable.elf
+Source: Game/src/bsp.c
+Source: Game/src/myApp.c
+Source: uCOS-II-MicroBlaze/os_cpu_a.s
+Source: uCOS-II-MicroBlaze/os_cpu_c.c
+Source: uCOS-II-MicroBlaze/os_dbg.c
+Header: Game/src/bsp.h
+Header: Game/src/includes.h
+Header: Game/src/os_cfg.h
+DefaultInit: EXECUTABLE
+InitBram: 1
+Active: 1
+CompilerOptLevel: 2
+GlobPtrOpt: 0
+DebugSym: 1
+SearchIncl: UCOS-II UCOS-II-Microblaze
+AsmOpt: 
+LinkOpt: uCOS-II/micrium.a
+ProgStart: 
+StackSize: 
+HeapSize: 
+LinkerScript: 
+ProgCCFlags: 

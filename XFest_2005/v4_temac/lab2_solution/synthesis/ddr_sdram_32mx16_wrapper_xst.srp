@@ -1,0 +1,1534 @@
+Release 7.1i - xst H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+--> 
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Compilation
+  3) HDL Analysis
+  4) HDL Synthesis
+  5) Advanced HDL Synthesis
+     5.1) HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Final Report
+     7.1) Device utilization summary
+     7.2) TIMING REPORT
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input Format                       : MIXED
+Input File Name                    : "ddr_sdram_32mx16_wrapper_xst.prj"
+
+---- Target Parameters
+Target Device                      : xc4vfx12ff668-10
+Output File Name                   : "../implementation/ddr_sdram_32mx16_wrapper/ddr_sdram_32mx16_wrapper.ngc"
+
+---- Source Options
+Top Module Name                    : ddr_sdram_32mx16_wrapper
+
+---- Target Options
+Add IO Buffers                     : NO
+
+---- General Options
+Optimization Effort                : 2
+Optimization Goal                  : speed
+RTL Output                         : YES
+Hierarchy Separator                : /
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/inferred_lut4.vhd" in Library proc_common_v2_00_a.
+Entity <inferred_lut4> compiled.
+Entity <inferred_lut4> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/pf_counter_bit.vhd" in Library proc_common_v2_00_a.
+Entity <pf_counter_bit> compiled.
+Entity <pf_counter_bit> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/pf_adder_bit.vhd" in Library proc_common_v2_00_a.
+Entity <pf_adder_bit> compiled.
+Entity <pf_adder_bit> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/pf_counter.vhd" in Library proc_common_v2_00_a.
+Entity <pf_counter> compiled.
+Entity <pf_counter> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/pf_occ_counter.vhd" in Library proc_common_v2_00_a.
+Entity <pf_occ_counter> compiled.
+Entity <pf_occ_counter> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/pf_occ_counter_top.vhd" in Library proc_common_v2_00_a.
+Entity <pf_occ_counter_top> compiled.
+Entity <pf_occ_counter_top> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/pf_counter_top.vhd" in Library proc_common_v2_00_a.
+Entity <pf_counter_top> compiled.
+Entity <pf_counter_top> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/pf_adder.vhd" in Library proc_common_v2_00_a.
+Entity <pf_adder> compiled.
+Entity <pf_adder> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/wrpfifo_v1_01_b/hdl/vhdl/pf_dly1_mux.vhd" in Library wrpfifo_v1_01_b.
+Entity <pf_dly1_mux> compiled.
+Entity <pf_dly1_mux> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/proc_common_pkg.vhd" in Library proc_common_v2_00_a.
+Package <proc_common_pkg> compiled.
+Package body <proc_common_pkg> compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/counter_bit.vhd" in Library proc_common_v2_00_a.
+Entity <counter_bit> compiled.
+Entity <counter_bit> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/or_muxcy.vhd" in Library proc_common_v2_00_a.
+Entity <or_muxcy> compiled.
+Entity <or_muxcy> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/wrpfifo_v1_01_b/hdl/vhdl/ipif_control_wr.vhd" in Library wrpfifo_v1_01_b.
+Entity <ipif_control_wr> compiled.
+Entity <ipif_control_wr> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/wrpfifo_v1_01_b/hdl/vhdl/wrpfifo_dp_cntl.vhd" in Library wrpfifo_v1_01_b.
+Entity <wrpfifo_dp_cntl> compiled.
+Entity <wrpfifo_dp_cntl> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/pf_dpram_select.vhd" in Library proc_common_v2_00_a.
+Entity <pf_dpram_select> compiled.
+Entity <pf_dpram_select> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/srl16_fifo.vhd" in Library proc_common_v2_00_a.
+Entity <srl16_fifo> compiled.
+Entity <srl16_fifo> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/rdpfifo_v1_01_b/hdl/vhdl/ipif_control_rd.vhd" in Library rdpfifo_v1_01_b.
+Entity <ipif_control_rd> compiled.
+Entity <ipif_control_rd> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/rdpfifo_v1_01_b/hdl/vhdl/rdpfifo_dp_cntl.vhd" in Library rdpfifo_v1_01_b.
+Entity <rdpfifo_dp_cntl> compiled.
+Entity <rdpfifo_dp_cntl> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ipif_pkg.vhd" in Library proc_common_v2_00_a.
+Package <ipif_pkg> compiled.
+Package body <ipif_pkg> compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v3_01_a/hdl/vhdl/srl_fifo3.vhd" in Library opb_ipif_v3_01_a.
+Entity <srl_fifo3> compiled.
+Entity <srl_fifo3> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/counter.vhd" in Library proc_common_v2_00_a.
+Entity <Counter> compiled.
+Entity <Counter> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v3_01_a/hdl/vhdl/opb_flex_addr_cntr.vhd" in Library opb_ipif_v3_01_a.
+Entity <opb_flex_addr_cntr> compiled.
+Entity <opb_flex_addr_cntr> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/direct_path_cntr_ai.vhd" in Library proc_common_v2_00_a.
+Entity <direct_path_cntr_ai> compiled.
+Entity <direct_path_cntr_ai> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/coregen_comp_defs.vhd" in Library proc_common_v2_00_a.
+Package <coregen_comp_defs> compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/family.vhd" in Library proc_common_v2_00_a.
+Package <family> compiled.
+Package body <family> compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/or_gate.vhd" in Library proc_common_v2_00_a.
+Entity <or_gate> compiled.
+Entity <or_gate> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/srl_fifo2.vhd" in Library proc_common_v2_00_a.
+Entity <srl_fifo2> compiled.
+Entity <srl_fifo2> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/pselect.vhd" in Library proc_common_v2_00_a.
+Entity <pselect> compiled.
+Entity <pselect> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/valid_be.vhd" in Library proc_common_v2_00_a.
+Entity <valid_be> compiled.
+Entity <valid_be> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" in Library proc_common_v2_00_a.
+Entity <ld_arith_reg> compiled.
+Entity <ld_arith_reg> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/mux_onehot.vhd" in Library proc_common_v2_00_a.
+Entity <mux_onehot> compiled.
+Entity <mux_onehot> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/down_counter.vhd" in Library proc_common_v2_00_a.
+Entity <down_counter> compiled.
+Entity <down_counter> (Architecture <simulation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ipif_steer.vhd" in Library proc_common_v2_00_a.
+Entity <IPIF_Steer> compiled.
+Entity <IPIF_Steer> (Architecture <IMP>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v3_01_a/hdl/vhdl/opb_be_gen.vhd" in Library opb_ipif_v3_01_a.
+Entity <opb_be_gen> compiled.
+Entity <opb_be_gen> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v3_01_a/hdl/vhdl/brst_addr_cntr.vhd" in Library opb_ipif_v3_01_a.
+Entity <brst_addr_cntr> compiled.
+Entity <brst_addr_cntr> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v3_01_a/hdl/vhdl/brst_addr_cntr_reg.vhd" in Library opb_ipif_v3_01_a.
+Entity <brst_addr_cntr_reg> compiled.
+Entity <brst_addr_cntr_reg> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v3_01_a/hdl/vhdl/write_buffer.vhd" in Library opb_ipif_v3_01_a.
+Entity <write_buffer> compiled.
+Entity <write_buffer> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v3_01_a/hdl/vhdl/reset_mir.vhd" in Library opb_ipif_v3_01_a.
+Entity <reset_mir> compiled.
+Entity <reset_mir> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/interrupt_control_v1_00_a/hdl/vhdl/interrupt_control.vhd" in Library interrupt_control_v1_00_a.
+Entity <interrupt_control> compiled.
+Entity <interrupt_control> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/rdpfifo_v1_01_b/hdl/vhdl/rdpfifo_top.vhd" in Library rdpfifo_v1_01_b.
+Entity <rdpfifo_top> compiled.
+Entity <rdpfifo_top> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/wrpfifo_v1_01_b/hdl/vhdl/wrpfifo_top.vhd" in Library wrpfifo_v1_01_b.
+Entity <wrpfifo_top> compiled.
+Entity <wrpfifo_top> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/init_statemachine.vhd" in Library ddr_v1_10_a.
+Entity <init_statemachine> compiled.
+Entity <init_statemachine> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/counters.vhd" in Library ddr_v1_10_a.
+Entity <counters> compiled.
+Entity <counters> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/clock_gen.vhd" in Library ddr_v1_10_a.
+Entity <clock_gen> compiled.
+Entity <clock_gen> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/command_statemachine.vhd" in Library ddr_v1_10_a.
+Entity <command_statemachine> compiled.
+Entity <command_statemachine> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/data_statemachine.vhd" in Library ddr_v1_10_a.
+Entity <data_statemachine> compiled.
+Entity <data_statemachine> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/io_registers.vhd" in Library ddr_v1_10_a.
+Entity <io_registers> compiled.
+Entity <io_registers> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/ipic_if.vhd" in Library ddr_v1_10_a.
+Entity <ipic_if> compiled.
+Entity <ipic_if> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/read_data_path.vhd" in Library ddr_v1_10_a.
+Entity <read_data_path> compiled.
+Entity <read_data_path> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v3_01_a/hdl/vhdl/opb_bam.vhd" in Library opb_ipif_v3_01_a.
+Entity <opb_bam> compiled.
+Entity <opb_bam> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v3_01_a/hdl/vhdl/opb_ipif.vhd" in Library opb_ipif_v3_01_a.
+Entity <opb_ipif> compiled.
+Entity <opb_ipif> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/ddr_controller.vhd" in Library ddr_v1_10_a.
+Entity <ddr_controller> compiled.
+Entity <ddr_controller> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ddr_v1_10_a/hdl/vhdl/opb_ddr.vhd" in Library opb_ddr_v1_10_a.
+Entity <opb_ddr> compiled.
+Entity <opb_ddr> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/workshops/2005/xfest/v4_temac/lab2/synthesis/../hdl/ddr_sdram_32mx16_wrapper.vhd" in Library work.
+Entity <ddr_sdram_32mx16_wrapper> compiled.
+Entity <ddr_sdram_32mx16_wrapper> (Architecture <STRUCTURE>) compiled.
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+Analyzing Entity <ddr_sdram_32mx16_wrapper> (Architecture <STRUCTURE>).
+    Set user-defined property "X_CORE_INFO =  opb_ddr_v1_10_a" for unit <ddr_sdram_32mx16_wrapper>.
+Instantiating component <opb_ddr> from Library <opb_ddr_v1_10_a>.
+WARNING:Xst:37 - Unknown property "RUN_NGCBUILD".
+    Set property "SYN_MAXFAN = 10000" for signal <OPB_Clk> in unit <opb_ddr>.
+    Set property "MAX_FANOUT = 1000" for signal <OPB_Clk> in unit <opb_ddr> (previous value was "10000").
+WARNING:Xst:37 - Unknown property "SIGIS".
+    Set property "SYN_MAXFAN = 10000" for signal <OPB_Rst> in unit <opb_ddr>.
+    Set property "MAX_FANOUT = 1000" for signal <OPB_Rst> in unit <opb_ddr> (previous value was "10000").
+WARNING:Xst:37 - Unknown property "SIGIS".
+Entity <ddr_sdram_32mx16_wrapper> analyzed. Unit <ddr_sdram_32mx16_wrapper> generated.
+
+Analyzing generic Entity <opb_ddr> (Architecture <implementation>).
+	C_INCLUDE_BURST_SUPPORT = 0
+	C_REG_DIMM = 0
+	C_NUM_BANKS_MEM = 1
+	C_NUM_CLK_PAIRS = 1
+	C_FAMILY = "virtex4"
+	C_DDR_TMRD = 15000
+	C_DDR_TWR = 15000
+	C_DDR_TWTR = 1
+	C_DDR_TRAS = 40000
+	C_DDR_TRC = 65000
+	C_DDR_TRFC = 75000
+	C_DDR_TRCD = 20000
+	C_DDR_TRRD = 15000
+	C_DDR_TREFC = 70300
+	C_DDR_TREFI = 7800000
+	C_DDR_TRP = 20000
+	C_DDR_CAS_LAT = 2
+	C_DDR_DWIDTH = 16
+	C_DDR_AWIDTH = 13
+	C_DDR_COL_AWIDTH = 9
+	C_DDR_BANK_AWIDTH = 2
+	C_MEM0_BASEADDR = <u>10010100000000000000000000000000
+	C_MEM0_HIGHADDR = <u>10010111111111111111111111111111
+	C_MEM1_BASEADDR = <u>11111111111111111111111111111111
+	C_MEM1_HIGHADDR = <u>00000000000000000000000000000000
+	C_MEM2_BASEADDR = <u>11111111111111111111111111111111
+	C_MEM2_HIGHADDR = <u>00000000000000000000000000000000
+	C_MEM3_BASEADDR = <u>11111111111111111111111111111111
+	C_MEM3_HIGHADDR = <u>00000000000000000000000000000000
+	C_OPB_DWIDTH = 32
+	C_OPB_AWIDTH = 32
+	C_OPB_CLK_PERIOD_PS = 13333
+	C_SIM_INIT_TIME_PS = 200000000
+    Set property "SYN_MAXFAN = 10000" for signal <OPB_Clk> in unit <opb_ddr>.
+    Set property "MAX_FANOUT = 1000" for signal <OPB_Clk> in unit <opb_ddr> (previous value was "10000").
+WARNING:Xst:37 - Unknown property "SIGIS".
+    Set property "SYN_MAXFAN = 10000" for signal <OPB_Rst> in unit <opb_ddr>.
+    Set property "MAX_FANOUT = 1000" for signal <OPB_Rst> in unit <opb_ddr> (previous value was "10000").
+WARNING:Xst:37 - Unknown property "SIGIS".
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ddr_v1_10_a/hdl/vhdl/opb_ddr.vhd" line 695: Unconnected output port 'Bus2IP_CE' of component 'opb_ipif'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ddr_v1_10_a/hdl/vhdl/opb_ddr.vhd" line 695: Unconnected output port 'RFIFO2IP_AlmostFull' of component 'opb_ipif'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ddr_v1_10_a/hdl/vhdl/opb_ddr.vhd" line 695: Unconnected output port 'RFIFO2IP_Full' of component 'opb_ipif'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ddr_v1_10_a/hdl/vhdl/opb_ddr.vhd" line 695: Unconnected output port 'RFIFO2IP_Vacancy' of component 'opb_ipif'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ddr_v1_10_a/hdl/vhdl/opb_ddr.vhd" line 695: Unconnected output port 'RFIFO2IP_WrAck' of component 'opb_ipif'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ddr_v1_10_a/hdl/vhdl/opb_ddr.vhd" line 695: Unconnected output port 'WFIFO2IP_AlmostEmpty' of component 'opb_ipif'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ddr_v1_10_a/hdl/vhdl/opb_ddr.vhd" line 695: Unconnected output port 'WFIFO2IP_Data' of component 'opb_ipif'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ddr_v1_10_a/hdl/vhdl/opb_ddr.vhd" line 695: Unconnected output port 'WFIFO2IP_Empty' of component 'opb_ipif'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ddr_v1_10_a/hdl/vhdl/opb_ddr.vhd" line 695: Unconnected output port 'WFIFO2IP_Occupancy' of component 'opb_ipif'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ddr_v1_10_a/hdl/vhdl/opb_ddr.vhd" line 695: Unconnected output port 'WFIFO2IP_RdAck' of component 'opb_ipif'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ddr_v1_10_a/hdl/vhdl/opb_ddr.vhd" line 695: Unconnected output port 'IP2INTC_Irpt' of component 'opb_ipif'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ddr_v1_10_a/hdl/vhdl/opb_ddr.vhd" line 695: Unconnected output port 'Bus2IP_Freeze' of component 'opb_ipif'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ddr_v1_10_a/hdl/vhdl/opb_ddr.vhd" line 795: Unconnected output port 'ECC_chk_bits_rd' of component 'ddr_controller'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ddr_v1_10_a/hdl/vhdl/opb_ddr.vhd" line 795: Unconnected output port 'IP2Bus_Busy' of component 'ddr_controller'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ddr_v1_10_a/hdl/vhdl/opb_ddr.vhd" line 795: Unconnected output port 'DDR_DM_ECC' of component 'ddr_controller'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ddr_v1_10_a/hdl/vhdl/opb_ddr.vhd" line 795: Unconnected output port 'DDR_DQ_ECC_o' of component 'ddr_controller'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ddr_v1_10_a/hdl/vhdl/opb_ddr.vhd" line 795: Unconnected output port 'DDR_DQ_ECC_t' of component 'ddr_controller'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ddr_v1_10_a/hdl/vhdl/opb_ddr.vhd" line 795: Unconnected output port 'DDR_DQS_ECC_o' of component 'ddr_controller'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ddr_v1_10_a/hdl/vhdl/opb_ddr.vhd" line 795: Unconnected output port 'DDR_DQS_ECC_t' of component 'ddr_controller'.
+Entity <opb_ddr> analyzed. Unit <opb_ddr> generated.
+
+Analyzing generic Entity <opb_ipif> (Architecture <imp>).
+	C_ARD_ID_ARRAY = (100)
+	C_ARD_ADDR_RANGE_ARRAY = (<u>0000000000000000000000000000000010010100000000000000000000000000, <u>0000000000000000000000000000000010010111111111111111111111111111)
+	C_ARD_DWIDTH_ARRAY = (32)
+	C_ARD_NUM_CE_ARRAY = (1)
+	C_ARD_DEPENDENT_PROPS_ARRAY = ((0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0))
+	C_PIPELINE_MODEL = 5
+	C_DEV_BLK_ID = 0
+	C_DEV_MIR_ENABLE = 0
+	C_OPB_AWIDTH = 32
+	C_OPB_DWIDTH = 32
+	C_FAMILY = "virtex4"
+	C_IP_INTR_MODE_ARRAY = (0, 0)
+	C_DEV_BURST_ENABLE = 0
+	C_INCLUDE_ADDR_CNTR = 0
+	C_INCLUDE_WR_BUF = 0
+Entity <opb_ipif> analyzed. Unit <opb_ipif> generated.
+
+Analyzing generic Entity <opb_bam> (Architecture <implementation>).
+	C_ARD_ID_ARRAY = (100)
+	C_ARD_ADDR_RANGE_ARRAY = (<u>0000000000000000000000000000000010010100000000000000000000000000, <u>0000000000000000000000000000000010010111111111111111111111111111)
+	C_ARD_DWIDTH_ARRAY = (32)
+	C_ARD_NUM_CE_ARRAY = (1)
+	C_ARD_DEPENDENT_PROPS_ARRAY = ((0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0))
+	C_PIPELINE_MODEL = 5
+	C_DEV_BLK_ID = 0
+	C_DEV_MIR_ENABLE = 0
+	C_OPB_AWIDTH = 32
+	C_OPB_DWIDTH = 32
+	C_FAMILY = "virtex4"
+	C_IP_INTR_MODE_ARRAY = (0, 0)
+	C_DEV_BURST_ENABLE = 0
+	C_INCLUDE_ADDR_CNTR = 0
+	C_INCLUDE_WR_BUF = 0
+WARNING:Xst:1748 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/proc_common_pkg.vhd" line 244: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/proc_common_pkg.vhd" line 244: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v3_01_a/hdl/vhdl/opb_bam.vhd" line 2108: Unconnected output port 'Rd_Data_Out' of component 'IPIF_Steer'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v3_01_a/hdl/vhdl/opb_bam.vhd" line 2108: Unconnected output port 'BE_Out' of component 'IPIF_Steer'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v3_01_a/hdl/vhdl/opb_bam.vhd" line 2134: Unconnected output port 'Wr_Data_Out' of component 'IPIF_Steer'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v3_01_a/hdl/vhdl/opb_bam.vhd" line 2134: Unconnected output port 'Rd_Data_Out' of component 'IPIF_Steer'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v3_01_a/hdl/vhdl/opb_bam.vhd" line 2157: Unconnected output port 'Wr_Data_Out' of component 'IPIF_Steer'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v3_01_a/hdl/vhdl/opb_bam.vhd" line 2157: Unconnected output port 'BE_Out' of component 'IPIF_Steer'.
+WARNING:Xst:819 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v3_01_a/hdl/vhdl/opb_bam.vhd" line 2288: The following signals are missing in the process sensitivity list:
+   bus2ip_rnw_s1.
+INFO:Xst:1304 - Contents of register <opb_seqaddr_s0> in unit <opb_bam> never changes during circuit operation. The register is replaced by logic.
+INFO:Xst:1304 - Contents of register <opb_seqaddr_d1> in unit <opb_bam> never changes during circuit operation. The register is replaced by logic.
+INFO:Xst:1304 - Contents of register <opb_seqaddr_s0_d1> in unit <opb_bam> never changes during circuit operation. The register is replaced by logic.
+INFO:Xst:1304 - Contents of register <last_burstrd_xferack_d1> in unit <opb_bam> never changes during circuit operation. The register is replaced by logic.
+INFO:Xst:1304 - Contents of register <bus2ip_burst_s1_d1> in unit <opb_bam> never changes during circuit operation. The register is replaced by logic.
+INFO:Xst:1304 - Contents of register <last_burstrd_xferack_d2> in unit <opb_bam> never changes during circuit operation. The register is replaced by logic.
+Entity <opb_bam> analyzed. Unit <opb_bam> generated.
+
+Analyzing generic Entity <pselect> (Architecture <imp>).
+	C_AB = 6
+	C_AW = 32
+	C_BAR = <u>10010100000000000000000000000000
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/pselect.vhd" line 195: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/pselect.vhd" line 195: Generating a Black Box for component <MUXCY>.
+Entity <pselect> analyzed. Unit <pselect> generated.
+
+Analyzing generic Entity <pselect.0> (Architecture <imp>).
+	C_AB = 0
+	C_AW = 26
+	C_BAR = <u>00000000000000000000000000
+Entity <pselect.0> analyzed. Unit <pselect.0> generated.
+
+Analyzing generic Entity <IPIF_Steer> (Architecture <imp>).
+	C_DWIDTH = 32
+	C_SMALLEST = 32
+	C_AWIDTH = 32
+Entity <IPIF_Steer> analyzed. Unit <IPIF_Steer> generated.
+
+Analyzing generic Entity <ddr_controller> (Architecture <imp>).
+	C_FAMILY = "virtex4"
+	C_NUM_BANKS_MEM = 1
+	C_NUM_CLK_PAIRS = 1
+	C_REG_DIMM = 0
+	C_DDR_TMRD = 15000
+	C_DDR_TWR = 15000
+	C_DDR_TWTR = 1
+	C_DDR_TRAS = 40000
+	C_DDR_TRC = 65000
+	C_DDR_TRFC = 75000
+	C_DDR_TRCD = 20000
+	C_DDR_TRRD = 15000
+	C_DDR_TREFC = 70300
+	C_DDR_TREFI = 7800000
+	C_DDR_TRP = 20000
+	C_DDR_CAS_LAT = 2
+	C_DDR_DWIDTH = 16
+	C_DDR_AWIDTH = 13
+	C_DDR_COL_AWIDTH = 9
+	C_DDR_BANK_AWIDTH = 2
+	C_DDR_BRST_SIZE = 2
+	C_IPIF_DWIDTH = 32
+	C_IPIF_AWIDTH = 32
+	C_INCLUDE_BURSTS = 0
+	C_CLK_PERIOD = 13333
+	C_OPB_BUS = 1
+	C_PLB_BUS = 0
+	C_SIM_INIT_TIME_PS = 200000000
+	C_INCLUDE_ECC_SUPPORT = 0
+	NUM_ECC_BITS = 1
+WARNING:Xst:1748 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/proc_common_pkg.vhd" line 244: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/proc_common_pkg.vhd" line 244: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/proc_common_pkg.vhd" line 244: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/proc_common_pkg.vhd" line 244: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/proc_common_pkg.vhd" line 244: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/proc_common_pkg.vhd" line 244: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/proc_common_pkg.vhd" line 244: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/proc_common_pkg.vhd" line 244: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/proc_common_pkg.vhd" line 244: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/proc_common_pkg.vhd" line 244: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/proc_common_pkg.vhd" line 244: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/proc_common_pkg.vhd" line 244: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/proc_common_pkg.vhd" line 244: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/ddr_controller.vhd" line 1049: Unconnected output port 'DQ_ECC_oe_cmb' of component 'command_statemachine'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/ddr_controller.vhd" line 1049: Unconnected output port 'DQS_ECC_oe' of component 'command_statemachine'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/ddr_controller.vhd" line 1049: Unconnected output port 'DQS_ECC_rst' of component 'command_statemachine'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/ddr_controller.vhd" line 1049: Unconnected output port 'DQS_ECC_setrst' of component 'command_statemachine'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/ddr_controller.vhd" line 1133: Unconnected output port 'Write_data_ecc_en' of component 'data_statemachine'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/ddr_controller.vhd" line 1133: Unconnected output port 'Write_dqs_ecc_en' of component 'data_statemachine'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/ddr_controller.vhd" line 1133: Unconnected output port 'Write_data_ecc' of component 'data_statemachine'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/ddr_controller.vhd" line 1133: Unconnected output port 'Write_data_ecc_mask' of component 'data_statemachine'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/ddr_controller.vhd" line 1178: Unconnected output port 'DDR_ReadData_ECC' of component 'io_registers'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/ddr_controller.vhd" line 1178: Unconnected output port 'DDR_DQ_ECC_o' of component 'io_registers'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/ddr_controller.vhd" line 1178: Unconnected output port 'DDR_DQ_ECC_t' of component 'io_registers'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/ddr_controller.vhd" line 1178: Unconnected output port 'DDR_DM_ECC' of component 'io_registers'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/ddr_controller.vhd" line 1178: Unconnected output port 'DDR_DQS_ECC_o' of component 'io_registers'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/ddr_controller.vhd" line 1178: Unconnected output port 'DDR_DQS_ECC_t' of component 'io_registers'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/ddr_controller.vhd" line 1178: Unconnected output port 'DDR_Read_DQS_ECC' of component 'io_registers'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/ddr_controller.vhd" line 1248: Unconnected output port 'ECC_chk_bits_rd_out' of component 'ipic_if'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/ddr_controller.vhd" line 1248: Unconnected output port 'ECC_chk_bits_wr_out' of component 'ipic_if'.
+WARNING:Xst:753 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/ddr_controller.vhd" line 1308: Unconnected output port 'ECC_chk_bits_rd' of component 'read_data_path'.
+Entity <ddr_controller> analyzed. Unit <ddr_controller> generated.
+
+Analyzing generic Entity <init_statemachine> (Architecture <imp>).
+	C_NUM_BANKS_MEM = 1
+	C_DDR_AWIDTH = 13
+	C_DDR_BANK_AWIDTH = 2
+	C_DDR_BRST_SIZE = 2
+	C_DDR_CAS_LAT = 2
+WARNING:Xst:1748 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/proc_common_pkg.vhd" line 244: VHDL Assertion Statement with non constant condition is ignored.
+Entity <init_statemachine> analyzed. Unit <init_statemachine> generated.
+
+Analyzing generic Entity <counters> (Architecture <imp>).
+	C_GPCNT_WIDTH = 3
+	C_RCCNT_WIDTH = 3
+	C_RRDCNT_WIDTH = 1
+	C_RASCNT_WIDTH = 2
+	C_REFICNT_WIDTH = 14
+	C_WRCNT_WIDTH = 1
+	C_BRSTCNT_WIDTH = 1
+	C_CASLATCNT_WIDTH = 1
+	C_RCCNT = <u>100
+	C_RRDCNT = <u>1
+	C_RASCNT = <u>11
+	C_REFICNT = <u>00001000001001
+	C_200US_CNT = <u>11101010011000
+	C_200CK_CNT = <u>00000011000111
+	C_WRCNT = <u>1
+	C_BRSTCNT = <u>0
+	C_CMDCNT = <u>0
+	C_CASLATCNT = <u>1
+	C_DDR_BRST_SIZE = 2
+	C_CASLAT = 2
+Instantiating component <ld_arith_reg> from Library <proc_common_v2_00_a>.
+Instantiating component <ld_arith_reg> from Library <proc_common_v2_00_a>.
+Instantiating component <ld_arith_reg> from Library <proc_common_v2_00_a>.
+Instantiating component <ld_arith_reg> from Library <proc_common_v2_00_a>.
+Instantiating component <ld_arith_reg> from Library <proc_common_v2_00_a>.
+Instantiating component <ld_arith_reg> from Library <proc_common_v2_00_a>.
+Entity <counters> analyzed. Unit <counters> generated.
+
+Analyzing generic Entity <ld_arith_reg> (Architecture <imp>).
+	C_ADD_SUB_NOT = <u>0
+	C_REG_WIDTH = 3
+	C_RESET_VALUE = <u>000
+	C_LD_WIDTH = 3
+	C_LD_OFFSET = 0
+	C_AD_WIDTH = 1
+	C_AD_OFFSET = 0
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 232: Generating a Black Box for component <MULT_AND>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 242: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 253: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 269: Generating a Black Box for component <FDRE>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 232: Generating a Black Box for component <MULT_AND>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 242: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 253: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 269: Generating a Black Box for component <FDRE>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 232: Generating a Black Box for component <MULT_AND>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 242: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 253: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 269: Generating a Black Box for component <FDRE>.
+Entity <ld_arith_reg> analyzed. Unit <ld_arith_reg> generated.
+
+Analyzing generic Entity <ld_arith_reg.1> (Architecture <imp>).
+	C_ADD_SUB_NOT = <u>0
+	C_REG_WIDTH = 1
+	C_RESET_VALUE = <u>0
+	C_LD_WIDTH = 1
+	C_LD_OFFSET = 0
+	C_AD_WIDTH = 1
+	C_AD_OFFSET = 0
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 232: Generating a Black Box for component <MULT_AND>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 242: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 253: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 269: Generating a Black Box for component <FDRE>.
+Entity <ld_arith_reg.1> analyzed. Unit <ld_arith_reg.1> generated.
+
+Analyzing generic Entity <ld_arith_reg.2> (Architecture <imp>).
+	C_ADD_SUB_NOT = <u>0
+	C_REG_WIDTH = 2
+	C_RESET_VALUE = <u>00
+	C_LD_WIDTH = 2
+	C_LD_OFFSET = 0
+	C_AD_WIDTH = 1
+	C_AD_OFFSET = 0
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 232: Generating a Black Box for component <MULT_AND>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 242: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 253: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 269: Generating a Black Box for component <FDRE>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 232: Generating a Black Box for component <MULT_AND>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 242: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 253: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 269: Generating a Black Box for component <FDRE>.
+Entity <ld_arith_reg.2> analyzed. Unit <ld_arith_reg.2> generated.
+
+Analyzing generic Entity <ld_arith_reg.3> (Architecture <imp>).
+	C_ADD_SUB_NOT = <u>0
+	C_REG_WIDTH = 14
+	C_RESET_VALUE = <u>11101010011000
+	C_LD_WIDTH = 14
+	C_LD_OFFSET = 0
+	C_AD_WIDTH = 1
+	C_AD_OFFSET = 0
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 232: Generating a Black Box for component <MULT_AND>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 242: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 253: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 269: Generating a Black Box for component <FDRE>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 232: Generating a Black Box for component <MULT_AND>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 242: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 253: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 269: Generating a Black Box for component <FDRE>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 232: Generating a Black Box for component <MULT_AND>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 242: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 253: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 269: Generating a Black Box for component <FDRE>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 232: Generating a Black Box for component <MULT_AND>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 242: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 253: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 279: Generating a Black Box for component <FDSE>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 232: Generating a Black Box for component <MULT_AND>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 242: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 253: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 279: Generating a Black Box for component <FDSE>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 232: Generating a Black Box for component <MULT_AND>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 242: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 253: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 269: Generating a Black Box for component <FDRE>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 232: Generating a Black Box for component <MULT_AND>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 242: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 253: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 269: Generating a Black Box for component <FDRE>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 232: Generating a Black Box for component <MULT_AND>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 242: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 253: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 279: Generating a Black Box for component <FDSE>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 232: Generating a Black Box for component <MULT_AND>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 242: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 253: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 269: Generating a Black Box for component <FDRE>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 232: Generating a Black Box for component <MULT_AND>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 242: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 253: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 279: Generating a Black Box for component <FDSE>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 232: Generating a Black Box for component <MULT_AND>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 242: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 253: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 269: Generating a Black Box for component <FDRE>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 232: Generating a Black Box for component <MULT_AND>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 242: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 253: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 279: Generating a Black Box for component <FDSE>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 232: Generating a Black Box for component <MULT_AND>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 242: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 253: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 279: Generating a Black Box for component <FDSE>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 232: Generating a Black Box for component <MULT_AND>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 242: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 253: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd" line 279: Generating a Black Box for component <FDSE>.
+Entity <ld_arith_reg.3> analyzed. Unit <ld_arith_reg.3> generated.
+
+Analyzing generic Entity <clock_gen> (Architecture <imp>).
+	C_NUM_CLK_PAIRS = 1
+	C_FAMILY = "virtex4"
+Entity <clock_gen> analyzed. Unit <clock_gen> generated.
+
+Analyzing generic Entity <command_statemachine> (Architecture <imp>).
+	C_DDR_AWIDTH = 13
+	C_DDR_DWIDTH = 16
+	C_DDR_COL_AWIDTH = 9
+	C_DDR_BANK_AWIDTH = 2
+	C_REG_DIMM = 0
+	C_MRDCNT = <u>001
+	C_RFCCNT = <u>101
+	C_RCDCNT = <u>001
+	C_RPCNT = <u>001
+	C_GP_CNTR_WIDTH = 3
+	C_OPB_BUS = 1
+	C_PLB_BUS = 0
+	C_INCLUDE_BURSTS = 0
+	C_INCLUDE_ECC_SUPPORT = 0
+	C_NUM_BANKS_MEM = 1
+Entity <command_statemachine> analyzed. Unit <command_statemachine> generated.
+
+Analyzing generic Entity <data_statemachine> (Architecture <imp>).
+	C_DDR_DWIDTH = 16
+	C_IPIF_DWIDTH = 32
+	C_REG_DIMM = 0
+	C_INCLUDE_BURSTS = 0
+	C_INCLUDE_ECC_SUPPORT = 0
+	NUM_ECC_BITS = 1
+Entity <data_statemachine> analyzed. Unit <data_statemachine> generated.
+
+Analyzing generic Entity <io_registers> (Architecture <imp>).
+	C_DDR_AWIDTH = 13
+	C_DDR_BANK_AWIDTH = 2
+	C_DDR_DWIDTH = 16
+	C_IPIF_DWIDTH = 32
+	C_INCLUDE_ECC_SUPPORT = 0
+	NUM_ECC_BITS = 1
+	C_FAMILY = "virtex4"
+	C_NUM_BANKS_MEM = 1
+    Set user-defined property "IOB =  true" for instance <DDR_DQT_REG_I0> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_DQT_REG_I1> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_DQT_REG_I2> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_DQT_REG_I3> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_DQT_REG_I4> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_DQT_REG_I5> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_DQT_REG_I6> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_DQT_REG_I7> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_DQT_REG_I8> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_DQT_REG_I9> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_DQT_REG_I10> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_DQT_REG_I11> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_DQT_REG_I12> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_DQT_REG_I13> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_DQT_REG_I14> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_DQT_REG_I15> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_DQST_REG_I0> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_DQST_REG_I1> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_ADDR_REG_I0> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_ADDR_REG_I1> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_ADDR_REG_I2> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_ADDR_REG_I3> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_ADDR_REG_I4> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_ADDR_REG_I5> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_ADDR_REG_I6> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_ADDR_REG_I7> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_ADDR_REG_I8> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_ADDR_REG_I9> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_ADDR_REG_I10> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_ADDR_REG_I11> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_ADDR_REG_I12> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_BANKADDR_REG_I0> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_BANKADDR_REG_I1> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_CSN_REG_I0> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_RASN_REG> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_CASN_REG> in unit <io_registers>.
+    Set user-defined property "IOB =  true" for instance <DDR_WEN_REG> in unit <io_registers>.
+    Set user-defined property "IOB =  false" for instance <RDDQS_REG0> in unit <io_registers>.
+    Set user-defined property "IOB =  false" for instance <RDDQS_REG1> in unit <io_registers>.
+Entity <io_registers> analyzed. Unit <io_registers> generated.
+
+Analyzing generic Entity <ipic_if> (Architecture <imp>).
+	C_NUM_BANKS_MEM = 1
+	C_DDR_AWIDTH = 13
+	C_DDR_DWIDTH = 16
+	C_DDR_COL_AWIDTH = 9
+	C_DDR_BANK_AWIDTH = 2
+	C_IPIF_AWIDTH = 32
+	C_IPIF_DWIDTH = 32
+	C_INCLUDE_BURSTS = 0
+	C_INCLUDE_ECC_SUPPORT = 0
+	NUM_ECC_BITS = 1
+WARNING:Xst:1748 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/proc_common_pkg.vhd" line 244: VHDL Assertion Statement with non constant condition is ignored.
+Entity <ipic_if> analyzed. Unit <ipic_if> generated.
+
+Analyzing generic Entity <read_data_path> (Architecture <imp>).
+	C_IPIF_DWIDTH = 32
+	C_DDR_DWIDTH = 16
+	C_FAMILY = "virtex4"
+	C_INCLUDE_ECC_SUPPORT = 0
+	NUM_ECC_BITS = 1
+    Set property "GENERATOR_FOR_XST = edk_generatecore com.xilinx.ip.async_fifo_v4_0.async_fifo_v4_0 -a map_qvirtex_to=virtex map_qrvirtex_to=virtex map_virtexe_to=virtex map_qvirtex2_to=virtex2 map_qrvirtex2_to=virtex2 map_virtex4_to=virtex2 map_spartan2_to=virtex map_spartan2e_to=virtex map_spartan3_to=virtex2 " for unit <ddr_sdram_32mx16_wrapper_async_fifo_v4_0>.
+Entity <read_data_path> analyzed. Unit <read_data_path> generated.
+
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <ld_arith_reg_2>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd".
+WARNING:Xst:646 - Signal <cry<0>> is assigned but never used.
+Unit <ld_arith_reg_2> synthesized.
+
+
+Synthesizing Unit <ld_arith_reg_1>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd".
+WARNING:Xst:646 - Signal <cry<0>> is assigned but never used.
+Unit <ld_arith_reg_1> synthesized.
+
+
+Synthesizing Unit <ld_arith_reg_0>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd".
+WARNING:Xst:646 - Signal <cry<0>> is assigned but never used.
+    Found 1-bit xor2 for signal <$n0000>.
+Unit <ld_arith_reg_0> synthesized.
+
+
+Synthesizing Unit <ld_arith_reg>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ld_arith_reg.vhd".
+WARNING:Xst:646 - Signal <cry<0>> is assigned but never used.
+    Found 1-bit xor2 for signal <$n0000>.
+Unit <ld_arith_reg> synthesized.
+
+
+Synthesizing Unit <read_data_path>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/read_data_path.vhd".
+WARNING:Xst:647 - Input <DDR_ReadData_ECC> is never used.
+WARNING:Xst:1305 - Output <ECC_chk_bits_rd> is never assigned. Tied to value 00.
+WARNING:Xst:647 - Input <DDR_ReadDQS_ECC> is never used.
+    Found 1-bit register for signal <fifo_rst>.
+    Found 2-bit register for signal <fifo_wren_gate>.
+    Found 1-bit register for signal <rdack_i>.
+    Summary:
+	inferred   4 D-type flip-flop(s).
+Unit <read_data_path> synthesized.
+
+
+Synthesizing Unit <ipic_if>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/ipic_if.vhd".
+WARNING:Xst:647 - Input <ECC_chk_bits_rd_in> is never used.
+WARNING:Xst:1305 - Output <ECC_chk_bits_wr_out> is never assigned. Tied to value 00.
+WARNING:Xst:647 - Input <ECC_chk_bits_wr_in> is never used.
+WARNING:Xst:647 - Input <Bus2IP_Addr<0:6>> is never used.
+WARNING:Xst:647 - Input <Bus2IP_Addr<30:31>> is never used.
+WARNING:Xst:647 - Input <Bus2IP_Burst> is never used.
+WARNING:Xst:647 - Input <Bus2IP_IBurst> is never used.
+WARNING:Xst:1305 - Output <ECC_chk_bits_rd_out> is never assigned. Tied to value 00.
+    Register <ip2bus_retry_i> equivalent to <IP2Bus_Busy> has been removed
+    Found 1-bit register for signal <IP2Bus_ToutSup>.
+    Found 1-bit register for signal <IP2Bus_Busy>.
+    Found 1-bit xor2 for signal <$n0011> created at line 382.
+    Found 1-bit xor2 for signal <$n0012> created at line 380.
+    Found 1-bit register for signal <last_bank_lsb>.
+    Found 1-bit register for signal <last_row_lsb>.
+    Found 1-bit register for signal <pend_rdreq_i>.
+    Found 1-bit register for signal <pend_wrreq_i>.
+    Found 1-bit register for signal <rdreq_d1>.
+    Found 1-bit register for signal <wrreq_d1>.
+    Summary:
+	inferred   8 D-type flip-flop(s).
+Unit <ipic_if> synthesized.
+
+
+Synthesizing Unit <io_registers>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/io_registers.vhd".
+WARNING:Xst:647 - Input <Write_data_ecc_en> is never used.
+WARNING:Xst:1305 - Output <DDR_DM_ECC> is never assigned. Tied to value 0.
+WARNING:Xst:647 - Input <DDR_DQS_ECC_i> is never used.
+WARNING:Xst:647 - Input <Clk_ddr_rddata_n> is never used.
+WARNING:Xst:1305 - Output <DDR_DQS_ECC_o> is never assigned. Tied to value 0.
+WARNING:Xst:1305 - Output <DDR_DQS_ECC_t> is never assigned. Tied to value 0.
+WARNING:Xst:647 - Input <DQS_ECC_setrst> is never used.
+WARNING:Xst:647 - Input <Write_data_ecc_mask<0>> is never used.
+WARNING:Xst:647 - Input <DQS_ECC_rst> is never used.
+WARNING:Xst:647 - Input <Clk90_n> is never used.
+WARNING:Xst:647 - Input <DQ_ECC_oe_cmb> is never used.
+WARNING:Xst:647 - Input <Clk_n> is never used.
+WARNING:Xst:647 - Input <Write_dqs_ecc_en> is never used.
+WARNING:Xst:1305 - Output <DDR_Read_DQS_ECC> is never assigned. Tied to value 0.
+WARNING:Xst:1305 - Output <DDR_ReadData_ECC> is never assigned. Tied to value 00.
+WARNING:Xst:647 - Input <DDR_DQ_ECC_i<0>> is never used.
+WARNING:Xst:1305 - Output <DDR_DQ_ECC_o> is never assigned. Tied to value 0.
+WARNING:Xst:647 - Input <DQS_ECC_oe> is never used.
+WARNING:Xst:1305 - Output <DDR_DQ_ECC_t> is never assigned. Tied to value 0.
+WARNING:Xst:647 - Input <Write_data_ecc> is never used.
+Unit <io_registers> synthesized.
+
+
+Synthesizing Unit <data_statemachine>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/data_statemachine.vhd".
+WARNING:Xst:1305 - Output <Write_data_ecc_en> is never assigned. Tied to value 0.
+WARNING:Xst:647 - Input <ECC_chk_bits_wr> is never used.
+WARNING:Xst:647 - Input <Read_pause> is never used.
+WARNING:Xst:1305 - Output <Write_data_ecc_mask> is never assigned. Tied to value 0.
+WARNING:Xst:647 - Input <Comb_Bus2IP_CS> is never used.
+WARNING:Xst:647 - Input <Bus2IP_Burst> is never used.
+WARNING:Xst:1305 - Output <Write_dqs_ecc_en> is never assigned. Tied to value 0.
+WARNING:Xst:1305 - Output <Write_data_ecc> is never assigned. Tied to value 00.
+WARNING:Xst:1780 - Signal <read_cntr_rst> is never used or assigned.
+WARNING:Xst:1780 - Signal <read_cnt> is never used or assigned.
+WARNING:Xst:1780 - Signal <read_cntr_ce> is never used or assigned.
+    Found finite state machine <FSM_0> for signal <datasm_cs>.
+    -----------------------------------------------------------------------
+    | States             | 7                                              |
+    | Transitions        | 17                                             |
+    | Inputs             | 6                                              |
+    | Outputs            | 8                                              |
+    | Clock              | Clk (rising_edge)                              |
+    | Reset              | Rst (positive)                                 |
+    | Reset type         | synchronous                                    |
+    | Reset State        | idle                                           |
+    | Power Up State     | idle                                           |
+    | Encoding           | automatic                                      |
+    | Implementation     | automatic                                      |
+    -----------------------------------------------------------------------
+    Found 1-bit register for signal <Read_data_en>.
+    Found 1-bit 4-to-1 multiplexer for signal <Twr_load>.
+    Found 2-bit register for signal <ipic_be_d1>.
+    Found 16-bit register for signal <ipic_wrdata_d1>.
+    Found 1-bit register for signal <read_data_done_reg>.
+    Found 1-bit register for signal <write_data_en_i>.
+    Summary:
+	inferred   1 Finite State Machine(s).
+	inferred  21 D-type flip-flop(s).
+	inferred   1 Multiplexer(s).
+Unit <data_statemachine> synthesized.
+
+
+Synthesizing Unit <command_statemachine>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/command_statemachine.vhd".
+WARNING:Xst:1305 - Output <DQS_ECC_setrst> is never assigned. Tied to value 0.
+WARNING:Xst:1305 - Output <DQS_ECC_rst> is never assigned. Tied to value 0.
+WARNING:Xst:1305 - Output <DQ_ECC_oe_cmb> is never assigned. Tied to value 0.
+WARNING:Xst:1305 - Output <DQS_ECC_oe> is never assigned. Tied to value 0.
+WARNING:Xst:646 - Signal <dq_ecc_oe_cmb_i> is assigned but never used.
+WARNING:Xst:1780 - Signal <dqs_ecc_rst_reg> is never used or assigned.
+WARNING:Xst:646 - Signal <dqs_ecc_rst_cmb> is assigned but never used.
+WARNING:Xst:1780 - Signal <dqs_ecc_oe_reg> is never used or assigned.
+WARNING:Xst:646 - Signal <dqs_ecc_oe_cmb> is assigned but never used.
+WARNING:Xst:1780 - Signal <dqs_ecc_setrst_reg> is never used or assigned.
+WARNING:Xst:646 - Signal <csn_cmd_reg<0>> is assigned but never used.
+WARNING:Xst:646 - Signal <read_pause_cmb> is assigned but never used.
+WARNING:Xst:646 - Signal <dqs_ecc_setrst_cmb> is assigned but never used.
+    Found finite state machine <FSM_1> for signal <cmdsm_cs>.
+    -----------------------------------------------------------------------
+    | States             | 10                                             |
+    | Transitions        | 65                                             |
+    | Inputs             | 20                                             |
+    | Outputs            | 13                                             |
+    | Clock              | Clk (rising_edge)                              |
+    | Reset              | Rst (positive)                                 |
+    | Reset type         | synchronous                                    |
+    | Reset State        | idle                                           |
+    | Power Up State     | idle                                           |
+    | Encoding           | automatic                                      |
+    | Implementation     | automatic                                      |
+    -----------------------------------------------------------------------
+    Found 1-bit register for signal <Read_dqs_ce>.
+    Found 1-bit register for signal <Cmd_done>.
+    Found 1-bit 4-to-1 multiplexer for signal <Trefi_load>.
+    Found 1-bit register for signal <Read_data_done_rst>.
+    Found 1-bit 4-to-1 multiplexer for signal <$n0026> created at line 717.
+    Found 10-bit 4-to-1 multiplexer for signal <$n0156> created at line 1147.
+    Found 1-bit register for signal <pend_write_reg>.
+    Found 1-bit register for signal <read_state>.
+    Found 1-bit 4-to-1 multiplexer for signal <reset_pendrdreq_cmb>.
+    Found 1-bit 4-to-1 multiplexer for signal <reset_pendwrreq_cmb>.
+    Summary:
+	inferred   1 Finite State Machine(s).
+	inferred   5 D-type flip-flop(s).
+	inferred  14 Multiplexer(s).
+Unit <command_statemachine> synthesized.
+
+
+Synthesizing Unit <clock_gen>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/clock_gen.vhd".
+Unit <clock_gen> synthesized.
+
+
+Synthesizing Unit <counters>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/counters.vhd".
+WARNING:Xst:647 - Input <Tcmd_cnt_en> is never used.
+WARNING:Xst:647 - Input <Tcaslat_cnt_en> is never used.
+WARNING:Xst:647 - Input <Tbrst_cnt_en> is never used.
+WARNING:Xst:1780 - Signal <caslat_cnt> is never used or assigned.
+WARNING:Xst:646 - Signal <brst_cnt<0>> is assigned but never used.
+WARNING:Xst:646 - Signal <cmd_cnt<0>> is assigned but never used.
+    Found 1-bit register for signal <Trefi_pwrup_end>.
+    Found 1-bit register for signal <Trc_end>.
+    Found 1-bit register for signal <Tras_end>.
+    Found 1-bit register for signal <Tcaslat_end>.
+    Found 1-bit register for signal <Twr_end>.
+    Found 1-bit register for signal <Tcmd_end>.
+    Found 1-bit register for signal <GPcnt_end>.
+    Found 1-bit register for signal <Trrd_end>.
+    Found 1-bit 4-to-1 multiplexer for signal <$n0007>.
+    Found 1-bit register for signal <ddr_brst_end_i>.
+    Found 1-bit register for signal <tcaslat_minus1_i>.
+    Summary:
+	inferred  10 D-type flip-flop(s).
+	inferred   1 Multiplexer(s).
+Unit <counters> synthesized.
+
+
+Synthesizing Unit <init_statemachine>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/init_statemachine.vhd".
+    Found finite state machine <FSM_2> for signal <initsm_cs>.
+    -----------------------------------------------------------------------
+    | States             | 9                                              |
+    | Transitions        | 17                                             |
+    | Inputs             | 2                                              |
+    | Outputs            | 8                                              |
+    | Clock              | Clk (rising_edge)                              |
+    | Reset              | Rst (positive)                                 |
+    | Reset type         | synchronous                                    |
+    | Reset State        | reset                                          |
+    | Power Up State     | reset                                          |
+    | Encoding           | automatic                                      |
+    | Implementation     | automatic                                      |
+    -----------------------------------------------------------------------
+    Found 13-bit register for signal <Register_data>.
+    Found 1-bit register for signal <Refresh>.
+    Found 1-bit register for signal <Tpwrup_load>.
+    Found 2-bit register for signal <Register_sel>.
+    Found 1-bit register for signal <Precharge>.
+    Found 1-bit register for signal <Load_mr>.
+    Found 1-bit register for signal <DDR_CKE<0>>.
+    Found 1-bit register for signal <Init_done>.
+    Found 2-bit shifter logical right for signal <$n0021> created at line 245.
+    Found 1-bit 4-to-1 multiplexer for signal <ddr_cke_cmb<0>>.
+    Found 1-bit 4-to-1 multiplexer for signal <tpwrup_load_cmb>.
+    Summary:
+	inferred   1 Finite State Machine(s).
+	inferred  21 D-type flip-flop(s).
+	inferred   2 Multiplexer(s).
+	inferred   1 Combinational logic shifter(s).
+Unit <init_statemachine> synthesized.
+
+
+Synthesizing Unit <IPIF_Steer>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ipif_steer.vhd".
+WARNING:Xst:647 - Input <Addr> is never used.
+WARNING:Xst:647 - Input <Decode_size> is never used.
+Unit <IPIF_Steer> synthesized.
+
+
+Synthesizing Unit <pselect_0>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/pselect.vhd".
+WARNING:Xst:647 - Input <A> is never used.
+WARNING:Xst:1780 - Signal <lut_out> is never used or assigned.
+Unit <pselect_0> synthesized.
+
+
+Synthesizing Unit <pselect>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/pselect.vhd".
+WARNING:Xst:647 - Input <A<6:31>> is never used.
+WARNING:Xst:1780 - Signal <lut_out<2>> is never used or assigned.
+Unit <pselect> synthesized.
+
+
+Synthesizing Unit <opb_bam>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v3_01_a/hdl/vhdl/opb_bam.vhd".
+WARNING:Xst:647 - Input <IP2RFIFO_WrRelease> is never used.
+WARNING:Xst:647 - Input <IP2RFIFO_WrRestore> is never used.
+WARNING:Xst:647 - Input <IP2RFIFO_WrMark> is never used.
+WARNING:Xst:647 - Input <IP2WFIFO_RdMark> is never used.
+WARNING:Xst:647 - Input <IP2Bus_Clk> is never used.
+WARNING:Xst:647 - Input <IP2Bus_AddrAck> is never used.
+WARNING:Xst:647 - Input <IP2RFIFO_Data> is never used.
+WARNING:Xst:647 - Input <IP2Bus_IntrEvent> is never used.
+WARNING:Xst:647 - Input <IP2RFIFO_WrReq> is never used.
+WARNING:Xst:647 - Input <IP2WFIFO_RdRelease> is never used.
+WARNING:Xst:647 - Input <IP2WFIFO_RdReq> is never used.
+WARNING:Xst:647 - Input <IP2WFIFO_RdRestore> is never used.
+WARNING:Xst:647 - Input <OPB_seqAddr> is never used.
+WARNING:Xst:646 - Signal <address_load> is assigned but never used.
+WARNING:Xst:1780 - Signal <cs_to_or_for_dsize_bit<0><0>> is never used or assigned.
+WARNING:Xst:646 - Signal <cs_to_or_for_dsize_bit<1><0>> is assigned but never used.
+WARNING:Xst:646 - Signal <cs_to_or_for_dsize_bit<2><0>> is assigned but never used.
+WARNING:Xst:646 - Signal <next_opb_addr_cntr_out> is assigned but never used.
+WARNING:Xst:646 - Signal <wrbuf_addrcntr_en> is assigned but never used.
+WARNING:Xst:646 - Signal <rfifo_retry> is assigned but never used.
+WARNING:Xst:646 - Signal <wrbuf_empty> is assigned but never used.
+WARNING:Xst:646 - Signal <wrbuf_xferack> is assigned but never used.
+WARNING:Xst:646 - Signal <wrbuf_errack> is assigned but never used.
+WARNING:Xst:646 - Signal <rfifo_error> is assigned but never used.
+WARNING:Xst:646 - Signal <intr2bus_ack> is assigned but never used.
+WARNING:Xst:646 - Signal <reset2bus_data> is assigned but never used.
+WARNING:Xst:646 - Signal <reset2bus_ack> is assigned but never used.
+WARNING:Xst:1780 - Signal <wrreq_hold_rst> is never used or assigned.
+WARNING:Xst:646 - Signal <intr2bus_data> is assigned but never used.
+WARNING:Xst:646 - Signal <Bus2IP_RdReq> is assigned but never used.
+WARNING:Xst:646 - Signal <wfifo_retry> is assigned but never used.
+WARNING:Xst:646 - Signal <intr2bus_postedwrinh> is assigned but never used.
+WARNING:Xst:646 - Signal <wrfifo2bus_data> is assigned but never used.
+WARNING:Xst:1780 - Signal <bus2ip_cs_s0_d1> is never used or assigned.
+WARNING:Xst:1780 - Signal <wrdata_ack> is never used or assigned.
+WARNING:Xst:1780 - Signal <cycle_active> is never used or assigned.
+WARNING:Xst:646 - Signal <reset2bus_retry> is assigned but never used.
+WARNING:Xst:646 - Signal <wfifo_error> is assigned but never used.
+WARNING:Xst:646 - Signal <wrfifo_ack> is assigned but never used.
+WARNING:Xst:646 - Signal <ipic_pstage_ce> is assigned but never used.
+WARNING:Xst:646 - Signal <intr2bus_retry> is assigned but never used.
+WARNING:Xst:646 - Signal <wrbuf_addrcntr_rst> is assigned but never used.
+WARNING:Xst:1780 - Signal <wrreq_hold> is never used or assigned.
+WARNING:Xst:646 - Signal <reset2bus_postedwrinh> is assigned but never used.
+WARNING:Xst:646 - Signal <wrfifo2intr_deadlock> is assigned but never used.
+WARNING:Xst:646 - Signal <rdfifo_ack> is assigned but never used.
+WARNING:Xst:646 - Signal <reset2bus_error> is assigned but never used.
+WARNING:Xst:1780 - Signal <wrreq> is never used or assigned.
+WARNING:Xst:653 - Signal <last_wr_xferack> is used but never assigned. Tied to value 0.
+WARNING:Xst:1780 - Signal <rdreq_hold> is never used or assigned.
+WARNING:Xst:646 - Signal <intr2bus_error> is assigned but never used.
+WARNING:Xst:646 - Signal <opb_xfer_start> is assigned but never used.
+WARNING:Xst:646 - Signal <intr2bus_toutsup> is assigned but never used.
+WARNING:Xst:646 - Signal <rfifo_toutsup> is assigned but never used.
+WARNING:Xst:646 - Signal <opb_seqaddr_s0_d1> is assigned but never used.
+WARNING:Xst:646 - Signal <last_pw_xferack_d2> is assigned but never used.
+WARNING:Xst:646 - Signal <last_burstrd_xferack_d2> is assigned but never used.
+WARNING:Xst:1780 - Signal <wrbuf_addrack> is never used or assigned.
+WARNING:Xst:646 - Signal <opb_xfer_done> is assigned but never used.
+WARNING:Xst:646 - Signal <wrbuf_retry> is assigned but never used.
+WARNING:Xst:1780 - Signal <rdreq_hold_rst> is never used or assigned.
+WARNING:Xst:646 - Signal <bus2ip_burst_s1_d1> is assigned but never used.
+WARNING:Xst:1780 - Signal <cycle_abort_d1> is never used or assigned.
+WARNING:Xst:646 - Signal <last_wr_xferack_d2> is assigned but never used.
+WARNING:Xst:646 - Signal <rdfifo2bus_data> is assigned but never used.
+WARNING:Xst:646 - Signal <last_xferack_d2> is assigned but never used.
+WARNING:Xst:646 - Signal <Bus2IP_WrReq> is assigned but never used.
+WARNING:Xst:1780 - Signal <bus2ip_be_s0> is never used or assigned.
+WARNING:Xst:646 - Signal <reset2bus_toutsup> is assigned but never used.
+WARNING:Xst:646 - Signal <wfifo_toutsup> is assigned but never used.
+WARNING:Xst:1780 - Signal <bus2ip_addr_s0> is never used or assigned.
+WARNING:Xst:1780 - Signal <rdreq> is never used or assigned.
+WARNING:Xst:646 - Signal <last_xferack_s0> is assigned but never used.
+WARNING:Xst:646 - Signal <rdfifo2intr_deadlock> is assigned but never used.
+    Found 1-bit register for signal <bus2ip_cs_hit_s0_d1<0>>.
+    Found 1-bit register for signal <ip2bus_postedwrinh_s2<0>>.
+    Found 1-bit register for signal <ip2bus_postedwrinh_s2_d1<0>>.
+    Found 1-bit register for signal <ip2bus_postedwrinh_s2_d2<0>>.
+    Found 1-bit register for signal <last_pw_xferack_d1>.
+    Found 1-bit register for signal <last_xferack_d1>.
+    Found 1-bit register for signal <last_xferack_d1_s0>.
+    Found 1-bit register for signal <new_pw_s0_d1<0>>.
+    Found 32-bit register for signal <opb_abus_s0>.
+    Found 4-bit register for signal <opb_be_s0>.
+    Found 32-bit register for signal <opb_dbus_s0>.
+    Found 1-bit register for signal <opb_rnw_s0>.
+    Found 1-bit register for signal <opb_select_s0>.
+    Found 1-bit register for signal <postedwrack_s2>.
+    Found 32-bit register for signal <sln_dbus_s2>.
+    Found 1-bit register for signal <sln_errack_s2>.
+    Found 1-bit register for signal <sln_retry_s1_d1>.
+    Found 1-bit register for signal <sln_retry_s1_d2>.
+    Found 1-bit register for signal <sln_retry_s2>.
+    Found 1-bit register for signal <sln_toutsup_s2>.
+    Found 1-bit register for signal <sln_xferack_s1_d1>.
+    Found 1-bit register for signal <sln_xferack_s1_d2>.
+    Found 1-bit register for signal <sln_xferack_s2>.
+    Summary:
+	inferred 119 D-type flip-flop(s).
+Unit <opb_bam> synthesized.
+
+
+Synthesizing Unit <ddr_controller>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/hdl/vhdl/ddr_controller.vhd".
+WARNING:Xst:647 - Input <ECC_chk_bits_wr> is never used.
+WARNING:Xst:1305 - Output <DDR_DM_ECC> is never assigned. Tied to value 0.
+WARNING:Xst:647 - Input <DDR_DQS_ECC_i> is never used.
+WARNING:Xst:1305 - Output <DDR_DQS_ECC_o> is never assigned. Tied to value 0.
+WARNING:Xst:647 - Input <Bus2IP_RNW> is never used.
+WARNING:Xst:1305 - Output <DDR_DQS_ECC_t> is never assigned. Tied to value 0.
+WARNING:Xst:647 - Input <DDR_DQ_ECC_i<0>> is never used.
+WARNING:Xst:1305 - Output <DDR_DQ_ECC_o> is never assigned. Tied to value 0.
+WARNING:Xst:1305 - Output <DDR_DQ_ECC_t> is never assigned. Tied to value 0.
+WARNING:Xst:1305 - Output <ECC_chk_bits_rd> is never assigned. Tied to value 00.
+WARNING:Xst:1780 - Signal <JTAG_CAPTURE_GLBL> is never used or assigned.
+WARNING:Xst:1780 - Signal <JTAG_USER_TDO3_GLBL> is never used or assigned.
+WARNING:Xst:1780 - Signal <JTAG_RESET_GLBL> is never used or assigned.
+WARNING:Xst:1780 - Signal <JTAG_TDO_GLBL> is never used or assigned.
+WARNING:Xst:1780 - Signal <JTAG_SEL1_GLBL> is never used or assigned.
+WARNING:Xst:1780 - Signal <JTAG_USER_TDO4_GLBL> is never used or assigned.
+WARNING:Xst:1780 - Signal <JTAG_SEL2_GLBL> is never used or assigned.
+WARNING:Xst:1780 - Signal <JTAG_TCK_GLBL> is never used or assigned.
+WARNING:Xst:1780 - Signal <JTAG_TMS_GLBL> is never used or assigned.
+WARNING:Xst:1780 - Signal <JTAG_SEL3_GLBL> is never used or assigned.
+WARNING:Xst:1780 - Signal <JTAG_USER_TDO1_GLBL> is never used or assigned.
+WARNING:Xst:1780 - Signal <GSR> is never used or assigned.
+WARNING:Xst:1780 - Signal <JTAG_SEL4_GLBL> is never used or assigned.
+WARNING:Xst:1780 - Signal <JTAG_UPDATE_GLBL> is never used or assigned.
+WARNING:Xst:1780 - Signal <JTAG_SHIFT_GLBL> is never used or assigned.
+WARNING:Xst:1780 - Signal <JTAG_USER_TDO2_GLBL> is never used or assigned.
+WARNING:Xst:1780 - Signal <JTAG_TRST_GLBL> is never used or assigned.
+WARNING:Xst:1780 - Signal <JTAG_TDI_GLBL> is never used or assigned.
+Unit <ddr_controller> synthesized.
+
+
+Synthesizing Unit <opb_ipif>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v3_01_a/hdl/vhdl/opb_ipif.vhd".
+Unit <opb_ipif> synthesized.
+
+
+Synthesizing Unit <opb_ddr>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ddr_v1_10_a/hdl/vhdl/opb_ddr.vhd".
+WARNING:Xst:646 - Signal <bus2ip_clk> is assigned but never used.
+WARNING:Xst:1780 - Signal <ip2bus_intrevent> is never used or assigned.
+WARNING:Xst:1780 - Signal <bus2ip_ce> is never used or assigned.
+WARNING:Xst:646 - Signal <bus2ip_reset> is assigned but never used.
+Unit <opb_ddr> synthesized.
+
+
+Synthesizing Unit <ddr_sdram_32mx16_wrapper>.
+    Related source file is "C:/workshops/2005/xfest/v4_temac/lab2/synthesis/../hdl/ddr_sdram_32mx16_wrapper.vhd".
+Unit <ddr_sdram_32mx16_wrapper> synthesized.
+
+Release 7.1i - edk_generatecore $Revision: 1.1.2.1.4.14.2.1 $
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+Warning: EDIF Netlist being generated
+Generated unit <ddr_sdram_32mx16_wrapper_async_fifo_v4_0>.
+
+End of process call...
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Advanced RAM inference ...
+MAC inference ...
+Advanced multiplier inference ...
+Advanced Registered AddSub inference ...
+DSP optimizations ...
+Analyzing FSM <FSM_2> for best encoding.
+Optimizing FSM <FSM_2> on signal <initsm_cs[1:4]> with gray encoding.
+------------------------
+ State      | Encoding
+------------------------
+ reset      | 0000
+ precharge1 | 0001
+ enable_dll | 0011
+ reset_dll  | 0010
+ precharge2 | 0110
+ refresh1   | 0111
+ refresh2   | 0101
+ set_op     | 0100
+ done       | 1100
+------------------------
+Analyzing FSM <FSM_1> for best encoding.
+Optimizing FSM <FSM_1> on signal <cmdsm_cs[1:10]> with one-hot encoding.
+-----------------------------
+ State         | Encoding
+-----------------------------
+ idle          | 0000000001
+ load_mr_cmd   | 0000001000
+ refresh_cmd   | 0000000010
+ act_cmd       | 0000000100
+ read_cmd      | 0001000000
+ write_cmd     | 0010000000
+ wait_twr      | 1000000000
+ wait_tras     | 0000100000
+ precharge_cmd | 0000010000
+ wait_trrd     | 0100000000
+-----------------------------
+Analyzing FSM <FSM_0> for best encoding.
+Optimizing FSM <FSM_0> on signal <datasm_cs[1:7]> with one-hot encoding.
+-------------------------
+ State       | Encoding
+-------------------------
+ idle        | 0000001
+ wait_caslat | 0000010
+ wr_data     | 0000100
+ wait_twr    | 0010000
+ rd_data     | 0001000
+ wait_rdack  | 1000000
+ done        | 0100000
+-------------------------
+Dynamic shift register inference ...
+
+=========================================================================
+HDL Synthesis Report
+
+Macro Statistics
+# FSMs                             : 3
+# Registers                        : 81
+ 1-bit register                    : 73
+ 13-bit register                   : 1
+ 16-bit register                   : 1
+ 2-bit register                    : 2
+ 32-bit register                   : 3
+ 4-bit register                    : 1
+# Multiplexers                     : 8
+ 1-bit 4-to-1 multiplexer          : 8
+# Logic shifters                   : 1
+ 2-bit shifter logical right       : 1
+# Xors                             : 6
+ 1-bit xor2                        : 6
+
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+WARNING:Xst:1710 - FF/Latch  <Register_data_0> (without init value) has a constant value of 0 in block <init_statemachine>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <Register_data_11> (without init value) has a constant value of 0 in block <init_statemachine>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <Register_data_10> (without init value) has a constant value of 0 in block <init_statemachine>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <Register_data_9> (without init value) has a constant value of 0 in block <init_statemachine>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <Register_data_8> (without init value) has a constant value of 0 in block <init_statemachine>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <Register_data_6> (without init value) has a constant value of 0 in block <init_statemachine>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <Register_data_5> (without init value) has a constant value of 0 in block <init_statemachine>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <Register_data_3> (without init value) has a constant value of 0 in block <init_statemachine>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <Register_data_2> (without init value) has a constant value of 0 in block <init_statemachine>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <Register_data_1> (without init value) has a constant value of 0 in block <init_statemachine>.
+Register <Register_data_7> equivalent to <Register_data_12> has been removed
+WARNING:Xst:1710 - FF/Latch  <new_pw_s0_d1_0> (without init value) has a constant value of 0 in block <opb_bam>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <postedwrack_s2> (without init value) has a constant value of 0 in block <opb_bam>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <last_pw_xferack_d1> (without init value) has a constant value of 0 in block <opb_bam>.
+WARNING:Xst:1291 - FF/Latch <opb_abus_s0_31> is unconnected in block <OPB_BAM_I>.
+WARNING:Xst:1291 - FF/Latch <opb_abus_s0_30> is unconnected in block <OPB_BAM_I>.
+WARNING:Xst:1291 - FF/Latch <opb_abus_s0_6> is unconnected in block <OPB_BAM_I>.
+WARNING:Xst:1710 - FF/Latch  <Register_sel_0> (without init value) has a constant value of 0 in block <init_statemachine>.
+Register <Register_data_4> equivalent to <Tpwrup_load> has been removed
+Loading device for application Rf_Device from file '4vfx12.nph' in environment c:/Xilinx_71.
+
+Optimizing unit <ddr_sdram_32mx16_wrapper> ...
+
+Optimizing unit <opb_ddr> ...
+
+Optimizing unit <ld_arith_reg_0> ...
+
+Optimizing unit <ld_arith_reg_2> ...
+
+Optimizing unit <counters> ...
+
+Optimizing unit <init_statemachine> ...
+
+Optimizing unit <opb_bam> ...
+
+Optimizing unit <command_statemachine> ...
+
+Optimizing unit <data_statemachine> ...
+
+Optimizing unit <io_registers> ...
+
+Optimizing unit <ipic_if> ...
+
+Optimizing unit <read_data_path> ...
+
+Optimizing unit <ld_arith_reg> ...
+
+Mapping all equations...
+WARNING:Xst:1710 - FF/Latch  <ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/sln_errack_s2> (without init value) has a constant value of 0 in block <ddr_sdram_32mx16_wrapper>.
+WARNING:Xst:1291 - FF/Latch <ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0_31> is unconnected in block <ddr_sdram_32mx16_wrapper>.
+WARNING:Xst:1291 - FF/Latch <ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0_30> is unconnected in block <ddr_sdram_32mx16_wrapper>.
+WARNING:Xst:1291 - FF/Latch <ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0_6> is unconnected in block <ddr_sdram_32mx16_wrapper>.
+Building and optimizing final netlist ...
+WARNING:Xst:382 - Register ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/DQS_SETRST_I0 is equivalent to ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/DQS_SETRST_I1
+WARNING:Xst:382 - Register ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/DQS_RST_I0 is equivalent to ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/DQS_RST_I1
+WARNING:Xst:382 - Register ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/DQS_OE_REG_I0 is equivalent to ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/DQS_OE_REG_I1
+WARNING:Xst:382 - Register ddr_sdram_32mx16/DDR_CTRL_I/DATASM_I/WR_DQS_REG0 is equivalent to ddr_sdram_32mx16/DDR_CTRL_I/DATASM_I/WR_DQS_REG1
+WARNING:Xst:382 - Register ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/DQS_SETRST_I0 is equivalent to ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/DQS_SETRST_I1
+WARNING:Xst:382 - Register ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/DQS_RST_I0 is equivalent to ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/DQS_RST_I1
+WARNING:Xst:382 - Register ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/DQS_OE_REG_I0 is equivalent to ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/DQS_OE_REG_I1
+WARNING:Xst:382 - Register ddr_sdram_32mx16/DDR_CTRL_I/DATASM_I/WR_DQS_REG0 is equivalent to ddr_sdram_32mx16/DDR_CTRL_I/DATASM_I/WR_DQS_REG1
+FlipFlop ddr_sdram_32mx16/DDR_CTRL_I/CNTRS_I/Trefi_pwrup_end has been replicated 3 time(s)
+FlipFlop ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/cmdsm_cs_FFd10 has been replicated 1 time(s)
+FlipFlop ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_rnw_s0 has been replicated 3 time(s)
+
+=========================================================================
+*                            Final Report                               *
+=========================================================================
+Final Results
+RTL Top Level Output File Name     : ../implementation/ddr_sdram_32mx16_wrapper/ddr_sdram_32mx16_wrapper.ngr
+Top Level Output File Name         : ../implementation/ddr_sdram_32mx16_wrapper/ddr_sdram_32mx16_wrapper.ngc
+Output Format                      : ngc
+Optimization Goal                  : speed
+Keep Hierarchy                     : no
+
+Design Statistics
+# IOs                              : 193
+
+Macro Statistics :
+# Registers                        : 60
+#      1-bit register              : 52
+#      13-bit register             : 1
+#      16-bit register             : 1
+#      2-bit register              : 2
+#      32-bit register             : 3
+#      4-bit register              : 1
+# Multiplexers                     : 8
+#      1-bit 4-to-1 multiplexer    : 8
+# Logic shifters                   : 1
+#      2-bit shifter logical right : 1
+
+Cell Usage :
+# BELS                             : 408
+#      GND                         : 1
+#      INV                         : 9
+#      LUT2                        : 44
+#      LUT2_D                      : 3
+#      LUT2_L                      : 45
+#      LUT3                        : 48
+#      LUT3_D                      : 2
+#      LUT3_L                      : 19
+#      LUT4                        : 85
+#      LUT4_D                      : 26
+#      LUT4_L                      : 49
+#      MULT_AND                    : 24
+#      MUXCY                       : 26
+#      MUXF5                       : 2
+#      VCC                         : 1
+#      XORCY                       : 24
+# FlipFlops/Latches                : 266
+#      FD                          : 111
+#      FDC                         : 2
+#      FDCE                        : 2
+#      FDR                         : 71
+#      FDR_1                       : 2
+#      FDRE                        : 24
+#      FDRS                        : 9
+#      FDRS_1                      : 1
+#      FDRSE                       : 5
+#      FDS                         : 28
+#      FDS_1                       : 4
+#      FDSE                        : 7
+# Others                           : 40
+#      ddr_sdram_32mx16_wrapper_async_fifo_v4_0: 2
+#      IDDR                        : 16
+#      ODDR                        : 22
+=========================================================================
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 4vfx12ff668-10 
+
+ Number of Slices:                     204  out of   5472     3%  
+ Number of Slice Flip Flops:           266  out of  10944     2%  
+ Number of 4 input LUTs:               321  out of  10944     2%  
+ Number of bonded IOBs:                193  out of    320    60%  
+
+
+=========================================================================
+TIMING REPORT
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+-----------------------------------+------------------------+-------+
+Clock Signal                       | Clock buffer(FF name)  | Load  |
+-----------------------------------+------------------------+-------+
+OPB_Clk                            | NONE                   | 276   |
+Clk90_in                           | NONE                   | 6     |
+DDR_Clk90_in                       | NONE                   | 22    |
+-----------------------------------+------------------------+-------+
+INFO:Xst:2169 - HDL ADVISOR - Some clock signals were not automatically buffered by XST with BUFG/BUFR resources. Please use the buffer_type constraint in order to insert these buffers to the clock signals to help prevent skew problems.
+
+Timing Summary:
+---------------
+Speed Grade: -10
+
+   Minimum period: 9.543ns (Maximum Frequency: 104.789MHz)
+   Minimum input arrival time before clock: 5.581ns
+   Maximum output required time after clock: 1.338ns
+   Maximum combinational path delay: 1.493ns
+
+Timing Detail:
+--------------
+All values displayed in nanoseconds (ns)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'OPB_Clk'
+  Clock period: 9.543ns (frequency: 104.789MHz)
+  Total number of paths / destination ports: 11339 / 271
+-------------------------------------------------------------------------
+Delay:               4.771ns (Levels of Logic = 6)
+  Source:            ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0_0 (FF)
+  Destination:       ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/DQS_OE_REG_I1 (FF)
+  Source Clock:      OPB_Clk rising
+  Destination Clock: OPB_Clk falling
+
+  Data Path: ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0_0 to ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/DQS_OE_REG_I1
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FD:C->Q               1   0.360   0.765  ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0_0 (ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0_0)
+     LUT4_L:I0->LO         1   0.195   0.000  ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/_n00221 (ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/_n0022)
+     MUXCY:S->O            1   0.366   0.000  ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I0 (ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/carry_chain<1>)
+     MUXCY:CI->O          27   0.369   1.227  ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I1 (ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/devicesel_s0)
+     LUT4_L:I2->LO         1   0.195   0.000  ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/DQ_oe_cmb27_G (N874)
+     MUXF5:I1->O           1   0.285   0.547  ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/DQ_oe_cmb27 (CHOICE390)
+     LUT4_D:I3->LO         1   0.195   0.000  ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/DQ_oe_cmb36 (N878)
+     FDS_1:D                   0.268          ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/DQS_OE_REG_I1
+    ----------------------------------------
+    Total                      4.771ns (2.234ns logic, 2.538ns route)
+                                       (46.8% logic, 53.2% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'DDR_Clk90_in'
+  Clock period: 2.999ns (frequency: 333.489MHz)
+  Total number of paths / destination ports: 22 / 22
+-------------------------------------------------------------------------
+Delay:               2.999ns (Levels of Logic = 1)
+  Source:            ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/RD_DATAEN_SYNC_REG (FF)
+  Destination:       ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/fifo_wren_gate_1 (FF)
+  Source Clock:      DDR_Clk90_in rising
+  Destination Clock: DDR_Clk90_in rising
+
+  Data Path: ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/RD_DATAEN_SYNC_REG to ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/fifo_wren_gate_1
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q              1   0.360   0.534  ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/RD_DATAEN_SYNC_REG (ddr_sdram_32mx16/DDR_CTRL_I/ddr_read_data_en)
+     INV:I->O              2   0.426   0.552  ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/fifo_wren_gate_1_N01_INV_0 (ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/fifo_wren_gate_1_N0)
+     FDRE:R                    1.127          ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/fifo_wren_gate_1
+    ----------------------------------------
+    Total                      2.999ns (1.913ns logic, 1.086ns route)
+                                       (63.8% logic, 36.2% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'OPB_Clk'
+  Total number of paths / destination ports: 304 / 271
+-------------------------------------------------------------------------
+Offset:              2.241ns (Levels of Logic = 2)
+  Source:            OPB_Rst (PAD)
+  Destination:       ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/sln_dbus_s2_0 (FF)
+  Destination Clock: OPB_Clk rising
+
+  Data Path: OPB_Rst to ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/sln_dbus_s2_0
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     LUT4:I0->O           32   0.195   1.352  ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/_n00201 (ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/_n0020)
+     LUT2_L:I1->LO         1   0.195   0.000  ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/sln_dbus_s2_71 (N773)
+     FD:D                      0.268          ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/sln_dbus_s2_7
+    ----------------------------------------
+    Total                      2.241ns (0.889ns logic, 1.352ns route)
+                                       (39.7% logic, 60.3% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'DDR_Clk90_in'
+  Total number of paths / destination ports: 34 / 34
+-------------------------------------------------------------------------
+Offset:              5.581ns (Levels of Logic = 0)
+  Source:            DDR_DQ_I<15> (PAD)
+  Destination:       ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/RDDATA_V415 (UNKNOWN)
+  Destination Clock: DDR_Clk90_in rising
+
+  Data Path: DDR_DQ_I<15> to ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/RDDATA_V415
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     IDDR:D                    5.581          ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/RDDATA_V415
+    ----------------------------------------
+    Total                      5.581ns (5.581ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'OPB_Clk'
+  Total number of paths / destination ports: 92 / 92
+-------------------------------------------------------------------------
+Offset:              1.267ns (Levels of Logic = 1)
+  Source:            ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/sln_xferack_s2 (FF)
+  Destination:       Sln_xferAck (PAD)
+  Source Clock:      OPB_Clk rising
+
+  Data Path: ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/sln_xferack_s2 to Sln_xferAck
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDR:C->Q              1   0.360   0.712  ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/sln_xferack_s2 (ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/sln_xferack_s2)
+     LUT2:I1->O            0   0.195   0.000  ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/Sln_xferAck1 (Sln_xferAck)
+    ----------------------------------------
+    Total                      1.267ns (0.555ns logic, 0.712ns route)
+                                       (43.8% logic, 56.2% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'Clk90_in'
+  Total number of paths / destination ports: 6 / 6
+-------------------------------------------------------------------------
+Offset:              0.584ns (Levels of Logic = 0)
+  Source:            ddr_sdram_32mx16/DDR_CTRL_I/CLKGEN_I/DDR_CLKN_REG_V4_I0 (UNKNOWN)
+  Destination:       DDR_Clkn<0> (PAD)
+  Source Clock:      Clk90_in rising
+
+  Data Path: ddr_sdram_32mx16/DDR_CTRL_I/CLKGEN_I/DDR_CLKN_REG_V4_I0 to DDR_Clkn<0>
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     ODDR:C->Q             0   0.584   0.000  ddr_sdram_32mx16/DDR_CTRL_I/CLKGEN_I/DDR_CLKN_REG_V4_I0 (DDR_Clkn<0>)
+    ----------------------------------------
+    Total                      0.584ns (0.584ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'DDR_Clk90_in'
+  Total number of paths / destination ports: 4 / 2
+-------------------------------------------------------------------------
+Offset:              1.338ns (Levels of Logic = 1)
+  Source:            ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/RDDQS_REG0 (FF)
+  Destination:       ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_wrapper_V2_ASYNCH_FIFO_I0:wr_en (PAD)
+  Source Clock:      DDR_Clk90_in rising
+
+  Data Path: ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/RDDQS_REG0 to ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_wrapper_V2_ASYNCH_FIFO_I0:wr_en
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDCE:C->Q             2   0.360   0.783  ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/RDDQS_REG0 (ddr_sdram_32mx16/DDR_CTRL_I/ddr_read_dqs<0>)
+     LUT2:I0->O            0   0.195   0.000  ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/_n00241 (ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/_n0024)
+    ddr_sdram_32mx16_wrapper_async_fifo_v4_0:wr_en        0.000          ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_wrapper_V2_ASYNCH_FIFO_I0
+    ----------------------------------------
+    Total                      1.338ns (0.555ns logic, 0.783ns route)
+                                       (41.5% logic, 58.5% route)
+
+=========================================================================
+Timing constraint: Default path analysis
+  Total number of paths / destination ports: 10 / 8
+-------------------------------------------------------------------------
+Delay:               1.493ns (Levels of Logic = 1)
+  Source:            ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_wrapper_V2_ASYNCH_FIFO_I0:empty (PAD)
+  Destination:       ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_wrapper_V2_ASYNCH_FIFO_I0:rd_en (PAD)
+
+  Data Path: ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_wrapper_V2_ASYNCH_FIFO_I0:empty to ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_wrapper_V2_ASYNCH_FIFO_I0:rd_en
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+    ddr_sdram_32mx16_wrapper_async_fifo_v4_0:empty    1   0.000   0.765  ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_wrapper_V2_ASYNCH_FIFO_I0 (ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/_n0030)
+     LUT2:I0->O            1   0.195   0.534  ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/_n00261 (ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/fifo_rden)
+    ddr_sdram_32mx16_wrapper_async_fifo_v4_0:rd_en        0.000          ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_wrapper_V2_ASYNCH_FIFO_I0
+    ----------------------------------------
+    Total                      1.493ns (0.195ns logic, 1.298ns route)
+                                       (13.1% logic, 86.9% route)
+
+=========================================================================
+CPU : 27.20 / 27.36 s | Elapsed : 27.00 / 27.00 s
+ 
+--> 
+
+Total memory usage is 202512 kilobytes
+
+Number of errors   :    0 (   0 filtered)
+Number of warnings :  354 (   0 filtered)
+Number of infos    :    7 (   0 filtered)
+

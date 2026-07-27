@@ -1,0 +1,27 @@
+# Xilinx CORE Generator 6.3.03i; Cores Update # 4
+SELECT Accumulator Spartan3 Xilinx,_Inc. 7.0
+CSET saturate = false
+CSET async_init_value = 0
+CSET create_rpm = false
+CSET clock_enable = true
+CSET output_options = registered
+CSET overflow_output = false
+CSET port_b_constant = false
+CSET port_b_width = 6
+CSET ce_overrides = sync_controls_override_ce
+CSET bypass_sense = active_high
+CSET ce_override_for_bypass = true
+CSET sync_init_value = 0
+CSET operation = add
+CSET port_b_sign = unsigned
+CSET component_name = accumulator_spartan3_7_0_2c941b68774eb9ea
+CSET port_a_feedback_scaling = 0
+CSET asynchronous_settings = none
+CSET bypass = false
+CSET carry_borrow_input = false
+CSET carry_borrow_output = false
+CSET port_b_constant_value = 0
+CSET set_clear_priority = clear_overrides_set
+CSET output_width = 8
+CSET synchronous_settings = clear
+GENERATE

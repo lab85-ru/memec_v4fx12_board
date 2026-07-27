@@ -1,0 +1,461 @@
+Release 7.1i - xst H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+--> 
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Compilation
+  3) HDL Analysis
+  4) HDL Synthesis
+  5) Advanced HDL Synthesis
+     5.1) HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Final Report
+     7.1) Device utilization summary
+     7.2) TIMING REPORT
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input Format                       : MIXED
+Input File Name                    : "fcb_v10_0_wrapper_xst.prj"
+
+---- Target Parameters
+Target Device                      : xc4vfx12ff668-10
+Output File Name                   : "../implementation/fcb_v10_0_wrapper/fcb_v10_0_wrapper.ngc"
+
+---- Source Options
+Top Module Name                    : fcb_v10_0_wrapper
+
+---- Target Options
+Add IO Buffers                     : NO
+
+---- General Options
+Optimization Effort                : 2
+Optimization Goal                  : speed
+RTL Output                         : YES
+Hierarchy Separator                : /
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/fcb_v10_v1_00_a/hdl/vhdl/and_or_mux.vhd" in Library fcb_v10_v1_00_a.
+Entity <and_or_mux> compiled.
+Entity <and_or_mux> (Architecture <IMP>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/fcb_v10_v1_00_a/hdl/vhdl/fcb_v10.vhd" in Library fcb_v10_v1_00_a.
+Entity <fcb_v10> compiled.
+Entity <fcb_v10> (Architecture <IMP>) compiled.
+Compiling vhdl file "C:/workshops/2005/xfest/v4_apu/lab2_solution/synthesis/../hdl/fcb_v10_0_wrapper.vhd" in Library work.
+Entity <fcb_v10_0_wrapper> compiled.
+Entity <fcb_v10_0_wrapper> (Architecture <STRUCTURE>) compiled.
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+Analyzing Entity <fcb_v10_0_wrapper> (Architecture <STRUCTURE>).
+    Set user-defined property "X_CORE_INFO =  fcb_v10_v1_00_a" for unit <fcb_v10_0_wrapper>.
+Instantiating component <fcb_v10> from Library <fcb_v10_v1_00_a>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_CLK> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <SYS_RST> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_RST> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <M_DECODED> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <M_DECUDI> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <M_DECUDIVALID> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <M_ENDIAN> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <M_FLUSH> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <M_INSTRUCTION> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <M_INSTRVALID> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <M_LOADBYTEEN> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <M_LOADDATA> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <M_LOADDVALID> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <M_OPERANDVALID> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <M_RADATA> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <M_RBDATA> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <M_WRITEBACKOK> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <M_XERCA> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_CR> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDCREN> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDFORCEALIGN> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDFORCEBESTEERING> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDFPUOP> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDGPRWRITE> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDLDSTBYTE> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDLDSTDW> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDLDSTHW> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDLDSTQW> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDLDSTWD> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDLOAD> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDPRIVOP> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDRAEN> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDRBEN> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDSTORE> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDTRAPBE> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDTRAPLE> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDUPDATE> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDXERCAEN> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDXEROVEN> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DECODEBUSY> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DONE> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_EXCEPTION> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_EXEBLOCKINGMCO> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_EXECRFIELD> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_EXENONBLOCKINGMCO> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_INSTRACK> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_LOADWAIT> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_RESULT> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_RESULTVALID> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_SLEEPNOTREADY> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_FCM_XERCA> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_XEROV> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DECODED> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DECUDI> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DECUDIVALID> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_ENDIAN> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_FLUSH> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_INSTRUCTION> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_INSTRVALID> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_LOADBYTEEN> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_LOADDATA> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_LOADDVALID> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_OPERANDVALID> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_RADATA> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_RBDATA> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_WRITEBACKOK> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_APU_XERCA> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_ABORTDECODE> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_CR> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDCREN> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDFORCEALIGN> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDFORCEBESTEERING> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDFPUOP> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDGPRWRITE> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDLDSTBYTE> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDLDSTDW> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDLDSTHW> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDLDSTQW> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDLDSTWD> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDLOAD> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDPRIVOP> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDRAEN> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDRBEN> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDSTORE> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDTRAPBE> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDTRAPLE> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDUPDATE> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDXERCAEN> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDXEROVEN> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_DECODEBUSY> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_DONE> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_EXCEPTION> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_EXEBLOCKINGMCO> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_EXECRFIELD> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_EXENONBLOCKINGMCO> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_INSTRACK> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_LOADWAIT> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_RESULT> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_RESULTVALID> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_SLEEPNOTREADY> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_XERCA> in unit <fcb_v10>.
+    Set property "MAX_FANOUT = 8" for signal <Sl_XEROV> in unit <fcb_v10>.
+Entity <fcb_v10_0_wrapper> analyzed. Unit <fcb_v10_0_wrapper> generated.
+
+Analyzing generic Entity <fcb_v10> (Architecture <imp>).
+	C_FCB_NUM_MASTERS = 1
+	C_FCB_NUM_SLAVES = 1
+	C_DATA_WIDTH = 32
+	C_EXT_RESET_HIGH = 1
+    Set property "MAX_FANOUT = 8" for signal <FCB_CLK> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <SYS_RST> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_RST> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <M_DECODED> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <M_DECUDI> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <M_DECUDIVALID> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <M_ENDIAN> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <M_FLUSH> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <M_INSTRUCTION> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <M_INSTRVALID> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <M_LOADBYTEEN> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <M_LOADDATA> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <M_LOADDVALID> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <M_OPERANDVALID> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <M_RADATA> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <M_RBDATA> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <M_WRITEBACKOK> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <M_XERCA> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_CR> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDCREN> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDFORCEALIGN> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDFORCEBESTEERING> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDFPUOP> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDGPRWRITE> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDLDSTBYTE> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDLDSTDW> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDLDSTHW> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDLDSTQW> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDLDSTWD> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDLOAD> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDPRIVOP> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDRAEN> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDRBEN> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDSTORE> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDTRAPBE> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDTRAPLE> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDUPDATE> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDXERCAEN> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDXEROVEN> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_DECODEBUSY> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_DONE> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_EXCEPTION> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_EXEBLOCKINGMCO> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_EXECRFIELD> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_EXENONBLOCKINGMCO> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_INSTRACK> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_LOADWAIT> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_RESULT> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_RESULTVALID> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_SLEEPNOTREADY> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_FCM_XERCA> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_XEROV> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_DECODED> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_DECUDI> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_DECUDIVALID> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_ENDIAN> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_FLUSH> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_INSTRUCTION> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_INSTRVALID> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_LOADBYTEEN> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_LOADDATA> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_LOADDVALID> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_OPERANDVALID> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_RADATA> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_RBDATA> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_WRITEBACKOK> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_APU_XERCA> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_ABORTDECODE> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_CR> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDCREN> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDFORCEALIGN> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDFORCEBESTEERING> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDFPUOP> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDGPRWRITE> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDLDSTBYTE> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDLDSTDW> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDLDSTHW> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDLDSTQW> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDLDSTWD> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDLOAD> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDPRIVOP> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDRAEN> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDRBEN> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDSTORE> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDTRAPBE> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDTRAPLE> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDUPDATE> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDXERCAEN> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_DCDXEROVEN> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_DECODEBUSY> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_DONE> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_EXCEPTION> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_EXEBLOCKINGMCO> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_EXECRFIELD> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_EXENONBLOCKINGMCO> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_INSTRACK> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_LOADWAIT> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_RESULT> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_RESULTVALID> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_SLEEPNOTREADY> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_XERCA> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <Sl_XEROV> in unit <fcb_v10> (previous value was "8").
+    Set property "MAX_FANOUT = 8" for signal <FCB_CR_i>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDCREN_i>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDFORCEALIGN_i>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDFORCEBESTEERING_i>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDFPUOP_i>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDGPRWRITE_i>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDLDSTBYTE_i>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDLDSTDW_i>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDLDSTHW_i>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDLDSTQW_i>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDLDSTWD_i>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDLOAD_i>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDPRIVOP_i>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDRAEN_i>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDRBEN_i>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDSTORE_i>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDTRAPBE_i>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDTRAPLE_i>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDUPDATE_i>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDXERCAEN_i>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_DCDXEROVEN_i>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_EXEBLOCKINGMCO_i>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_EXECRFIELD_i>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_EXENONBLOCKINGMCO_i>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_RESULT_i>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_FCM_XERCA_i>.
+    Set property "MAX_FANOUT = 8" for signal <FCB_XEROV_i>.
+    Set property "MAX_FANOUT = 8" for signal <tmp_instrack>.
+    Set property "MAX_FANOUT = 8" for signal <tmp_decodebusy>.
+    Set property "MAX_FANOUT = 8" for signal <instrack_qualify>.
+    Set property "MAX_FANOUT = 8" for signal <sl_done_n>.
+    Set property "MAX_FANOUT = 8" for signal <resultvalid_qualify>.
+Entity <fcb_v10> analyzed. Unit <fcb_v10> generated.
+
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <fcb_v10>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/fcb_v10_v1_00_a/hdl/vhdl/fcb_v10.vhd".
+WARNING:Xst:647 - Input <FCB_CLK> is never used.
+WARNING:Xst:1780 - Signal <FCB_DCDSTORE_i> is never used or assigned.
+WARNING:Xst:1780 - Signal <FCB_DCDRBEN_i> is never used or assigned.
+WARNING:Xst:1780 - Signal <FCB_DCDFORCEALIGN_i> is never used or assigned.
+WARNING:Xst:1780 - Signal <FCB_DCDLOAD_i> is never used or assigned.
+WARNING:Xst:1780 - Signal <FCB_DCDTRAPLE_i> is never used or assigned.
+WARNING:Xst:1780 - Signal <FCB_DCDUPDATE_i> is never used or assigned.
+WARNING:Xst:646 - Signal <resultvalid_qualify<0>> is assigned but never used.
+WARNING:Xst:1780 - Signal <FCB_DCDPRIVOP_i> is never used or assigned.
+WARNING:Xst:646 - Signal <instrack_qualify<0>> is assigned but never used.
+WARNING:Xst:1780 - Signal <FCB_DCDXERCAEN_i> is never used or assigned.
+WARNING:Xst:1780 - Signal <FCB_DCDLDSTQW_i> is never used or assigned.
+WARNING:Xst:1780 - Signal <FCB_FCM_XERCA_i> is never used or assigned.
+WARNING:Xst:1780 - Signal <sl_done_n> is never used or assigned.
+WARNING:Xst:1780 - Signal <FCB_DCDFORCEBESTEERING_i> is never used or assigned.
+WARNING:Xst:1780 - Signal <FCB_EXECRFIELD_i> is never used or assigned.
+WARNING:Xst:1780 - Signal <FCB_XEROV_i> is never used or assigned.
+WARNING:Xst:1780 - Signal <FCB_DCDLDSTHW_i> is never used or assigned.
+WARNING:Xst:1780 - Signal <FCB_EXEBLOCKINGMCO_i> is never used or assigned.
+WARNING:Xst:1780 - Signal <FCB_DCDXEROVEN_i> is never used or assigned.
+WARNING:Xst:1780 - Signal <FCB_EXENONBLOCKINGMCO_i> is never used or assigned.
+WARNING:Xst:1780 - Signal <FCB_DCDGPRWRITE_i> is never used or assigned.
+WARNING:Xst:1780 - Signal <FCB_DCDFPUOP_i> is never used or assigned.
+WARNING:Xst:1780 - Signal <FCB_DCDTRAPBE_i> is never used or assigned.
+WARNING:Xst:1780 - Signal <FCB_RESULT_i> is never used or assigned.
+WARNING:Xst:1780 - Signal <FCB_DCDRAEN_i> is never used or assigned.
+WARNING:Xst:1780 - Signal <FCB_DCDLDSTWD_i> is never used or assigned.
+WARNING:Xst:1780 - Signal <FCB_CR_i> is never used or assigned.
+WARNING:Xst:1780 - Signal <FCB_DCDLDSTBYTE_i> is never used or assigned.
+WARNING:Xst:1780 - Signal <FCB_DCDLDSTDW_i> is never used or assigned.
+WARNING:Xst:1780 - Signal <FCB_DCDCREN_i> is never used or assigned.
+Unit <fcb_v10> synthesized.
+
+
+Synthesizing Unit <fcb_v10_0_wrapper>.
+    Related source file is "C:/workshops/2005/xfest/v4_apu/lab2_solution/synthesis/../hdl/fcb_v10_0_wrapper.vhd".
+Unit <fcb_v10_0_wrapper> synthesized.
+
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Advanced RAM inference ...
+MAC inference ...
+Advanced multiplier inference ...
+Advanced Registered AddSub inference ...
+DSP optimizations ...
+Dynamic shift register inference ...
+
+=========================================================================
+HDL Synthesis Report
+
+Found no macro
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+Loading device for application Rf_Device from file '4vfx12.nph' in environment c:/Xilinx_71.
+
+Optimizing unit <fcb_v10_0_wrapper> ...
+
+Mapping all equations...
+Building and optimizing final netlist ...
+
+=========================================================================
+*                            Final Report                               *
+=========================================================================
+Final Results
+RTL Top Level Output File Name     : ../implementation/fcb_v10_0_wrapper/fcb_v10_0_wrapper.ngr
+Top Level Output File Name         : ../implementation/fcb_v10_0_wrapper/fcb_v10_0_wrapper.ngc
+Output Format                      : ngc
+Optimization Goal                  : speed
+Keep Hierarchy                     : no
+
+Design Statistics
+# IOs                              : 432
+
+Cell Usage :
+# BELS                             : 1
+#      LUT2                        : 1
+=========================================================================
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 4vfx12ff668-10 
+
+ Number of Slices:                       1  out of   5472     0%  
+ Number of 4 input LUTs:                 1  out of  10944     0%  
+ Number of bonded IOBs:                432  out of    320   135% (*) 
+
+WARNING:Xst:1336 -  (*) More than 100% of Device resources are used
+
+
+=========================================================================
+TIMING REPORT
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+No clock signals found in this design
+
+Timing Summary:
+---------------
+Speed Grade: -10
+
+   Minimum period: No path found
+   Minimum input arrival time before clock: No path found
+   Maximum output required time after clock: No path found
+   Maximum combinational path delay: 0.426ns
+
+Timing Detail:
+--------------
+All values displayed in nanoseconds (ns)
+
+=========================================================================
+Timing constraint: Default path analysis
+  Total number of paths / destination ports: 217 / 216
+-------------------------------------------------------------------------
+Delay:               0.426ns (Levels of Logic = 1)
+  Source:            Sl_DECODEBUSY<0> (PAD)
+  Destination:       FCB_DECODEBUSY (PAD)
+
+  Data Path: Sl_DECODEBUSY<0> to FCB_DECODEBUSY
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     LUT2:I0->O            0   0.195   0.000  fcb_v10_0/FCB_DECODEBUSY1 (FCB_DECODEBUSY)
+    ----------------------------------------
+    Total                      0.426ns (0.426ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+CPU : 10.95 / 11.16 s | Elapsed : 11.00 / 11.00 s
+ 
+--> 
+
+Total memory usage is 179348 kilobytes
+
+Number of errors   :    0 (   0 filtered)
+Number of warnings :   32 (   0 filtered)
+Number of infos    :    0 (   0 filtered)
+

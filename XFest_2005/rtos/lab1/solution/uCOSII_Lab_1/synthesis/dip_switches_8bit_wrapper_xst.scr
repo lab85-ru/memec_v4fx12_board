@@ -1,0 +1,11 @@
+run
+-opt_level 2
+-opt_mode speed
+-ifmt MIXED
+-ifn dip_switches_8bit_wrapper_xst.prj
+-top dip_switches_8bit_wrapper
+-p xc3s1500fg676-4
+-ofn ../implementation/dip_switches_8bit_wrapper/dip_switches_8bit_wrapper.ngc
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /

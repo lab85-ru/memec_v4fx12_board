@@ -1,0 +1,209 @@
+Xilinx Platform Studio (XPS)
+Xilinx EDK 7.1 Build EDK_H.10.4
+
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+At Local date and time: Wed Apr 06 09:01:44 2005
+Command xbash -q -c "cd /cygdrive/c/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/solution/uCOSII_Lab_1/; /usr/bin/make -f system.make program; exit;" Started...
+mb-gcc -O2 RTOS/src/myApp.c RTOS/src/bsp.c C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II/ucos_ii.c C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_dbg.c C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_a.s C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c  -o RTOS/executable.elf \
+   -mno-xl-soft-mul      -g   -I./microblaze_0/include/  -IRTOS/src/   -IUCOS-II -IUCOS-II-Microblaze  -L./microblaze_0/lib/  \
+-xl-mode-executable  \
+  
+mb-size RTOS/executable.elf 
+   text	   data	    bss	    dec	    hex	filename
+  18997	     68	   4520	  23585	   5c21	RTOS/executable.elf
+Done.
+At Local date and time: Wed Apr 06 09:02:08 2005
+Command xbash -q -c "cd /cygdrive/c/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/solution/uCOSII_Lab_1/; /usr/bin/make -f system.make programclean; exit;" Started...
+rm -f RTOS/executable.elf 
+Done.
+At Local date and time: Wed Apr 06 09:02:33 2005
+Command xbash -q -c "cd /cygdrive/c/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/solution/uCOSII_Lab_1/; /usr/bin/make -f system.make program; exit;" Started...
+mb-gcc -O2 RTOS/src/myApp.c RTOS/src/bsp.c C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II/ucos_ii.c C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_dbg.c C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_a.s C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c  -o RTOS/executable.elf \
+   -mno-xl-soft-mul      -g   -I./microblaze_0/include/  -IRTOS/src/   -IUCOS-II -IUCOS-II-Microblaze  -L./microblaze_0/lib/  \
+-xl-mode-executable  \
+-save-temps  
+mb-size RTOS/executable.elf 
+   text	   data	    bss	    dec	    hex	filename
+  18997	     68	   4520	  23585	   5c21	RTOS/executable.elf
+Done.
+At Local date and time: Wed Apr 06 09:06:06 2005
+Command xbash -q -c "cd /cygdrive/c/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/solution/uCOSII_Lab_1/; /usr/bin/make -f system.make programclean; exit;" Started...
+rm -f RTOS/executable.elf 
+Done.
+At Local date and time: Wed Apr 06 09:06:19 2005
+Command xbash -q -c "cd /cygdrive/c/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/solution/uCOSII_Lab_1/; /usr/bin/make -f system.make program; exit;" Started...
+mb-gcc -O2 RTOS/src/myApp.c RTOS/src/bsp.c C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II/ucos_ii.c C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_dbg.c C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_a.s C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c  -o RTOS/executable.elf \
+   -mno-xl-soft-mul        -I./microblaze_0/include/  -IRTOS/src/   -IUCOS-II -IUCOS-II-Microblaze  -L./microblaze_0/lib/  \
+-xl-mode-executable  \
+-save-temps  
+mb-size RTOS/executable.elf 
+   text	   data	    bss	    dec	    hex	filename
+  18997	     68	   4520	  23585	   5c21	RTOS/executable.elf
+Done.
+At Local date and time: Wed Apr 06 09:08:28 2005
+Command xbash -q -c "cd /cygdrive/c/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/solution/uCOSII_Lab_1/; /usr/bin/make -f system.make programclean; exit;" Started...
+rm -f RTOS/executable.elf 
+Done.
+At Local date and time: Wed Apr 06 09:09:21 2005
+Command xbash -q -c "cd /cygdrive/c/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/solution/uCOSII_Lab_1/; /usr/bin/make -f system.make program; exit;" Started...
+mb-gcc -O2 RTOS/src/myApp.c RTOS/src/bsp.c C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_dbg.c C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_a.s C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c  -o RTOS/executable.elf \
+   -mno-xl-soft-mul    -Wl,uCOS-II/micrium.a     -I./microblaze_0/include/  -IRTOS/src/   -IUCOS-II -IUCOS-II-Microblaze  -L./microblaze_0/lib/  \
+-xl-mode-executable  \
+  
+mb-size RTOS/executable.elf 
+   text	   data	    bss	    dec	    hex	filename
+  18997	     68	   4520	  23585	   5c21	RTOS/executable.elf
+Done.
+At Local date and time: Wed Apr 06 09:09:32 2005
+Command xbash -q -c "cd /cygdrive/c/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/solution/uCOSII_Lab_1/; /usr/bin/make -f system.make programclean; exit;" Started...
+rm -f RTOS/executable.elf 
+Done.
+At Local date and time: Wed Apr 06 09:09:56 2005
+Command xbash -q -c "cd /cygdrive/c/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/solution/uCOSII_Lab_1/; /usr/bin/make -f system.make program; exit;" Started...
+mb-gcc -O2 RTOS/src/myApp.c RTOS/src/bsp.c C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_dbg.c C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_a.s C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c  -o RTOS/executable.elf \
+   -mno-xl-soft-mul        -I./microblaze_0/include/  -IRTOS/src/   -IUCOS-II -IUCOS-II-Microblaze  -L./microblaze_0/lib/  \
+-xl-mode-executable  \
+  
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccID69Qe.o: In function `main':
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccID69Qe.o(.text+0x30): undefined reference to `OSInit'
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccID69Qe.o(.text+0x68): undefined reference to `OSTaskCreateExt'
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccID69Qe.o(.text+0x74): undefined reference to `OSStart'
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccID69Qe.o: In function `AppTask':
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccID69Qe.o(.text+0xe8): undefined reference to `OSTaskCreateExt'
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccID69Qe.o(.text+0x10c): undefined reference to `OSTimeDly'
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccCEBYtZ.o: In function `timer_int_handler':
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccCEBYtZ.o(.text+0x4c): undefined reference to `OSTimeTick'
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccwNjTPE.o: In function `OSStartHighRdy':
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccwNjTPE.o(.text+0x78): undefined reference to `OSRunning'
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccwNjTPE.o(.text+0x80): undefined reference to `OSTCBHighRdy'
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccwNjTPE.o: In function `OSCtxSw':
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccwNjTPE.o(.text+0x18c): undefined reference to `OSTCBCur'
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccwNjTPE.o(.text+0x198): undefined reference to `OSPrioHighRdy'
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccwNjTPE.o(.text+0x1a0): undefined reference to `OSPrioCur'
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccwNjTPE.o(.text+0x1a8): undefined reference to `OSTCBHighRdy'
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccwNjTPE.o(.text+0x1b0): undefined reference to `OSTCBCur'
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccwNjTPE.o: In function `OSIntCtxSw':
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccwNjTPE.o(.text+0x26c): undefined reference to `OSPrioHighRdy'
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccwNjTPE.o(.text+0x274): undefined reference to `OSPrioCur'
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccwNjTPE.o(.text+0x27c): undefined reference to `OSTCBHighRdy'
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccwNjTPE.o(.text+0x284): undefined reference to `OSTCBCur'
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccwNjTPE.o: In function `OS_CPU_ISR':
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccwNjTPE.o(.text+0x3c4): undefined reference to `OSIntNesting'
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccwNjTPE.o(.text+0x3d0): undefined reference to `OSTCBCur'
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccwNjTPE.o: In function `OS_CPU_ISR_1':
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccwNjTPE.o(.text+0x3dc): undefined reference to `OSIntNesting'
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccwNjTPE.o(.text+0x3e8): undefined reference to `OSIntNesting'
+/cygdrive/c/DOCUME~1/rwright/LOCALS~1/Temp/ccwNjTPE.o(.text+0x3f8): undefined reference to `OSIntExit'
+collect2: ld returned 1 exit status
+make: *** [RTOS/executable.elf] Error 1
+Done.
+At Local date and time: Wed Apr 06 09:11:04 2005
+Command xbash -q -c "cd /cygdrive/c/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/solution/uCOSII_Lab_1/; /usr/bin/make -f system.make program; exit;" Started...
+mb-gcc -O2 RTOS/src/myApp.c RTOS/src/bsp.c C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_dbg.c C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_a.s C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c  -o RTOS/executable.elf \
+   -mno-xl-soft-mul    -Wl,uCOS-II/micrium.a     -I./microblaze_0/include/  -IRTOS/src/   -IuCOS-II-Microblaze  -L./microblaze_0/lib/  \
+-xl-mode-executable  \
+  
+In file included from RTOS/src/myApp.c:24:
+RTOS/src/includes.h:22:85: ucos_ii.h: No such file or directory
+In file included from RTOS/src/includes.h:23,
+                 from RTOS/src/myApp.c:24:
+RTOS/src/os_cfg.h:118: error: parse error before "OS_FLAGS"
+RTOS/src/os_cfg.h:118: warning: data definition has no type or storage class
+RTOS/src/myApp.c:39: error: parse error before "AppTaskStk"
+RTOS/src/myApp.c:39: warning: data definition has no type or storage class
+RTOS/src/myApp.c:40: error: parse error before "LoadTaskStk"
+RTOS/src/myApp.c:40: warning: data definition has no type or storage class
+RTOS/src/myApp.c: In function `main':
+RTOS/src/myApp.c:65: error: `OS_TASK_OPT_STK_CHK' undeclared (first use in this function)
+RTOS/src/myApp.c:65: error: (Each undeclared identifier is reported only once
+RTOS/src/myApp.c:65: error: for each function it appears in.)
+RTOS/src/myApp.c:65: error: `OS_TASK_OPT_STK_CLR' undeclared (first use in this function)
+RTOS/src/myApp.c: In function `AppTask':
+RTOS/src/myApp.c:106: error: `OS_TASK_OPT_STK_CHK' undeclared (first use in this function)
+RTOS/src/myApp.c:106: error: `OS_TASK_OPT_STK_CLR' undeclared (first use in this function)
+In file included from RTOS/src/bsp.c:26:
+RTOS/src/includes.h:22:85: ucos_ii.h: No such file or directory
+In file included from RTOS/src/includes.h:23,
+                 from RTOS/src/bsp.c:26:
+RTOS/src/os_cfg.h:118: error: parse error before "OS_FLAGS"
+RTOS/src/os_cfg.h:118: warning: data definition has no type or storage class
+RTOS/src/bsp.c: In function `BSP_InitIO':
+RTOS/src/bsp.c:174: error: `INT32U' undeclared (first use in this function)
+RTOS/src/bsp.c:174: error: (Each undeclared identifier is reported only once
+RTOS/src/bsp.c:174: error: for each function it appears in.)
+RTOS/src/bsp.c:174: error: parse error before ')' token
+RTOS/src/bsp.c:175: error: parse error before ')' token
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_dbg.c:16:21: ucos_ii.h: No such file or directory
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_dbg.c:24: error: syntax error before "const"
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_dbg.c:24: error: `OS_DEBUG_EN' undeclared here (not in a function)
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:19:21: ucos_ii.h: No such file or directory
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:198: error: parse error before '*' token
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:198: error: parse error before "OS_STK"
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c: In function `OSTaskStkInit':
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:200: error: `INT32U' undeclared (first use in this function)
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:200: error: (Each undeclared identifier is reported only once
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:200: error: for each function it appears in.)
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:200: error: `pstk' undeclared (first use in this function)
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:203: error: `opt' undeclared (first use in this function)
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:204: error: parse error before ')' token
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:207: error: parse error before numeric constant
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:208: error: parse error before numeric constant
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:209: error: parse error before numeric constant
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:210: error: parse error before numeric constant
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:211: error: parse error before numeric constant
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:212: error: parse error before numeric constant
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:213: error: parse error before numeric constant
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:214: error: parse error before numeric constant
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:215: error: parse error before numeric constant
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:216: error: parse error before numeric constant
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:217: error: parse error before numeric constant
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:218: error: parse error before numeric constant
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:219: error: parse error before numeric constant
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:220: error: parse error before numeric constant
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:221: error: parse error before numeric constant
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:222: error: parse error before "task"
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:223: error: parse error before "task"
+
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:224: error: parse error before "_SDA_BASE_"
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:225: error: parse error before numeric constant
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:226: error: parse error before numeric constant
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:227: error: parse error before numeric constant
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:228: error: parse error before numeric constant
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:229: error: parse error before numeric constant
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:230: error: parse error before numeric constant
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:231: error: parse error before numeric constant
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:232: error: parse error before "p_arg"
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:233: error: parse error before numeric constant
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:234: error: parse error before numeric constant
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:235: error: parse error before "_SDA2_BASE_"
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:236: error: parse error before numeric constant
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:238: error: `OS_STK' undeclared (first use in this function)
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:238: error: parse error before ')' token
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c: In function `OS_CPU_IntHandler':
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:327: error: `XIntc_Config' undeclared (first use in this function)
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:327: error: `CfgPtr' undeclared (first use in this function)
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:328: error: `Xuint32' undeclared (first use in this function)
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:328: error: parse error before "int_status"
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:331: error: `XIntc_VectorTableEntry' undeclared (first use in this function)
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:331: error: `tbl_ptr' undeclared (first use in this function)
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:334: error: `int_mask' undeclared (first use in this function)
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:336: error: `XIntc_ConfigTable' undeclared (first use in this function)
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:336: error: `XPAR_INTC_SINGLE_DEVICE_ID' undeclared (first use in this function)
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:337: error: `int_status' undeclared (first use in this function)
+
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:337: error: `XPAR_INTC_SINGLE_BASEADDR' undeclared (first use in this function)
+C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c:341: error: `XPAR_INTC_MAX_NUM_INTR_INPUTS' undeclared (first use in this function)
+make: *** [RTOS/executable.elf] Error 1
+Done.
+At Local date and time: Wed Apr 06 09:11:29 2005
+Command xbash -q -c "cd /cygdrive/c/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/solution/uCOSII_Lab_1/; /usr/bin/make -f system.make program; exit;" Started...
+mb-gcc -O2 RTOS/src/myApp.c RTOS/src/bsp.c C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_dbg.c C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_a.s C:/Projects_2005/XFest2005/Spring/workshops/2005/xfest/rtos/lab1/uCOSII_Lab_1/uCOS-II-MicroBlaze/os_cpu_c.c  -o RTOS/executable.elf \
+   -mno-xl-soft-mul    -Wl,uCOS-II/micrium.a     -I./microblaze_0/include/  -IRTOS/src/   -IuCOS-II -IuCOS-II-Microblaze  -L./microblaze_0/lib/  \
+-xl-mode-executable  \
+  
+mb-size RTOS/executable.elf 
+   text	   data	    bss	    dec	    hex	filename
+  18997	     68	   4520	  23585	   5c21	RTOS/executable.elf
+Done.
+No changes to be saved in XMP file

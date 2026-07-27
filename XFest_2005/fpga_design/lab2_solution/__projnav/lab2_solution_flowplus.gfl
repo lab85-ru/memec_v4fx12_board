@@ -1,0 +1,6 @@
+# XST flow : Creating project file
+top.prj
+# xst flow : RunXST
+top.prj
+__projnav/top.xst
+./xst

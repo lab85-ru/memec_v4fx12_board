@@ -1,0 +1,25 @@
+# Xilinx CORE Generator 6.3.03i; Cores Update # 4
+SELECT Multiplier Spartan3 Xilinx,_Inc. 7.0
+CSET create_rpm = true
+CSET clock_enable = true
+CSET output_options = Non_Registered
+CSET port_b_width = 12
+CSET nd = false
+CSET multiplier_type = Parallel
+CSET port_a_width = 12
+CSET ce_overrides = SCLR_Overrides_CE
+CSET memory_type = Distributed_Memory
+CSET multiplier_construction = Use_LUTs
+CSET port_a_data = Signed
+CSET rdy = false
+CSET register_input = false
+CSET synchronous_clear = true
+CSET component_name = multiplier_spartan3_7_0_5939b28e5fa10f32
+CSET port_b_data = Signed
+CSET rfd = false
+CSET clk_cycles_per_input = 1
+CSET style = Rectangular_Shape
+CSET pipelined = Maximum
+CSET output_hold_register = false
+CSET output_width = 24
+GENERATE
