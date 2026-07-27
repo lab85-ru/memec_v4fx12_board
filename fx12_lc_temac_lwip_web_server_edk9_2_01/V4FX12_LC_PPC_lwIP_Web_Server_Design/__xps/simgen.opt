@@ -1,0 +1,1 @@
+ -p virtex4 -lang vhdl    -pe ppc405_0 TestApp_Memory/executable.elf -s mti -X g:/Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_PPC_lwIP_Web_Server_Design/V4FX12_LC_PPC_lwIP_Web_Server_Design/ -E g:/Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_PPC_lwIP_Web_Server_Design/V4FX12_LC_PPC_lwIP_Web_Server_Design/

@@ -1,0 +1,12 @@
+run
+-opt_level 2
+-opt_mode speed
+-ifmt mixed
+-ifn "G:\Data\EDK92_Designs\Reference_Design_Center\Avnet_V5LX50_Board\V5LX50_Interrupt_Design_New\pcores\lcd_controller_v1_00_a\devl\synthesis\lcd_controller_xst.prj"
+-top lcd_controller
+-p virtex5
+-ofn "G:\Data\EDK92_Designs\Reference_Design_Center\Avnet_V5LX50_Board\V5LX50_Interrupt_Design_New\pcores\lcd_controller_v1_00_a\devl\synthesis\lcd_controller_xst.ngc"
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /
+-work_lib lcd_controller_v1_00_a

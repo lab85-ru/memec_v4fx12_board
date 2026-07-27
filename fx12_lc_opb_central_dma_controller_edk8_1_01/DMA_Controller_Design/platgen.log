@@ -1,0 +1,304 @@
+Release 8.1.01i - platgen EDK_I.19.5
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+Command Line: platgen -p xc4vfx12ff668-10 -lang vhdl -st xst system.mhs 
+
+Parse system.mhs ...
+
+Read MPD definitions ...
+Sourcing tcl file
+C:/EDK_81/hw/XilinxProcessorIPLib/pcores/ppc405_virtex4_v1_01_a/data/ppc405_virt
+ex4_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK_81/hw/XilinxProcessorIPLib/pcores/jtagppc_cntlr_v2_00_a/data/jtagppc_cntl
+r_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK_81/hw/XilinxProcessorIPLib/pcores/plb_v34_v1_02_a/data/plb_v34_v2_1_0.tcl
+...
+Sourcing tcl file
+C:/EDK_81/hw/XilinxProcessorIPLib/pcores/plb2opb_bridge_v1_01_a/data/plb2opb_bri
+dge_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK_81/hw/XilinxProcessorIPLib/pcores/opb2plb_bridge_v1_00_c/data/opb2plb_bri
+dge_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK_81/hw/XilinxProcessorIPLib/pcores/opb_ddr_v2_00_b/data/opb_ddr_v2_1_0.tcl
+...
+Sourcing tcl file
+C:/EDK_81/hw/XilinxProcessorIPLib/pcores/plb_bram_if_cntlr_v1_00_b/data/plb_bram
+_if_cntlr_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK_81/hw/XilinxProcessorIPLib/pcores/dcm_module_v1_00_a/data/dcm_module_v2_1
+_0.tcl ...
+
+Overriding IP level properties ...
+jtagppc_cntlr (jtagppc_0) -
+C:\EDK_81\hw\XilinxProcessorIPLib\pcores\jtagppc_cntlr_v2_00_a\data\jtagppc_cntl
+r_v2_1_0.mpd line 36 - tool overriding c_device value X2VP4 to 4vfx12
+plb2opb_bridge (plb2opb) -
+C:\EDK_81\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_01_a\data\plb2opb_bri
+dge_v2_1_0.mpd line 39 - tool overriding c_family value virtex2p to virtex4
+opb2plb_bridge (ppc_opb2plb) -
+C:\EDK_81\hw\XilinxProcessorIPLib\pcores\opb2plb_bridge_v1_00_c\data\opb2plb_bri
+dge_v2_1_0.mpd line 45 - tool overriding c_family value virtex2p to virtex4
+opb_gpio (leds_4bit) -
+C:\EDK_81\hw\XilinxProcessorIPLib\pcores\opb_gpio_v3_01_b\data\opb_gpio_v2_1_0.m
+pd line 41 - tool overriding c_family value virtex2 to virtex4
+opb_ddr (ddr_sdram_32mx16) -
+C:\EDK_81\hw\XilinxProcessorIPLib\pcores\opb_ddr_v2_00_b\data\opb_ddr_v2_1_0.mpd
+line 45 - tool overriding c_family value virtex2 to virtex4
+bram_block (plb_bram_if_cntlr_1_bram) -
+C:\EDK_81\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd line 42 - tool overriding c_family value virtex2 to virtex4
+dcm_module (dcm_0) -
+C:\EDK_81\hw\XilinxProcessorIPLib\pcores\dcm_module_v1_00_a\data\dcm_module_v2_1
+_0.mpd line 60 - tool overriding c_family value virtex2 to virtex4
+dcm_module (dcm_1) -
+C:\EDK_81\hw\XilinxProcessorIPLib\pcores\dcm_module_v1_00_a\data\dcm_module_v2_1
+_0.mpd line 60 - tool overriding c_family value virtex2 to virtex4
+dcm_module (dcm_2) -
+C:\EDK_81\hw\XilinxProcessorIPLib\pcores\dcm_module_v1_00_a\data\dcm_module_v2_1
+_0.mpd line 60 - tool overriding c_family value virtex2 to virtex4
+bram_block (bram_2) -
+C:\EDK_81\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd line 42 - tool overriding c_family value virtex2 to virtex4
+
+Performing IP level DRCs on properties...
+
+Running DRC Tcl procedures for OPTION IPLEVEL_DRC_PROC...
+Sourcing tcl file
+C:/EDK_81/hw/XilinxProcessorIPLib/pcores/bram_if_cntlr_v1_00_b/data/bram_if_cntl
+r_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK_81/hw/XilinxProcessorIPLib/pcores/bram_if_cntlr_v1_00_b/data/bram_if_cntl
+r_v2_1_0.tcl ...
+Address Map for Processor ppc405_0
+  (0x00000000-0x03ffffff) DDR_SDRAM_32Mx16	plb->plb2opb->opb
+  (0x40000000-0x4000ffff) LEDs_4Bit	plb->plb2opb->opb
+  (0x40600000-0x4060ffff) RS232	plb->plb2opb->opb
+  (0x50000200-0x500002ff) ppc_dma	plb->plb2opb->opb
+  (0x90000000-0x90003fff) plb_bram_if_cntlr_2	plb
+  (0xffffc000-0xffffffff) plb_bram_if_cntlr_1	plb
+
+Check platform configuration ...
+plb_v34 (plb) -
+G:\Data\EDK81_Designs\Reference_Design_Center\Memec_FX12_Board\V4FX12_LC_OPB_Cen
+tral_DMA_Controller_Design\DMA_Controller_Design\system.mhs line 65 - 3
+master(s) : 3 slave(s)
+opb_v20 (opb) -
+G:\Data\EDK81_Designs\Reference_Design_Center\Memec_FX12_Board\V4FX12_LC_OPB_Cen
+tral_DMA_Controller_Design\DMA_Controller_Design\system.mhs line 74 - 2
+master(s) : 5 slave(s)
+
+Check port drivers...
+
+Check platform address map ...
+
+Overriding system level properties ...
+plb_v34 (plb) -
+C:\EDK_81\hw\XilinxProcessorIPLib\pcores\plb_v34_v1_02_a\data\plb_v34_v2_1_0.mpd
+line 42 - tool overriding c_plb_num_masters value 4 to 3
+plb_v34 (plb) -
+C:\EDK_81\hw\XilinxProcessorIPLib\pcores\plb_v34_v1_02_a\data\plb_v34_v2_1_0.mpd
+line 43 - tool overriding c_plb_num_slaves value 4 to 3
+opb_v20 (opb) -
+C:\EDK_81\hw\XilinxProcessorIPLib\pcores\opb_v20_v1_10_c\data\opb_v20_v2_1_0.mpd
+line 39 - tool overriding c_num_masters value 4 to 2
+opb_v20 (opb) -
+C:\EDK_81\hw\XilinxProcessorIPLib\pcores\opb_v20_v1_10_c\data\opb_v20_v2_1_0.mpd
+line 40 - tool overriding c_num_slaves value 4 to 5
+plb2opb_bridge (plb2opb) -
+C:\EDK_81\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_01_a\data\plb2opb_bri
+dge_v2_1_0.mpd line 51 - tool overriding c_plb_num_masters value 4 to 3
+plb2opb_bridge (plb2opb) -
+C:\EDK_81\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_01_a\data\plb2opb_bri
+dge_v2_1_0.mpd line 52 - tool overriding c_plb_mid_width value 4 to 2
+plb_bram_if_cntlr (plb_bram_if_cntlr_1) -
+C:\EDK_81\hw\XilinxProcessorIPLib\pcores\plb_bram_if_cntlr_v1_00_b\data\plb_bram
+_if_cntlr_v2_1_0.mpd line 43 - tool overriding c_num_masters value 8 to 3
+plb_bram_if_cntlr (plb_bram_if_cntlr_1) -
+C:\EDK_81\hw\XilinxProcessorIPLib\pcores\plb_bram_if_cntlr_v1_00_b\data\plb_bram
+_if_cntlr_v2_1_0.mpd line 50 - tool overriding c_plb_mid_width value 3 to 2
+bram_block (plb_bram_if_cntlr_1_bram) -
+C:\EDK_81\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd line 38 - tool overriding c_memsize value 2048 to 0x4000
+bram_block (plb_bram_if_cntlr_1_bram) -
+C:\EDK_81\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd line 39 - tool overriding c_port_dwidth value 32 to 64
+bram_block (plb_bram_if_cntlr_1_bram) -
+C:\EDK_81\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd line 41 - tool overriding c_num_we value 4 to 8
+plb_bram_if_cntlr (plb_bram_if_cntlr_2) -
+C:\EDK_81\hw\XilinxProcessorIPLib\pcores\plb_bram_if_cntlr_v1_00_b\data\plb_bram
+_if_cntlr_v2_1_0.mpd line 43 - tool overriding c_num_masters value 8 to 3
+plb_bram_if_cntlr (plb_bram_if_cntlr_2) -
+C:\EDK_81\hw\XilinxProcessorIPLib\pcores\plb_bram_if_cntlr_v1_00_b\data\plb_bram
+_if_cntlr_v2_1_0.mpd line 50 - tool overriding c_plb_mid_width value 3 to 2
+bram_block (bram_2) -
+C:\EDK_81\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd line 38 - tool overriding c_memsize value 2048 to 0x4000
+bram_block (bram_2) -
+C:\EDK_81\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd line 39 - tool overriding c_port_dwidth value 32 to 64
+bram_block (bram_2) -
+C:\EDK_81\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd line 41 - tool overriding c_num_we value 4 to 8
+
+Running DRC Tcl procedures for OPTION SYSLEVEL_DRC_PROC...
+Sourcing tcl file
+C:/EDK_81/hw/XilinxProcessorIPLib/pcores/ddr_v2_00_b/data/ddr_v2_1_0.tcl ...
+
+Performing System level DRCs on properties...
+
+Running UPDATE Tcl procedures for OPTION PLATGEN_SYSLEVEL_UPDATE_PROC...
+Sourcing tcl file
+C:/EDK_81/hw/XilinxProcessorIPLib/pcores/ddr_v2_00_b/data/ddr_v2_1_0.tcl ...
+
+Modify defaults ...
+
+Processing licensed instances ...
+Completion time: 0.00 seconds
+
+Creating hardware output directories ...
+
+Managing hardware (BBD-specified) netlist files ...
+
+Managing cache ...
+ppc405_virtex4 (ppc405_0) -
+G:\Data\EDK81_Designs\Reference_Design_Center\Memec_FX12_Board\V4FX12_LC_OPB_Cen
+tral_DMA_Controller_Design\DMA_Controller_Design\system.mhs:27 - Copying cache
+implementation netlist
+jtagppc_cntlr (jtagppc_0) -
+G:\Data\EDK81_Designs\Reference_Design_Center\Memec_FX12_Board\V4FX12_LC_OPB_Cen
+tral_DMA_Controller_Design\DMA_Controller_Design\system.mhs:43 - Copying cache
+implementation netlist
+proc_sys_reset (reset_block) -
+G:\Data\EDK81_Designs\Reference_Design_Center\Memec_FX12_Board\V4FX12_LC_OPB_Cen
+tral_DMA_Controller_Design\DMA_Controller_Design\system.mhs:49 - Copying cache
+implementation netlist
+plb_v34 (plb) -
+G:\Data\EDK81_Designs\Reference_Design_Center\Memec_FX12_Board\V4FX12_LC_OPB_Cen
+tral_DMA_Controller_Design\DMA_Controller_Design\system.mhs:65 - Copying cache
+implementation netlist
+opb_v20 (opb) -
+G:\Data\EDK81_Designs\Reference_Design_Center\Memec_FX12_Board\V4FX12_LC_OPB_Cen
+tral_DMA_Controller_Design\DMA_Controller_Design\system.mhs:74 - Copying cache
+implementation netlist
+plb2opb_bridge (plb2opb) -
+G:\Data\EDK81_Designs\Reference_Design_Center\Memec_FX12_Board\V4FX12_LC_OPB_Cen
+tral_DMA_Controller_Design\DMA_Controller_Design\system.mhs:82 - Copying cache
+implementation netlist
+opb2plb_bridge (ppc_opb2plb) -
+G:\Data\EDK81_Designs\Reference_Design_Center\Memec_FX12_Board\V4FX12_LC_OPB_Cen
+tral_DMA_Controller_Design\DMA_Controller_Design\system.mhs:96 - Copying cache
+implementation netlist
+opb_gpio (leds_4bit) -
+G:\Data\EDK81_Designs\Reference_Design_Center\Memec_FX12_Board\V4FX12_LC_OPB_Cen
+tral_DMA_Controller_Design\DMA_Controller_Design\system.mhs:125 - Copying cache
+implementation netlist
+opb_ddr (ddr_sdram_32mx16) -
+G:\Data\EDK81_Designs\Reference_Design_Center\Memec_FX12_Board\V4FX12_LC_OPB_Cen
+tral_DMA_Controller_Design\DMA_Controller_Design\system.mhs:139 - Copying cache
+implementation netlist
+plb_bram_if_cntlr (plb_bram_if_cntlr_1) -
+G:\Data\EDK81_Designs\Reference_Design_Center\Memec_FX12_Board\V4FX12_LC_OPB_Cen
+tral_DMA_Controller_Design\DMA_Controller_Design\system.mhs:183 - Copying cache
+implementation netlist
+bram_block (plb_bram_if_cntlr_1_bram) -
+G:\Data\EDK81_Designs\Reference_Design_Center\Memec_FX12_Board\V4FX12_LC_OPB_Cen
+tral_DMA_Controller_Design\DMA_Controller_Design\system.mhs:194 - Copying cache
+implementation netlist
+util_vector_logic (sysclk_inv) -
+G:\Data\EDK81_Designs\Reference_Design_Center\Memec_FX12_Board\V4FX12_LC_OPB_Cen
+tral_DMA_Controller_Design\DMA_Controller_Design\system.mhs:200 - Copying cache
+implementation netlist
+util_vector_logic (clk90_inv) -
+G:\Data\EDK81_Designs\Reference_Design_Center\Memec_FX12_Board\V4FX12_LC_OPB_Cen
+tral_DMA_Controller_Design\DMA_Controller_Design\system.mhs:209 - Copying cache
+implementation netlist
+util_vector_logic (ddr_clk90_inv) -
+G:\Data\EDK81_Designs\Reference_Design_Center\Memec_FX12_Board\V4FX12_LC_OPB_Cen
+tral_DMA_Controller_Design\DMA_Controller_Design\system.mhs:218 - Copying cache
+implementation netlist
+dcm_module (dcm_0) -
+G:\Data\EDK81_Designs\Reference_Design_Center\Memec_FX12_Board\V4FX12_LC_OPB_Cen
+tral_DMA_Controller_Design\DMA_Controller_Design\system.mhs:227 - Copying cache
+implementation netlist
+dcm_module (dcm_1) -
+G:\Data\EDK81_Designs\Reference_Design_Center\Memec_FX12_Board\V4FX12_LC_OPB_Cen
+tral_DMA_Controller_Design\DMA_Controller_Design\system.mhs:245 - Copying cache
+implementation netlist
+dcm_module (dcm_2) -
+G:\Data\EDK81_Designs\Reference_Design_Center\Memec_FX12_Board\V4FX12_LC_OPB_Cen
+tral_DMA_Controller_Design\DMA_Controller_Design\system.mhs:261 - Copying cache
+implementation netlist
+plb_bram_if_cntlr (plb_bram_if_cntlr_2) -
+G:\Data\EDK81_Designs\Reference_Design_Center\Memec_FX12_Board\V4FX12_LC_OPB_Cen
+tral_DMA_Controller_Design\DMA_Controller_Design\system.mhs:277 - Copying cache
+implementation netlist
+bram_block (bram_2) -
+G:\Data\EDK81_Designs\Reference_Design_Center\Memec_FX12_Board\V4FX12_LC_OPB_Cen
+tral_DMA_Controller_Design\DMA_Controller_Design\system.mhs:288 - Copying cache
+implementation netlist
+opb_central_dma (ppc_dma) -
+G:\Data\EDK81_Designs\Reference_Design_Center\Memec_FX12_Board\V4FX12_LC_OPB_Cen
+tral_DMA_Controller_Design\DMA_Controller_Design\system.mhs:294 - Copying cache
+implementation netlist
+
+Elaborating instances ...
+bram_block (plb_bram_if_cntlr_1_bram) -
+G:\Data\EDK81_Designs\Reference_Design_Center\Memec_FX12_Board\V4FX12_LC_OPB_Cen
+tral_DMA_Controller_Design\DMA_Controller_Design\system.mhs:194 - elaborating IP
+bram_block (bram_2) -
+G:\Data\EDK81_Designs\Reference_Design_Center\Memec_FX12_Board\V4FX12_LC_OPB_Cen
+tral_DMA_Controller_Design\DMA_Controller_Design\system.mhs:288 - elaborating IP
+
+Writing HDL for elaborated instances ...
+
+Inserting wrapper level ...
+Completion time: 1.00 seconds
+
+Constructing platform-level signal connectivity ...
+Completion time: 0.00 seconds
+
+Writing (top-level) BMM ...
+Writing BMM -
+G:\Data\EDK81_Designs\Reference_Design_Center\Memec_FX12_Board\V4FX12_LC_OPB_Cen
+tral_DMA_Controller_Design\DMA_Controller_Design\implementation\system.bmm
+
+Writing (top-level and wrappers) HDL ...
+
+Generating synthesis project file ...
+
+Running XST synthesis ...
+INFO:MDT - The following instances are synthesized with XST. The MPD option
+   IMP_NETLIST=TRUE indicates that a NGC file is to be produced using XST
+   synthesis. IMP_NETLIST=FALSE (default) instances are not synthesized.
+rs232_wrapper (rs232) -
+G:\Data\EDK81_Designs\Reference_Design_Center\Memec_FX12_Board\V4FX12_LC_OPB_Cen
+tral_DMA_Controller_Design\DMA_Controller_Design\system.mhs:109 - Running XST
+synthesis
+
+Running NGCBUILD ...
+
+Rebuilding cache ...
+Total run time: 22.00 seconds
+13.00 seconds
+HDL ...
+
+Generating synthesis project file ...
+
+Running XST synthesis ...
+INFO:MDT - The following instances are synthesized with XST. The MPD option
+   IMP_NETLIST=TRUE indicates that a NGC file is to be produced using XST
+   synthesis. IMP_NETLIST=FALSE (default) instances are not synthesized.
+dcm_2_wrapper (dcm_2) -
+G:\Data\EDK81_Designs\Reference_Design_Center\Memec_FX12_Board\V4FX12_LC_OPB_Cen
+tral_DMA_Controller_Design\DMA_Controller_Design\system.mhs:262 - Running XST
+synthesis
+
+Running NGCBUILD ...
+
+Rebuilding cache ...
+Total run time: 37.00 seconds
+n time: 391.00 seconds

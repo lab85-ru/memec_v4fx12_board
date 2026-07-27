@@ -1,0 +1,81 @@
+(ExpressProject ""
+  (ProjectVersion "19981106")
+  (ProjectType "PCB")
+  (Folder "Design Resources"
+    (Folder "Library")
+    (File ".\adc_p160.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (NoModify))
+  (Folder "Outputs")
+  (Folder "Referenced Projects")
+  (GlobalState
+    (FileView
+      (Path "Design Resources"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -23 0 200 0 599"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -23 154 1126 154 780")
+        (Scroll "0 0")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path "C:\DEVEL\SCHEMAT\ADCP160\ADC_P160.DSN")
+      (Schematic "ADC P160")
+      (Page "2-POWER"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -23 176 1148 176 802")
+        (Scroll "271 607")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path "C:\DEVEL\SCHEMAT\ADCP160\ADC_P160.DSN")
+      (Schematic "ADC P160")
+      (Page "3-ANALOG INPUT"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -23 198 1170 198 824")
+        (Scroll "941 570")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path "C:\DEVEL\SCHEMAT\ADCP160\ADC_P160.DSN")
+      (Schematic "ADC P160")
+      (Page "4-ADC"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 2 3 -1 -1 -4 -23 110 1082 110 736")
+        (Scroll "0 0")
+        (Zoom "56")
+        (Occurrence "/"))
+      (Path "C:\DEVEL\SCHEMAT\ADCP160\ADC_P160.DSN")
+      (Schematic "ADC P160")
+      (Page "5-P160"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -23 132 1104 132 758")
+        (Scroll "941 0")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path "C:\DEVEL\SCHEMAT\ADCP160\ADC_P160.DSN")
+      (Schematic "ADC P160")
+      (Page "6-DIGITAL I/O"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -23 154 1126 154 780")
+        (Scroll "941 607")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path "C:\DEVEL\SCHEMAT\ADCP160\ADC_P160.DSN")
+      (Schematic "ADC P160")
+      (Page "1-TITLE"))))

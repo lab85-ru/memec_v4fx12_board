@@ -1,0 +1,20 @@
+ppc405_0
+XILKERNEL_DEMO_SOURCES = /cygdrive/g/Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_PPC_XMK_Design/V4FX12_LC_PPC_XMK/xilkernel_demo/src/timertest.c /cygdrive/g/Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_PPC_XMK_Design/V4FX12_LC_PPC_XMK/xilkernel_demo/src/clock.c /cygdrive/g/Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_PPC_XMK_Design/V4FX12_LC_PPC_XMK/xilkernel_demo/src/llist.c /cygdrive/g/Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_PPC_XMK_Design/V4FX12_LC_PPC_XMK/xilkernel_demo/src/mutexdemo.c /cygdrive/g/Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_PPC_XMK_Design/V4FX12_LC_PPC_XMK/xilkernel_demo/src/prio.c /cygdrive/g/Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_PPC_XMK_Design/V4FX12_LC_PPC_XMK/xilkernel_demo/src/prodcon.c /cygdrive/g/Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_PPC_XMK_Design/V4FX12_LC_PPC_XMK/xilkernel_demo/src/sem.c /cygdrive/g/Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_PPC_XMK_Design/V4FX12_LC_PPC_XMK/xilkernel_demo/src/shell.c /cygdrive/g/Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_PPC_XMK_Design/V4FX12_LC_PPC_XMK/xilkernel_demo/src/standby.c /cygdrive/g/Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_PPC_XMK_Design/V4FX12_LC_PPC_XMK/xilkernel_demo/src/tictac.c 
+XILKERNEL_DEMO_HEADERS = 
+XILKERNEL_DEMO_CC = powerpc-eabi-gcc
+XILKERNEL_DEMO_CC_SIZE = powerpc-eabi-size
+XILKERNEL_DEMO_CC_OPT = -O2
+XILKERNEL_DEMO_CFLAGS = 
+XILKERNEL_DEMO_CC_SEARCH = # -B
+XILKERNEL_DEMO_LIBPATH = -L./ppc405_0/lib/ # -L
+XILKERNEL_DEMO_INCLUDES = -I./ppc405_0/include/ # -I
+XILKERNEL_DEMO_LFLAGS =   -lxilkernel 
+XILKERNEL_DEMO_LINKER_SCRIPT = /cygdrive/g/Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_PPC_XMK_Design/V4FX12_LC_PPC_XMK/xilkernel_demo/xilkernel_demo_linker_script.ld
+XILKERNEL_DEMO_CC_DEBUG_FLAG =  -g 
+XILKERNEL_DEMO_CC_PROFILE_FLAG = # -pg
+XILKERNEL_DEMO_CC_GLOBPTR_FLAG= # -msdata=eabi
+XILKERNEL_DEMO_CC_INFERRED_FLAGS= 
+XILKERNEL_DEMO_CC_START_ADDR_FLAG=  #  # -Wl,-defsym -Wl,_START_ADDR=
+XILKERNEL_DEMO_CC_STACK_SIZE_FLAG=  #  # -Wl,-defsym -Wl,_STACK_SIZE=
+XILKERNEL_DEMO_CC_HEAP_SIZE_FLAG=  #  # -Wl,-defsym -Wl,_HEAP_SIZE=
+                  $(XILKERNEL_DEMO_CC_INFERRED_FLAGS)  \

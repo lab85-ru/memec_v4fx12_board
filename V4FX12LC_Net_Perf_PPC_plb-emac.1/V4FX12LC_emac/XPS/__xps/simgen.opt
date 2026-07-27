@@ -1,0 +1,1 @@
+ -p virtex4 -lang vhdl    -pe ppc405_0 TestApp_Memory/executable.elf -s mti -X C:/Projects_2007/TCPIP/EDK9.1.02/PPC/Basic/V4FX12LC_emac/XPS/ -E C:/Projects_2007/TCPIP/EDK9.1.02/PPC/Basic/V4FX12LC_emac/XPS/

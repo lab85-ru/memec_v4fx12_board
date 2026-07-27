@@ -1,0 +1,20 @@
+ppc405_0
+TXTEST_SOURCES = TxTest/src/TxTest_Main.c TxTest/src/TxTest.c 
+TXTEST_HEADERS = TxTest/src/TxTest.h 
+TXTEST_CC = powerpc-eabi-gcc
+TXTEST_CC_SIZE = powerpc-eabi-size
+TXTEST_CC_OPT = -O2
+TXTEST_CFLAGS = 
+TXTEST_CC_SEARCH = # -B
+TXTEST_LIBPATH = -L./ppc405_0/lib/ # -L
+TXTEST_INCLUDES = -I./ppc405_0/include/  -ITxTest/src/ # -I
+TXTEST_LFLAGS =   -llwip4 
+TXTEST_LINKER_SCRIPT = 
+TXTEST_CC_DEBUG_FLAG =  -g 
+TXTEST_CC_PROFILE_FLAG = # -pg
+TXTEST_CC_GLOBPTR_FLAG= # -msdata=eabi
+TXTEST_CC_INFERRED_FLAGS= 
+TXTEST_CC_START_ADDR_FLAG= -Wl,-defsym -Wl,_START_ADDR=0x0
+TXTEST_CC_STACK_SIZE_FLAG=  # -Wl,-defsym -Wl,_STACK_SIZE=
+TXTEST_CC_HEAP_SIZE_FLAG=  # -Wl,-defsym -Wl,_HEAP_SIZE=
+                  $(TXTEST_CC_INFERRED_FLAGS)  \

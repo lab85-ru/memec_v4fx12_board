@@ -1,0 +1,236 @@
+(ExpressProject "MAGDSP2"
+  (ProjectVersion "19981106")
+  (ProjectType "PCB")
+  (Folder "Design Resources"
+    (Folder "Library"
+      (File "..\magnevu.olb"
+        (Type "Schematic Library")))
+    (NoModify)
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (File ".\magv2p.dsn"
+      (Type "Schematic Design"))
+    (Board_sim_option "VHDL_flow"))
+  (Folder "Outputs")
+  (Folder "Referenced Projects")
+  (LastUsedLibraryBrowseDirectory "C:\Cadence\PSD_14.2\tools\capture\library")
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources" ".\magv2p.dsn")
+      (Path "Design Resources" ".\magv2p.dsn" "SCHEMATIC1")
+      (Path "Design Resources" "Library")
+      (Select "Design Resources" ".\magv2p.dsn"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 2 3 -1 -1 -4 -23 7 258 0 593"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 640 597 -4 -23 66 892 66 493")
+        (Scroll "4 581")
+        (Zoom "78")
+        (Occurrence "/"))
+      (Path "C:\MAGNEVU\SCHEMATICS\MAGV2P.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "11-FPGA POWER"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -23 88 914 88 515")
+        (Scroll "432 37")
+        (Zoom "78")
+        (Occurrence "/"))
+      (Path "C:\MAGNEVU\SCHEMATICS\MAGV2P.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "03-FLASH MEMORY"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -23 110 936 110 537")
+        (Scroll "73 271")
+        (Zoom "78")
+        (Occurrence "/"))
+      (Path "C:\MAGNEVU\SCHEMATICS\MAGV2P.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "04-SDRAM"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -23 109 935 182 609")
+        (Scroll "0 0")
+        (Zoom "39")
+        (Occurrence "/"))
+      (Path "C:\MAGNEVU\SCHEMATICS\MAGV2P.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "02-POWER"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 160 597 -4 -23 66 892 66 493")
+        (Scroll "713 171")
+        (Zoom "78")
+        (Occurrence "/"))
+      (Path "C:\MAGNEVU\SCHEMATICS\MAGV2P.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "05-ETHERNET PHY"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 320 597 -4 -23 152 978 167 594")
+        (Scroll "0 66")
+        (Zoom "78")
+        (Occurrence "/"))
+      (Path "C:\MAGNEVU\SCHEMATICS\MAGV2P.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "06-ANALOG INPUT"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 480 597 -4 -23 44 870 44 471")
+        (Scroll "713 46")
+        (Zoom "78")
+        (Occurrence "/"))
+      (Path "C:\MAGNEVU\SCHEMATICS\MAGV2P.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "07-ADC"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -23 154 980 154 581")
+        (Scroll "713 433")
+        (Zoom "78")
+        (Occurrence "/"))
+      (Path "C:\MAGNEVU\SCHEMATICS\MAGV2P.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "08-DIGITAL IO"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 0 597 -4 -23 22 848 22 449")
+        (Scroll "222 139")
+        (Zoom "78")
+        (Occurrence "/"))
+      (Path "C:\MAGNEVU\SCHEMATICS\MAGV2P.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "09-SYSTEM ACE IO"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -23 22 848 22 449")
+        (Scroll "0 0")
+        (Zoom "39")
+        (Occurrence "/"))
+      (Path "C:\MAGNEVU\SCHEMATICS\MAGV2P.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "01-MISC"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -23 110 936 110 537")
+        (Scroll "383 179")
+        (Zoom "78")
+        (Occurrence "/"))
+      (Path "C:\MAGNEVU\SCHEMATICS\MAGV2P.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "10-FPGA CONFIG")))
+  (PartMRUSelector
+    (OFFPAGELEFT-L
+      (LibraryName "C:\CADENCE\PSD_14.2\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (OFFPAGELEFT-R
+      (LibraryName "C:\CADENCE\PSD_14.2\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    ("CAPACITOR VAR"
+      (FullPartName "CAPACITOR VAR.Normal")
+      (LibraryName "T:\ISODB\ORCAD\LABSDB.OLB")
+      (DeviceIndex "0"))
+    (POT_R_S
+      (FullPartName "POT_R_S.Normal")
+      (LibraryName "C:\CADENCE\PSD_14.2\TOOLS\CAPTURE\LIBRARY\DISCRETE.OLB")
+      (DeviceIndex "0"))
+    ("SMA CONN"
+      (FullPartName "SMA CONN.Normal")
+      (LibraryName "T:\ISODB\ORCAD\LABSDB.OLB")
+      (DeviceIndex "0"))
+    (LP3962
+      (FullPartName "LP3962.Normal")
+      (LibraryName "C:\MAGNEVU\SCHEMATICS\MAGNEVU.OLB")
+      (DeviceIndex "0"))
+    (TPS768XX
+      (FullPartName "TPS768XX.Normal")
+      (LibraryName "C:\MAGNEVU\SCHEMATICS\MAGNEVU.OLB")
+      (DeviceIndex "0"))
+    (TRANSFORMER
+      (FullPartName "TRANSFORMER.Normal")
+      (LibraryName "T:\ISODB\ORCAD\LABSDB.OLB")
+      (DeviceIndex "0"))
+    ("DIODE ZENER_TVS"
+      (FullPartName "DIODE ZENER_TVS.Normal")
+      (LibraryName "T:\ISODB\ORCAD\LABSDB.OLB")
+      (DeviceIndex "0"))
+    (diode_TVS
+      (FullPartName "diode_TVS.Normal")
+      (LibraryName "T:\ISODB\ORCAD\LABSDB.OLB")
+      (DeviceIndex "0"))
+    (TRANSORB
+      (FullPartName "TRANSORB.Normal")
+      (LibraryName "T:\ISODB\ORCAD\LABSDB.OLB")
+      (DeviceIndex "0"))
+    ("DIODE ZENER1"
+      (FullPartName "DIODE ZENER1.Normal")
+      (LibraryName "T:\ISODB\ORCAD\LABSDB.OLB")
+      (DeviceIndex "0"))
+    (VR_TO263_3
+      (FullPartName "VR_TO263_3.Normal")
+      (LibraryName "T:\ORCAD_LIBRARIES\DWALBORN.OLB")
+      (DeviceIndex "0"))
+    (VCC_CIRCLE
+      (LibraryName "C:\PROGRAM FILES\ORCAD\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (VR_SO8_TPS771xx
+      (FullPartName "VR_SO8_TPS771xx.Normal")
+      (LibraryName "T:\ORCAD_LIBRARIES\DWALBORN.OLB")
+      (DeviceIndex "0"))
+    (GND_POWER
+      (LibraryName "T:\ISODB\ORCAD\LABSDB.OLB")
+      (DeviceIndex "0"))
+    (VR_SOT23-5_TPS761XX
+      (FullPartName "VR_SOT23-5_TPS761XX.Normal")
+      (LibraryName "T:\ORCAD_LIBRARIES\DWALBORN.OLB")
+      (DeviceIndex "0"))
+    (VR_SO8_TPS766xx
+      (FullPartName "VR_SO8_TPS766xx.Normal")
+      (LibraryName "T:\ORCAD_LIBRARIES\DWALBORN.OLB")
+      (DeviceIndex "0"))
+    ("RESISTOR VAR"
+      (FullPartName "RESISTOR VAR.Normal")
+      (LibraryName "T:\ORCAD_LIBRARIES\DWALBORN.OLB")
+      (DeviceIndex "0"))
+    ("Transformer CT"
+      (FullPartName "Transformer CT.Normal")
+      (LibraryName "T:\ISODB\ORCAD\LABSDB.OLB")
+      (DeviceIndex "0"))
+    (diff_amp_AD8138A_8-pin
+      (FullPartName "diff_amp_AD8138A_8-pin.Normal")
+      (LibraryName "T:\ISODB\ORCAD\LABSDB.OLB")
+      (DeviceIndex "0"))
+    (CS5349
+      (FullPartName "CS5349.Normal")
+      (LibraryName "C:\MAGNEVU\SCHEMATICS\MAGNEVU.OLB")
+      (DeviceIndex "0"))
+    (BEAD
+      (FullPartName "BEAD.Normal")
+      (LibraryName "T:\ISODB\ORCAD\LABSDB.OLB")
+      (DeviceIndex "0"))
+    (ks8721
+      (FullPartName "ks8721.Normal")
+      (LibraryName "C:\MAGNEVU\SCHEMATICS\MAGNEVU.OLB")
+      (DeviceIndex "0"))
+    (P160_LEFT
+      (FullPartName "P160_LEFT.Normal")
+      (LibraryName "T:\ORCAD_LIBRARIES\DWALBORN.OLB")
+      (DeviceIndex "0"))))

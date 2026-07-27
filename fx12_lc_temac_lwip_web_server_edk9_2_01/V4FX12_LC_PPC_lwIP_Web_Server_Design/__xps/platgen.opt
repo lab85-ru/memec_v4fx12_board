@@ -1,0 +1,2 @@
+ -p virtex4 -lang vhdl
+trimode_mac_gmii Hardware_Evaluation

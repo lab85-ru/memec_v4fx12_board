@@ -1,0 +1,20 @@
+ppc405_0
+WEB_SERVER_SOURCES = /cygdrive/g/Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_PPC_lwIP_Web_Server_Design/V4FX12_LC_PPC_lwIP_Web_Server_Design/apps/src/webserver.c /cygdrive/g/Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_PPC_lwIP_Web_Server_Design/V4FX12_LC_PPC_lwIP_Web_Server_Design/apps/src/http_response.c /cygdrive/g/Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_PPC_lwIP_Web_Server_Design/V4FX12_LC_PPC_lwIP_Web_Server_Design/apps/src/main.c /cygdrive/g/Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_PPC_lwIP_Web_Server_Design/V4FX12_LC_PPC_lwIP_Web_Server_Design/apps/src/platform.c /cygdrive/g/Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_PPC_lwIP_Web_Server_Design/V4FX12_LC_PPC_lwIP_Web_Server_Design/apps/src/platform_gpio.c /cygdrive/g/Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_PPC_lwIP_Web_Server_Design/V4FX12_LC_PPC_lwIP_Web_Server_Design/apps/src/web_utils.c 
+WEB_SERVER_HEADERS = /cygdrive/g//Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_PPC_lwIP_Web_Server_Design/V4FX12_LC_PPC_lwIP_Web_Server_Design/apps/src/webserver.h /cygdrive/g//Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_PPC_lwIP_Web_Server_Design/V4FX12_LC_PPC_lwIP_Web_Server_Design/apps/src/platform_gpio.h 
+WEB_SERVER_CC = powerpc-eabi-gcc
+WEB_SERVER_CC_SIZE = powerpc-eabi-size
+WEB_SERVER_CC_OPT = -O2
+WEB_SERVER_CFLAGS = 
+WEB_SERVER_CC_SEARCH = # -B
+WEB_SERVER_LIBPATH = -L./ppc405_0/lib/ # -L
+WEB_SERVER_INCLUDES = -I./ppc405_0/include/  -Iapps/src/ # -I
+WEB_SERVER_LFLAGS =   -llwip4 -lxilkernel 
+WEB_SERVER_LINKER_SCRIPT = /cygdrive/g/Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_PPC_lwIP_Web_Server_Design/V4FX12_LC_PPC_lwIP_Web_Server_Design/apps/Web_Server_linker_script.ld
+WEB_SERVER_CC_DEBUG_FLAG =  -g 
+WEB_SERVER_CC_PROFILE_FLAG = # -pg
+WEB_SERVER_CC_GLOBPTR_FLAG= # -msdata=eabi
+WEB_SERVER_CC_INFERRED_FLAGS= 
+WEB_SERVER_CC_START_ADDR_FLAG=  #  # -Wl,-defsym -Wl,_START_ADDR=
+WEB_SERVER_CC_STACK_SIZE_FLAG=  #  # -Wl,-defsym -Wl,_STACK_SIZE=
+WEB_SERVER_CC_HEAP_SIZE_FLAG=  #  # -Wl,-defsym -Wl,_HEAP_SIZE=
+                  $(WEB_SERVER_CC_INFERRED_FLAGS)  \

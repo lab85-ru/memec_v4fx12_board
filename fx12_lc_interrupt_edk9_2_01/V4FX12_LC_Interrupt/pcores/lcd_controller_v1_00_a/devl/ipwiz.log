@@ -1,0 +1,118 @@
+Parsing PAO project file successfully ...
+Analyzing HDL source files ...
+Analyzing HDL source files successfully ...
+HDL language for the peripheral (top level) design unit lcd_controller is vhdl
+...
+INFO:MDT - Create temparary xst project file:
+   G:\Data\EDK92_Designs\Reference_Design_Center\Avnet_V5LX50_Board\V5LX50_Inter
+   rupt_Design_New\pcores/lcd_controller.prj
+Compiling vhdl file
+"C:/EDK_92/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/proc_comm
+on_pkg.vhd" in Library proc_common_v2_00_a.
+Package <proc_common_pkg> compiled.
+Package body <proc_common_pkg> compiled.
+Compiling vhdl file
+"C:/EDK_92/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/or_muxcy.
+vhd" in Library proc_common_v2_00_a.
+Entity <or_muxcy> compiled.
+Entity <or_muxcy> (Architecture <implementation>) compiled.
+Compiling vhdl file
+"C:/EDK_92/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/family_su
+pport.vhd" in Library proc_common_v2_00_a.
+Package <family_support> compiled.
+Package body <family_support> compiled.
+Compiling vhdl file
+"C:/EDK_92/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/counter_f
+.vhd" in Library proc_common_v2_00_a.
+Entity <counter_f> compiled.
+Entity <counter_f> (Architecture <imp>) compiled.
+Compiling vhdl file
+"C:/EDK_92/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/pselect_f
+.vhd" in Library proc_common_v2_00_a.
+Entity <pselect_f> compiled.
+Entity <pselect_f> (Architecture <imp>) compiled.
+Compiling vhdl file
+"C:/EDK_92/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/or_gate12
+8.vhd" in Library proc_common_v2_00_a.
+Entity <or_gate128> compiled.
+Entity <or_gate128> (Architecture <imp>) compiled.
+Compiling vhdl file
+"C:/EDK_92/hw/XilinxProcessorIPLib/pcores/proc_common_v2_00_a/hdl/vhdl/ipif_pkg.
+vhd" in Library proc_common_v2_00_a.
+Package <ipif_pkg> compiled.
+Package body <ipif_pkg> compiled.
+Compiling vhdl file
+"C:/EDK_92/hw/XilinxProcessorIPLib/pcores/plbv46_slave_single_v1_00_a/hdl/vhdl/p
+lb_address_decoder.vhd" in Library plbv46_slave_single_v1_00_a.
+Entity <plb_address_decoder> compiled.
+Entity <plb_address_decoder> (Architecture <IMP>) compiled.
+Compiling vhdl file
+"C:/EDK_92/hw/XilinxProcessorIPLib/pcores/plbv46_slave_single_v1_00_a/hdl/vhdl/p
+lb_slave_attachment.vhd" in Library plbv46_slave_single_v1_00_a.
+Entity <plb_slave_attachment> compiled.
+Entity <plb_slave_attachment> (Architecture <implementation>) compiled.
+Compiling vhdl file
+"C:/EDK_92/hw/XilinxProcessorIPLib/pcores/plbv46_slave_single_v1_00_a/hdl/vhdl/p
+lbv46_slave_single.vhd" in Library plbv46_slave_single_v1_00_a.
+Entity <plbv46_slave_single> compiled.
+Entity <plbv46_slave_single> (Architecture <implementation>) compiled.
+Compiling vhdl file
+"G:/Data/EDK92_Designs/Reference_Design_Center/Avnet_V5LX50_Board/V5LX50_Interru
+pt_Design_New/pcores/lcd_controller_v1_00_a/hdl/vhdl/user_logic.vhd" in Library
+lcd_controller_v1_00_a.
+Entity <user_logic> compiled.
+Entity <user_logic> (Architecture <IMP>) compiled.
+Compiling vhdl file
+"G:/Data/EDK92_Designs/Reference_Design_Center/Avnet_V5LX50_Board/V5LX50_Interru
+pt_Design_New/pcores/lcd_controller_v1_00_a/hdl/vhdl/lcd_controller.vhd" in
+Library lcd_controller_v1_00_a.
+Entity <lcd_controller> compiled.
+Entity <lcd_controller> (Architecture <IMP>) compiled.
+
+
+Analyzing HDL attributes ...
+INFO:MDT - IPTYPE set to value : PERIPHERAL
+INFO:MDT - IMP_NETLIST set to value : TRUE
+INFO:MDT - HDL set to value : VHDL
+WARNING:MDT - Unable to delete temparary project file
+   G:\Data\EDK92_Designs\Reference_Design_Center\Avnet_V5LX50_Board\V5LX50_Inter
+   rupt_Design_New\pcores\lcd_controller.prj : 13
+INFO:MDT - Infer bus clock [SPLB_Clk] for bus interface SPLB ...
+Copying file user_logic.vhd to
+G:\Data\EDK92_Designs\Reference_Design_Center\Avnet_V5LX50_Board\V5LX50_Interrup
+t_Design_New\pcores/lcd_controller_v1_00_a/hdl/vhdl/ ...
+Copying file lcd_controller.vhd to
+G:\Data\EDK92_Designs\Reference_Design_Center\Avnet_V5LX50_Board\V5LX50_Interrup
+t_Design_New\pcores/lcd_controller_v1_00_a/hdl/vhdl/ ...
+
+Thank you for using Create and Import Peripheral Wizard! Please find your
+imported peripheral under
+G:\Data\EDK92_Designs\Reference_Design_Center\Avnet_V5LX50_Board\V5LX50_Interrup
+t_Design_New\pcores\lcd_controller_v1_00_a.
+
+Summary:
+
+  Logical library     : lcd_controller_v1_00_a
+  Version             : 1.00.a
+  Bus interface(s)    : SPLB 
+
+The following sub-directories will be created:
+
+  - lcd_controller_v1_00_a\data
+  - lcd_controller_v1_00_a\hdl
+  - lcd_controller_v1_00_a\hdl\vhdl
+
+
+The following HDL source files will be copied into the
+lcd_controller_v1_00_a\hdl\vhdl directory:
+
+  - user_logic.vhd
+  - lcd_controller.vhd
+
+The following files will be created under the lcd_controller_v1_00_a\data
+directory:
+
+  - lcd_controller_v2_1_0.mpd
+  - lcd_controller_v2_1_0.pao
+
+

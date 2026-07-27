@@ -1,0 +1,425 @@
+Release 9.1.02i - platgen EDK_J_SP2.4
+Copyright (c) 1995-2007 Xilinx, Inc.  All rights reserved.
+
+Command Line: platgen -p xc4vfx12ff668-10 -lang vhdl system.mhs 
+
+Parse system.mhs ...
+
+Read MPD definitions ...
+Sourcing tcl file
+C:/EDK91/hw/XilinxProcessorIPLib/pcores/ppc405_virtex4_v1_01_a/data/ppc405_virte
+x4_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK91/hw/XilinxProcessorIPLib/pcores/jtagppc_cntlr_v2_00_a/data/jtagppc_cntlr
+_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK91/hw/XilinxProcessorIPLib/pcores/plb_v34_v1_02_a/data/plb_v34_v2_1_0.tcl
+...
+Sourcing tcl file
+C:/EDK91/hw/XilinxProcessorIPLib/pcores/plb2opb_bridge_v1_01_a/data/plb2opb_brid
+ge_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK91/hw/XilinxProcessorIPLib/pcores/plb_ethernet_v1_01_a/data/plb_ethernet_v
+2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK91/hw/XilinxProcessorIPLib/pcores/plb_ddr_v2_00_a/data/plb_ddr_v2_1_0.tcl
+...
+Sourcing tcl file
+C:/EDK91/hw/XilinxProcessorIPLib/pcores/plb_bram_if_cntlr_v1_00_b/data/plb_bram_
+if_cntlr_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK91/hw/XilinxProcessorIPLib/pcores/opb_intc_v1_00_c/data/opb_intc_v2_1_0.tc
+l ...
+Sourcing tcl file
+C:/EDK91/hw/XilinxProcessorIPLib/pcores/dcm_module_v1_00_c/data/dcm_module_v2_1_
+0.tcl ...
+
+Overriding IP level properties ...
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\ppc405_virtex4_v1_01_a\data\ppc405_vi
+   rtex4_v2_1_0.mpd line 47 - ppc405_0 (ppc405_virtex4) tcl is overriding
+   PARAMETER C_IDCR_HIGHADDR value to 0b0100001111
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\jtagppc_cntlr_v2_00_a\data\jtagppc_cn
+   tlr_v2_1_0.mpd line 35 - jtagppc_0 (jtagppc_cntlr) tool is overriding
+   PARAMETER C_DEVICE value to 4vfx12
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_01_a\data\plb2opb_b
+   ridge_v2_1_0.mpd line 38 - plb2opb (plb2opb_bridge) tool is overriding
+   PARAMETER C_FAMILY value to virtex4
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\plb_ethernet_v1_01_a\data\plb_etherne
+   t_v2_1_0.mpd line 44 - Ethernet_MAC (plb_ethernet) tool is overriding
+   PARAMETER C_FAMILY value to virtex4
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\plb_ddr_v2_00_a\data\plb_ddr_v2_1_0.m
+   pd line 43 - DDR_SDRAM_32Mx16 (plb_ddr) tool is overriding PARAMETER C_FAMILY
+   value to virtex4
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2
+   _1_0.mpd line 41 - plb_bram_if_cntlr_1_bram (bram_block) tool is overriding
+   PARAMETER C_FAMILY value to virtex4
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\opb_timer_v1_00_b\data\opb_timer_v2_1
+   _0.mpd line 34 - opb_timer_1 (opb_timer) tool is overriding PARAMETER
+   C_FAMILY value to virtex4
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\opb_intc_v1_00_c\data\opb_intc_v2_1_0
+   .mpd line 38 - opb_intc_0 (opb_intc) tool is overriding PARAMETER C_FAMILY
+   value to virtex4
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\dcm_module_v1_00_c\data\dcm_module_v2
+   _1_0.mpd line 59 - dcm_0 (dcm_module) tool is overriding PARAMETER C_FAMILY
+   value to virtex4
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\dcm_module_v1_00_c\data\dcm_module_v2
+   _1_0.mpd line 59 - dcm_1 (dcm_module) tool is overriding PARAMETER C_FAMILY
+   value to virtex4
+
+Performing IP level DRCs on properties...
+
+Running DRC Tcl procedures for OPTION IPLEVEL_DRC_PROC...
+Sourcing tcl file
+C:/EDK91/hw/XilinxProcessorIPLib/pcores/ddr_v2_00_c/data/ddr_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK91/hw/XilinxProcessorIPLib/pcores/bram_if_cntlr_v1_00_b/data/bram_if_cntlr
+_v2_1_0.tcl ...
+Address Map for Processor ppc405_0
+  (0b0100000000-0b0100001111) ppc405_0	
+  (0000000000-0x03ffffff) DDR_SDRAM_32Mx16	plb
+  (0x40600000-0x4060ffff) RS232	plb->plb2opb->opb
+  (0x41200000-0x4120ffff) opb_intc_0	plb->plb2opb->opb
+  (0x41c00000-0x41c0ffff) opb_timer_1	plb->plb2opb->opb
+  (0x80400000-0x8040ffff) Ethernet_MAC	plb
+  (0xffff0000-0xffffffff) plb_bram_if_cntlr_1	plb
+
+Check platform address map ...
+
+Overriding system level properties ...
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\plb_v34_v1_02_a\data\plb_v34_v2_1_0.m
+   pd line 41 - plb (plb_v34) tool is overriding PARAMETER C_PLB_NUM_MASTERS
+   value to 3
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\plb_v34_v1_02_a\data\plb_v34_v2_1_0.m
+   pd line 42 - plb (plb_v34) tool is overriding PARAMETER C_PLB_NUM_SLAVES
+   value to 4
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\plb_v34_v1_02_a\data\plb_v34_v2_1_0.m
+   pd line 43 - plb (plb_v34) tool is overriding PARAMETER C_PLB_MID_WIDTH value
+   to 2
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\plb_v34_v1_02_a\data\plb_v34_v2_1_0.m
+   pd line 44 - plb (plb_v34) tool is overriding PARAMETER C_PLB_AWIDTH value to
+   32
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\plb_v34_v1_02_a\data\plb_v34_v2_1_0.m
+   pd line 45 - plb (plb_v34) tool is overriding PARAMETER C_PLB_DWIDTH value to
+   64
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\opb_v20_v1_10_c\data\opb_v20_v2_1_0.m
+   pd line 36 - opb (opb_v20) tool is overriding PARAMETER C_OPB_AWIDTH value to
+   32
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\opb_v20_v1_10_c\data\opb_v20_v2_1_0.m
+   pd line 37 - opb (opb_v20) tool is overriding PARAMETER C_OPB_DWIDTH value to
+   32
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\opb_v20_v1_10_c\data\opb_v20_v2_1_0.m
+   pd line 38 - opb (opb_v20) tool is overriding PARAMETER C_NUM_MASTERS value
+   to 1
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\opb_v20_v1_10_c\data\opb_v20_v2_1_0.m
+   pd line 39 - opb (opb_v20) tool is overriding PARAMETER C_NUM_SLAVES value to
+   3
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_01_a\data\plb2opb_b
+   ridge_v2_1_0.mpd line 48 - plb2opb (plb2opb_bridge) tool is overriding
+   PARAMETER C_PLB_AWIDTH value to 32
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_01_a\data\plb2opb_b
+   ridge_v2_1_0.mpd line 49 - plb2opb (plb2opb_bridge) tool is overriding
+   PARAMETER C_PLB_DWIDTH value to 64
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_01_a\data\plb2opb_b
+   ridge_v2_1_0.mpd line 50 - plb2opb (plb2opb_bridge) tool is overriding
+   PARAMETER C_PLB_NUM_MASTERS value to 3
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_01_a\data\plb2opb_b
+   ridge_v2_1_0.mpd line 51 - plb2opb (plb2opb_bridge) tool is overriding
+   PARAMETER C_PLB_MID_WIDTH value to 2
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_01_a\data\plb2opb_b
+   ridge_v2_1_0.mpd line 52 - plb2opb (plb2opb_bridge) tool is overriding
+   PARAMETER C_OPB_AWIDTH value to 32
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_01_a\data\plb2opb_b
+   ridge_v2_1_0.mpd line 53 - plb2opb (plb2opb_bridge) tool is overriding
+   PARAMETER C_OPB_DWIDTH value to 32
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\opb_uartlite_v1_00_b\data\opb_uartlit
+   e_v2_1_0.mpd line 37 - RS232 (opb_uartlite) tool is overriding PARAMETER
+   C_OPB_DWIDTH value to 32
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\opb_uartlite_v1_00_b\data\opb_uartlit
+   e_v2_1_0.mpd line 38 - RS232 (opb_uartlite) tool is overriding PARAMETER
+   C_OPB_AWIDTH value to 32
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\plb_ethernet_v1_01_a\data\plb_etherne
+   t_v2_1_0.mpd line 53 - Ethernet_MAC (plb_ethernet) tool is overriding
+   PARAMETER C_PLB_NUM_MASTERS value to 3
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\plb_ethernet_v1_01_a\data\plb_etherne
+   t_v2_1_0.mpd line 54 - Ethernet_MAC (plb_ethernet) tool is overriding
+   PARAMETER C_PLB_MID_WIDTH value to 2
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\plb_ethernet_v1_01_a\data\plb_etherne
+   t_v2_1_0.mpd line 55 - Ethernet_MAC (plb_ethernet) tool is overriding
+   PARAMETER C_PLB_AWIDTH value to 32
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\plb_ethernet_v1_01_a\data\plb_etherne
+   t_v2_1_0.mpd line 56 - Ethernet_MAC (plb_ethernet) tool is overriding
+   PARAMETER C_PLB_DWIDTH value to 64
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\plb_ddr_v2_00_a\data\plb_ddr_v2_1_0.m
+   pd line 78 - DDR_SDRAM_32Mx16 (plb_ddr) tool is overriding PARAMETER
+   C_PLB_NUM_MASTERS value to 3
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\plb_ddr_v2_00_a\data\plb_ddr_v2_1_0.m
+   pd line 79 - DDR_SDRAM_32Mx16 (plb_ddr) tool is overriding PARAMETER
+   C_PLB_MID_WIDTH value to 2
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\plb_ddr_v2_00_a\data\plb_ddr_v2_1_0.m
+   pd line 80 - DDR_SDRAM_32Mx16 (plb_ddr) tool is overriding PARAMETER
+   C_PLB_AWIDTH value to 32
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\plb_ddr_v2_00_a\data\plb_ddr_v2_1_0.m
+   pd line 81 - DDR_SDRAM_32Mx16 (plb_ddr) tool is overriding PARAMETER
+   C_PLB_DWIDTH value to 64
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\plb_bram_if_cntlr_v1_00_b\data\plb_br
+   am_if_cntlr_v2_1_0.mpd line 42 - plb_bram_if_cntlr_1 (plb_bram_if_cntlr) tool
+   is overriding PARAMETER c_num_masters value to 3
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\plb_bram_if_cntlr_v1_00_b\data\plb_br
+   am_if_cntlr_v2_1_0.mpd line 46 - plb_bram_if_cntlr_1 (plb_bram_if_cntlr) tool
+   is overriding PARAMETER c_plb_dwidth value to 64
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\plb_bram_if_cntlr_v1_00_b\data\plb_br
+   am_if_cntlr_v2_1_0.mpd line 47 - plb_bram_if_cntlr_1 (plb_bram_if_cntlr) tool
+   is overriding PARAMETER c_plb_awidth value to 32
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\plb_bram_if_cntlr_v1_00_b\data\plb_br
+   am_if_cntlr_v2_1_0.mpd line 49 - plb_bram_if_cntlr_1 (plb_bram_if_cntlr) tool
+   is overriding PARAMETER c_plb_mid_width value to 2
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2
+   _1_0.mpd line 37 - plb_bram_if_cntlr_1_bram (bram_block) tool is overriding
+   PARAMETER C_MEMSIZE value to 0x10000
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2
+   _1_0.mpd line 38 - plb_bram_if_cntlr_1_bram (bram_block) tool is overriding
+   PARAMETER C_PORT_DWIDTH value to 64
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2
+   _1_0.mpd line 39 - plb_bram_if_cntlr_1_bram (bram_block) tool is overriding
+   PARAMETER C_PORT_AWIDTH value to 32
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2
+   _1_0.mpd line 40 - plb_bram_if_cntlr_1_bram (bram_block) tool is overriding
+   PARAMETER C_NUM_WE value to 8
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\opb_timer_v1_00_b\data\opb_timer_v2_1
+   _0.mpd line 41 - opb_timer_1 (opb_timer) tool is overriding PARAMETER
+   C_OPB_AWIDTH value to 32
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\opb_timer_v1_00_b\data\opb_timer_v2_1
+   _0.mpd line 42 - opb_timer_1 (opb_timer) tool is overriding PARAMETER
+   C_OPB_DWIDTH value to 32
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\opb_intc_v1_00_c\data\opb_intc_v2_1_0
+   .mpd line 42 - opb_intc_0 (opb_intc) tool is overriding PARAMETER
+   C_OPB_AWIDTH value to 32
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\opb_intc_v1_00_c\data\opb_intc_v2_1_0
+   .mpd line 43 - opb_intc_0 (opb_intc) tool is overriding PARAMETER
+   C_OPB_DWIDTH value to 32
+Sourcing tcl file
+C:/EDK91/hw/XilinxProcessorIPLib/pcores/intc_core_v1_00_c/data/intc_core_v2_1_0.
+tcl ...
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\opb_intc_v1_00_c\data\opb_intc_v2_1_0
+   .mpd line 46 - opb_intc_0 (opb_intc) tcl is overriding PARAMETER
+   C_NUM_INTR_INPUTS value to 2
+Sourcing tcl file
+C:/EDK91/hw/XilinxProcessorIPLib/pcores/intc_core_v1_00_c/data/intc_core_v2_1_0.
+tcl ...
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\opb_intc_v1_00_c\data\opb_intc_v2_1_0
+   .mpd line 47 - opb_intc_0 (opb_intc) tcl is overriding PARAMETER
+   C_KIND_OF_INTR value to 0b00000000000000000000000000000000
+Sourcing tcl file
+C:/EDK91/hw/XilinxProcessorIPLib/pcores/intc_core_v1_00_c/data/intc_core_v2_1_0.
+tcl ...
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\opb_intc_v1_00_c\data\opb_intc_v2_1_0
+   .mpd line 48 - opb_intc_0 (opb_intc) tcl is overriding PARAMETER
+   C_KIND_OF_EDGE value to 0b00000000000000000000000000000000
+Sourcing tcl file
+C:/EDK91/hw/XilinxProcessorIPLib/pcores/intc_core_v1_00_c/data/intc_core_v2_1_0.
+tcl ...
+INFO:MDT -
+   C:\EDK91\hw\XilinxProcessorIPLib\pcores\opb_intc_v1_00_c\data\opb_intc_v2_1_0
+   .mpd line 49 - opb_intc_0 (opb_intc) tcl is overriding PARAMETER
+   C_KIND_OF_LVL value to 0b00000000000000000000000000000011
+
+Running system level Update ...
+
+Running UPDATE Tcl procedures for OPTION SYSLEVEL_UPDATE_PROC...
+
+Performing System level DRCs on properties...
+
+Running DRC Tcl procedures for OPTION SYSLEVEL_DRC_PROC...
+Sourcing tcl file
+C:/EDK91/hw/XilinxProcessorIPLib/pcores/ddr_v2_00_c/data/ddr_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK91/hw/XilinxProcessorIPLib/pcores/intc_core_v1_00_c/data/intc_core_v2_1_0.
+tcl ...
+
+Check platform configuration ...
+INFO:MDT - IPNAME:plb_ethernet INSTANCE:Ethernet_MAC -
+   C:\Projects_2007\TCPIP\EDK9.1.02\PPC\DMA\v4fx12lc_emac_sg\system.mhs line 144
+   - This design requires design constraints to guarantee performance. 
+   Please refer to the plb_ethernet_v1_01_a data sheet for details.
+   The PLB Bus clock frequency must be greater than or equal to 65 MHz for 100
+   Mbs Ethernet operation and greater than or equal to 6.5 MHz for 10 Mbs
+   Ethernet operation.
+INFO:coreutil - License for component <plb_ethernet_v1> allows you to use this
+   component, but does not give you access to source code implementing this
+   component.
+
+IPNAME:plb_v34 INSTANCE:plb -
+C:\Projects_2007\TCPIP\EDK9.1.02\PPC\DMA\v4fx12lc_emac_sg\system.mhs line 100 -
+3 master(s) : 4 slave(s)
+IPNAME:opb_v20 INSTANCE:opb -
+C:\Projects_2007\TCPIP\EDK9.1.02\PPC\DMA\v4fx12lc_emac_sg\system.mhs line 110 -
+1 master(s) : 3 slave(s)
+
+Check port drivers...
+
+Performing Clock DRCs...
+
+
+Running UPDATE Tcl procedures for OPTION PLATGEN_SYSLEVEL_UPDATE_PROC...
+
+Modify defaults ...
+
+Creating stub ...
+
+Processing licensed instances ...
+IPNAME:plb_ethernet INSTANCE:ethernet_mac -
+C:\Projects_2007\TCPIP\EDK9.1.02\PPC\DMA\v4fx12lc_emac_sg\system.mhs line 144 -
+processing license
+Completion time: 13.00 seconds
+
+Creating hardware output directories ...
+
+Managing hardware (BBD-specified) netlist files ...
+IPNAME:plb_ethernet INSTANCE:ethernet_mac -
+C:\Projects_2007\TCPIP\EDK9.1.02\PPC\DMA\v4fx12lc_emac_sg\system.mhs line 144 -
+Copying (BBD-specified) netlist files.
+
+Managing cache ...
+
+Elaborating instances ...
+IPNAME:bram_block INSTANCE:plb_bram_if_cntlr_1_bram -
+C:\Projects_2007\TCPIP\EDK9.1.02\PPC\DMA\v4fx12lc_emac_sg\system.mhs line 222 -
+elaborating IP
+
+Writing HDL for elaborated instances ...
+
+Inserting wrapper level ...
+Completion time: 15.00 seconds
+
+Constructing platform-level connectivity ...
+Completion time: 0.00 seconds
+
+Writing (top-level) BMM ...
+
+Writing (top-level and wrappers) HDL ...
+
+Generating synthesis project file ...
+
+Running XST synthesis ...
+INFO:MDT - The following instances are synthesized with XST. The MPD option
+   IMP_NETLIST=TRUE indicates that a NGC file is to be produced using XST
+   synthesis. IMP_NETLIST=FALSE (default) instances are not synthesized.
+IPNAME:ppc405_0_wrapper INSTANCE:ppc405_0 -
+C:\Projects_2007\TCPIP\EDK9.1.02\PPC\DMA\v4fx12lc_emac_sg\system.mhs line 61 -
+Running XST synthesis
+IPNAME:jtagppc_0_wrapper INSTANCE:jtagppc_0 -
+C:\Projects_2007\TCPIP\EDK9.1.02\PPC\DMA\v4fx12lc_emac_sg\system.mhs line 78 -
+Running XST synthesis
+IPNAME:reset_block_wrapper INSTANCE:reset_block -
+C:\Projects_2007\TCPIP\EDK9.1.02\PPC\DMA\v4fx12lc_emac_sg\system.mhs line 84 -
+Running XST synthesis
+IPNAME:plb_wrapper INSTANCE:plb -
+C:\Projects_2007\TCPIP\EDK9.1.02\PPC\DMA\v4fx12lc_emac_sg\system.mhs line 100 -
+Running XST synthesis
+IPNAME:opb_wrapper INSTANCE:opb -
+C:\Projects_2007\TCPIP\EDK9.1.02\PPC\DMA\v4fx12lc_emac_sg\system.mhs line 110 -
+Running XST synthesis
+IPNAME:plb2opb_wrapper INSTANCE:plb2opb -
+C:\Projects_2007\TCPIP\EDK9.1.02\PPC\DMA\v4fx12lc_emac_sg\system.mhs line 118 -
+Running XST synthesis
+IPNAME:rs232_wrapper INSTANCE:rs232 -
+C:\Projects_2007\TCPIP\EDK9.1.02\PPC\DMA\v4fx12lc_emac_sg\system.mhs line 129 -
+Running XST synthesis
+IPNAME:ethernet_mac_wrapper INSTANCE:ethernet_mac -
+C:\Projects_2007\TCPIP\EDK9.1.02\PPC\DMA\v4fx12lc_emac_sg\system.mhs line 144 -
+Running XST synthesis
+IPNAME:ddr_sdram_32mx16_wrapper INSTANCE:ddr_sdram_32mx16 -
+C:\Projects_2007\TCPIP\EDK9.1.02\PPC\DMA\v4fx12lc_emac_sg\system.mhs line 169 -
+Running XST synthesis
+IPNAME:plb_bram_if_cntlr_1_wrapper INSTANCE:plb_bram_if_cntlr_1 -
+C:\Projects_2007\TCPIP\EDK9.1.02\PPC\DMA\v4fx12lc_emac_sg\system.mhs line 211 -
+Running XST synthesis
+IPNAME:plb_bram_if_cntlr_1_bram_wrapper INSTANCE:plb_bram_if_cntlr_1_bram -
+C:\Projects_2007\TCPIP\EDK9.1.02\PPC\DMA\v4fx12lc_emac_sg\system.mhs line 222 -
+Running XST synthesis
+IPNAME:opb_timer_1_wrapper INSTANCE:opb_timer_1 -
+C:\Projects_2007\TCPIP\EDK9.1.02\PPC\DMA\v4fx12lc_emac_sg\system.mhs line 228 -
+Running XST synthesis
+IPNAME:opb_intc_0_wrapper INSTANCE:opb_intc_0 -
+C:\Projects_2007\TCPIP\EDK9.1.02\PPC\DMA\v4fx12lc_emac_sg\system.mhs line 239 -
+Running XST synthesis
+IPNAME:sysclk_inv_wrapper INSTANCE:sysclk_inv -
+C:\Projects_2007\TCPIP\EDK9.1.02\PPC\DMA\v4fx12lc_emac_sg\system.mhs line 249 -
+Running XST synthesis
+IPNAME:clk90_inv_wrapper INSTANCE:clk90_inv -
+C:\Projects_2007\TCPIP\EDK9.1.02\PPC\DMA\v4fx12lc_emac_sg\system.mhs line 258 -
+Running XST synthesis
+IPNAME:ddr_clk90_inv_wrapper INSTANCE:ddr_clk90_inv -
+C:\Projects_2007\TCPIP\EDK9.1.02\PPC\DMA\v4fx12lc_emac_sg\system.mhs line 267 -
+Running XST synthesis
+IPNAME:dcm_0_wrapper INSTANCE:dcm_0 -
+C:\Projects_2007\TCPIP\EDK9.1.02\PPC\DMA\v4fx12lc_emac_sg\system.mhs line 276 -
+Running XST synthesis
+IPNAME:dcm_1_wrapper INSTANCE:dcm_1 -
+C:\Projects_2007\TCPIP\EDK9.1.02\PPC\DMA\v4fx12lc_emac_sg\system.mhs line 298 -
+Running XST synthesis
+
+Running NGCBUILD ...
+IPNAME:ethernet_mac_wrapper INSTANCE:ethernet_mac -
+C:\Projects_2007\TCPIP\EDK9.1.02\PPC\DMA\v4fx12lc_emac_sg\system.mhs line 144 -
+Running NGCBUILD
+IPNAME:ddr_sdram_32mx16_wrapper INSTANCE:ddr_sdram_32mx16 -
+C:\Projects_2007\TCPIP\EDK9.1.02\PPC\DMA\v4fx12lc_emac_sg\system.mhs line 169 -
+Running NGCBUILD
+IPNAME:opb_intc_0_wrapper INSTANCE:opb_intc_0 -
+C:\Projects_2007\TCPIP\EDK9.1.02\PPC\DMA\v4fx12lc_emac_sg\system.mhs line 239 -
+Running NGCBUILD
+
+Rebuilding cache ...
+
+Total run time: 1381.00 seconds

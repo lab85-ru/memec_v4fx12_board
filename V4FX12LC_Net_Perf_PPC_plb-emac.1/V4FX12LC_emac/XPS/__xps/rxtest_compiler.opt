@@ -1,0 +1,20 @@
+ppc405_0
+RXTEST_SOURCES = RxTest/src/RxTest_Main.c RxTest/src/RxTest.c 
+RXTEST_HEADERS = RxTest/src/RxTest.h 
+RXTEST_CC = powerpc-eabi-gcc
+RXTEST_CC_SIZE = powerpc-eabi-size
+RXTEST_CC_OPT = -O2
+RXTEST_CFLAGS = 
+RXTEST_CC_SEARCH = # -B
+RXTEST_LIBPATH = -L./ppc405_0/lib/ # -L
+RXTEST_INCLUDES = -I./ppc405_0/include/  -IRxTest/src/ # -I
+RXTEST_LFLAGS =   -llwip4 
+RXTEST_LINKER_SCRIPT = 
+RXTEST_CC_DEBUG_FLAG =  -g 
+RXTEST_CC_PROFILE_FLAG = # -pg
+RXTEST_CC_GLOBPTR_FLAG= # -msdata=eabi
+RXTEST_CC_INFERRED_FLAGS= 
+RXTEST_CC_START_ADDR_FLAG= -Wl,-defsym -Wl,_START_ADDR=0x0
+RXTEST_CC_STACK_SIZE_FLAG=  # -Wl,-defsym -Wl,_STACK_SIZE=
+RXTEST_CC_HEAP_SIZE_FLAG=  # -Wl,-defsym -Wl,_HEAP_SIZE=
+                  $(RXTEST_CC_INFERRED_FLAGS)  \

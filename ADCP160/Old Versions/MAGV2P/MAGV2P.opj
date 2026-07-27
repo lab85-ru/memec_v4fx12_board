@@ -1,0 +1,126 @@
+(ExpressProject "MAGDSP2"
+  (ProjectVersion "19981106")
+  (ProjectType "PCB")
+  (Folder "Design Resources"
+    (Folder "Library"
+      (File "..\magnevu.olb"
+        (Type "Schematic Library")))
+    (NoModify)
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (File ".\magv2p.dsn"
+      (Type "Schematic Design")))
+  (Folder "Outputs")
+  (Folder "Referenced Projects")
+  (LastUsedLibraryBrowseDirectory "C:\Devel\Schemat\MAGV2P")
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources" "Library")
+      (Select "Design Resources"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 2 3 -1 -1 -4 -23 7 207 0 593"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -23 132 1104 132 758")
+        (Scroll "0 0")
+        (Zoom "59")
+        (Occurrence "/"))
+      (Path "C:\DEVEL\SCHEMAT\MAGV2P\MAGV2P.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "6-LAN"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -23 110 1082 110 736")
+        (Scroll "0 0")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path "C:\DEVEL\SCHEMAT\MAGV2P\MAGV2P.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "7-OLDADC"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -23 154 1126 154 780")
+        (Scroll "0 0")
+        (Zoom "67")
+        (Occurrence "/"))
+      (Path "C:\DEVEL\SCHEMAT\MAGV2P\MAGV2P.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "4-FPGA_CONTROL"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -23 176 1148 176 802")
+        (Scroll "591 287")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path "C:\DEVEL\SCHEMAT\MAGV2P\MAGV2P.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "10-MISC"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -23 308 1280 308 934")
+        (Scroll "0 0")
+        (Zoom "67")
+        (Occurrence "/"))
+      (Path "C:\DEVEL\SCHEMAT\MAGV2P\MAGV2P.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "3-FPGA_BANK47"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -23 0 972 0 626")
+        (Scroll "0 0")
+        (Zoom "59")
+        (Occurrence "/"))
+      (Path "C:\DEVEL\SCHEMAT\MAGV2P\MAGV2P.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "2-FPGA_BANK03"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -23 22 994 22 648")
+        (Scroll "0 0")
+        (Zoom "59")
+        (Occurrence "/"))
+      (Path "C:\DEVEL\SCHEMAT\MAGV2P\MAGV2P.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "1-FPGA_POWER"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -23 198 1170 198 824")
+        (Scroll "0 0")
+        (Zoom "59")
+        (Occurrence "/"))
+      (Path "C:\DEVEL\SCHEMAT\MAGV2P\MAGV2P.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "7-ADC"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -23 220 1192 220 846")
+        (Scroll "0 0")
+        (Zoom "59")
+        (Occurrence "/"))
+      (Path "C:\DEVEL\SCHEMAT\MAGV2P\MAGV2P.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "8-IO"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -4 -23 242 1214 242 868")
+        (Scroll "0 0")
+        (Zoom "59")
+        (Occurrence "/"))
+      (Path "C:\DEVEL\SCHEMAT\MAGV2P\MAGV2P.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "9-POWER"))))

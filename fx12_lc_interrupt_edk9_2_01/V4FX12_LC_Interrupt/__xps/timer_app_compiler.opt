@@ -1,0 +1,20 @@
+ppc405_0
+TIMER_APP_SOURCES = /cygdrive/g/Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_Interrupt_Design/V4FX12_LC_Interrupt/Timer_App/stop_watch.c /cygdrive/g/Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_Interrupt_Design/V4FX12_LC_Interrupt/Timer_App/main.c 
+TIMER_APP_HEADERS = /cygdrive/g//Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_Interrupt_Design/V4FX12_LC_Interrupt/Timer_App/stop_watch.h 
+TIMER_APP_CC = powerpc-eabi-gcc
+TIMER_APP_CC_SIZE = powerpc-eabi-size
+TIMER_APP_CC_OPT = -O2
+TIMER_APP_CFLAGS = 
+TIMER_APP_CC_SEARCH = # -B
+TIMER_APP_LIBPATH = -L./ppc405_0/lib/ # -L
+TIMER_APP_INCLUDES = -I./ppc405_0/include/  -ITimer_App/ # -I
+TIMER_APP_LFLAGS = # -l
+TIMER_APP_LINKER_SCRIPT = /cygdrive/g/Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_Interrupt_Design/V4FX12_LC_Interrupt/Timer_App/Timer_App_linker_script.ld
+TIMER_APP_CC_DEBUG_FLAG =  -g 
+TIMER_APP_CC_PROFILE_FLAG = # -pg
+TIMER_APP_CC_GLOBPTR_FLAG= # -msdata=eabi
+TIMER_APP_CC_INFERRED_FLAGS= 
+TIMER_APP_CC_START_ADDR_FLAG=  #  # -Wl,-defsym -Wl,_START_ADDR=
+TIMER_APP_CC_STACK_SIZE_FLAG=  #  # -Wl,-defsym -Wl,_STACK_SIZE=
+TIMER_APP_CC_HEAP_SIZE_FLAG=  #  # -Wl,-defsym -Wl,_HEAP_SIZE=
+                  $(TIMER_APP_CC_INFERRED_FLAGS)  \

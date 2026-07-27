@@ -1,0 +1,6 @@
+FlashFile: executable.elf.srec
+FlashMode: ONESHOT
+ProcInst: ppc405_0
+FlashMem: FLASH_2Mx16_c_mem0_baseaddr
+FlashOffset: 0x00000000
+ScratchMem: DDR_SDRAM_32Mx16_c_mpmc_baseaddr

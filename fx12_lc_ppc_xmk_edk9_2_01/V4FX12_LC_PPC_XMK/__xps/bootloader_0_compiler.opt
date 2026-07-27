@@ -1,0 +1,20 @@
+ppc405_0
+BOOTLOADER_0_SOURCES = /cygdrive/g/Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_PPC_XMK_Design_New/bootloader_0/bootloader.c /cygdrive/g/Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_PPC_XMK_Design_New/bootloader_0/srec.c 
+BOOTLOADER_0_HEADERS = /cygdrive/g//Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_PPC_XMK_Design_New/bootloader_0/blconfig.h /cygdrive/g//Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_PPC_XMK_Design_New/bootloader_0/errors.h /cygdrive/g//Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_PPC_XMK_Design_New/bootloader_0/portab.h /cygdrive/g//Data/EDK92_Designs/Reference_Design_Center/Memec_FX12_Board/V4FX12_LC_PPC_XMK_Design_New/bootloader_0/srec.h 
+BOOTLOADER_0_CC = powerpc-eabi-gcc
+BOOTLOADER_0_CC_SIZE = powerpc-eabi-size
+BOOTLOADER_0_CC_OPT = -O2
+BOOTLOADER_0_CFLAGS = 
+BOOTLOADER_0_CC_SEARCH = # -B
+BOOTLOADER_0_LIBPATH = -L./ppc405_0/lib/ # -L
+BOOTLOADER_0_INCLUDES = -I./ppc405_0/include/  -Ibootloader_0/ # -I
+BOOTLOADER_0_LFLAGS = # -l
+BOOTLOADER_0_LINKER_SCRIPT = 
+BOOTLOADER_0_CC_DEBUG_FLAG =  -g 
+BOOTLOADER_0_CC_PROFILE_FLAG = # -pg
+BOOTLOADER_0_CC_GLOBPTR_FLAG= # -msdata=eabi
+BOOTLOADER_0_CC_INFERRED_FLAGS= 
+BOOTLOADER_0_CC_START_ADDR_FLAG= -Wl,-defsym -Wl,_START_ADDR=0xFFFFC000
+BOOTLOADER_0_CC_STACK_SIZE_FLAG=  # -Wl,-defsym -Wl,_STACK_SIZE=
+BOOTLOADER_0_CC_HEAP_SIZE_FLAG=  # -Wl,-defsym -Wl,_HEAP_SIZE=
+                  $(BOOTLOADER_0_CC_INFERRED_FLAGS)  \
