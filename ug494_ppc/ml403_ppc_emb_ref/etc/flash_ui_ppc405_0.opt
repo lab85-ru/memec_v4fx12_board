@@ -1,0 +1,6 @@
+FlashFile: H:/WORK/edk_9.2/devkit_systems/V4_devlkit/Mar03/ml403_ppc_emb_ref/mvlinux/zImage.bin
+FlashMode: ONESHOT
+ProcInst: ppc405_0
+FlashMem: FLASH_c_mem0_baseaddr
+FlashOffset: 0x00100000
+ScratchMem: DDR_SDRAM_c_mpmc_baseaddr

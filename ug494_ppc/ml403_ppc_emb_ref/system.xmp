@@ -1,0 +1,162 @@
+#Please do not modify this file by hand
+XmpVersion: 10.1
+VerMgmt: 10.1
+IntStyle: default
+MHS File: system.mhs
+MSS File: system.mss
+NPL File: projnav/system.ise
+Architecture: virtex4
+Device: xc4vfx12
+Package: ff668
+SpeedGrade: -10
+UserCmd1: 
+UserCmd1Type: 0
+UserCmd2: 
+UserCmd2Type: 0
+TopInst: system_i
+GenSimTB: 0
+InsertNoPads: 0
+WarnForEAArch: 1
+HdlLang: VHDL
+Simulator: mti
+SimModel: BEHAVIORAL
+MixLangSim: 1
+UcfFile: data/system.ucf
+FpgaImpMode: 0
+EnableParTimingError: 1
+EnableResetOptimization: 0
+ShowLicenseDialog: 1
+ICacheAddr: DDR_SDRAM,
+DCacheAddr: DDR_SDRAM,
+Processor: ppc405_0
+BootLoop: 1
+XmdStub: 0
+SwProj: TestApp_Memory
+Processor: ppc405_0
+Executable: TestApp_Memory/executable.elf
+Source: TestApp_Memory/src/TestApp_Memory.c
+DefaultInit: EXECUTABLE
+InitBram: 0
+Active: 1
+CompilerOptLevel: 2
+GlobPtrOpt: 0
+DebugSym: 1
+ProfileFlag: 0
+ProgStart: 
+StackSize: 
+HeapSize: 
+LinkerScript: TestApp_Memory/src/TestApp_Memory_LinkScr.ld
+ProgCCFlags: 
+CompileInXps: 1
+NonXpsApp: 0
+SwProj: TestApp_Peripheral
+Processor: ppc405_0
+Executable: TestApp_Peripheral/executable.elf
+Source: TestApp_Peripheral/src/TestApp_Peripheral.c
+Source: TestApp_Peripheral/src/xgpio_intr_tapp_example.c
+Source: TestApp_Peripheral/src/xgpio_tapp_example.c
+Source: TestApp_Peripheral/src/xiic_selftest_example.c
+Source: TestApp_Peripheral/src/xintc_tapp_example.c
+Source: TestApp_Peripheral/src/xlltemac_example_intr_sgdma.c
+Source: TestApp_Peripheral/src/xlltemac_example_polled.c
+Source: TestApp_Peripheral/src/xlltemac_example_util.c
+Source: TestApp_Peripheral/src/xsysace_selftest_example.c
+Source: TestApp_Peripheral/src/xtmrctr_intr_example.c
+Source: TestApp_Peripheral/src/xtmrctr_selftest_example.c
+Source: TestApp_Peripheral/src/xwdttb_intr_example.c
+Source: TestApp_Peripheral/src/xwdttb_selftest_example.c
+Header: TestApp_Peripheral/src/gpio_header.h
+Header: TestApp_Peripheral/src/gpio_intr_header.h
+Header: TestApp_Peripheral/src/iic_header.h
+Header: TestApp_Peripheral/src/intc_header.h
+Header: TestApp_Peripheral/src/lltemac_header.h
+Header: TestApp_Peripheral/src/lltemac_intr_header.h
+Header: TestApp_Peripheral/src/sysace_header.h
+Header: TestApp_Peripheral/src/tmrctr_header.h
+Header: TestApp_Peripheral/src/tmrctr_intr_header.h
+Header: TestApp_Peripheral/src/wdttb_header.h
+Header: TestApp_Peripheral/src/wdttb_intr_header.h
+Header: TestApp_Peripheral/src/xlltemac_example.h
+DefaultInit: EXECUTABLE
+InitBram: 0
+Active: 1
+CompilerOptLevel: 2
+GlobPtrOpt: 0
+DebugSym: 1
+ProfileFlag: 0
+ProgStart: 
+StackSize: 
+HeapSize: 
+LinkerScript: TestApp_Peripheral/src/TestApp_Peripheral_LinkScr.ld
+ProgCCFlags: 
+CompileInXps: 1
+NonXpsApp: 0
+SwProj: helloworld
+Processor: ppc405_0
+Executable: helloworld/executable.elf
+Source: helloworld/helloworld_demo.c
+Source: helloworld/push_button_test.c
+Source: helloworld/xgpio_tapp_example.c
+Source: helloworld/xutil_memtest.c
+Header: helloworld/gpio_header.h
+Header: helloworld/helloworld_demo.h
+DefaultInit: executable
+InitBram: 0
+Active: 1
+CompilerOptLevel: 2
+GlobPtrOpt: 0
+DebugSym: 1
+ProfileFlag: 0
+ProgStart: 
+StackSize: 
+HeapSize: 
+LinkerScript: helloworld/helloworld_linker_script.ld
+ProgCCFlags: 
+CompileInXps: 1
+NonXpsApp: 0
+SwProj: bootloader_helloworld
+Processor: ppc405_0
+Executable: bootloader_helloworld/executable.elf
+Source: bootloader_helloworld/bootloader.c
+Source: bootloader_helloworld/srec.c
+Header: bootloader_helloworld/blconfig.h
+Header: bootloader_helloworld/errors.h
+Header: bootloader_helloworld/portab.h
+Header: bootloader_helloworld/srec.h
+DefaultInit: executable
+InitBram: 0
+Active: 1
+CompilerOptLevel: 2
+GlobPtrOpt: 0
+DebugSym: 1
+ProfileFlag: 0
+ProgStart: 0xFFFF8000
+StackSize: 
+HeapSize: 
+LinkerScript: 
+ProgCCFlags: 
+CompileInXps: 1
+NonXpsApp: 0
+SwProj: bootloader_mvlinux
+Processor: ppc405_0
+Executable: bootloader_mvlinux/executable.elf
+Source: bootloader_mvlinux/bootloader.c
+Source: bootloader_mvlinux/srec.c
+Header: bootloader_mvlinux/blconfig.h
+Header: bootloader_mvlinux/errors.h
+Header: bootloader_mvlinux/portab.h
+Header: bootloader_mvlinux/srec.h
+DefaultInit: executable
+InitBram: 0
+Active: 1
+CompilerOptLevel: 2
+GlobPtrOpt: 0
+DebugSym: 1
+ProfileFlag: 0
+ProgStart: 0xFFFF8000
+StackSize: 
+HeapSize: 
+LinkerScript: 
+ProgCCFlags: 
+CompileInXps: 1
+NonXpsApp: 0
