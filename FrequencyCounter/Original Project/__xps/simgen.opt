@@ -1,0 +1,1 @@
+ -p virtex2p -lang verilog -toplevel no -ti uc_4i_4d    -pe ppc405_1 ppc405_1/code/executable.elf -s mti -X C:/EDK/simlibs/ -E C:/EDK/edk_nd_libs

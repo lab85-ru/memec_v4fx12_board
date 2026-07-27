@@ -1,0 +1,17 @@
+PROMGEN: Xilinx Prom Generator H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+promgen -w -p mcs -c FF -o d:\devel\memec_fx12lc\simon_timeofday\projnav//Untitled.mcs -u 0 D:\Devel\MEMEC_FX12LC\Simon_TimeOfDay\implementation\download_cclktemp.bit -x xcf08p 
+
+PROM d:\devel\memec_fx12lc\simon_timeofday\projnav//Untitled.prm map: Mon Jun 13 16:01:04 2005
+
+Calculating PROM checksum with fill value ff
+
+Format        Mcs86 (32-bit)
+Size          1024K
+PROM start    0000:0000
+PROM end      000f:ffff
+PROM checksum 070f2f6a
+
+        Addr1        Addr2 File(s)
+    0000:0000    0009:16ef D:/Devel/MEMEC_FX12LC/Simon_TimeOfDay/implementation/download_cclktemp.bit

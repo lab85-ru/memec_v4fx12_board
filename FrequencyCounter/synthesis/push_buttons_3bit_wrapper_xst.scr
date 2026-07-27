@@ -1,0 +1,11 @@
+run
+-opt_level 2
+-opt_mode speed
+-ifmt MIXED
+-ifn push_buttons_3bit_wrapper_xst.prj
+-top push_buttons_3bit_wrapper
+-p xc4vfx12ff668-10
+-ofn ../implementation/push_buttons_3bit_wrapper/push_buttons_3bit_wrapper.ngc
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /

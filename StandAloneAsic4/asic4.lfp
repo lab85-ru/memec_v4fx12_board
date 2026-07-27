@@ -1,0 +1,31 @@
+# begin LFP file D:\Devel\MEMEC_FX12LC\V4FX12_LC_ADSC\projnav\asic4.lfp
+designfile asic4.vhd
+parttype xc4vfx12-10-ff668
+bus_delimiter -1;
+set_busdelim_onsave 1;
+IO_GROUP "LEDS"  ;
+IO_GROUP "LCD"  ;
+IO_GROUP "DataBus"  ;
+IO_GROUP "AddressBus"  ;
+NET "LEDS<3>" IO_GROUP="LEDS"  ;
+NET "LEDS<2>" IO_GROUP="LEDS"  ;
+NET "LEDS<1>" IO_GROUP="LEDS"  ;
+NET "LEDS<0>" IO_GROUP="LEDS"  ;
+NET "LCD<7>" IO_GROUP="LCD"  ;
+NET "LCD<6>" IO_GROUP="LCD"  ;
+NET "LCD<5>" IO_GROUP="LCD"  ;
+NET "LCD<4>" IO_GROUP="LCD"  ;
+NET "LCD<3>" IO_GROUP="LCD"  ;
+NET "LCD<2>" IO_GROUP="LCD"  ;
+NET "LCD<1>" IO_GROUP="LCD"  ;
+NET "LCD<0>" IO_GROUP="LCD"  ;
+NET "DataBus<7>" IO_GROUP="DataBus"  ;
+NET "DataBus<6>" IO_GROUP="DataBus"  ;
+NET "DataBus<5>" IO_GROUP="DataBus"  ;
+NET "DataBus<4>" IO_GROUP="DataBus"  ;
+NET "DataBus<3>" IO_GROUP="DataBus"  ;
+NET "DataBus<2>" IO_GROUP="DataBus"  ;
+NET "DataBus<1>" IO_GROUP="DataBus"  ;
+NET "DataBus<0>" IO_GROUP="DataBus"  ;
+NET "AddressBus<1>" IO_GROUP="AddressBus"  ;
+NET "AddressBus<0>" IO_GROUP="AddressBus"  ;

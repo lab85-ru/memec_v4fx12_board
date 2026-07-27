@@ -1,0 +1,33 @@
+JDF G
+// Created by Project Navigator ver 1.0
+PROJECT PPC_Lite
+DESIGN ppc_lite
+DEVFAM virtex2p
+DEVFAMTIME 0
+DEVICE xc2vp4
+DEVICETIME 0
+DEVPKG fg456
+DEVPKGTIME 1074736000
+DEVSPEED -6
+DEVSPEEDTIME 0
+DEVTOPLEVELMODULETYPE HDL
+TOPLEVELMODULETYPETIME 0
+DEVSYNTHESISTOOL XST (VHDL/Verilog)
+SYNTHESISTOOLTIME 0
+DEVSIMULATOR Modelsim
+SIMULATORTIME 0
+DEVGENERATEDSIMULATIONMODEL Verilog
+GENERATEDSIMULATIONMODELTIME 0
+SOURCE freq_ctr.v
+SOURCE uc_4i_4d.v
+STIMULUS tf_uc.tf
+SOURCE ..\hdl\system.v
+DEPASSOC UltraController_Demo uc_4i_4d.ucf
+DEPASSOC UltraController_Demo ..\ppc405_1\code\executable.elf
+DEPASSOC UltraController_Demo ..\implementation\system_stub.bmm
+[Normal]
+p_xstHierarchySeparator=xstvlg, virtex2p, Schematic.t_synthesize, 1074736002, /
+xilxBitgStart_Clk=xstvlg, virtex2p, Implementation.t_bitFile, 1074736101, JTAG Clock
+xilxNgdbldMacro=xstvlg, virtex2p, Verilog.t_placeAndRouteDes, 1077290706, ..\implementation
+[STRATEGY-LIST]
+Normal=True

@@ -1,0 +1,265 @@
+Release 7.1.01i - xst H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+--> 
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Compilation
+  3) HDL Analysis
+  4) HDL Synthesis
+  5) Advanced HDL Synthesis
+     5.1) HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Final Report
+     7.1) Device utilization summary
+     7.2) TIMING REPORT
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input Format                       : MIXED
+Input File Name                    : "system_xst.prj"
+
+---- Target Parameters
+Target Device                      : xc4vfx12ff668-10
+Output File Name                   : "../implementation/system.ngc"
+
+---- Source Options
+Top Module Name                    : system
+
+---- Target Options
+Add IO Buffers                     : NO
+
+---- General Options
+Optimization Effort                : 2
+Optimization Goal                  : speed
+RTL Output                         : YES
+Hierarchy Separator                : /
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+Compiling vhdl file "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" in Library work.
+Entity <system> compiled.
+Entity <system> (Architecture <STRUCTURE>) compiled.
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+Analyzing Entity <system> (Architecture <STRUCTURE>).
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2016: Generating a Black Box for component <IBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2022: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2028: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2036: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2044: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2052: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2060: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2066: Generating a Black Box for component <IBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2072: Generating a Black Box for component <IBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2078: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2084: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2090: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2096: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2102: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2108: Generating a Black Box for component <IBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2114: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2120: Generating a Black Box for component <IBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2126: Generating a Black Box for component <IBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2132: Generating a Black Box for component <IBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2138: Generating a Black Box for component <IBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2144: Generating a Black Box for component <IBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2150: Generating a Black Box for component <IBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2156: Generating a Black Box for component <IBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2162: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2170: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2178: Generating a Black Box for component <IBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2184: Generating a Black Box for component <IBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2190: Generating a Black Box for component <IBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2196: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2202: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2208: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2214: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2220: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2226: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2232: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2238: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2244: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2250: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2256: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2262: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2268: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2274: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2280: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2286: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2292: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2298: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2304: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2310: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2316: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2322: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2328: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2334: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2340: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2348: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2356: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2364: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2372: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2380: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2388: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2396: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2404: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2412: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2420: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2428: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2436: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2444: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2452: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2460: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2468: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd" line 2476: Generating a Black Box for component <IOBUF>.
+Entity <system> analyzed. Unit <system> generated.
+
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <system>.
+    Related source file is "d:/Devel/XilinxDemos/FX12LC_sock/synthesis/../hdl/system.vhd".
+WARNING:Xst:646 - Signal <plb_PLB_SMErr<2>> is assigned but never used.
+WARNING:Xst:646 - Signal <plb_PLB_SMBusy<2>> is assigned but never used.
+Unit <system> synthesized.
+
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Advanced RAM inference ...
+MAC inference ...
+Advanced multiplier inference ...
+Advanced Registered AddSub inference ...
+DSP optimizations ...
+Dynamic shift register inference ...
+
+=========================================================================
+HDL Synthesis Report
+
+Found no macro
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+Loading device for application Rf_Device from file '4vfx12.nph' in environment C:/Xilinx7.
+
+Optimizing unit <system> ...
+
+Mapping all equations...
+Building and optimizing final netlist ...
+
+=========================================================================
+*                            Final Report                               *
+=========================================================================
+Final Results
+RTL Top Level Output File Name     : ../implementation/system.ngr
+Top Level Output File Name         : ../implementation/system.ngc
+Output Format                      : ngc
+Optimization Goal                  : speed
+Keep Hierarchy                     : no
+
+Design Statistics
+# IOs                              : 70
+
+Cell Usage :
+# BELS                             : 2
+#      GND                         : 1
+#      VCC                         : 1
+# IO Buffers                       : 70
+#      IBUF                        : 14
+#      IOBUF                       : 24
+#      OBUF                        : 32
+# Others                           : 16
+#      dcm_0_wrapper               : 1
+#      dcm_1_wrapper               : 1
+#      dcm_2_wrapper               : 1
+#      ddr_sdram_32mx16_wrapper    : 1
+#      ethernet_mac_wrapper        : 1
+#      jtagppc_0_wrapper           : 1
+#      leds_4bit_wrapper           : 1
+#      opb_intc_0_wrapper          : 1
+#      opb_wrapper                 : 1
+#      plb2opb_wrapper             : 1
+#      plb_bram_if_cntlr_1_bram_wrapper: 1
+#      plb_bram_if_cntlr_1_wrapper : 1
+#      plb_wrapper                 : 1
+#      ppc405_0_wrapper            : 1
+#      reset_block_wrapper         : 1
+#      rs232_uart_wrapper          : 1
+=========================================================================
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 4vfx12ff668-10 
+
+ Number of bonded IOBs:                 70  out of    320    21%  
+
+
+=========================================================================
+TIMING REPORT
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+No clock signals found in this design
+
+Timing Summary:
+---------------
+Speed Grade: -10
+
+   Minimum period: No path found
+   Minimum input arrival time before clock: No path found
+   Maximum output required time after clock: No path found
+   Maximum combinational path delay: 3.623ns
+
+Timing Detail:
+--------------
+All values displayed in nanoseconds (ns)
+
+=========================================================================
+Timing constraint: Default path analysis
+  Total number of paths / destination ports: 2250 / 2226
+-------------------------------------------------------------------------
+Delay:               3.623ns (Levels of Logic = 1)
+  Source:            ddr_sdram_32mx16:DDR_DQ_O<2> (PAD)
+  Destination:       fpga_0_DDR_SDRAM_32Mx16_DDR_DQ_pin<2> (PAD)
+
+  Data Path: ddr_sdram_32mx16:DDR_DQ_O<2> to fpga_0_DDR_SDRAM_32Mx16_DDR_DQ_pin<2>
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+    ddr_sdram_32mx16_wrapper:DDR_DQ_O<2>    1   0.000   0.534  ddr_sdram_32mx16 (fpga_0_DDR_SDRAM_32Mx16_DDR_DQ_O<2>)
+     IOBUF:I->IO               3.089          iobuf_56 (fpga_0_DDR_SDRAM_32Mx16_DDR_DQ_pin<2>)
+    ----------------------------------------
+    Total                      3.623ns (3.089ns logic, 0.534ns route)
+                                       (85.3% logic, 14.7% route)
+
+=========================================================================
+CPU : 20.32 / 20.49 s | Elapsed : 21.00 / 21.00 s
+ 
+--> 
+
+Total memory usage is 184228 kilobytes
+
+Number of errors   :    0 (   0 filtered)
+Number of warnings :   72 (   0 filtered)
+Number of infos    :    0 (   0 filtered)
+

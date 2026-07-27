@@ -1,0 +1,50 @@
+
+bitinit version Xilinx EDK 7.1.1 Build EDK_H.11.3
+Copyright (c) Xilinx Inc. 2002.
+
+Parsing MHS File system.mhs...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/ppc405_virtex4_v1_00_a/data/ppc405_virtex4
+_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/jtagppc_cntlr_v2_00_a/data/jtagppc_cntlr_v
+2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_v34_v1_01_a/data/plb_v34_v2_1_0.tcl
+...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_bram_if_cntlr_v1_00_b/data/plb_bram_if
+_cntlr_v2_1_0.tcl ...
+
+Overriding IP level properties ...
+jtagppc_cntlr (jtagppc_0) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\jtagppc_cntlr_v2_00_a\data\jtagppc_cntlr_v
+2_1_0.mpd:32 - tool overriding c_device value X2VP4 to 
+plb2opb_bridge (myplb2opb) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_00_b\data\plb2opb_bridge
+_v2_1_0.mpd:34 - tool overriding c_family value virtex2p to 
+bram_block (bram) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1_0.
+mpd:38 - tool overriding c_family value virtex2 to 
+opb_lcd_controller (mylcd) -
+D:\Devel\MEMEC_FX12LC\V4FX12_LC_opb_lcd\V4FX12_LC_opb_ipif_lcd\pcores\opb_lcd_co
+ntroller_v1_00_a\data\opb_lcd_controller_v2_1_0.mpd:31 - tool overriding
+c_family value virtex2p:virtex2:spartan2:spartan3 to 
+
+Performing IP level DRCs on properties...
+
+Running DRC Tcl procedures for OPTION IPLEVEL_DRC_PROC...
+Address Map for Processor ppc405_i
+  (0xf0000300-0xf00003ff) mylcd	myplb->myplb2opb->myopb
+  (0xffffc000-0xffffffff) myplbbram_cntlr	myplb
+
+Initializing Memory...
+Checking ELFs associated with PPC405 instance ppc405_i for overlap...
+
+
+Analyzing file ppc405_i/code/executable.elf...
+Running Data2Mem with the following command:
+data2mem -bm implementation/system_bd -bt implementation/system.bit  -bd
+ppc405_i/code/executable.elf tag bram  -o b implementation/download.bit 
+Memory Initialization completed successfully.
+

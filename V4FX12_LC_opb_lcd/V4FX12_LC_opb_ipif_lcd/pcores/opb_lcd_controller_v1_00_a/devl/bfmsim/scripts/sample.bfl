@@ -1,0 +1,175 @@
+------------------------------------------------------------------------------
+--
+-- ***************************************************************************
+-- **                                                                       **
+-- ** Copyright (c) 2004 Xilinx, Inc. All Rights Reserved.                  **
+-- **                                                                       **
+-- ** You may copy and modify these files for your own internal use solely  **
+-- ** with Xilinx programmable logic devices and Xilinx EDK system or       **
+-- ** create IP modules solely for Xilinx programmable logic devices and    **
+-- ** Xilinx EDK system. No rights are granted to distribute any files      **
+-- ** unless they are distributed in Xilinx programmable logic devices.     **
+-- **                                                                       **
+-- ***************************************************************************
+--
+------------------------------------------------------------------------------
+-- Filename:          D:\Data\ppc_espw_opb_mem_controller_custom_ip\pcores\opb_lcd_controller_v1_00_a\devl\bfmsim\scripts\sample.bfl
+-- Description:       Sample BFL command script to test peripheral
+-- Date:              Sat Aug 21 11:28:31 2004 (by Create and Import Peripheral Wizard)
+------------------------------------------------------------------------------
+
+
+--
+-- Define Alias
+--
+
+-- Byte Enable Alias
+set_alias(IGNOR = 00000000)
+set_alias(BYTE0 = 10000000)
+set_alias(BYTE1 = 01000000)
+set_alias(BYTE2 = 00100000)
+set_alias(BYTE3 = 00010000)
+set_alias(BYTE4 = 00001000)
+set_alias(BYTE5 = 00000100)
+set_alias(BYTE6 = 00000010)
+set_alias(BYTE7 = 00000001)
+set_alias(BYTE8 = 10000000)
+set_alias(BYTE9 = 01000000)
+set_alias(BYTEA = 00100000)
+set_alias(BYTEB = 00010000)
+set_alias(BYTEC = 00001000)
+set_alias(BYTED = 00000100)
+set_alias(BYTEE = 00000010)
+set_alias(BYTEF = 00000001)
+set_alias(HWRD0 = 11000000)
+set_alias(HWRD2 = 00110000)
+set_alias(HWRD4 = 00001100)
+set_alias(HWRD6 = 00000011)
+set_alias(HWRD8 = 11000000)
+set_alias(HWRDA = 00110000)
+set_alias(HWRDC = 00001100)
+set_alias(HWRDE = 00000011)
+set_alias(WORD0 = 11110000)
+set_alias(WORD4 = 00001111)
+set_alias(WORD8 = 11110000)
+set_alias(WORDC = 00001111)
+set_alias(DWORD = 11111111)
+
+-- UUT Address Space Alias
+set_alias(USER_SLAVE_BASEADDR       = 30000000)
+
+-- Memory Address Space Alias
+set_alias(MEM0_BASEADDR = 10000000)
+set_alias(MEM1_BASEADDR = 20000000)
+
+-- UUT User Slave Register(s)
+set_alias(SLAVE_REG0 = 30000000)
+set_alias(SLAVE_REG0_BE = WORD0)
+
+--
+-- Data Alias
+--
+
+-- Common Data
+set_alias(ALL_CLEARED         = 00000000)
+
+--
+-- BFL/VHDL communication alias
+--
+
+set_alias(NOP        = 0)
+set_alias(START      = 1)
+set_alias(STOP       = 2)
+set_alias(WAIT_IN    = 3)
+set_alias(WAIT_OUT   = 4)
+set_alias(ASSERT_IN  = 5)
+set_alias(ASSERT_OUT = 6)
+set_alias(ASSIGN_IN  = 7)
+set_alias(ASSIGN_OUT = 8)
+set_alias(RESET_WDT  = 9)
+set_alias(INTERRUPT  = 31)
+
+--
+-- Initialize one of the OPB Devices as slave memory ...
+--
+-- Note:
+--
+-- 	The instance name for bfm_memory is duplicated in the path due to the
+-- 	wrapper level inserted by SimGen to support mixed language simulation.
+--
+
+set_device(path = /bfm_system/bfm_memory/bfm_memory/device, device_type = opb_device)
+configure(ack_size=4, s_byte_enable=true, ack_type=normal)
+
+-- initialize the source data memory (first 16 locations) ...
+mem_init(addr = 10000000, data = 00010203)
+mem_init(addr = 10000004, data = 04050607)
+mem_init(addr = 10000008, data = 08090A0B)
+mem_init(addr = 1000000C, data = 0C0D0E0F)
+mem_init(addr = 10000010, data = 10111213)
+mem_init(addr = 10000014, data = 14151617)
+mem_init(addr = 10000018, data = 18191A1B)
+mem_init(addr = 1000001C, data = 1C1D1E1F)
+mem_init(addr = 10000020, data = 20212223)
+mem_init(addr = 10000024, data = 24252627)
+mem_init(addr = 10000028, data = 28292A2B)
+mem_init(addr = 1000002C, data = 2C2D2E2F)
+mem_init(addr = 10000030, data = 30313233)
+mem_init(addr = 10000034, data = 34353637)
+mem_init(addr = 10000038, data = 38393A3B)
+mem_init(addr = 1000003C, data = 3C3D3E3F)
+
+-- initialize the destination data memory (first 16 locations) ...
+mem_init(addr = 20000000, data = DEADBEEF)
+mem_init(addr = 20000004, data = DEADBEEF)
+mem_init(addr = 20000008, data = DEADBEEF)
+mem_init(addr = 2000000C, data = DEADBEEF)
+mem_init(addr = 20000010, data = DEADBEEF)
+mem_init(addr = 20000014, data = DEADBEEF)
+mem_init(addr = 20000018, data = DEADBEEF)
+mem_init(addr = 2000001C, data = DEADBEEF)
+mem_init(addr = 20000020, data = DEADBEEF)
+mem_init(addr = 20000024, data = DEADBEEF)
+mem_init(addr = 20000028, data = DEADBEEF)
+mem_init(addr = 2000002C, data = DEADBEEF)
+mem_init(addr = 20000030, data = DEADBEEF)
+mem_init(addr = 20000034, data = DEADBEEF)
+mem_init(addr = 20000038, data = DEADBEEF)
+mem_init(addr = 2000003C, data = DEADBEEF)
+
+--
+-- Initialize one of the OPB Devices as master processor ...
+--
+-- Note:
+--
+-- 	The instance name for bfm_processor is duplicated in the path due to the
+-- 	wrapper level inserted by SimGen to support mixed language simulation.
+--
+
+set_device(path = /bfm_system/bfm_processor/bfm_processor/device, device_type = opb_device)
+
+--
+-- Start Testing ...
+--
+
+------------------------------------------------------------
+-- Test User Logic S/W Register(s)
+--
+-- In the following section, we will test the software
+-- accessible slave register(s) in User Logic through single
+-- beat write and read.
+------------------------------------------------------------
+
+wait(level = START)
+
+-- single beat write to slave register(s) ...
+write(addr = SLAVE_REG0, be = SLAVE_REG0_BE, data = 13131313)
+
+-- single beat read from slave register(s) ...
+read(addr = SLAVE_REG0, be = SLAVE_REG0_BE, data = 13131313)
+
+send(level = STOP)
+
+--
+-- End of Testing.
+--

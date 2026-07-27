@@ -1,0 +1,451 @@
+--------------------------------------------------------------------------------
+Release 7.1.01i Trace H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+trce -e 3 -xml system.twx system.ncd system.pcf
+
+
+Design file:              system.ncd
+Physical constraint file: system.pcf
+Device,speed:             xc4vfx12,-10 (ADVANCED 1.53 2005-03-25, STEPPING level 0)
+Report level:             error report
+
+Environment Variable      Effect 
+--------------------      ------ 
+NONE                      No environment variables were set
+--------------------------------------------------------------------------------
+
+WARNING:Timing:2666 - Constraint ignored: PATH "TS_RST2_path" TIG;
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths
+   option. All paths that are not constrained will be reported in the
+   unconstrained paths section(s) of the report.
+
+================================================================================
+Timing constraint: NET "fpga_0_Ethernet_MAC_PHY_rx_clk" MAXSKEW = 1 ns;
+
+ 1 item analyzed, 0 timing errors detected.
+ Maximum net skew is   0.992ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: NET "fpga_0_Ethernet_MAC_PHY_rx_clk" PERIOD = 40 ns HIGH 14 ns;
+
+ 114 items analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+ Minimum period is  12.525ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: NET "fpga_0_Ethernet_MAC_PHY_tx_clk" MAXSKEW = 1 ns;
+
+ 1 item analyzed, 1 timing error detected.
+ Maximum net skew is   1.097ns.
+--------------------------------------------------------------------------------
+Slack:    -0.097ns fpga_0_Ethernet_MAC_PHY_tx_clk
+Error:     1.097ns skew exceeds   1.000ns timing constraint by 0.097ns
+From                         To                           Delay(ns)  Skew(ns)
+A10.I                        SLICE_X9Y126.CLK                 2.304  0.934
+A10.I                        SLICE_X9Y127.CLK                 2.304  0.934
+A10.I                        SLICE_X16Y127.CLK                1.656  0.286
+A10.I                        SLICE_X33Y114.CLK                2.020  0.650
+A10.I                        SLICE_X32Y104.CLK                2.079  0.709
+A10.I                        SLICE_X32Y105.CLK                2.087  0.717
+A10.I                        SLICE_X12Y109.CLK                1.657  0.287
+A10.I                        SLICE_X15Y108.CLK                1.912  0.542
+A10.I                        SLICE_X14Y109.CLK                2.090  0.720
+A10.I                        OLOGIC_X0Y79.CLK                 2.399  1.029
+A10.I                        OLOGIC_X0Y97.CLK                 1.960  0.590
+A10.I                        OLOGIC_X0Y65.CLK                 2.344  0.974
+A10.I                        OLOGIC_X0Y69.CLK                 2.423  1.053
+A10.I                        OLOGIC_X0Y67.CLK                 2.467  1.097
+A10.I                        OLOGIC_X0Y73.CLK                 2.432  1.062
+A10.I                        SLICE_X30Y107.CLK                1.647  0.277
+A10.I                        SLICE_X18Y127.CLK                1.612  0.242
+A10.I                        SLICE_X14Y126.CLK                1.870  0.500
+A10.I                        SLICE_X17Y124.CLK                1.669  0.299
+A10.I                        SLICE_X14Y127.CLK                1.870  0.500
+A10.I                        SLICE_X14Y124.CLK                1.737  0.367
+A10.I                        SLICE_X15Y125.CLK                1.737  0.367
+A10.I                        SLICE_X33Y107.CLK                1.710  0.340
+A10.I                        SLICE_X31Y115.CLK                1.802  0.432
+A10.I                        SLICE_X33Y108.CLK                1.617  0.247
+A10.I                        SLICE_X28Y109.CLK                1.839  0.469
+A10.I                        SLICE_X28Y107.CLK                1.990  0.620
+A10.I                        SLICE_X28Y106.CLK                1.993  0.623
+A10.I                        SLICE_X26Y107.CLK                1.648  0.278
+A10.I                        SLICE_X26Y106.CLK                1.648  0.278
+A10.I                        SLICE_X25Y126.G4                 1.922  0.552
+A10.I                        SLICE_X17Y125.CLK                1.687  0.317
+A10.I                        SLICE_X19Y127.CLK                1.642  0.272
+A10.I                        SLICE_X32Y107.CLK                1.710  0.340
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: NET "fpga_0_Ethernet_MAC_PHY_tx_clk" PERIOD = 40 ns HIGH 14 ns;
+
+ 228 items analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+ Minimum period is   5.610ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: TSTXOUT_Ethernet_MAC = MAXDELAY FROM TIMEGRP "TXCLK_GRP_Ethernet_MAC" TO
+        TIMEGRP "PADS" 10 ns;
+
+ 6 items analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+ Maximum delay is   3.530ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: TSRXIN_Ethernet_MAC = MAXDELAY FROM TIMEGRP "PADS" TO TIMEGRP
+        "RXCLK_GRP_Ethernet_MAC" 6 ns;
+
+ 43 items analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+ Maximum delay is   3.006ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: TSCLK2CLK90_DDR_SDRAM_32Mx16 = MAXDELAY FROM TIMEGRP
+        "OPB_Clk_DDR_SDRAM_32Mx16" TO TIMEGRP 
+"Clk90_in_DDR_SDRAM_32Mx16"
+        3.08325 ns;
+
+ 140 items analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+ Maximum delay is   2.572ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: TSSYSCLK = PERIOD TIMEGRP "sys_clk" 9.9 ns HIGH 50%;
+
+ 0 items analyzed, 0 timing errors detected.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: PATH "TS_RST1_path" TIG;
+
+ 3 items analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: PATH "TS_RST2_path" TIG;
+
+ 0 items analyzed, 0 timing errors detected.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: PATH "TS_RST3_path" TIG;
+
+ 3 items analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: TS_dcm_0_dcm_0_CLK0_BUF = PERIOD TIMEGRP "dcm_0_dcm_0_CLK0_BUF" TSSYSCLK HIGH
+        50%;
+
+ 570622 items analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+ Minimum period is   9.887ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: TS_dcm_0_dcm_0_CLKFX_BUF = PERIOD TIMEGRP "dcm_0_dcm_0_CLKFX_BUF" TSSYSCLK / 3
+        HIGH 50%;
+
+ 4 items analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+ Minimum period is   3.229ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: TS_dcm_1_dcm_1_CLK90_BUF = PERIOD TIMEGRP "dcm_1_dcm_1_CLK90_BUF" TSSYSCLK
+        PHASE 2.475 ns HIGH 50%;
+
+ 18 items analyzed, 4 timing errors detected. (4 setup errors, 0 hold errors)
+ Minimum period is  11.312ns.
+--------------------------------------------------------------------------------
+Slack:                  -0.353ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/WR_DQS_REG1 (FF)
+  Destination:          ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/DDR_DQS_REG_V4_I1/FF0 (FF)
+  Requirement:          2.475ns
+  Data Path Delay:      2.363ns (Levels of Logic = 1)
+  Clock Path Skew:      0.000ns
+  Source Clock:         plb_bram_if_cntlr_1_port_BRAM_Clk rising at 0.000ns
+  Destination Clock:    clk_90_s rising at 2.475ns
+  Clock Uncertainty:    0.465ns
+
+  Data Path: ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/WR_DQS_REG1 to ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/DDR_DQS_REG_V4_I1/FF0
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X1Y108.YQ      Tcko                  0.340   ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_write_dqs_en<1>
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/WR_DQS_REG1
+    SLICE_X0Y109.G4      net (fanout=1)        0.348   ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_write_dqs_en<1>
+    SLICE_X0Y109.Y       Tilo                  0.195   ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_dqs_setrst<1>
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/_n01791
+    OLOGIC_X0Y111.OCE    net (fanout=1)        0.717   ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/write_dqs_en_iob<1>
+    OLOGIC_X0Y111.CLK    Tooceck               0.763   fpga_0_DDR_SDRAM_32Mx16_DDR_DQS_O<1>
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/DDR_DQS_REG_V4_I1/FF0
+    -------------------------------------------------  ---------------------------
+    Total                                      2.363ns (1.298ns logic, 1.065ns route)
+                                                       (54.9% logic, 45.1% route)
+
+--------------------------------------------------------------------------------
+Slack:                  -0.333ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_RST_I1 (FF)
+  Destination:          ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/DDR_DQS_REG_V4_I1/FF1 (FF)
+  Requirement:          2.475ns
+  Data Path Delay:      2.573ns (Levels of Logic = 1)
+  Clock Path Skew:      0.000ns
+  Source Clock:         sys_clk_n_s rising at 4.950ns
+  Destination Clock:    clk_90_s falling at 7.425ns
+  Clock Uncertainty:    0.235ns
+
+  Data Path: ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_RST_I1 to ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/DDR_DQS_REG_V4_I1/FF1
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X0Y110.YQ      Tcko                  0.360   ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_dqs_rst<1>
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_RST_I1
+    SLICE_X0Y109.G2      net (fanout=2)        0.538   ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_dqs_rst<1>
+    SLICE_X0Y109.Y       Tilo                  0.195   ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_dqs_setrst<1>
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/_n01791
+    OLOGIC_X0Y111.OCE    net (fanout=1)        0.717   ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/write_dqs_en_iob<1>
+    OLOGIC_X0Y111.CLK    Tooceck               0.763   fpga_0_DDR_SDRAM_32Mx16_DDR_DQS_O<1>
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/DDR_DQS_REG_V4_I1/FF1
+    -------------------------------------------------  ---------------------------
+    Total                                      2.573ns (1.318ns logic, 1.255ns route)
+                                                       (51.2% logic, 48.8% route)
+
+--------------------------------------------------------------------------------
+Slack:                  -0.247ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_SETRST_I1 (FF)
+  Destination:          ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/DDR_DQS_REG_V4_I1/FF1 (FF)
+  Requirement:          2.475ns
+  Data Path Delay:      2.487ns (Levels of Logic = 1)
+  Clock Path Skew:      0.000ns
+  Source Clock:         sys_clk_n_s rising at 4.950ns
+  Destination Clock:    clk_90_s falling at 7.425ns
+  Clock Uncertainty:    0.235ns
+
+  Data Path: ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_SETRST_I1 to ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/DDR_DQS_REG_V4_I1/FF1
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X0Y109.YQ      Tcko                  0.360   ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_dqs_setrst<1>
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_SETRST_I1
+    SLICE_X0Y109.G3      net (fanout=2)        0.452   ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_dqs_setrst<1>
+    SLICE_X0Y109.Y       Tilo                  0.195   ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_dqs_setrst<1>
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/_n01791
+    OLOGIC_X0Y111.OCE    net (fanout=1)        0.717   ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/write_dqs_en_iob<1>
+    OLOGIC_X0Y111.CLK    Tooceck               0.763   fpga_0_DDR_SDRAM_32Mx16_DDR_DQS_O<1>
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/DDR_DQS_REG_V4_I1/FF1
+    -------------------------------------------------  ---------------------------
+    Total                                      2.487ns (1.318ns logic, 1.169ns route)
+                                                       (53.0% logic, 47.0% route)
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: TS_dcm_1_dcm_1_CLK180_BUF = PERIOD TIMEGRP "dcm_1_dcm_1_CLK180_BUF" TSSYSCLK
+        PHASE 4.95 ns HIGH 50%;
+
+ 206 items analyzed, 1 timing error detected. (1 setup error, 0 hold errors)
+ Minimum period is  10.588ns.
+--------------------------------------------------------------------------------
+Slack:                  -0.344ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0_1 (FF)
+  Destination:          ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_OE_REG_I1 (FF)
+  Requirement:          4.950ns
+  Data Path Delay:      4.829ns (Levels of Logic = 4)
+  Clock Path Skew:      0.000ns
+  Source Clock:         plb_bram_if_cntlr_1_port_BRAM_Clk rising at 0.000ns
+  Destination Clock:    sys_clk_n_s rising at 4.950ns
+  Clock Uncertainty:    0.465ns
+
+  Data Path: ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0_1 to ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_OE_REG_I1
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X33Y115.XQ     Tcko                  0.340   ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0<1>
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0_1
+    SLICE_X32Y115.F1     net (fanout=1)        0.563   ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0<1>
+    SLICE_X32Y115.COUT   Topcyf                0.576   ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_select_s0
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/_n00221
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I0
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I1
+    SLICE_X32Y112.F2     net (fanout=17)       1.048   ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/devicesel_s0
+    SLICE_X32Y112.X      Tilo                  0.195   ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/ip2bus_postedwrinh_s2_d1<0>
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/Ker41
+    SLICE_X32Y117.G4     net (fanout=6)        0.372   ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/N4
+    SLICE_X32Y117.Y      Tilo                  0.195   ddr_sdram_32mx16/CHOICE417
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/Ker1001
+    SLICE_X31Y114.G3     net (fanout=6)        0.663   ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/N100
+    SLICE_X31Y114.Y      Tilo                  0.194   ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_dqs_oe<0>
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/DQ_oe_cmb
+    SLICE_X31Y112.BY     net (fanout=17)       0.341   ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/dq_oe_cmb_i
+    SLICE_X31Y112.CLK    Tdick                 0.342   ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_dqs_oe<1>
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_OE_REG_I1
+    -------------------------------------------------  ---------------------------
+    Total                                      4.829ns (1.842ns logic, 2.987ns route)
+                                                       (38.1% logic, 61.9% route)
+
+--------------------------------------------------------------------------------
+Slack:                  -0.339ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0_3 (FF)
+  Destination:          ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_OE_REG_I1 (FF)
+  Requirement:          4.950ns
+  Data Path Delay:      4.824ns (Levels of Logic = 4)
+  Clock Path Skew:      0.000ns
+  Source Clock:         plb_bram_if_cntlr_1_port_BRAM_Clk rising at 0.000ns
+  Destination Clock:    sys_clk_n_s rising at 4.950ns
+  Clock Uncertainty:    0.465ns
+
+  Data Path: ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0_3 to ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_OE_REG_I1
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X32Y114.XQ     Tcko                  0.360   ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0<3>
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0_3
+    SLICE_X32Y115.F2     net (fanout=1)        0.538   ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0<3>
+    SLICE_X32Y115.COUT   Topcyf                0.576   ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_select_s0
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/_n00221
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I0
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I1
+    SLICE_X32Y112.F2     net (fanout=17)       1.048   ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/devicesel_s0
+    SLICE_X32Y112.X      Tilo                  0.195   ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/ip2bus_postedwrinh_s2_d1<0>
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/Ker41
+    SLICE_X32Y117.G4     net (fanout=6)        0.372   ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/N4
+    SLICE_X32Y117.Y      Tilo                  0.195   ddr_sdram_32mx16/CHOICE417
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/Ker1001
+    SLICE_X31Y114.G3     net (fanout=6)        0.663   ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/N100
+    SLICE_X31Y114.Y      Tilo                  0.194   ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_dqs_oe<0>
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/DQ_oe_cmb
+    SLICE_X31Y112.BY     net (fanout=17)       0.341   ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/dq_oe_cmb_i
+    SLICE_X31Y112.CLK    Tdick                 0.342   ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_dqs_oe<1>
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_OE_REG_I1
+    -------------------------------------------------  ---------------------------
+    Total                                      4.824ns (1.862ns logic, 2.962ns route)
+                                                       (38.6% logic, 61.4% route)
+
+--------------------------------------------------------------------------------
+Slack:                  -0.257ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_select_s0 (FF)
+  Destination:          ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_OE_REG_I1 (FF)
+  Requirement:          4.950ns
+  Data Path Delay:      4.742ns (Levels of Logic = 4)
+  Clock Path Skew:      0.000ns
+  Source Clock:         plb_bram_if_cntlr_1_port_BRAM_Clk rising at 0.000ns
+  Destination Clock:    sys_clk_n_s rising at 4.950ns
+  Clock Uncertainty:    0.465ns
+
+  Data Path: ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_select_s0 to ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_OE_REG_I1
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X32Y115.YQ     Tcko                  0.360   ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_select_s0
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_select_s0
+    SLICE_X32Y115.BX     net (fanout=1)        0.508   ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_select_s0
+    SLICE_X32Y115.COUT   Tbxcy                 0.524   ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_select_s0
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I0
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I1
+    SLICE_X32Y112.F2     net (fanout=17)       1.048   ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/devicesel_s0
+    SLICE_X32Y112.X      Tilo                  0.195   ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/ip2bus_postedwrinh_s2_d1<0>
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/Ker41
+    SLICE_X32Y117.G4     net (fanout=6)        0.372   ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/N4
+    SLICE_X32Y117.Y      Tilo                  0.195   ddr_sdram_32mx16/CHOICE417
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/Ker1001
+    SLICE_X31Y114.G3     net (fanout=6)        0.663   ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/N100
+    SLICE_X31Y114.Y      Tilo                  0.194   ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_dqs_oe<0>
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/DQ_oe_cmb
+    SLICE_X31Y112.BY     net (fanout=17)       0.341   ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/dq_oe_cmb_i
+    SLICE_X31Y112.CLK    Tdick                 0.342   ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_dqs_oe<1>
+                                                       ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_OE_REG_I1
+    -------------------------------------------------  ---------------------------
+    Total                                      4.742ns (1.810ns logic, 2.932ns route)
+                                                       (38.2% logic, 61.8% route)
+
+--------------------------------------------------------------------------------
+
+
+3 constraints not met.
+
+
+Data Sheet report:
+-----------------
+All values displayed in nanoseconds (ns)
+
+Setup/Hold to clock fpga_0_Ethernet_MAC_PHY_rx_clk_pin
+--------------------------------------+------------+------------+------------------------------+--------+
+                                      |  Setup to  |  Hold to   |                              |  Clock |
+Source                                | clk (edge) | clk (edge) |Internal Clock(s)             |  Phase |
+--------------------------------------+------------+------------+------------------------------+--------+
+fpga_0_Ethernet_MAC_PHY_dv_pin        |   -0.759(R)|    1.459(R)|fpga_0_Ethernet_MAC_PHY_rx_clk|   0.000|
+fpga_0_Ethernet_MAC_PHY_rx_data_pin<0>|   -1.273(R)|    2.063(R)|fpga_0_Ethernet_MAC_PHY_rx_clk|   0.000|
+fpga_0_Ethernet_MAC_PHY_rx_data_pin<1>|   -1.273(R)|    2.063(R)|fpga_0_Ethernet_MAC_PHY_rx_clk|   0.000|
+fpga_0_Ethernet_MAC_PHY_rx_data_pin<2>|   -1.094(R)|    1.852(R)|fpga_0_Ethernet_MAC_PHY_rx_clk|   0.000|
+fpga_0_Ethernet_MAC_PHY_rx_data_pin<3>|   -0.930(R)|    1.660(R)|fpga_0_Ethernet_MAC_PHY_rx_clk|   0.000|
+fpga_0_Ethernet_MAC_PHY_rx_er_pin     |   -1.277(R)|    2.068(R)|fpga_0_Ethernet_MAC_PHY_rx_clk|   0.000|
+--------------------------------------+------------+------------+------------------------------+--------+
+
+Clock fpga_0_Ethernet_MAC_PHY_tx_clk_pin to Pad
+--------------------------------------+------------+------------------------------+--------+
+                                      | clk (edge) |                              |  Clock |
+Destination                           | to PAD     |Internal Clock(s)             |  Phase |
+--------------------------------------+------------+------------------------------+--------+
+fpga_0_Ethernet_MAC_PHY_tx_data_pin<0>|    6.754(R)|fpga_0_Ethernet_MAC_PHY_tx_clk|   0.000|
+fpga_0_Ethernet_MAC_PHY_tx_data_pin<1>|    6.833(R)|fpga_0_Ethernet_MAC_PHY_tx_clk|   0.000|
+fpga_0_Ethernet_MAC_PHY_tx_data_pin<2>|    6.877(R)|fpga_0_Ethernet_MAC_PHY_tx_clk|   0.000|
+fpga_0_Ethernet_MAC_PHY_tx_data_pin<3>|    6.842(R)|fpga_0_Ethernet_MAC_PHY_tx_clk|   0.000|
+fpga_0_Ethernet_MAC_PHY_tx_en_pin     |    6.809(R)|fpga_0_Ethernet_MAC_PHY_tx_clk|   0.000|
+fpga_0_Ethernet_MAC_PHY_tx_er_pin     |    6.370(R)|fpga_0_Ethernet_MAC_PHY_tx_clk|   0.000|
+--------------------------------------+------------+------------------------------+--------+
+
+Clock to Setup on destination clock fpga_0_DDR_CLK_FB
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+sys_clk_pin    |    2.572|         |         |         |
+---------------+---------+---------+---------+---------+
+
+Clock to Setup on destination clock fpga_0_Ethernet_MAC_PHY_rx_clk_pin
+----------------------------------+---------+---------+---------+---------+
+                                  | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock                      |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+----------------------------------+---------+---------+---------+---------+
+fpga_0_Ethernet_MAC_PHY_rx_clk_pin|         |         |    4.384|    5.237|
+----------------------------------+---------+---------+---------+---------+
+
+Clock to Setup on destination clock fpga_0_Ethernet_MAC_PHY_tx_clk_pin
+----------------------------------+---------+---------+---------+---------+
+                                  | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock                      |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+----------------------------------+---------+---------+---------+---------+
+fpga_0_Ethernet_MAC_PHY_tx_clk_pin|         |    3.647|         |    4.806|
+----------------------------------+---------+---------+---------+---------+
+
+Clock to Setup on destination clock sys_clk_pin
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+sys_clk_pin    |    9.887|    1.870|    5.058|         |
+---------------+---------+---------+---------+---------+
+
+
+Timing summary:
+---------------
+
+Timing errors: 6  Score: 1566
+
+Constraints cover 571387 paths, 2 nets, and 41191 connections
+
+Design statistics:
+   Minimum period:  12.525ns (Maximum frequency:  79.840MHz)
+   Maximum path delay from/to any node:   3.530ns
+   Maximum net skew:   1.097ns
+
+
+Analysis completed Sun May 29 23:21:42 2005
+--------------------------------------------------------------------------------
+
+
+
+Peak Memory Usage: 270 MB

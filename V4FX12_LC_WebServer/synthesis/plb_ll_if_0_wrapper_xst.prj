@@ -1,0 +1,4 @@
+VERILOG plb_ll_if_v1_00_a C:\workshops\2005\xfest\v4_temac\lab2\pcores\plb_ll_if_v1_00_a/hdl/verilog/plb_ipif_slv_sram.v
+VERILOG plb_ll_if_v1_00_a C:\workshops\2005\xfest\v4_temac\lab2\pcores\plb_ll_if_v1_00_a/hdl/verilog/ll_ipif.v
+VERILOG plb_ll_if_v1_00_a C:\workshops\2005\xfest\v4_temac\lab2\pcores\plb_ll_if_v1_00_a/hdl/verilog/plb_ll_if.v
+verilog work ../hdl/plb_ll_if_0_wrapper.v

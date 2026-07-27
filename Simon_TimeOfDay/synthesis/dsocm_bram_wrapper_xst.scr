@@ -1,0 +1,11 @@
+run
+-opt_level 2
+-opt_mode speed
+-ifmt MIXED
+-ifn dsocm_bram_wrapper_xst.prj
+-top dsocm_bram_wrapper
+-p xc4vfx12ff668-10
+-ofn ../implementation/dsocm_bram_wrapper/dsocm_bram_wrapper.ngc
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /

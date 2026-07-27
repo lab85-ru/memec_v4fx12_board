@@ -1,0 +1,11 @@
+run
+-opt_level 2
+-opt_mode speed
+-ifmt MIXED
+-ifn ethernet_mac_wrapper_xst.prj
+-top ethernet_mac_wrapper
+-p xc4vfx12ff668-10
+-ofn ../implementation/ethernet_mac_wrapper/ethernet_mac_wrapper.ngc
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /

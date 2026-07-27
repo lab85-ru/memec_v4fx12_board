@@ -1,0 +1,200 @@
+iMPACT Version: H.40
+iMPACT log file started on 2005/06/14 13:03:35
+// *** BATCH CMD : setPreference -pref UserLevel:EXPERT
+// *** BATCH CMD : setPreference -pref MessageLevel:DETAILED
+// *** BATCH CMD : setPreference -pref ConcurrentMode:FALSE
+// *** BATCH CMD : setPreference -pref UseHighz:FALSE
+// *** BATCH CMD : setPreference -pref ConfigOnFailure:STOP
+// *** BATCH CMD : setPreference -pref StartupCLock:AUTO_CORRECTION
+// *** BATCH CMD : setPreference -pref AutoSignature:FALSE
+// *** BATCH CMD : setPreference -pref KeepSVF:FALSE
+// *** BATCH CMD : setPreference -pref svfUseTime:FALSE
+// *** BATCH CMD : setPreference -pref UserLevel:EXPERT
+// *** BATCH CMD : setPreference -pref MessageLevel:DETAILED
+// *** BATCH CMD : setPreference -pref ConcurrentMode:FALSE
+// *** BATCH CMD : setPreference -pref UseHighz:FALSE
+// *** BATCH CMD : setPreference -pref ConfigOnFailure:STOP
+// *** BATCH CMD : setPreference -pref StartupCLock:AUTO_CORRECTION
+// *** BATCH CMD : setPreference -pref AutoSignature:FALSE
+// *** BATCH CMD : setPreference -pref KeepSVF:FALSE
+// *** BATCH CMD : setPreference -pref svfUseTime:FALSE
+// *** BATCH CMD : setMode -bs
+Loading cdf file padasic.ipf...
+// *** BATCH CMD : setPreference -pref UserLevel:Novice
+// *** BATCH CMD : setMode -pff
+// *** BATCH CMD : addConfigDevice -size 0 -name "xcf08p" -path "D:\Devel\MEMEC_FX12LC\StandAloneAsic4/"
+// *** BATCH CMD : setAttribute -configdevice -attr size -value "0"
+// *** BATCH CMD : setAttribute -configdevice -attr reseveSize -value "0"
+// *** BATCH CMD : setSubmode -pffserial
+// *** BATCH CMD : setAttribute -configdevice -attr activeCollection -value "asic4"
+// *** BATCH CMD : addCollection -name "asic4"
+// *** BATCH CMD : addDesign -version 0 -name "0"
+// *** BATCH CMD : addDeviceChain -index 0
+// *** BATCH CMD : addDevice -position 1 -file "D:\Devel\MEMEC_FX12LC\StandAloneAsic4\asic4.bit"
+'1': Loading file 'D:\Devel\MEMEC_FX12LC\StandAloneAsic4\asic4.bit' ...
+INFO:iMPACT - Elapsed time =      1 sec.
+done.
+INFO:iMPACT:501 - '1': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : 
+// *** BATCH CMD : addPromDevice -position 1 -size 0 -name "xcf08p"
+'1': Added Device xcf08p successfully.
+----------------------------------------------------------------------
+// *** BATCH CMD : setAttribute -configdevice -attr fileFormat -value "mcs"
+// *** BATCH CMD : setAttribute -configdevice -attr swapBit -value "FALSE"
+// *** BATCH CMD : setAttribute -configdevice -attr fillValue -value "FF"
+// *** BATCH CMD : setAttribute -collection -attr dir -value "UP"
+// *** BATCH CMD : setMode -mpm
+// *** BATCH CMD : setMode -cf
+// *** BATCH CMD : setMode -dtconfig
+// *** BATCH CMD : setMode -bsfile
+// *** BATCH CMD : setMode -sm
+// *** BATCH CMD : setMode -ss
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : addDevice -position 1 -part "xcf08p"
+INFO:iMPACT:1777 - 
+Reading C:/Xilinx7/xcfp/data/xcf08p.bsd...
+Reading C:/Xilinx7/xcfp/data/xcf08p.bsd...
+INFO:iMPACT:501 - '1': Added Device xcf08p successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : setAttribute -position 1 -attr configFileName -value "D:\Devel\MEMEC_FX12LC\StandAloneAsic4\asic4.mcs"
+'1': Loading file 'D:\Devel\MEMEC_FX12LC\StandAloneAsic4\asic4.mcs' ...
+done.
+INFO:iMPACT:1835 - Loading CFI file D:\Devel\MEMEC_FX12LC\StandAloneAsic4\asic4.cfi
+CFI file not found, proceed with device default setting.
+// *** BATCH CMD : 
+// *** BATCH CMD : addDevice -position 2 -file "D:\Devel\MEMEC_FX12LC\V4FX12_LC_ADSC\projnav\asic4.bit"
+'2': Loading file 'D:\Devel\MEMEC_FX12LC\V4FX12_LC_ADSC\projnav\asic4.bit' ...
+done.
+INFO:iMPACT:1777 - 
+Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+INFO:iMPACT:501 - '2': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : 
+// *** BATCH CMD : setMode -bs
+Finish loading cdf file padasic.ipf.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setMode -ss
+// *** BATCH CMD : setMode -sm
+// *** BATCH CMD : setMode -bsfile
+// *** BATCH CMD : setMode -dtconfig
+// *** BATCH CMD : setMode -cf
+GUI --- Read System ACE CF Mode...
+// *** BATCH CMD : setMode -mpm
+GUI --- Read System ACE MPM Mode...
+// *** BATCH CMD : setMode -pff
+GUI --- Read PROM Formatter Mode...
+// *** BATCH CMD : setCurrentDeviceChain -index 0
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setMode -pff
+// *** BATCH CMD : setMode -bs
+GUI --- Auto connect to cable...
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+CB_PROGRESS_START - Starting Operation.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 03BCh.
+ ECP base address = FFFFFFFFh.
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT2).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT3).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT4).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Usb Port - USB21).
+Checking cable driver.
+ Driver xusbdfwu.sys version: 1018 (1018).
+ Driver windrvr6.sys version = 6.2.2.2. Max current requested during enumeration is 280 mA.
+ Cable Type = 3, Revision = 0.
+ Setting cable speed to 6 MHz.
+Cable connection established.
+Firmware version = 1018.
+CPLD file version = 0006h.
+CPLD version = 0006h.
+CB_PROGRESS_END - End Operation.
+Elapsed time =      1 sec.
+ Cable is LOCKED. Retrying...
+// *** BATCH CMD : Program -p 1 -e -v 
+PROGRESS_START - Starting Operation.
+Validating chain...
+Boundary-scan chain validated successfully.
+'1': Erasing device...
+Erasure completed successfully.
+'1': Putting device in ISP mode...done.
+done.
+'1': Putting device in ISP mode...done.
+done.
+'1': Putting device in ISP mode...done.
+'1': Putting device in ISP mode...done.
+done.
+'1': Putting device in ISP mode...done.
+done.
+done.
+'1': Putting device in ISP mode...done.
+'1': Verifying device...done.
+'1': Verification completed.
+'1': Putting device in ISP mode...done.
+'1': Programming completed successfully.
+Programming completed successfully.
+PROGRESS_END - End Operation.
+Elapsed time =     49 sec.
+xcf08p_fs48
+xcf08p_vo48
+xcf16p_fs48
+xcf16p_vo48
+xcf32p_fs48
+xcf32p_vo48
+// *** BATCH CMD : setAttribute -position 1 -attr devicePartName -value "xcf08p"
+// *** BATCH CMD : setAttribute -position 1 -attr configFileName -value "D:\Devel\MEMEC_FX12LC\BitDownloads\memec_prom.mcs"
+'1': Loading file 'D:\Devel\MEMEC_FX12LC\BitDownloads\memec_prom.mcs' ...
+done.
+INFO:iMPACT:1835 - Loading CFI file D:\Devel\MEMEC_FX12LC\BitDownloads\memec_prom.cfi
+CFI file not found, proceed with device default setting.
+// *** BATCH CMD : Program -p 1 -e -v 
+PROGRESS_START - Starting Operation.
+Validating chain...
+Boundary-scan chain validated successfully.
+'1': Erasing device...
+Erasure completed successfully.
+'1': Putting device in ISP mode...done.
+done.
+'1': Putting device in ISP mode...done.
+done.
+'1': Putting device in ISP mode...done.
+'1': Putting device in ISP mode...done.
+done.
+'1': Putting device in ISP mode...done.
+done.
+done.
+'1': Putting device in ISP mode...done.
+'1': Verifying device...done.
+'1': Verification completed.
+'1': Putting device in ISP mode...done.
+'1': Programming completed successfully.
+Programming completed successfully.
+PROGRESS_END - End Operation.
+Elapsed time =     85 sec.
+*****   Closing iMPACT program.   *****
+----------------------------------------------------------------------
+-----------evice...INFO:iMPACT:2325 - Complete word count is 4724512/32=147641'.
+INFO:iMPACT:2324 - Readback Size is 4724512.
+ERROR:Bitstream:98 - There are 230627 differences.
+ERROR:iMPACT:395 - The number of difference is 230627
+'2': Verification terminated.
+done.
+PROGRESS_END - End Operation.
+Elapsed time =      9 sec.
+*****   Closing iMPACT program.   *****
+----------------------------------------------------------------------
+----------------------------------------------------------------------

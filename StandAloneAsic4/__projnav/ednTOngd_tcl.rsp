@@ -1,0 +1,3 @@
+set ADucfFile {asic4.ucf}
+set ADbmmFile {}
+set ADcdcFile {}

@@ -1,0 +1,104 @@
+#Please do not modify this file by hand
+XmpVersion: 7.1
+IntStyle: default
+MHS File: system.mhs
+MSS File: system.mss
+NPL File: projnav/system.ise
+Architecture: virtex4
+Device: xc4vfx12
+Package: ff668
+SpeedGrade: -10
+UseProjNav: 1
+AddToNPL: 0
+PNImportBitFile: projnav/system.bit
+PNImportBmmFile: implementation/system_bd.bmm
+UserCmd1: 
+UserCmd1Type: 0
+UserCmd2: 
+UserCmd2Type: 0
+SynProj: xst
+ReloadPbde: 0
+MainMhsEditor: 0
+InsertNoPads: 0
+HdlLang: VHDL
+Simulator: mti
+SimModel: BEHAVIORAL
+SimXLib: 
+SimEdkLib: 
+MixLangSim: 1
+UcfFile: data/system.ucf
+Processor: ppc405_0
+BootLoop: 0
+XmdStub: 0
+SwProj: TestApp_Memory
+Processor: ppc405_0
+Executable: TestApp_Memory/executable.elf
+Source: TestApp_Memory/src/TestApp_Memory.c
+DefaultInit: EXECUTABLE
+InitBram: 0
+Active: 0
+CompilerOptLevel: 2
+GlobPtrOpt: 0
+DebugSym: 1
+AsmOpt: 
+LinkOpt: 
+ProgStart: 
+StackSize: 
+HeapSize: 
+LinkerScript: TestApp_Memory/src/TestApp_Memory_LinkScr
+ProgCCFlags: 
+SwProj: Time_of_day
+Processor: ppc405_0
+Executable: Time_of_day/executable.elf
+Source: sw/lcd.c
+Source: sw/gpio.c
+Source: sw/time_of_day.c
+DefaultInit: EXECUTABLE
+InitBram: 1
+Active: 1
+CompilerOptLevel: 2
+GlobPtrOpt: 0
+DebugSym: 1
+AsmOpt: 
+LinkOpt: 
+ProgStart: 
+StackSize: 
+HeapSize: 
+LinkerScript: sw/linker_script
+ProgCCFlags: 
+SwProj: TestApp_Peripheral
+Processor: ppc405_0
+Executable: TestApp_Peripheral/executable.elf
+Source: D:/Devel/MEMEC_FX12LC/UltraController_Lab1/Trial/TestApp_Peripheral/src/TestApp_Peripheral.c
+DefaultInit: EXECUTABLE
+InitBram: 0
+Active: 0
+CompilerOptLevel: 2
+GlobPtrOpt: 0
+DebugSym: 1
+AsmOpt: 
+LinkOpt: 
+ProgStart: 
+StackSize: 
+HeapSize: 
+LinkerScript: D:/Devel/MEMEC_FX12LC/UltraController_Lab1/Trial/TestApp_Peripheral/src/TestApp_Peripheral_LinkScr
+ProgCCFlags: 
+SwProj: Simon_Says
+Processor: ppc405_0
+Executable: Simon_Says/executable.elf
+Source: sw/simon.c
+Source: sw/gpio.c
+Source: sw/lcd.c
+DefaultInit: executable
+InitBram: 0
+Active: 0
+CompilerOptLevel: 2
+GlobPtrOpt: 0
+DebugSym: 1
+AsmOpt: 
+LinkOpt: 
+ProgStart: 
+StackSize: 
+HeapSize: 
+LinkerScript: Simon_Says_linker_script
+ProgCCFlags: 

@@ -1,0 +1,3 @@
+vhdl work "../hdl/system.vhd"
+verilog work "freq_ctr.v"
+vhdl work "UC_Demo.vhd"

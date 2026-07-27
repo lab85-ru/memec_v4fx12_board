@@ -1,0 +1,11 @@
+run
+-opt_level 2
+-opt_mode speed
+-ifmt MIXED
+-ifn myplb_wrapper_xst.prj
+-top myplb_wrapper
+-p xc4vfx12ff668-10
+-ofn ../implementation/myplb_wrapper/myplb_wrapper.ngc
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /

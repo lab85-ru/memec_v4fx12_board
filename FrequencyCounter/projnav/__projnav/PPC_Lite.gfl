@@ -1,0 +1,572 @@
+# XST (Creating Lso File) : 
+ultracontroller_demo.lso
+# xst flow : RunXST
+ultracontroller_demo_summary.html
+# xst flow : RunXST
+ultracontroller_demo.syr
+ultracontroller_demo.prj
+ultracontroller_demo.sprj
+ultracontroller_demo.ana
+ultracontroller_demo.stx
+ultracontroller_demo.cmd_log
+ultracontroller_demo.ngc
+ultracontroller_demo.ngr
+# Implmentation : Translate
+__projnav/ednTOngd_tcl.rsp
+"d:\devel\memec_fx12lc\frequencycounter\projnav/_ngo"
+ultracontroller_demo.ngd
+ultracontroller_demo_ngdbuild.nav
+ultracontroller_demo.bld
+../data/system.ucf.untf
+ultracontroller_demo.cmd_log
+# Implementation : Map
+ultracontroller_demo_summary.html
+# Implementation : Map
+ultracontroller_demo_map.ncd
+ultracontroller_demo.ngm
+ultracontroller_demo.pcf
+ultracontroller_demo.nc1
+ultracontroller_demo.mrp
+ultracontroller_demo_map.mrp
+ultracontroller_demo.mdf
+ultracontroller_demo.cmd_log
+MAP_NO_GUIDE_FILE_CPF "ultracontroller_demo"
+ultracontroller_demo_map.ngm
+# Implmentation : Post-Place & Route Timing
+__projnav/ncdTOtwr_tcl.rsp
+ultracontroller_demo.twr
+ultracontroller_demo.twx
+ultracontroller_demo.tsi
+ultracontroller_demo.cmd_log
+# Implementation : Place & Route
+ultracontroller_demo_summary.html
+# Implmentation : Place & Route
+__projnav/nc1TOncd_tcl.rsp
+ultracontroller_demo.ncd
+ultracontroller_demo.par
+ultracontroller_demo.pad
+ultracontroller_demo_pad.txt
+ultracontroller_demo_pad.csv
+ultracontroller_demo.pad_txt
+ultracontroller_demo.dly
+reportgen.log
+ultracontroller_demo.xpi
+ultracontroller_demo.grf
+ultracontroller_demo.itr
+ultracontroller_demo_last_par.ncd
+ultracontroller_demo.placed_ncd_tracker
+ultracontroller_demo.routed_ncd_tracker
+ultracontroller_demo.cmd_log
+PAR_NO_GUIDE_FILE_CPF "ultracontroller_demo"
+# Generate Programming File
+__projnav/ultracontroller_demo_ncdTOut_tcl.rsp
+__projnav/bitgen.rsp
+bitgen.ut
+ultracontroller_demo.ut
+# Generate Programming File
+ultracontroller_demo.bgn
+ultracontroller_demo.rbt
+ultracontroller_demo.ll
+ultracontroller_demo.msk
+ultracontroller_demo.drc
+ultracontroller_demo.nky
+ultracontroller_demo.bit
+ultracontroller_demo.bin
+ultracontroller_demo.isc
+ultracontroller_demo.cmd_log
+# Generate Programming File
+__projnav/ultracontroller_demo_ncdTOut_tcl.rsp
+__projnav/bitgen.rsp
+bitgen.ut
+ultracontroller_demo.ut
+# Generate Programming File
+ultracontroller_demo.bgn
+ultracontroller_demo.rbt
+ultracontroller_demo.ll
+ultracontroller_demo.msk
+ultracontroller_demo.drc
+ultracontroller_demo.nky
+ultracontroller_demo.bit
+ultracontroller_demo.bin
+ultracontroller_demo.isc
+ultracontroller_demo.cmd_log
+# Generate Programming File
+__projnav/ultracontroller_demo_ncdTOut_tcl.rsp
+__projnav/bitgen.rsp
+bitgen.ut
+ultracontroller_demo.ut
+# Generate Programming File
+ultracontroller_demo.bgn
+ultracontroller_demo.rbt
+ultracontroller_demo.ll
+ultracontroller_demo.msk
+ultracontroller_demo.drc
+ultracontroller_demo.nky
+ultracontroller_demo.bit
+ultracontroller_demo.bin
+ultracontroller_demo.isc
+ultracontroller_demo.cmd_log
+# Generate Programming File
+__projnav/ultracontroller_demo_ncdTOut_tcl.rsp
+__projnav/bitgen.rsp
+bitgen.ut
+ultracontroller_demo.ut
+# Generate Programming File
+ultracontroller_demo.bgn
+ultracontroller_demo.rbt
+ultracontroller_demo.ll
+ultracontroller_demo.msk
+ultracontroller_demo.drc
+ultracontroller_demo.nky
+ultracontroller_demo.bit
+ultracontroller_demo.bin
+ultracontroller_demo.isc
+ultracontroller_demo.cmd_log
+# xst flow : RunXST
+ultracontroller_demo_summary.html
+# Create Area Constraints
+Xilinx::Dpm::dpm_flowUtilsEndScriptMarker
+0
+# xst flow : RunXST
+ultracontroller_demo_summary.html
+# Implmentation : Translate
+__projnav/ednTOngd_tcl.rsp
+"d:\devel\memec_fx12lc\frequencycounter\projnav/_ngo"
+ultracontroller_demo.ngd
+ultracontroller_demo_ngdbuild.nav
+ultracontroller_demo.bld
+../data/system.ucf.untf
+ultracontroller_demo.cmd_log
+# Implementation : Map
+ultracontroller_demo_summary.html
+# Implementation : Map
+ultracontroller_demo_map.ncd
+ultracontroller_demo.ngm
+ultracontroller_demo.pcf
+ultracontroller_demo.nc1
+ultracontroller_demo.mrp
+ultracontroller_demo_map.mrp
+ultracontroller_demo.mdf
+ultracontroller_demo.cmd_log
+MAP_NO_GUIDE_FILE_CPF "ultracontroller_demo"
+ultracontroller_demo_map.ngm
+# Implmentation : Post-Place & Route Timing
+__projnav/ncdTOtwr_tcl.rsp
+ultracontroller_demo.twr
+ultracontroller_demo.twx
+ultracontroller_demo.tsi
+ultracontroller_demo.cmd_log
+# Implementation : Place & Route
+ultracontroller_demo_summary.html
+# Implmentation : Place & Route
+__projnav/nc1TOncd_tcl.rsp
+ultracontroller_demo.ncd
+ultracontroller_demo.par
+ultracontroller_demo.pad
+ultracontroller_demo_pad.txt
+ultracontroller_demo_pad.csv
+ultracontroller_demo.pad_txt
+ultracontroller_demo.dly
+reportgen.log
+ultracontroller_demo.xpi
+ultracontroller_demo.grf
+ultracontroller_demo.itr
+ultracontroller_demo_last_par.ncd
+ultracontroller_demo.placed_ncd_tracker
+ultracontroller_demo.routed_ncd_tracker
+ultracontroller_demo.cmd_log
+PAR_NO_GUIDE_FILE_CPF "ultracontroller_demo"
+# Generate Programming File
+__projnav/ultracontroller_demo_ncdTOut_tcl.rsp
+__projnav/bitgen.rsp
+bitgen.ut
+ultracontroller_demo.ut
+# Generate Programming File
+ultracontroller_demo.bgn
+ultracontroller_demo.rbt
+ultracontroller_demo.ll
+ultracontroller_demo.msk
+ultracontroller_demo.drc
+ultracontroller_demo.nky
+ultracontroller_demo.bit
+ultracontroller_demo.bin
+ultracontroller_demo.isc
+ultracontroller_demo.cmd_log
+# Generate Programming File
+ultracontroller_demo.bgn
+ultracontroller_demo.rbt
+ultracontroller_demo.ll
+ultracontroller_demo.msk
+ultracontroller_demo.drc
+ultracontroller_demo.nky
+ultracontroller_demo.bit
+ultracontroller_demo.bin
+ultracontroller_demo.isc
+ultracontroller_demo.cmd_log
+# xst flow : RunXST
+ultracontroller_demo_summary.html
+# xst flow : RunXST
+ultracontroller_demo_summary.html
+# xst flow : RunXST
+ultracontroller_demo_summary.html
+# xst flow : RunXST
+ultracontroller_demo_summary.html
+# XST (Creating Lso File) : 
+freq_if.lso
+# xst flow : RunXST
+freq_if_summary.html
+# xst flow : RunXST
+freq_if.syr
+freq_if.prj
+freq_if.sprj
+freq_if.ana
+freq_if.stx
+freq_if.cmd_log
+freq_if.ngc
+freq_if.ngr
+# Implmentation : Translate
+__projnav/ednTOngd_tcl.rsp
+"d:\devel\memec_fx12lc\frequencycounter\projnav/_ngo"
+freq_if.ngd
+freq_if_ngdbuild.nav
+freq_if.bld
+.untf
+freq_if.cmd_log
+# Implementation : Map
+freq_if_summary.html
+# Implementation : Map
+freq_if_map.ncd
+freq_if.ngm
+freq_if.pcf
+freq_if.nc1
+freq_if.mrp
+freq_if_map.mrp
+freq_if.mdf
+freq_if.cmd_log
+MAP_NO_GUIDE_FILE_CPF "freq_if"
+freq_if_map.ngm
+# Implmentation : Post-Place & Route Timing
+__projnav/ncdTOtwr_tcl.rsp
+freq_if.twr
+freq_if.twx
+freq_if.tsi
+freq_if.cmd_log
+# Implementation : Place & Route
+freq_if_summary.html
+# Implmentation : Place & Route
+__projnav/nc1TOncd_tcl.rsp
+freq_if.ncd
+freq_if.par
+freq_if.pad
+freq_if_pad.txt
+freq_if_pad.csv
+freq_if.pad_txt
+freq_if.dly
+reportgen.log
+freq_if.xpi
+freq_if.grf
+freq_if.itr
+freq_if_last_par.ncd
+freq_if.placed_ncd_tracker
+freq_if.routed_ncd_tracker
+freq_if.cmd_log
+PAR_NO_GUIDE_FILE_CPF "freq_if"
+# Generate Programming File
+__projnav/freq_if_ncdTOut_tcl.rsp
+__projnav/bitgen.rsp
+bitgen.ut
+freq_if.ut
+# Generate Programming File
+freq_if.bgn
+freq_if.rbt
+freq_if.ll
+freq_if.msk
+freq_if.drc
+freq_if.nky
+freq_if.bit
+freq_if.bin
+freq_if.isc
+freq_if.cmd_log
+# Implmentation : Translate
+__projnav/ednTOngd_tcl.rsp
+"d:\devel\memec_fx12lc\frequencycounter\projnav/_ngo"
+ultracontroller_demo.ngd
+ultracontroller_demo_ngdbuild.nav
+ultracontroller_demo.bld
+../data/system.ucf.untf
+ultracontroller_demo.cmd_log
+# Implementation : Map
+ultracontroller_demo_summary.html
+# Implementation : Map
+ultracontroller_demo_map.ncd
+ultracontroller_demo.ngm
+ultracontroller_demo.pcf
+ultracontroller_demo.nc1
+ultracontroller_demo.mrp
+ultracontroller_demo_map.mrp
+ultracontroller_demo.mdf
+ultracontroller_demo.cmd_log
+MAP_NO_GUIDE_FILE_CPF "ultracontroller_demo"
+ultracontroller_demo_map.ngm
+# Implmentation : Post-Place & Route Timing
+__projnav/ncdTOtwr_tcl.rsp
+ultracontroller_demo.twr
+ultracontroller_demo.twx
+ultracontroller_demo.tsi
+ultracontroller_demo.cmd_log
+# Implementation : Place & Route
+ultracontroller_demo_summary.html
+# Implmentation : Place & Route
+__projnav/nc1TOncd_tcl.rsp
+ultracontroller_demo.ncd
+ultracontroller_demo.par
+ultracontroller_demo.pad
+ultracontroller_demo_pad.txt
+ultracontroller_demo_pad.csv
+ultracontroller_demo.pad_txt
+ultracontroller_demo.dly
+reportgen.log
+ultracontroller_demo.xpi
+ultracontroller_demo.grf
+ultracontroller_demo.itr
+ultracontroller_demo_last_par.ncd
+ultracontroller_demo.placed_ncd_tracker
+ultracontroller_demo.routed_ncd_tracker
+ultracontroller_demo.cmd_log
+PAR_NO_GUIDE_FILE_CPF "ultracontroller_demo"
+# Generate Programming File
+__projnav/ultracontroller_demo_ncdTOut_tcl.rsp
+__projnav/bitgen.rsp
+bitgen.ut
+ultracontroller_demo.ut
+# Programming File Generation Report
+ultracontroller_demo.bgn
+ultracontroller_demo.rbt
+ultracontroller_demo.ll
+ultracontroller_demo.msk
+ultracontroller_demo.drc
+ultracontroller_demo.nky
+ultracontroller_demo.bit
+ultracontroller_demo.bin
+ultracontroller_demo.isc
+ultracontroller_demo.cmd_log
+# Generate Programming File
+__projnav/ultracontroller_demo_ncdTOut_tcl.rsp
+__projnav/bitgen.rsp
+bitgen.ut
+ultracontroller_demo.ut
+# Programming File Generation Report
+ultracontroller_demo.bgn
+ultracontroller_demo.rbt
+ultracontroller_demo.ll
+ultracontroller_demo.msk
+ultracontroller_demo.drc
+ultracontroller_demo.nky
+ultracontroller_demo.bit
+ultracontroller_demo.bin
+ultracontroller_demo.isc
+ultracontroller_demo.cmd_log
+# Generate Programming File
+__projnav/ultracontroller_demo_ncdTOut_tcl.rsp
+__projnav/bitgen.rsp
+bitgen.ut
+ultracontroller_demo.ut
+# Generate Programming File
+ultracontroller_demo.bgn
+ultracontroller_demo.rbt
+ultracontroller_demo.ll
+ultracontroller_demo.msk
+ultracontroller_demo.drc
+ultracontroller_demo.nky
+ultracontroller_demo.bit
+ultracontroller_demo.bin
+ultracontroller_demo.isc
+ultracontroller_demo.cmd_log
+# Generate Programming File
+__projnav/ultracontroller_demo_ncdTOut_tcl.rsp
+__projnav/bitgen.rsp
+bitgen.ut
+ultracontroller_demo.ut
+# Generate Programming File
+ultracontroller_demo.bgn
+ultracontroller_demo.rbt
+ultracontroller_demo.ll
+ultracontroller_demo.msk
+ultracontroller_demo.drc
+ultracontroller_demo.nky
+ultracontroller_demo.bit
+ultracontroller_demo.bin
+ultracontroller_demo.isc
+ultracontroller_demo.cmd_log
+# Configure Device (iMPACT)
+ultracontroller_demo.prm
+ultracontroller_demo.isc
+ultracontroller_demo.svf
+xilinx.sys
+ultracontroller_demo.mcs
+ultracontroller_demo.exo
+ultracontroller_demo.hex
+ultracontroller_demo.tek
+ultracontroller_demo.dst
+ultracontroller_demo.dst_compressed
+ultracontroller_demo.mpm
+_impact.cmd
+_impact.log
+# xst flow : RunXST
+ultracontroller_demo_summary.html
+# xst flow : RunXST
+ultracontroller_demo_summary.html
+# xst flow : RunXST
+ultracontroller_demo_summary.html
+# xst flow : RunXST
+ultracontroller_demo_summary.html
+# XPS Temporary Files
+file1.ext1
+file2.ext2
+file3.ext3
+# XPS Temporary Files
+file1.ext1
+file2.ext2
+file3.ext3
+# XPS Temporary Files
+file1.ext1
+file2.ext2
+file3.ext3
+# XST (Creating Lso File) : 
+ultracontroller_demo.lso
+# xst flow : RunXST
+ultracontroller_demo_summary.html
+# xst flow : RunXST
+ultracontroller_demo.syr
+ultracontroller_demo.prj
+ultracontroller_demo.sprj
+ultracontroller_demo.ana
+ultracontroller_demo.stx
+ultracontroller_demo.cmd_log
+freq_if.ngc
+ultracontroller_demo.ngc
+freq_if.ngr
+ultracontroller_demo.ngr
+# Implmentation : Translate
+__projnav/ednTOngd_tcl.rsp
+"d:\devel\memec_fx12lc\frequencycounter\projnav/_ngo"
+ultracontroller_demo.ngd
+ultracontroller_demo_ngdbuild.nav
+ultracontroller_demo.bld
+../data/system.ucf.untf
+ultracontroller_demo.cmd_log
+# Implementation : Map
+ultracontroller_demo_summary.html
+# Implementation : Map
+ultracontroller_demo_map.ncd
+ultracontroller_demo.ngm
+ultracontroller_demo.pcf
+ultracontroller_demo.nc1
+ultracontroller_demo.mrp
+ultracontroller_demo_map.mrp
+ultracontroller_demo.mdf
+ultracontroller_demo.cmd_log
+MAP_NO_GUIDE_FILE_CPF "ultracontroller_demo"
+ultracontroller_demo_map.ngm
+# Implmentation : Post-Place & Route Timing
+__projnav/ncdTOtwr_tcl.rsp
+ultracontroller_demo.twr
+ultracontroller_demo.twx
+ultracontroller_demo.tsi
+ultracontroller_demo.cmd_log
+# Implementation : Place & Route
+ultracontroller_demo_summary.html
+# Implmentation : Place & Route
+__projnav/nc1TOncd_tcl.rsp
+ultracontroller_demo.ncd
+ultracontroller_demo.par
+ultracontroller_demo.pad
+ultracontroller_demo_pad.txt
+ultracontroller_demo_pad.csv
+ultracontroller_demo.pad_txt
+ultracontroller_demo.dly
+reportgen.log
+ultracontroller_demo.xpi
+ultracontroller_demo.grf
+ultracontroller_demo.itr
+ultracontroller_demo_last_par.ncd
+ultracontroller_demo.placed_ncd_tracker
+ultracontroller_demo.routed_ncd_tracker
+ultracontroller_demo.cmd_log
+PAR_NO_GUIDE_FILE_CPF "ultracontroller_demo"
+# Generate Programming File
+__projnav/ultracontroller_demo_ncdTOut_tcl.rsp
+__projnav/bitgen.rsp
+bitgen.ut
+ultracontroller_demo.ut
+# Generate Programming File
+ultracontroller_demo.bgn
+ultracontroller_demo.rbt
+ultracontroller_demo.ll
+ultracontroller_demo.msk
+ultracontroller_demo.drc
+ultracontroller_demo.nky
+ultracontroller_demo.bit
+ultracontroller_demo.bin
+ultracontroller_demo.isc
+ultracontroller_demo.cmd_log
+# XPS Temporary Files
+file1.ext1
+file2.ext2
+file3.ext3
+# Configure Device (iMPACT)
+ultracontroller_demo.prm
+ultracontroller_demo.isc
+ultracontroller_demo.svf
+xilinx.sys
+ultracontroller_demo.mcs
+ultracontroller_demo.exo
+ultracontroller_demo.hex
+ultracontroller_demo.tek
+ultracontroller_demo.dst
+ultracontroller_demo.dst_compressed
+ultracontroller_demo.mpm
+_impact.cmd
+_impact.log
+# XPS Temporary Files
+file1.ext1
+file2.ext2
+file3.ext3
+# Configure Device (iMPACT)
+ultracontroller_demo.prm
+ultracontroller_demo.isc
+ultracontroller_demo.svf
+xilinx.sys
+ultracontroller_demo.mcs
+ultracontroller_demo.exo
+ultracontroller_demo.hex
+ultracontroller_demo.tek
+ultracontroller_demo.dst
+ultracontroller_demo.dst_compressed
+ultracontroller_demo.mpm
+_impact.cmd
+_impact.log
+# XPS Temporary Files
+file1.ext1
+file2.ext2
+file3.ext3
+# Configure Device (iMPACT)
+ultracontroller_demo.prm
+ultracontroller_demo.isc
+ultracontroller_demo.svf
+xilinx.sys
+ultracontroller_demo.mcs
+ultracontroller_demo.exo
+ultracontroller_demo.hex
+ultracontroller_demo.tek
+ultracontroller_demo.dst
+ultracontroller_demo.dst_compressed
+ultracontroller_demo.mpm
+_impact.cmd
+_impact.log
+# XPS Temporary Files
+file1.ext1
+file2.ext2
+file3.ext3
+# xst flow : RunXST
+ultracontroller_demo_summary.html

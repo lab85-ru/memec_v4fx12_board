@@ -1,0 +1,53 @@
+################################################################################
+##
+##     XILINX IS PROVIDING THIS DESIGN, CODE, OR INFORMATION "AS IS"
+##     SOLELY FOR USE IN DEVELOPING PROGRAMS AND SOLUTIONS FOR
+##     XILINX DEVICES.  BY PROVIDING THIS DESIGN, CODE, OR INFORMATION
+##     AS ONE POSSIBLE IMPLEMENTATION OF THIS FEATURE, APPLICATION
+##     OR STANDARD, XILINX IS MAKING NO REPRESENTATION THAT THIS
+##     IMPLEMENTATION IS FREE FROM ANY CLAIMS OF INFRINGEMENT,
+##     AND YOU ARE RESPONSIBLE FOR OBTAINING ANY RIGHTS YOU MAY REQUIRE
+##     FOR YOUR IMPLEMENTATION.  XILINX EXPRESSLY DISCLAIMS ANY
+##     WARRANTY WHATSOEVER WITH RESPECT TO THE ADEQUACY OF THE
+##     IMPLEMENTATION, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OR
+##     REPRESENTATIONS THAT THIS IMPLEMENTATION IS FREE FROM CLAIMS OF
+##     INFRINGEMENT, IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+##     FOR A PARTICULAR PURPOSE.
+##     
+##     (c) Copyright 2004 Xilinx, Inc.
+##     All rights reserved.
+##
+################################################################################
+##
+## Microprocessor Peripheral Definition file
+##
+################################################################################
+
+
+BEGIN clocks
+OPTION  IPTYPE = IP
+
+#OPTION CORE_STATE = DEVELOPMENT
+OPTION STYLE = HDL
+OPTION IMP_NETLIST = TRUE
+OPTION HDL = VERILOG
+OPTION SIM_MODELS = BEHAVIORAL : STRUCTURAL
+
+PORT   sys_clk       = "", DIR=IN
+PORT   sysace_clk    = "", DIR=IN, SIGIS=CLK
+PORT   tft_clk       = "", DIR=OUT
+PORT   dcm_rst_n     = "", DIR=IN, INITIALVAL=VCC
+PORT   plb_clk       = "", DIR=OUT
+PORT   plb_clk_n     = "", DIR=OUT
+PORT   plb_clk90     = "", DIR=OUT
+PORT   plb_clk270    = "", DIR=OUT
+PORT   opb_clk       = "", DIR=OUT
+PORT   dcr_clk       = "", DIR=OUT
+PORT   ddr_fb_clk    = "", DIR=IN
+PORT   ddr_fb_clk90  = "", DIR=OUT
+PORT   ddr_fb_clk270 = "", DIR=OUT
+PORT   dcm_locked    = "", DIR=OUT
+#PORT   sram_clk      = "", DIR=OUT
+#PORT   sram_clk_fb   = "", DIR=IN
+
+END

@@ -1,0 +1,36 @@
+JDF G
+// Created by Project Navigator ver 1.0
+PROJECT UltraController_4i_4d
+DESIGN ppc_lite
+DEVFAM virtex2p
+DEVFAMTIME 0
+DEVICE xc2vp4
+DEVICETIME 1058894443
+DEVPKG fg456
+DEVPKGTIME 1060374320
+DEVSPEED -6
+DEVSPEEDTIME 1059583046
+DEVTOPLEVELMODULETYPE HDL
+TOPLEVELMODULETYPETIME 0
+DEVSYNTHESISTOOL XST (VHDL/Verilog)
+SYNTHESISTOOLTIME 0
+DEVSIMULATOR Modelsim
+SIMULATORTIME 0
+DEVGENERATEDSIMULATIONMODEL VHDL
+GENERATEDSIMULATIONMODELTIME 0
+STIMULUS tb_tf.vhd
+SOURCE uc_4i_4d.vhd
+SOURCE ..\hdl\system.vhd
+DEPASSOC ultracontroller_demo uc_4i_4d.ucf
+DEPASSOC ultracontroller_demo ..\ppc405_1\code\executable.elf
+DEPASSOC ultracontroller_demo ..\implementation\system_stub.bmm
+[Normal]
+p_xstHierarchySeparator=xstvhd, virtex2p, Schematic.t_synthesize, 1047409127, /
+xilxBitgStart_Clk=xstvhd, virtex2p, VHDL.t_bitFile, 1047422177, JTAG Clock
+xilxNgdbldMacro=xstvhd, virtex2p, Implementation.t_ngdbuild, 1054067524, ..\implementation
+xilxPAReffortLevel=xstvhd, virtex2p, Implementation.t_par, 1059583069, Medium
+xilxSynthKeepHierarchy=xstvhd, virtex2p, Schematic.t_synthesize, 1054148084, Yes
+_SynthOpt=xstvhd, virtex2p, Schematic.t_synthesize, 1059024968, Area
+_SynthOptEffort=xstvhd, virtex2p, Schematic.t_synthesize, 1059024929, High
+[STRATEGY-LIST]
+Normal=True

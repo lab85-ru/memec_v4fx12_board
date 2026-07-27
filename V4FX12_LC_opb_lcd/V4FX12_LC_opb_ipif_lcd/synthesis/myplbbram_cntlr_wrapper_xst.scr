@@ -1,0 +1,11 @@
+run
+-opt_level 2
+-opt_mode speed
+-ifmt MIXED
+-ifn myplbbram_cntlr_wrapper_xst.prj
+-top myplbbram_cntlr_wrapper
+-p xc4vfx12ff668-10
+-ofn ../implementation/myplbbram_cntlr_wrapper/myplbbram_cntlr_wrapper.ngc
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /

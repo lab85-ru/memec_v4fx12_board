@@ -1,0 +1,29 @@
+#ChipScope 5.1i Core Generator Project File Version 3.0
+#Thu Aug 14 12:56:43 MDT 2003
+SignalExport.bus<0>.channelList=0 1 2 3 4 5 6 7 8 9 10 11 12 13
+SignalExport.bus<0>.name=TRIG0
+SignalExport.bus<0>.offset=0.0
+SignalExport.bus<0>.precision=0
+SignalExport.bus<0>.radix=Bin
+SignalExport.bus<0>.scaleFactor=1.0
+SignalExport.clockChannel=CLK
+SignalExport.dataEqualsTrigger=true
+SignalExport.triggerChannel<0><000>=TRIG0[0]
+SignalExport.triggerChannel<0><001>=TRIG0[1]
+SignalExport.triggerChannel<0><002>=TRIG0[2]
+SignalExport.triggerChannel<0><003>=TRIG0[3]
+SignalExport.triggerChannel<0><004>=TRIG0[4]
+SignalExport.triggerChannel<0><005>=TRIG0[5]
+SignalExport.triggerChannel<0><006>=TRIG0[6]
+SignalExport.triggerChannel<0><007>=TRIG0[7]
+SignalExport.triggerChannel<0><008>=TRIG0[8]
+SignalExport.triggerChannel<0><009>=TRIG0[9]
+SignalExport.triggerChannel<0><010>=TRIG0[10]
+SignalExport.triggerChannel<0><011>=TRIG0[11]
+SignalExport.triggerChannel<0><012>=TRIG0[12]
+SignalExport.triggerChannel<0><013>=TRIG0[13]
+SignalExport.triggerPort<0>.name=TRIG0
+SignalExport.triggerPortCount=1
+SignalExport.triggerPortIsData<0>=true
+SignalExport.triggerPortWidth<0>=14
+SignalExport.type=ila

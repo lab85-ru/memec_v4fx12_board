@@ -1,0 +1,177 @@
+--------------------------------------------------------------------------------
+Release 7.1.02i Trace H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+C:/Xilinx7/bin/nt/trce.exe -ise
+d:\devel\memec_fx12lc\frequencycounter\projnav\PPC_Lite.ise -intstyle ise -e 3
+-l 3 -s 10 -xml freq_if freq_if.ncd -o freq_if.twr freq_if.pcf
+
+
+Design file:              freq_if.ncd
+Physical constraint file: freq_if.pcf
+Device,speed:             xc4vfx12,-10 (ADVANCED 1.53 2005-03-25, STEPPING level 0)
+Report level:             error report
+
+Environment Variable      Effect 
+--------------------      ------ 
+NONE                      No environment variables were set
+--------------------------------------------------------------------------------
+
+INFO:Timing:2698 - No timing constraints found, doing default enumeration.
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths
+   option. All paths that are not constrained will be reported in the
+   unconstrained paths section(s) of the report.
+
+
+Data Sheet report:
+-----------------
+All values displayed in nanoseconds (ns)
+
+Setup/Hold to clock clk_100MHz
+------------+------------+------------+------------------+--------+
+            |  Setup to  |  Hold to   |                  |  Clock |
+Source      | clk (edge) | clk (edge) |Internal Clock(s) |  Phase |
+------------+------------+------------+------------------+--------+
+ppc_ctl<0>  |    0.709(R)|    2.504(R)|clk_100MHz_BUFGP  |   0.000|
+------------+------------+------------+------------------+--------+
+
+Clock clk_100MHz to Pad
+-------------+------------+------------------+--------+
+             | clk (edge) |                  |  Clock |
+Destination  | to PAD     |Internal Clock(s) |  Phase |
+-------------+------------+------------------+--------+
+freq_data<0> |   11.355(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<10>|   10.833(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<11>|   11.541(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<12>|   11.370(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<13>|   10.945(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<14>|   10.973(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<15>|   10.725(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<16>|   11.276(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<17>|   11.014(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<18>|   11.543(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<19>|   11.225(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<1> |   11.040(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<20>|   10.978(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<21>|   10.580(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<22>|   10.764(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<23>|   10.950(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<24>|   10.830(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<25>|   10.761(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<26>|   11.589(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<27>|   11.292(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<28>|   11.599(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<29>|   11.378(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<2> |   10.898(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<30>|   11.044(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<31>|   11.077(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<3> |   11.042(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<4> |   11.152(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<5> |   11.361(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<6> |   11.147(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<7> |   11.697(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<8> |   11.000(R)|clk_100MHz_BUFGP  |   0.000|
+freq_data<9> |   11.026(R)|clk_100MHz_BUFGP  |   0.000|
+-------------+------------+------------------+--------+
+
+Clock sig_in to Pad
+-------------+------------+------------------+--------+
+             | clk (edge) |                  |  Clock |
+Destination  | to PAD     |Internal Clock(s) |  Phase |
+-------------+------------+------------------+--------+
+freq_data<0> |   11.190(R)|sig_in_BUFGP      |   0.000|
+freq_data<10>|   10.476(R)|sig_in_BUFGP      |   0.000|
+freq_data<11>|   10.756(R)|sig_in_BUFGP      |   0.000|
+freq_data<12>|   10.779(R)|sig_in_BUFGP      |   0.000|
+freq_data<13>|   10.514(R)|sig_in_BUFGP      |   0.000|
+freq_data<14>|   10.695(R)|sig_in_BUFGP      |   0.000|
+freq_data<15>|   10.320(R)|sig_in_BUFGP      |   0.000|
+freq_data<16>|   10.878(R)|sig_in_BUFGP      |   0.000|
+freq_data<17>|   10.835(R)|sig_in_BUFGP      |   0.000|
+freq_data<18>|   11.562(R)|sig_in_BUFGP      |   0.000|
+freq_data<19>|   10.931(R)|sig_in_BUFGP      |   0.000|
+freq_data<1> |   11.060(R)|sig_in_BUFGP      |   0.000|
+freq_data<20>|   10.858(R)|sig_in_BUFGP      |   0.000|
+freq_data<21>|   10.516(R)|sig_in_BUFGP      |   0.000|
+freq_data<22>|   10.493(R)|sig_in_BUFGP      |   0.000|
+freq_data<23>|   11.033(R)|sig_in_BUFGP      |   0.000|
+freq_data<24>|   10.664(R)|sig_in_BUFGP      |   0.000|
+freq_data<25>|   10.659(R)|sig_in_BUFGP      |   0.000|
+freq_data<26>|   11.385(R)|sig_in_BUFGP      |   0.000|
+freq_data<27>|   10.824(R)|sig_in_BUFGP      |   0.000|
+freq_data<28>|   11.362(R)|sig_in_BUFGP      |   0.000|
+freq_data<29>|   11.350(R)|sig_in_BUFGP      |   0.000|
+freq_data<2> |   10.742(R)|sig_in_BUFGP      |   0.000|
+freq_data<30>|   11.126(R)|sig_in_BUFGP      |   0.000|
+freq_data<31>|   11.206(R)|sig_in_BUFGP      |   0.000|
+freq_data<3> |   10.532(R)|sig_in_BUFGP      |   0.000|
+freq_data<4> |   10.974(R)|sig_in_BUFGP      |   0.000|
+freq_data<5> |   11.307(R)|sig_in_BUFGP      |   0.000|
+freq_data<6> |   11.258(R)|sig_in_BUFGP      |   0.000|
+freq_data<7> |   11.472(R)|sig_in_BUFGP      |   0.000|
+freq_data<8> |   10.891(R)|sig_in_BUFGP      |   0.000|
+freq_data<9> |   10.832(R)|sig_in_BUFGP      |   0.000|
+-------------+------------+------------------+--------+
+
+Clock to Setup on destination clock clk_100MHz
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+clk_100MHz     |    4.138|         |         |         |
+sig_in         |    3.364|         |         |         |
+---------------+---------+---------+---------+---------+
+
+Clock to Setup on destination clock sig_in
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+clk_100MHz     |    1.889|         |         |         |
+sig_in         |    3.248|         |         |         |
+---------------+---------+---------+---------+---------+
+
+Pad to Pad
+---------------+---------------+---------+
+Source Pad     |Destination Pad|  Delay  |
+---------------+---------------+---------+
+ppc_ctl<1>     |freq_data<0>   |    7.941|
+ppc_ctl<1>     |freq_data<10>  |    7.510|
+ppc_ctl<1>     |freq_data<11>  |    7.164|
+ppc_ctl<1>     |freq_data<12>  |    7.548|
+ppc_ctl<1>     |freq_data<13>  |    7.501|
+ppc_ctl<1>     |freq_data<14>  |    7.654|
+ppc_ctl<1>     |freq_data<15>  |    7.302|
+ppc_ctl<1>     |freq_data<16>  |    7.959|
+ppc_ctl<1>     |freq_data<17>  |    7.280|
+ppc_ctl<1>     |freq_data<18>  |    8.201|
+ppc_ctl<1>     |freq_data<19>  |    7.746|
+ppc_ctl<1>     |freq_data<1>   |    7.518|
+ppc_ctl<1>     |freq_data<20>  |    6.961|
+ppc_ctl<1>     |freq_data<21>  |    7.122|
+ppc_ctl<1>     |freq_data<22>  |    7.069|
+ppc_ctl<1>     |freq_data<23>  |    7.682|
+ppc_ctl<1>     |freq_data<24>  |    7.166|
+ppc_ctl<1>     |freq_data<25>  |    6.999|
+ppc_ctl<1>     |freq_data<26>  |    7.848|
+ppc_ctl<1>     |freq_data<27>  |    7.263|
+ppc_ctl<1>     |freq_data<28>  |    7.590|
+ppc_ctl<1>     |freq_data<29>  |    7.818|
+ppc_ctl<1>     |freq_data<2>   |    7.768|
+ppc_ctl<1>     |freq_data<30>  |    7.416|
+ppc_ctl<1>     |freq_data<31>  |    7.680|
+ppc_ctl<1>     |freq_data<3>   |    7.746|
+ppc_ctl<1>     |freq_data<4>   |    7.342|
+ppc_ctl<1>     |freq_data<5>   |    7.934|
+ppc_ctl<1>     |freq_data<6>   |    7.455|
+ppc_ctl<1>     |freq_data<7>   |    8.461|
+ppc_ctl<1>     |freq_data<8>   |    7.581|
+ppc_ctl<1>     |freq_data<9>   |    7.466|
+---------------+---------------+---------+
+
+Analysis completed Thu Jun 09 10:12:24 2005
+--------------------------------------------------------------------------------
+
+
+
+Peak Memory Usage: 153 MB

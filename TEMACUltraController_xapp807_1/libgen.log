@@ -1,0 +1,90 @@
+Release 7.1.02i - libgen Xilinx EDK 7.1.2
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+Command Line: libgen -mhs uc2.mhs -p xc4vfx12ff668-10
+temac_ultracontroller_module.mss 
+
+Output Directory (-od)		: D:\Devel\MEMEC_FX12LC\TEMACUltraController_xapp807\
+Part (-p)			: virtex4
+
+Software Specification file	: temac_ultracontroller_module.mss
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/ppc405_virtex4_v1_00_a/data/ppc405_virtex4
+_v2_1_0.tcl ...
+
+Overriding IP level properties ...
+
+Performing IP level DRCs on properties...
+
+Running DRC Tcl procedures for OPTION IPLEVEL_DRC_PROC...
+Address Map for Processor ppc405_0
+
+Check platform configuration ...
+
+Check port drivers...
+
+Check platform address map ...
+
+Overriding system level properties ...
+
+Running DRC Tcl procedures for OPTION SYSLEVEL_DRC_PROC...
+
+Performing System level DRCs on properties...
+WARNING:MDT - Peripheral vl_0 is not connected to any of the processors in the
+   system. Check for the following reasons.
+   1. vl_0 is not connected to any of the buses connected to a processor. 
+   2. vl_0 does not have adresses set correctly. 
+   3. vl_0's address is not within any of the bridge windows connected to a
+   processor.
+WARNING:MDT - Peripheral ff_0 is not connected to any of the processors in the
+   system. Check for the following reasons.
+   1. ff_0 is not connected to any of the buses connected to a processor. 
+   2. ff_0 does not have adresses set correctly. 
+   3. ff_0's address is not within any of the bridge windows connected to a
+   processor.
+INFO:MDT - List of peripherals addressable from processor instance ppc405_0 : 
+
+Building Directory Structure for ppc405_0
+
+Generating platform libraries and device drivers ...
+
+Running CopyFiles ...
+
+Copying files for os standalone_v1_00_a from
+C:\EDK\sw\lib\bsp\standalone_v1_00_a\src\ to
+D:\Devel\MEMEC_FX12LC\TEMACUltraController_xapp807\ppc405_0\libsrc\standalone_v1
+_00_a\ ...
+
+Copying files for driver cpu_ppc405_v1_00_a from
+C:\EDK\sw\XilinxProcessorIPLib\drivers\cpu_ppc405_v1_00_a\src\ to
+D:\Devel\MEMEC_FX12LC\TEMACUltraController_xapp807\ppc405_0\libsrc\cpu_ppc405_v1
+_00_a\ ...
+
+Running DRCs for OSes, Drivers and Libraries ... 
+
+Running generate for OS'es, Drivers and Libraries ... 
+
+Running post_generate for OS'es, Drivers and Libraries ... 
+
+Running make for Drivers and Libraries ... 
+
+Configuring make for target include using:
+
+make -s include "COMPILER=powerpc-eabi-gcc" "ARCHIVER=powerpc-eabi-ar"
+"COMPILER_FLAGS= -O2 -c" "EXTRA_COMPILER_FLAGS=-g" 
+
+Configuring make for target libs using:
+
+make -s libs "COMPILER=powerpc-eabi-gcc" "ARCHIVER=powerpc-eabi-ar"
+"COMPILER_FLAGS= -O2 -c" "EXTRA_COMPILER_FLAGS=-g" 
+Compiling commo
+powerpc-eabi-ar: creating ../../../lib/libxil.
+Compiling bs
+Compiling cpu_ppc40
+
+Libraries generated in
+D:\Devel\MEMEC_FX12LC\TEMACUltraController_xapp807\ppc405_0\lib\ directory
+
+Running execs_generate for OS'es, Drivers and Libraries ... 
+
+LibGen Done. 

@@ -1,0 +1,41 @@
+Release 7.1.01i ngcbuild H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+Command Line: ngcbuild -intstyle silent
+D:\Devel\XilinxDemos\FX12LC_PPC_LwIP_v2_Sockets_Intr\ML403_PPC_LwIP_v2_Sockets_I
+ntr\implementation\ethernet_mac_wrapper\ethernet_mac_wrapper.ngc
+D:\Devel\XilinxDemos\FX12LC_PPC_LwIP_v2_Sockets_Intr\ML403_PPC_LwIP_v2_Sockets_I
+ntr\implementation\ethernet_mac_wrapper.ngc 
+
+Reading NGO file
+'D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_
+Intr/implementation/ethernet_mac_wrapper/ethernet_mac_wrapper.ngc' ...
+Executing edif2ngd -noa "ethernet_v1_01_a_dmem_v2.edn"
+"ethernet_v1_01_a_dmem_v2.ngo"
+Release 7.1.01i - edif2ngd H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+INFO:NgdBuild - Release 7.1.01i edif2ngd H.40
+INFO:NgdBuild - Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+Writing module to "ethernet_v1_01_a_dmem_v2.ngo"...
+Loading design module
+"D:\Devel\XilinxDemos\FX12LC_PPC_LwIP_v2_Sockets_Intr\ML403_PPC_LwIP_v2_Sockets_
+Intr\implementation\ethernet_mac_wrapper\ethernet_v1_01_a_dmem_v2.ngo"...
+
+Applying constraints in
+"D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_
+Intr/implementation/ethernet_mac_wrapper/ethernet_mac_wrapper.ucf" to the
+design...
+
+NGCBUILD Design Results Summary:
+  Number of errors:     0
+  Number of warnings:   0
+
+Total memory usage is 86896 kilobytes
+
+Writing NGC file
+"D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_
+Intr/implementation/ethernet_mac_wrapper.ngc" ...
+
+Writing NGCBUILD log file
+"D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_
+Intr/implementation/ethernet_mac_wrapper.blc"...

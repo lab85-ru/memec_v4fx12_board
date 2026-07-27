@@ -1,0 +1,144 @@
+/*//////////////////////////////////////////////////////////////////////////////
+/*
+/*     XILINX IS PROVIDING THIS DESIGN, CODE, OR INFORMATION "AS IS"
+/*     SOLELY FOR USE IN DEVELOPING PROGRAMS AND SOLUTIONS FOR
+/*     XILINX DEVICES.  BY PROVIDING THIS DESIGN, CODE, OR INFORMATION
+/*     AS ONE POSSIBLE IMPLEMENTATION OF THIS FEATURE, APPLICATION
+/*     OR STANDARD, XILINX IS MAKING NO REPRESENTATION THAT THIS
+/*     IMPLEMENTATION IS FREE FROM ANY CLAIMS OF INFRINGEMENT,
+/*     AND YOU ARE RESPONSIBLE FOR OBTAINING ANY RIGHTS YOU MAY REQUIRE
+/*     FOR YOUR IMPLEMENTATION.  XILINX EXPRESSLY DISCLAIMS ANY
+/*     WARRANTY WHATSOEVER WITH RESPECT TO THE ADEQUACY OF THE
+/*     IMPLEMENTATION, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OR
+/*     REPRESENTATIONS THAT THIS IMPLEMENTATION IS FREE FROM CLAIMS OF
+/*     INFRINGEMENT, IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+/*     FOR A PARTICULAR PURPOSE.
+/*     
+/*     (c) Copyright 2003 Xilinx, Inc.
+/*     All rights reserved.
+/* 
+/*----------------------------------------------------------------------------
+/*----------------------------------------------------------------------------
+/* Filename:     linker_script
+/* 
+/* Description:    
+/*   Linker Script for UltraController
+/*
+/* Design Notes:
+/*   
+/*-----------------------------------------------------------------------------
+/*-----------------------------------------------------------------------------
+/* Xilinx APD
+/* History:
+/* 
+/*---------------------------------------------------------------------------*/
+
+/* Use passed stack and heap sizes.  If not defined then set to 1k */
+_STACK_SIZE = DEFINED(_STACK_SIZE) ? _STACK_SIZE : 1k;
+_HEAP_SIZE = DEFINED(_HEAP_SIZE) ? _HEAP_SIZE : 1k;
+
+/* Define sizes of memory and I/O space */
+_IOCM_SIZE = 8k;
+_DOCM_SIZE = 8k;
+_IO_REG_SIZE = 8; /* 8 bytes for GPIO */
+
+MEMORY {  
+   isocm         : ORIGIN = 0xFFFFE000,   LENGTH = 8k - 4
+   bootm         : ORIGIN = 0xFFFFFFFC,   LENGTH = 4
+   io_reg_mem    : ORIGIN = 0xFE000000,   LENGTH = 8
+   dsocm         : ORIGIN = 0xFE000008,   LENGTH = 8k - 8
+    }
+
+STARTUP(boot.o) 
+ENTRY(_boot)
+GROUP(libxil.a libc.a)
+
+PHDRS
+{
+  hdr1 PT_LOAD ; /* RAM Data Areas */
+  hdr2 PT_LOAD ; /* Code */
+  hdr3 PT_LOAD ; /* BSS */
+  hdr4 PT_LOAD ; /* Boot0 */
+  hdr5 PT_LOAD ; /* Startup/Boot Vector */
+  hdr6 PT_LOAD ; /* SBSS */
+}
+
+SECTIONS
+{
+/* no vectors used
+  .vectors :
+  {
+    . = ALIGN(64K);
+    *(.vectors)
+  } > isocm :hdr2
+*/
+  .text : { *(.text) 
+    *(.text.*)
+    *(.gnu.linkonce.t*)
+  }  > isocm : hdr2
+
+
+  .io_reg   : /* io register address location */
+  {
+   *(.io_reg)
+   } > io_reg_mem :hdr1
+
+  .data : /* load initialized program data into dsocm */
+  {
+    *(.data)
+    *(.got2)
+    *(.rodata)
+    *(.fixup)
+    *(.data.*)
+    *(.gnu.linkonce.d*)
+    *(.rodata.*)
+    *(.gnu.linkonce.r*)
+    *(.eh_frame)
+  } > dsocm : hdr1
+
+  /* small data area (read/write): keep together! */
+  .sdata : { *(.sdata) } >dsocm  : hdr1
+
+  .sbss :
+  {
+    . = ALIGN(4);
+    *(.sbss)
+    . = ALIGN(4);
+  } > dsocm  : hdr6
+  __sbss_start = ADDR(.sbss);
+  __sbss_end = ADDR(.sbss) + SIZEOF(.sbss);
+
+  /* small data area 2 (read only) */
+  .sdata2 :  { *(.sdata2) } >dsocm  : hdr1
+
+  .bss     :
+  {
+    . = ALIGN(4);
+    *(.bss)
+    *(COMMON)
+    . = ALIGN(4);
+    __bss_end = .;
+
+    /* add stack and align to 16 byte boundary */
+    . = . + _STACK_SIZE; 
+    . = ALIGN(16);
+    __stack = .;
+
+   /* add heap and align to 16 byte boundary */
+	_heap_start = .;
+	. = . + _HEAP_SIZE;
+	. = ALIGN(16);
+	_heap_end = .;
+ 
+  } > dsocm  : hdr3
+  __bss_start = ADDR(.bss);
+
+  .boot0   : 
+   { 
+       *(.boot0)
+       _end = .;
+   } >isocm : hdr4
+
+  /* power-on boot vector */	
+  .boot : { *(.boot) } >bootm  : hdr5
+}

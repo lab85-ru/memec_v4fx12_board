@@ -1,0 +1,86 @@
+
+bitinit version Xilinx EDK 7.1.1 Build EDK_H.11.3
+Copyright (c) Xilinx Inc. 2002.
+
+Parsing MHS File system.mhs...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/ppc405_virtex4_v1_00_a/data/ppc405_virtex4
+_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/jtagppc_cntlr_v2_00_a/data/jtagppc_cntlr_v
+2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_v34_v1_02_a/data/plb_v34_v2_1_0.tcl
+...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_uart16550_v1_00_c/data/plb_uart16550_v
+2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/plb2opb_bridge_v1_01_a/data/plb2opb_bridge
+_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ethernet_v1_01_a/data/plb_ethernet_v2_
+1_0.tcl ...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_bram_if_cntlr_v1_00_b/data/plb_bram_if
+_cntlr_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/opb_ddr_v2_00_a/data/opb_ddr_v2_1_0.tcl
+...
+
+Overriding IP level properties ...
+jtagppc_cntlr (jtagppc_0) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\jtagppc_cntlr_v2_00_a\data\jtagppc_cntlr_v
+2_1_0.mpd:32 - tool overriding c_device value X2VP4 to 
+plb_uart16550 (rs232_uart) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_uart16550_v1_00_c\data\plb_uart16550_v
+2_1_0.mpd:44 - tool overriding c_family value virtex2p to 
+plb2opb_bridge (plb2opb) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_01_a\data\plb2opb_bridge
+_v2_1_0.mpd:35 - tool overriding c_family value virtex2p to 
+opb_gpio (leds_4bit) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\opb_gpio_v3_01_b\data\opb_gpio_v2_1_0.mpd:
+37 - tool overriding c_family value virtex2 to 
+plb_ethernet (ethernet_mac) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_ethernet_v1_01_a\data\plb_ethernet_v2_
+1_0.mpd:41 - tool overriding c_family value virtex2p to 
+bram_block (plb_bram_if_cntlr_1_bram) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1_0.
+mpd:38 - tool overriding c_family value virtex2 to 
+opb_intc (opb_intc_0) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\opb_intc_v1_00_c\data\opb_intc_v2_1_0.mpd:
+32 - tool overriding c_family value virtex2 to 
+dcm_module (dcm_0) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\dcm_module_v1_00_a\data\dcm_module_v2_1_0.
+mpd:55 - tool overriding c_family value virtex2 to 
+dcm_module (dcm_1) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\dcm_module_v1_00_a\data\dcm_module_v2_1_0.
+mpd:55 - tool overriding c_family value virtex2 to 
+dcm_module (dcm_2) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\dcm_module_v1_00_a\data\dcm_module_v2_1_0.
+mpd:55 - tool overriding c_family value virtex2 to 
+opb_ddr (ddr_sdram_32mx16) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\opb_ddr_v2_00_a\data\opb_ddr_v2_1_0.mpd:40
+- tool overriding c_family value virtex2 to 
+
+Performing IP level DRCs on properties...
+
+Running DRC Tcl procedures for OPTION IPLEVEL_DRC_PROC...
+Address Map for Processor ppc405_0
+  (0x40000000-0x4000ffff) LEDs_4Bit	plb->plb2opb->opb
+  (0x41200000-0x4120ffff) opb_intc_0	plb->plb2opb->opb
+  (0x80200000-0x8020ffff) RS232_Uart	plb
+  (0x80400000-0x8040ffff) Ethernet_MAC	plb
+  (0xffff0000-0xffffffff) plb_bram_if_cntlr_1	plb
+
+Initializing Memory...
+Checking ELFs associated with PPC405 instance ppc405_0 for overlap...
+
+
+Analyzing file TestApp_Memory/executable.elf...
+Running Data2Mem with the following command:
+data2mem -bm implementation/system_bd -bt implementation/system.bit  -bd
+TestApp_Memory/executable.elf tag plb_bram_if_cntlr_1_bram  -o b
+implementation/download.bit 
+Memory Initialization completed successfully.
+

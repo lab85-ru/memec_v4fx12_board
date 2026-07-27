@@ -1,0 +1,39 @@
+
+
+
+Started process "Synthesize".
+
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+Compiling vhdl file "D:/Devel/MEMEC_FX12LC/Simon_TimeOfDay/projnav/../hdl/system.vhd" in Library work.
+Architecture structure of Entity system is up to date.
+Compiling vhdl file "D:/Devel/MEMEC_FX12LC/Simon_TimeOfDay/projnav/uc_4i_4d.vhd" in Library work.
+Architecture translated of Entity ultracontroller_demo is up to date.
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+Analyzing Entity <ultracontroller_demo> (Architecture <translated>).
+WARNING:Xst:766 - "D:/Devel/MEMEC_FX12LC/Simon_TimeOfDay/projnav/uc_4i_4d.vhd" line 125: Generating a Black Box for component <BUFGP>.
+WARNING:Xst:752 - "D:/Devel/MEMEC_FX12LC/Simon_TimeOfDay/projnav/uc_4i_4d.vhd" line 131: Unconnected input port 'fpga_0_RS232_RX_pin' of component 'system' is tied to default value.
+WARNING:Xst:753 - "D:/Devel/MEMEC_FX12LC/Simon_TimeOfDay/projnav/uc_4i_4d.vhd" line 131: Unconnected output port 'fpga_0_RS232_TX_pin' of component 'system'.
+WARNING:Xst:753 - "D:/Devel/MEMEC_FX12LC/Simon_TimeOfDay/projnav/uc_4i_4d.vhd" line 131: Unconnected output port 'fpga_0_RS232_req_to_send_pin' of component 'system'.
+WARNING:Xst:753 - "D:/Devel/MEMEC_FX12LC/Simon_TimeOfDay/projnav/uc_4i_4d.vhd" line 131: Unconnected output port 'fpga_0_LEDs_4Bit_GPIO_d_out_pin' of component 'system'.
+WARNING:Xst:752 - "D:/Devel/MEMEC_FX12LC/Simon_TimeOfDay/projnav/uc_4i_4d.vhd" line 131: Unconnected input port 'fpga_0_Push_Buttons_3Bit_GPIO_in_pin' of component 'system' is tied to default value.
+WARNING:Xst:752 - "D:/Devel/MEMEC_FX12LC/Simon_TimeOfDay/projnav/uc_4i_4d.vhd" line 131: Unconnected input port 'sys_clk_pin' of component 'system' is tied to default value.
+WARNING:Xst:752 - "D:/Devel/MEMEC_FX12LC/Simon_TimeOfDay/projnav/uc_4i_4d.vhd" line 131: Unconnected input port 'sys_rst_pin' of component 'system' is tied to default value.
+WARNING:Xst:753 - "D:/Devel/MEMEC_FX12LC/Simon_TimeOfDay/projnav/uc_4i_4d.vhd" line 131: Unconnected output port 'lcd_array_pin' of component 'system'.
+ERROR:Xst:759 - "D:/Devel/MEMEC_FX12LC/Simon_TimeOfDay/projnav/uc_4i_4d.vhd" line 131: No default binding for component: <system>. Ports <sys_clk,sys_rst,gpio_out,gpio_in> are not on the entity.
+--> 
+
+Total memory usage is 79636 kilobytes
+
+Number of errors   :    1 (   0 filtered)
+Number of warnings :    9 (   0 filtered)
+Number of infos    :    0 (   0 filtered)
+
+ERROR: XST failed
+Process "Synthesize" did not complete.
+

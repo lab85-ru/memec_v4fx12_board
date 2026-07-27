@@ -1,0 +1,34 @@
+Release 7.1.02i ngcbuild H.42
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+Command Line: ngcbuild -intstyle silent
+D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\implementation\ddr_sdram_32mx16_wrapper\ddr_s
+dram_32mx16_wrapper.ngc
+D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\implementation\ddr_sdram_32mx16_wrapper.ngc 
+
+Reading NGO file
+'D:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/implementation/ddr_sdram_32mx16_wrapper/ddr_
+sdram_32mx16_wrapper.ngc' ...
+Reading module "ddr_sdram_32mx16_wrapper_async_fifo_v4_0.ngo" (
+"ddr_sdram_32mx16_wrapper_async_fifo_v4_0.ngo" unchanged since last run )...
+Loading design module
+"D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\implementation\ddr_sdram_32mx16_wrapper\ddr_
+sdram_32mx16_wrapper_async_fifo_v4_0.ngo"...
+
+Applying constraints in
+"D:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/implementation/ddr_sdram_32mx16_wrapper/ddr_
+sdram_32mx16_wrapper.ucf" to the design...
+
+NGCBUILD Design Results Summary:
+  Number of errors:     0
+  Number of warnings:   0
+
+Total memory usage is 78628 kilobytes
+
+Writing NGC file
+"D:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/implementation/ddr_sdram_32mx16_wrapper.ngc"
+...
+
+Writing NGCBUILD log file
+"D:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/implementation/ddr_sdram_32mx16_wrapper.blc"
+...

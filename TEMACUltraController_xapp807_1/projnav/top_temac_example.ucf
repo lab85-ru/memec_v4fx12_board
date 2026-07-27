@@ -1,0 +1,171 @@
+####################################################################
+#  UltraController2 Constraints File                               #
+####################################################################
+#                                                                  #
+#  File:      top_temac_example.ucf                                #
+#  Author:    APD/SEG                                              #
+#  Date:      2005.8.10                                            #
+#  Version:   1.0                                                  #
+#                                                                  #
+####################################################################
+####################################################################
+# Example: ML403 board  UCF File                                   #
+# Note:                                                            #
+#------                                                            #
+# The following constraints MUST be                                #
+# consistent with the selctions made                               #
+# in the ISE Project Navigator "Project                            #
+# Properties" dialog box, specifically:                            #
+#  Device Family, Device Type,                                     #
+#  Package & Speed Grade                                           #
+#                                                                  #
+# Device Family - must be set to "virtex4"                         #
+#                                                                  #
+# Package - must be consistent with the NET/LOC constraints as     #
+#  governed by your board design                                   #
+#                                                                  #
+# Speed Grade - applies to the UltraController2's performance      #
+#                                                                  #
+#                                                                  #
+####################################################################
+# Timing constraints
+# 175 MHz clock
+NET "sys_clk" TNM_NET = "sys_clk";
+TIMESPEC "TS_sys_clk" = PERIOD "sys_clk"  9.9ns HIGH 50 %;
+
+# Global clock input from OSC
+NET "sys_clk" LOC = "B15"; 
+NET "sys_clk" IOSTANDARD = LVCMOS33;
+
+# CPU Reset button
+NET "nsys_rst"    LOC = "C14"; 
+NET "nsys_rst"    PULLUP;
+
+
+# Ignore request to ack net
+NET "UltraController2/icu_req_to_addrack" TIG;
+# Multi Cycle constraints of PPC405 Resets 
+# Give the Resets in/out of the PPC405 up to 2 clock periods
+NET "UltraController2/uc2_reset_0/uc2_reset_0/reset_d17" TPTHRU = "RST_GRP";
+NET "UltraController2/uc2_reset_0/uc2_reset_0/reset_d1" TPTHRU = "RST_GRP";
+TIMESPEC "TS_PPC405_RST" = FROM FFS THRU RST_GRP TO FFS "TS_sys_clk" * 2;
+NET UltraController2/uc2_reset_0/* TIG;
+
+NET "led_e" LOC = "D11"; # GPIO_LED_E, LED 3 
+NET "led_e" PULLUP;
+NET "led_e" IOSTANDARD = LVCMOS25;
+
+NET "led_c" LOC = "C11";  # GPIO_LED_C, LED 2 
+NET "led_c" PULLUP;
+NET "led_c" IOSTANDARD = LVCMOS25;
+
+NET "led_w" LOC = "D12";  # GPIO_LED_W, LED 1 
+NET "led_w" PULLUP;
+NET "led_w" IOSTANDARD = LVCMOS25;
+
+NET "lcd_e" LOC = "AE13"; # gpio_char_lcd<6>, LCD_E
+NET "lcd_e" PULLDOWN;     # gpio_char_lcd<6>, LCD_E
+NET "lcd_e" IOSTANDARD = LVCMOS33;
+
+NET "lcd_rs" LOC = "H3"; # gpio_char_lcd<9>, LCD_EN
+NET "lcd_rs" IOSTANDARD = LVCMOS33;
+
+NET "lcd_rw" LOC = "G4"; # gpio_char_lcd<8>, LCD_RS 
+NET "lcd_rw" IOSTANDARD = LVCMOS33;
+
+NET "lcd_db<7>" LOC = "G3"; # gpio_char_lcd<7>, LCD_DB7
+NET "lcd_db<7>" IOSTANDARD = LVCMOS33;
+
+NET "lcd_db<6>" LOC = "F3"; # gpio_char_lcd<6>, LCD_DB6
+NET "lcd_db<6>" IOSTANDARD = LVCMOS33;
+
+NET "lcd_db<5>" LOC = "F4"; # gpio_char_lcd<5>, LCD_DB5
+NET "lcd_db<5>" IOSTANDARD = LVCMOS33;
+
+NET "lcd_db<4>" LOC = "E3"; # gpio_char_lcd<4>, LCD_DB4
+NET "lcd_db<4>" IOSTANDARD = LVCMOS33;
+
+NET "lcd_db<3>" LOC = "E4"; # gpio_char_lcd<3>, LCD_DB4
+NET "lcd_db<3>" IOSTANDARD = LVCMOS33;
+
+NET "lcd_db<2>" LOC = "D3"; # gpio_char_lcd<2>, LCD_DB4
+NET "lcd_db<2>" IOSTANDARD = LVCMOS33;
+
+NET "lcd_db<1>" LOC = "H5"; # gpio_char_lcd<1>, LCD_DB4
+NET "lcd_db<1>" IOSTANDARD = LVCMOS33;
+
+NET "lcd_db<0>" LOC = "H4"; # gpio_char_lcd<0>, LCD_DB4
+NET "lcd_db<0>" IOSTANDARD = LVCMOS33;
+
+
+
+############################################################
+# External GMII Constraints                                #
+############################################################
+
+# GMII Transmitter Constraints:  place flip-flops in IOB   
+INST "gmii_txd<?>"  IOB = true;
+INST "gmii_tx_en"   IOB = true;
+INST "gmii_tx_er"   IOB = true;
+
+
+# GMII Receiver Constraints:  place flip-flops in IOB
+INST "gmii_rxd<?>"  IOB = true;
+INST "gmii_rx_dv"   IOB = true;
+INST "gmii_rx_er"   IOB = true;
+
+INST "gmii_txd<?>" SLEW = FAST;
+INST "gmii_tx_en"  SLEW = FAST;
+INST "gmii_tx_er"  SLEW = FAST;
+INST "gmii_tx_clk" SLEW = FAST;
+
+# Receiver clock period constraints: please do not relax
+NET "gmii_rx_clk*" TNM_NET = "clk_rx";
+TIMEGRP "rx_clock"         = "clk_rx";
+TIMESPEC "TS_rx_clk"       = PERIOD "rx_clock" 8000 ps HIGH 50 %;
+
+
+NET phy_rst_n LOC = E25;
+NET phy_rst_n TIG;
+
+NET gmii_col       LOC = B24;
+NET gmii_crs       LOC = D25;
+
+NET gmii_rx_clk    LOC = B13;
+NET gmii_rx_dv     LOC = F13;
+NET gmii_rx_er     LOC = E13;
+NET gmii_rxd<7>    LOC = F12;
+NET gmii_rxd<6>    LOC = F11;
+NET gmii_rxd<5>    LOC = F14;
+NET gmii_rxd<4>    LOC = E14;
+NET gmii_rxd<3>    LOC = D14;
+NET gmii_rxd<2>    LOC = D15;
+NET gmii_rxd<1>    LOC = C16;
+NET gmii_rxd<0>    LOC = D16;
+
+NET mii_tx_clk     LOC = A10;
+NET gmii_tx_clk    LOC = C26;
+NET gmii_tx_en     LOC = D26;
+NET gmii_tx_er     LOC = D24;
+NET gmii_txd<7>    LOC = E24;
+NET gmii_txd<6>    LOC = E26;
+NET gmii_txd<5>    LOC = F24;
+NET gmii_txd<4>    LOC = F26;
+NET gmii_txd<3>    LOC = G24;
+NET gmii_txd<2>    LOC = G26;
+NET gmii_txd<1>    LOC = H24;
+NET gmii_txd<0>    LOC = H26;
+
+
+NET MDC_0          LOC = G25;
+NET MDC_0          TIG;
+NET mdio           LOC = H25;
+NET mdio TIG;
+NET temac_c/emac_mdio* TIG;
+
+
+
+#NET phy_mii_int_n LOC= H4;
+#NET phy_mii_int_n PULLUP;
+#NET phy_mii_int_n TIG;
+

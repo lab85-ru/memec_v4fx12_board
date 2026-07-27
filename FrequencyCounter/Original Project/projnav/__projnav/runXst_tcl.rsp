@@ -1,0 +1,1 @@
+set allSynthModules {ppc405_1_wrapper.MOD dsbram_if_cntlr_1_wrapper.MOD isbram_if_cntlr_1_wrapper.MOD isocm_bram_wrapper.MOD proc_sys_reset_1_wrapper.MOD dsocm_bram_wrapper.MOD uc_gpio_wrapper.MOD jtagppc_cntlr_0_wrapper.MOD system.MOD freq_ctr.MOD freq_if.MOD UltraController_Demo.MOD}

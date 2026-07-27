@@ -1,0 +1,154 @@
+Release 7.1.01i - libgen Xilinx EDK 7.1.1
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+Command Line: libgen -mhs system.mhs -p xc4vfx12ff668-10 system.mss 
+
+Output Directory (-od)		:
+D:\Devel\MEMEC_FX12LC\V4FX12_LC_opb_lcd\V4FX12_LC_opb_ipif_lcd\
+Part (-p)			: virtex4
+
+Software Specification file	: system.mss
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/ppc405_virtex4_v1_00_a/data/ppc405_virtex4
+_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/jtagppc_cntlr_v2_00_a/data/jtagppc_cntlr_v
+2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_v34_v1_01_a/data/plb_v34_v2_1_0.tcl
+...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_bram_if_cntlr_v1_00_b/data/plb_bram_if
+_cntlr_v2_1_0.tcl ...
+
+Overriding IP level properties ...
+jtagppc_cntlr (jtagppc_0) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\jtagppc_cntlr_v2_00_a\data\jtagppc_cntlr_v
+2_1_0.mpd:32 - tool overriding c_device value X2VP4 to 4vfx12
+plb2opb_bridge (myplb2opb) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_00_b\data\plb2opb_bridge
+_v2_1_0.mpd:34 - tool overriding c_family value virtex2p to virtex4
+bram_block (bram) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1_0.
+mpd:38 - tool overriding c_family value virtex2 to virtex4
+opb_lcd_controller (mylcd) -
+D:\Devel\MEMEC_FX12LC\V4FX12_LC_opb_lcd\V4FX12_LC_opb_ipif_lcd\pcores\opb_lcd_co
+ntroller_v1_00_a\data\opb_lcd_controller_v2_1_0.mpd:31 - tool overriding
+c_family value virtex2p:virtex2:spartan2:spartan3 to virtex4
+
+Performing IP level DRCs on properties...
+
+Running DRC Tcl procedures for OPTION IPLEVEL_DRC_PROC...
+Address Map for Processor ppc405_i
+  (0xf0000300-0xf00003ff) mylcd	myplb->myplb2opb->myopb
+  (0xffffc000-0xffffffff) myplbbram_cntlr	myplb
+
+Check platform configuration ...
+plb_v34 (myplb) -
+D:\Devel\MEMEC_FX12LC\V4FX12_LC_opb_lcd\V4FX12_LC_opb_ipif_lcd\system.mhs:53 - 2
+master(s) : 2 slave(s)
+opb_v20 (myopb) -
+D:\Devel\MEMEC_FX12LC\V4FX12_LC_opb_lcd\V4FX12_LC_opb_ipif_lcd\system.mhs:62 - 1
+master(s) : 1 slave(s)
+
+Check port drivers...
+
+Check platform address map ...
+
+Overriding system level properties ...
+plb_v34 (myplb) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_v34_v1_01_a\data\plb_v34_v2_1_0.mpd:38
+- tool overriding c_plb_num_masters value 4 to 2
+plb_v34 (myplb) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_v34_v1_01_a\data\plb_v34_v2_1_0.mpd:39
+- tool overriding c_plb_num_slaves value 4 to 2
+plb_v34 (myplb) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_v34_v1_01_a\data\plb_v34_v2_1_0.mpd:40
+- tool overriding c_plb_mid_width value 2 to 1
+opb_v20 (myopb) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\opb_v20_v1_10_c\data\opb_v20_v2_1_0.mpd:35
+- tool overriding c_num_masters value 4 to 1
+opb_v20 (myopb) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\opb_v20_v1_10_c\data\opb_v20_v2_1_0.mpd:36
+- tool overriding c_num_slaves value 4 to 1
+plb2opb_bridge (myplb2opb) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_00_b\data\plb2opb_bridge
+_v2_1_0.mpd:46 - tool overriding c_plb_num_masters value 4 to 2
+plb2opb_bridge (myplb2opb) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_00_b\data\plb2opb_bridge
+_v2_1_0.mpd:47 - tool overriding c_plb_mid_width value 4 to 1
+plb_bram_if_cntlr (myplbbram_cntlr) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_bram_if_cntlr_v1_00_b\data\plb_bram_if
+_cntlr_v2_1_0.mpd:39 - tool overriding c_num_masters value 8 to 2
+plb_bram_if_cntlr (myplbbram_cntlr) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_bram_if_cntlr_v1_00_b\data\plb_bram_if
+_cntlr_v2_1_0.mpd:46 - tool overriding c_plb_mid_width value 3 to 1
+bram_block (bram) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1_0.
+mpd:34 - tool overriding c_memsize value 2048 to 16384
+bram_block (bram) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1_0.
+mpd:35 - tool overriding c_port_dwidth value 32 to 64
+bram_block (bram) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1_0.
+mpd:37 - tool overriding c_num_we value 4 to 8
+
+Running DRC Tcl procedures for OPTION SYSLEVEL_DRC_PROC...
+
+Performing System level DRCs on properties...
+INFO:MDT - List of peripherals addressable from processor instance ppc405_i : 
+  - mylcd
+  - myplbbram_cntlr
+
+Building Directory Structure for ppc405_i
+
+Generating platform libraries and device drivers ...
+
+Running CopyFiles ...
+
+Copying files for os standalone_v1_00_a from
+C:\EDK\sw\lib\bsp\standalone_v1_00_a\src\ to
+D:\Devel\MEMEC_FX12LC\V4FX12_LC_opb_lcd\V4FX12_LC_opb_ipif_lcd\ppc405_i\libsrc\s
+tandalone_v1_00_a\ ...
+
+Copying files for driver opb_lcd_controller_v1_00_a from
+D:\Devel\MEMEC_FX12LC\V4FX12_LC_opb_lcd\V4FX12_LC_opb_ipif_lcd\drivers\opb_lcd_c
+ontroller_v1_00_a\src\ to
+D:\Devel\MEMEC_FX12LC\V4FX12_LC_opb_lcd\V4FX12_LC_opb_ipif_lcd\ppc405_i\libsrc\o
+pb_lcd_controller_v1_00_a\ ...
+
+Copying files for driver cpu_ppc405_v1_00_a from
+C:\EDK\sw\XilinxProcessorIPLib\drivers\cpu_ppc405_v1_00_a\src\ to
+D:\Devel\MEMEC_FX12LC\V4FX12_LC_opb_lcd\V4FX12_LC_opb_ipif_lcd\ppc405_i\libsrc\c
+pu_ppc405_v1_00_a\ ...
+
+Running DRCs for OSes, Drivers and Libraries ... 
+
+Running generate for OS'es, Drivers and Libraries ... 
+
+Running post_generate for OS'es, Drivers and Libraries ... 
+
+Running make for Drivers and Libraries ... 
+
+Configuring make for target include using:
+
+make -s include "COMPILER=powerpc-eabi-gcc" "ARCHIVER=powerpc-eabi-ar"
+"COMPILER_FLAGS= -O2 -c" "EXTRA_COMPILER_FLAGS=-g" 
+
+Configuring make for target libs using:
+
+make -s libs "COMPILER=powerpc-eabi-gcc" "ARCHIVER=powerpc-eabi-ar"
+"COMPILER_FLAGS= -O2 -c" "EXTRA_COMPILER_FLAGS=-g" 
+Compiling commo
+powerpc-eabi-ar: creating ../../../lib/libxil.
+Compiling bs
+Compiling opb_lcd_controlle
+Compiling cpu_ppc40
+
+Libraries generated in
+D:\Devel\MEMEC_FX12LC\V4FX12_LC_opb_lcd\V4FX12_LC_opb_ipif_lcd\ppc405_i\lib\
+directory
+
+Running execs_generate for OS'es, Drivers and Libraries ... 
+
+LibGen Done. 

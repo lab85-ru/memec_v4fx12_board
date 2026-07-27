@@ -1,0 +1,11 @@
+run
+-opt_level 2
+-opt_mode speed
+-ifmt MIXED
+-ifn plb_bram_if_cntlr_1_bram_wrapper_xst.prj
+-top plb_bram_if_cntlr_1_bram_wrapper
+-p xc4vfx12ff668-10
+-ofn ../implementation/plb_bram_if_cntlr_1_bram_wrapper/plb_bram_if_cntlr_1_bram_wrapper.ngc
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /

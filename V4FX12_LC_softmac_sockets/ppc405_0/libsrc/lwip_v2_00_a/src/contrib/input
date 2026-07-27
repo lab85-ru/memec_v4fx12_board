@@ -1,0 +1,164 @@
+ports/c16x/netif/cs8900if.c:  struct cs8900if *cs8900if = cs8900if_netif->state;
+ports/c16x/netif/cs8900if.c:  PPDATA = (u16_t)(netif->hwaddr[0]) | (u16_t)(netif->hwaddr[1] << 8U);
+ports/c16x/netif/cs8900if.c:  PPDATA = (u16_t)(netif->hwaddr[2]) | (u16_t)(netif->hwaddr[3] << 8U);
+ports/c16x/netif/cs8900if.c:  PPDATA = (u16_t)(netif->hwaddr[4]) | (u16_t)(netif->hwaddr[5] << 8U);
+ports/c16x/netif/cs8900if.c:    ((struct cs8900if *)netif->state)->sentpackets++;
+ports/c16x/netif/cs8900if.c:    ((struct cs8900if *)netif->state)->sentbytes += sent_bytes;
+ports/c16x/netif/cs8900if.c:        ((struct cs8900if *)netif->state)->dropped++;
+ports/c16x/netif/cs8900if.c:  ((struct cs8900if *)netif->state)->needs_service = 0;
+ports/c16x/netif/cs8900if.c:        ((struct cs8900if *)netif->state)->dropped++;
+ports/c16x/netif/cs8900if.c:    ((struct cs8900if *)netif->state)->needs_service = 1;
+ports/c16x/netif/cs8900if.c:  ((struct cs8900if *)netif->state)->missed += miss_count;
+ports/c16x/netif/cs8900if.c:  ((struct cs8900if *)netif->state)->collisions += coll_count;
+ports/c16x/netif/cs8900if.c:  if ((((struct cs8900if *)netif->state)->needs_service) ||
+ports/c16x/netif/cs8900if.c:      (((struct cs8900if *)netif->state)->use_polling))
+ports/c16x/netif/cs8900if.c:  struct cs8900if *cs8900if = netif->state;
+ports/c16x/netif/cs8900if.c:  struct cs8900if *cs8900if = netif->state;
+ports/c16x/netif/cs8900if.c:    netif->input(p, netif);
+ports/c16x/netif/cs8900if.c:    q = etharp_arp_input(netif, (struct eth_addr *)&netif->hwaddr, p);
+ports/c16x/netif/cs8900if.c:  netif->name[0] = IFNAME0;
+ports/c16x/netif/cs8900if.c:  netif->name[1] = IFNAME1;
+ports/c16x/netif/cs8900if.c:  netif->output = cs8900if_output;
+ports/c16x/netif/cs8900if.c:  netif->linkoutput = cs8900_output;
+ports/c16x/netif/cs8900if.c:  netif->state = cs8900if;
+ports/c16x/netif/cs8900if.c:  netif->mtu = 1500;
+ports/c16x/netif/cs8900if.c:  netif->flags = NETIF_FLAG_BROADCAST;
+ports/c16x/netif/cs8900if.c:  netif->hwaddr_len = 6;
+ports/coldfire/netif/5272fec.c:    mcf5272if_t *mcf5272 = netif->state;
+ports/coldfire/netif/5272fec.c:    mcf5272if_t *mcf5272 = netif->state;
+ports/coldfire/netif/5272fec.c:        netif->input(p, netif);
+ports/coldfire/netif/5272fec.c:    mcf5272 = netif->state;
+ports/coldfire/netif/5272fec.c:        netif->state = mcf5272if;
+ports/coldfire/netif/5272fec.c:        netif->name[0] = IFNAME0;
+ports/coldfire/netif/5272fec.c:        netif->name[1] = IFNAME1;
+ports/coldfire/netif/5272fec.c:        netif->output = mcf5272fecif_output;
+ports/coldfire/netif/5272fec.c:        netif->linkoutput = low_level_output;
+ports/coldfire/netif/5272fec.c:        netif->mtu = MTU_FEC - 18;      // mtu without ethernet header and crc
+ports/coldfire/netif/5272fec.c:        mcf5272if->ethaddr = (struct eth_addr *)&(netif->hwaddr[0]);
+ports/coldfire/netif/5272fec.c:        netif->hwaddr_len = 6; /* Ethernet interface */
+ports/ecos/ecos/net/lwip_tcpip/current/src/ecos/init.c:	netif->next = netif_list;
+ports/ecos/ecos/net/lwip_tcpip/current/src/ecos/init.c:	netif->input = tcpip_input;
+ports/ecos/ecos/net/lwip_tcpip/current/src/ecos/init.c:	//netif->input = ip_input;
+ports/msvc6/pktif.c:	ethernetif = netif->state;
+ports/msvc6/pktif.c:	memcpy(&ethaddr,ethernetif->ethaddr,6);
+ports/msvc6/pktif.c:	LWIP_DEBUGF(NETIF_DEBUG, ("pktif: eth_addr %02X%02X%02X%02X%02X%02X\n",ethernetif->ethaddr->addr[0],ethernetif->ethaddr->addr[1],ethernetif->ethaddr->addr[2],ethernetif->ethaddr->addr[3],ethernetif->ethaddr->addr[4],ethernetif->ethaddr->addr[5]));
+ports/msvc6/pktif.c:  ethernetif = netif->state;
+ports/msvc6/pktif.c:	      netif->input(p, netif);
+ports/msvc6/pktif.c:      p = etharp_arp_input(netif, ethernetif->ethaddr, p);
+ports/msvc6/pktif.c:  netif->state = ethernetif;
+ports/msvc6/pktif.c:  netif->name[0] = IFNAME0;
+ports/msvc6/pktif.c:  netif->name[1] = IFNAME1;
+ports/msvc6/pktif.c:  netif->linkoutput = low_level_output;
+ports/msvc6/pktif.c:  netif->output = ethernetif_output;
+ports/msvc6/pktif.c:  netif->mtu = 1500;
+ports/msvc6/pktif.c:  netif->flags = NETIF_FLAG_BROADCAST;
+ports/msvc6/pktif.c:  netif->hwaddr_len = 6;
+ports/msvc6/pktif.c:  ethernetif->ethaddr = (struct eth_addr *)&(netif->hwaddr[0]);
+ports/rtxc/netif/sioslipif.c:    netif->input(p, netif);
+ports/rtxc/netif/sioslipif.c:  netif->state = NULL;
+ports/rtxc/netif/sioslipif.c:  netif->name[0] = 's';
+ports/rtxc/netif/sioslipif.c:  netif->name[1] = 'l';
+ports/rtxc/netif/sioslipif.c:  netif->output = sioslipif_output;
+ports/unix/netif/pcapif.c:  pcapif = netif->state;
+ports/unix/netif/pcapif.c:	netif->input(p, netif);
+ports/unix/netif/pcapif.c:  pcapif = netif->state;
+ports/unix/netif/pcapif.c:  pcapif = netif->state;
+ports/unix/netif/pcapif.c:      netif->input(pcapif->p, netif);
+ports/unix/netif/pcapif.c:  netif->state = p;
+ports/unix/netif/pcapif.c:  netif->name[0] = 'p';
+ports/unix/netif/pcapif.c:  netif->name[1] = 'c';
+ports/unix/netif/pcapif.c:  netif->output = pcapif_output;
+ports/unix/netif/delif.c:  delif = netif->state;
+ports/unix/netif/delif.c:  delif = netif->state;
+ports/unix/netif/delif.c:      delif->netif->output(delif->netif, dp->p, dp->ipaddr);
+ports/unix/netif/delif.c:  netif->state = del;
+ports/unix/netif/delif.c:  netif->name[0] = 'd';
+ports/unix/netif/delif.c:  netif->name[1] = 'e';
+ports/unix/netif/delif.c:  netif->output = delif_output;
+ports/unix/netif/delif.c:  del->input = netif->input;
+ports/unix/netif/delif.c:  del->netif->input = delif_input;
+ports/unix/netif/delif.c:  del = netif->state;
+ports/unix/netif/delif.c:  netif->state = del;
+ports/unix/netif/delif.c:  netif->name[0] = 'd';
+ports/unix/netif/delif.c:  netif->name[1] = 'e';
+ports/unix/netif/delif.c:  netif->output = delif_output;
+ports/unix/netif/delif.c:  del->netif->ip_addr = netif->ip_addr;
+ports/unix/netif/delif.c:  del->netif->gw = netif->gw;
+ports/unix/netif/delif.c:  del->netif->netmask = netif->netmask;
+ports/unix/netif/delif.c:  del->input = netif->input;
+ports/unix/netif/delif.c:  del->netif->input = delif_input;
+ports/unix/netif/sio.c:/** array of ((siostruct*)netif->state)->sio structs */
+ports/unix/netif/sio.c:    /*	sio_status_t * siostat = ((siostruct_t*)netif->state)->sio; */
+ports/unix/netif/sio.c:    /*	sio_status_t * siostat = ((siostruct_t*)netif->state)->sio; */
+ports/unix/netif/sio.c: 	/*sio_status_t * siostat = ((siostruct_t*)netif->state)->sio; */
+ports/unix/netif/sio.c:    /*	sio_status_t * siostat = ((siostruct_t*)netif->state)->sio; */
+ports/unix/netif/sio.c:    /*	sio_status_t * siostat = ((siostruct_t*)netif->state)->sio;*/
+ports/unix/netif/sio.c:    /*	sio_status_t * siostat = ((siostruct_t*)netif->state)->sio;*/
+ports/unix/netif/sio.c:/* 	tmp = (siostruct_t*)(netif->state); */
+ports/unix/netif/sio.c:/* 	tmp = (siostruct_t*)(netif->state); */
+ports/unix/netif/sio.c:    /*	sio_status_t * siostat = ((siostruct_t*)netif->state)->sio;*/
+ports/unix/netif/tapif.c:  tapif = netif->state;
+ports/unix/netif/tapif.c:           ip4_addr1(&(netif->gw)),
+ports/unix/netif/tapif.c:           ip4_addr2(&(netif->gw)),
+ports/unix/netif/tapif.c:           ip4_addr3(&(netif->gw)),
+ports/unix/netif/tapif.c:           ip4_addr4(&(netif->gw)));
+ports/unix/netif/tapif.c:  tapif = netif->state;
+ports/unix/netif/tapif.c:  tapif = netif->state;
+ports/unix/netif/tapif.c:  tapif = netif->state;
+ports/unix/netif/tapif.c:    netif->input(p, netif);
+ports/unix/netif/tapif.c:  netif->state = tapif;
+ports/unix/netif/tapif.c:  netif->name[0] = IFNAME0;
+ports/unix/netif/tapif.c:  netif->name[1] = IFNAME1;
+ports/unix/netif/tapif.c:  netif->output = tapif_output;
+ports/unix/netif/tapif.c:  netif->linkoutput = low_level_output;
+ports/unix/netif/tapif.c:  netif->mtu = 1500; 	 
+ports/unix/netif/tapif.c:  netif->hwaddr_len = 6;
+ports/unix/netif/tapif.c:  tapif->ethaddr = (struct eth_addr *)&(netif->hwaddr[0]);
+ports/unix/netif/unixif.c:  unixif = netif->state;
+ports/unix/netif/unixif.c:      netif->input(p, netif);
+ports/unix/netif/unixif.c:  unixif = netif->state;
+ports/unix/netif/unixif.c:  unixif = netif->state;
+ports/unix/netif/unixif.c:  unixif = netif->state;
+ports/unix/netif/unixif.c:  unixif = netif->state;
+ports/unix/netif/unixif.c:  netif->state = unixif;
+ports/unix/netif/unixif.c:  netif->name[0] = 'u';
+ports/unix/netif/unixif.c:  netif->name[1] = 'n';
+ports/unix/netif/unixif.c:  netif->output = unixif_output;
+ports/unix/netif/unixif.c:  netif->state = unixif;
+ports/unix/netif/unixif.c:  netif->name[0] = 'u';
+ports/unix/netif/unixif.c:  netif->name[1] = 'n';
+ports/unix/netif/unixif.c:  netif->output = unixif_output;
+ports/unix/netif/tunif.c:  tunif = netif->state;
+ports/unix/netif/tunif.c:           ip4_addr1(&(netif->gw)),
+ports/unix/netif/tunif.c:           ip4_addr2(&(netif->gw)),
+ports/unix/netif/tunif.c:           ip4_addr3(&(netif->gw)),
+ports/unix/netif/tunif.c:           ip4_addr4(&(netif->gw)),
+ports/unix/netif/tunif.c:           ip4_addr1(&(netif->ip_addr)),
+ports/unix/netif/tunif.c:           ip4_addr2(&(netif->ip_addr)),
+ports/unix/netif/tunif.c:           ip4_addr3(&(netif->ip_addr)),
+ports/unix/netif/tunif.c:           ip4_addr4(&(netif->ip_addr)));
+ports/unix/netif/tunif.c:  tunif = netif->state;
+ports/unix/netif/tunif.c:  tunif = netif->state;
+ports/unix/netif/tunif.c:  tunif = netif->state;
+ports/unix/netif/tunif.c:    netif->input(p, netif);
+ports/unix/netif/tunif.c:  netif->state = tunif;
+ports/unix/netif/tunif.c:  netif->name[0] = IFNAME0;
+ports/unix/netif/tunif.c:  netif->name[1] = IFNAME1;
+ports/unix/netif/tunif.c:  netif->output = tunif_output;
+ports/unix/proj/minimal/mintapif.c:  mintapif = netif->state;
+ports/unix/proj/minimal/mintapif.c:           ip4_addr1(&(netif->gw)),
+ports/unix/proj/minimal/mintapif.c:           ip4_addr2(&(netif->gw)),
+ports/unix/proj/minimal/mintapif.c:           ip4_addr3(&(netif->gw)),
+ports/unix/proj/minimal/mintapif.c:           ip4_addr4(&(netif->gw)));
+ports/unix/proj/minimal/mintapif.c:  mintapif = netif->state;
+ports/unix/proj/minimal/mintapif.c:  mintapif = netif->state;
+ports/unix/proj/minimal/mintapif.c:      netif->input(p, netif);
+ports/unix/proj/minimal/mintapif.c:  netif->state = mintapif;
+ports/unix/proj/minimal/mintapif.c:  netif->hwaddr_len = 6;
+ports/unix/proj/minimal/mintapif.c:  netif->name[0] = IFNAME0;
+ports/unix/proj/minimal/mintapif.c:  netif->name[1] = IFNAME1;
+ports/unix/proj/minimal/mintapif.c:  netif->output = mintapif_output;
+ports/unix/proj/minimal/mintapif.c:  netif->linkoutput = low_level_output;
+ports/unix/proj/minimal/mintapif.c:  mintapif->ethaddr = (struct eth_addr *)&(netif->hwaddr[0]);
+ports/unix/proj/minimal/mintapif.c:  mintapif = netif->state;
+ports/v2pro/netif/xemacif.c:   XEmacIf_Config *xemacif_ptr = netif->state;

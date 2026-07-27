@@ -1,0 +1,230 @@
+# -------------------------------------------------------------
+#   Copyright(C) 2004 by Memec, LLC. All rights reserved.   --
+#                                                            --
+#   This copyright notice must be retained as part           --
+#   of this text at all times.                               --
+# -------------------------------------------------------------
+
+ATTRIBUTE VENDOR = Memec Design
+ATTRIBUTE SPEC_URL = www.memec.com/xilinxkits
+ATTRIBUTE CONTACT_INFO_URL = www.memec.com/referencedesigncenter
+
+ATTRIBUTE NAME = Virtex-II Pro LC P4-fg456 Development Board
+
+ATTRIBUTE REVISION = 1
+
+ATTRIBUTE DESC = Memec Design Virtex-II Pro LC fg456 Development Board Revision 1
+
+ATTRIBUTE LONG_DESC = 'The Memec Design Virtex-II Pro LC FG456 development board  provides a complete development platform for designing and verifying applications using a Xilinx Virtex-II Pro FPGA (xc2vp4fg456-6).  This board includes RS232-to-USB port, 1 RS232 serial port, 8 DIP switches, 4 push buttons, 1 piezo, 2x50-pin user I/O header, and 4 LEDs.'
+
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_CLOCK_V1
+   ATTRIBUTE INSTANCE =clk1
+   PARAMETER CLK_FREQ =100000000, IO_IS=clk_freq, RANGE=(100000000) # 100 Mhz
+
+   PORT CLK_100M = CONN_clk1_CLK_100M , IO_IS=ext_clk
+END
+
+
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_RESET_V1
+   ATTRIBUTE INSTANCE =rst_0
+   PARAMETER RST_POLARITY =0, IO_IS=polarity, VALUE_NOTE=Active LOW
+
+   PORT PUSH_RESETn =  CONN_PUSH_RESETn, IO_IS=ext_rst
+END
+
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_UART_V1
+   ATTRIBUTE INSTANCE=RS232
+   PORT RXD = CONN_RXD1, IO_IS=serial_in
+   PORT TXD = CONN_TXD1, IO_IS=serial_out, INITIALVAL = GND
+END 
+
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_UART_V1
+   ATTRIBUTE INSTANCE=RS232_USB
+   PORT RXD = CONN_RXD2, IO_IS=serial_in
+   PORT TXD = CONN_TXD2, IO_IS=serial_out, INITIALVAL = GND
+   PORT CTS = CONN_CTS2, IO_IS=clear_to_send
+   PORT RTS = CONN_RTS2, IO_IS=req_to_send, INITIALVAL = GND
+   PORT RESET = CONN_RESET, IO_IS=reset_dummy, INITIALVAL = VCC
+END       
+
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_GPIO_V1
+   ATTRIBUTE INSTANCE = LEDs_4Bit
+   PARAMETER num_bits =4, IO_IS=num_bits
+   PARAMETER is_dual=0, IO_IS=is_dual
+   PARAMETER bidir_data=0, IO_IS=is_bidir     # Non-bidir data pins
+   PARAMETER all_inputs =0, IO_IS=all_inputs   # All outputs
+          
+   PORT LED1 = CONN_LED1, IO_IS=gpio_data_out[0], INITIALVAL = VCC
+   PORT LED2 = CONN_LED2, IO_IS=gpio_data_out[1], INITIALVAL = VCC
+   PORT LED3 = CONN_LED3, IO_IS=gpio_data_out[2], INITIALVAL = VCC
+   PORT LED4 = CONN_LED4, IO_IS=gpio_data_out[3], INITIALVAL = VCC
+END       
+          
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_GPIO_V1
+   ATTRIBUTE INSTANCE = Push_Buttons_3Bit
+   PARAMETER num_bits =3, IO_IS=num_bits
+   PARAMETER is_dual=0, IO_IS=is_dual
+   PARAMETER bidir_data=0, IO_IS=is_bidir     # Non-bidir data pins
+   PARAMETER all_inputs =1, IO_IS=all_inputs   # All inputs
+   
+   PORT PUSH1 = CONN_PUSH1, IO_IS=gpio_data_in[0]
+   PORT PUSH2 = CONN_PUSH2, IO_IS=gpio_data_in[1]
+   PORT PUSH3 = CONN_PUSH3, IO_IS=gpio_data_in[2]
+END       
+          
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_GPIO_V1
+   ATTRIBUTE INSTANCE = DIP_Switches_8Bit
+   PARAMETER num_bits =8, IO_IS=num_bits
+   PARAMETER is_dual=0, IO_IS=is_dual
+   PARAMETER bidir_data=0, IO_IS=is_bidir     # Non-bidir data pins
+   PARAMETER all_inputs=1, IO_IS=all_inputs   # All inputs
+   
+   PORT DIP8 = CONN_DIP8, IO_IS=gpio_data_in[0]
+   PORT DIP7 = CONN_DIP7, IO_IS=gpio_data_in[1]
+   PORT DIP6 = CONN_DIP6, IO_IS=gpio_data_in[2]
+   PORT DIP5 = CONN_DIP5, IO_IS=gpio_data_in[3]
+   PORT DIP4 = CONN_DIP4, IO_IS=gpio_data_in[4]
+   PORT DIP3 = CONN_DIP3, IO_IS=gpio_data_in[5]
+   PORT DIP2 = CONN_DIP2, IO_IS=gpio_data_in[6]
+   PORT DIP1 = CONN_DIP1, IO_IS=gpio_data_in[7]
+END  
+
+     
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_GPIO_V1
+   ATTRIBUTE INSTANCE = Piezo
+   PARAMETER num_bits =1, IO_IS=num_bits
+   PARAMETER is_dual=0, IO_IS=is_dual
+   PARAMETER bidir_data=0, IO_IS=is_bidir     # Non-bidir data pins
+   PARAMETER all_inputs =0, IO_IS=all_inputs   # All outputs
+          
+   PORT PIEZO = CONN_PIEZO , IO_IS=gpio_data_out[0], INITIALVAL = VCC
+END       
+
+
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_SYSACE_V1
+    ATTRIBUTE INSTANCE = SysACE_CompactFlash
+   PORT CLK     = sysace_clk,     IO_IS=clk_in
+   PORT MPA00   = sysace_mpa_0_,  IO_IS=address[0]   
+   PORT MPA01   = sysace_mpa_1_,  IO_IS=address[1]   
+   PORT MPA02   = sysace_mpa_2_,  IO_IS=address[2]   
+   PORT MPA03   = sysace_mpa_3_,  IO_IS=address[3]   
+   PORT MPA04   = sysace_mpa_4_,  IO_IS=address[4]   
+   PORT MPA05   = sysace_mpa_5_,  IO_IS=address[5]   
+   PORT MPA06   = sysace_mpa_6_,  IO_IS=address[6]   
+   PORT MPD00   = sysace_mpd_0_,  IO_IS=data[0]      
+   PORT MPD01   = sysace_mpd_1_,  IO_IS=data[1]      
+   PORT MPD02   = sysace_mpd_2_,  IO_IS=data[2]      
+   PORT MPD03   = sysace_mpd_3_,  IO_IS=data[3]      
+   PORT MPD04   = sysace_mpd_4_,  IO_IS=data[4]      
+   PORT MPD05   = sysace_mpd_5_,  IO_IS=data[5]      
+   PORT MPD06   = sysace_mpd_6_,  IO_IS=data[6]      
+   PORT MPD07   = sysace_mpd_7_,  IO_IS=data[7]      
+   PORT MPD08   = sysace_mpd_8_,  IO_IS=data[8]   
+   PORT MPD09   = sysace_mpd_9_,  IO_IS=data[9]   
+   PORT MPD10   = sysace_mpd_10_, IO_IS=data[10]  
+   PORT MPD11   = sysace_mpd_11_, IO_IS=data[11]  
+   PORT MPD12   = sysace_mpd_12_, IO_IS=data[12]  
+   PORT MPD13   = sysace_mpd_13_, IO_IS=data[13]  
+   PORT MPD14   = sysace_mpd_14_, IO_IS=data[14]  
+   PORT MPD15   = sysace_mpd_15_, IO_IS=data[15]  
+   PORT MPCE    = sysace_mpce,    IO_IS=chip_enable  
+   PORT MPOE    = sysace_mpoe,    IO_IS=output_enable
+   PORT MPWE    = sysace_mpwe,    IO_IS=write_enable 
+   PORT MPIRQ   = sysace_mpirq,   IO_IS=intr_out     
+   
+END
+
+BEGIN FPGA  
+  ATTRIBUTE INSTANCE = fpga_0
+  ATTRIBUTE FAMILY = virtex2p
+  ATTRIBUTE DEVICE =  XC2VP4
+  ATTRIBUTE PACKAGE =  FG456
+  ATTRIBUTE SPEED_GRADE =  -6
+  ATTRIBUTE JTAG_POSITION = 2
+          
+  ### CLOCK ###
+  PORT CLK_100 = CONN_clk1_CLK_100M , UCF_NET_STRING=("LOC=D12")
+                  
+  ### RESET ###
+  PORT RESET = CONN_PUSH_RESETn, UCF_NET_STRING=("LOC=N2", "PULLUP")
+
+          
+  ### UART1 ###
+  PORT RXD = CONN_RXD1, UCF_NET_STRING=("LOC=E4")
+  PORT TXD = CONN_TXD1, UCF_NET_STRING=("LOC=F10")
+     
+  ### UART2 ###
+  PORT RXD_RS232_USB = CONN_RXD2, UCF_NET_STRING=("LOC=J6")
+  PORT TXD_RS232_USB  = CONN_TXD2, UCF_NET_STRING=("LOC=K5")
+  PORT CTS_RS232_USB  = CONN_CTS2, UCF_NET_STRING=("LOC=L6")
+  PORT RTS_RS232_USB  = CONN_RTS2, UCF_NET_STRING=("LOC=K6")
+  PORT RESET_RS232_USB  = CONN_RESET, UCF_NET_STRING=("LOC=F3")
+ 
+   ### LED ###
+   PORT LED1 = CONN_LED1, UCF_NET_STRING=("LOC=P4")
+   PORT LED2 = CONN_LED2, UCF_NET_STRING=("LOC=R3")
+   PORT LED3 = CONN_LED3, UCF_NET_STRING=("LOC=R4")
+   PORT LED4 = CONN_LED4, UCF_NET_STRING=("LOC=T3")
+  
+   ### PUSH_BUTTON ###
+   PORT PUSH1 = CONN_PUSH1, UCF_NET_STRING=("LOC=W1", "PULLUP")
+   PORT PUSH2 = CONN_PUSH2, UCF_NET_STRING=("LOC=W2", "PULLUP")
+   PORT PUSH3 = CONN_PUSH3, UCF_NET_STRING=("LOC=Y1", "PULLUP")
+   
+   ### DIP_Switches ###
+   PORT DIP8 = CONN_DIP8, UCF_NET_STRING=("LOC=P3", "PULLUP")
+   PORT DIP7 = CONN_DIP7, UCF_NET_STRING=("LOC=N4", "PULLUP")
+   PORT DIP6 = CONN_DIP6, UCF_NET_STRING=("LOC=N3", "PULLUP")
+   PORT DIP5 = CONN_DIP5, UCF_NET_STRING=("LOC=M4", "PULLUP")
+   PORT DIP4 = CONN_DIP4, UCF_NET_STRING=("LOC=M3", "PULLUP")
+   PORT DIP3 = CONN_DIP3, UCF_NET_STRING=("LOC=AB2", "PULLUP")
+   PORT DIP2 = CONN_DIP2, UCF_NET_STRING=("LOC=AA1", "PULLUP")
+   PORT DIP1 = CONN_DIP1, UCF_NET_STRING=("LOC=Y2", "PULLUP")
+   
+   ### Piezo ###
+   PORT PIEZO = CONN_PIEZO, UCF_NET_STRING=("LOC=E3")
+      
+  # System ACE Connector, JP2(GPIO1)
+  PORT GPIO1[0]   = sysace_clk,  	UCF_NET_STRING=("LOC=U11")
+  PORT GPIO1[30]  = sysace_mpa_0_,  	UCF_NET_STRING=("LOC=W6")  # INSIGHT_MPA 0
+  PORT GPIO1[27]  = sysace_mpa_1_,  	UCF_NET_STRING=("LOC=W8")  # INSIGHT_MPA 1
+  PORT GPIO1[28]  = sysace_mpa_2_,  	UCF_NET_STRING=("LOC=Y7")  # INSIGHT_MPA 2
+  PORT GPIO1[25]  = sysace_mpa_3_,  	UCF_NET_STRING=("LOC=W9")  # INSIGHT_MPA 3
+  PORT GPIO1[10]  = sysace_mpa_4_,  	UCF_NET_STRING=("LOC=W13")  # INSIGHT_MPA 4
+  PORT GPIO1[7]   = sysace_mpa_5_,  	UCF_NET_STRING=("LOC=W15")  # INSIGHT_MPA 5
+  PORT GPIO1[8]   = sysace_mpa_6_,  	UCF_NET_STRING=("LOC=Y15")  # INSIGHT_MPA 6
+
+  PORT GPIO1[26]  = sysace_mpd_0_,  	UCF_NET_STRING=("LOC=Y8")  # INSIGHT_MPD 0
+  PORT GPIO1[23]  = sysace_mpd_1_,  	UCF_NET_STRING=("LOC=Y10")  # INSIGHT_MPD 1
+  PORT GPIO1[24]  = sysace_mpd_2_,  	UCF_NET_STRING=("LOC=W10")  # INSIGHT_MPD 2
+  PORT GPIO1[21]  = sysace_mpd_3_,  	UCF_NET_STRING=("LOC=V7")  # INSIGHT_MPD 3
+  PORT GPIO1[22]  = sysace_mpd_4_,  	UCF_NET_STRING=("LOC=V6")  # INSIGHT_MPD 4
+  PORT GPIO1[19]  = sysace_mpd_5_,  	UCF_NET_STRING=("LOC=V9")  # INSIGHT_MPD 5
+  PORT GPIO1[20]  = sysace_mpd_6_,  	UCF_NET_STRING=("LOC=V8")  # INSIGHT_MPD 6
+  PORT GPIO1[17]  = sysace_mpd_7_,  	UCF_NET_STRING=("LOC=U10")  # INSIGHT_MPD 7
+  PORT GPIO1[18]  = sysace_mpd_8_,  	UCF_NET_STRING=("LOC=V10")  # INSIGHT_MPD 8
+  PORT GPIO1[15]  = sysace_mpd_9_,  	UCF_NET_STRING=("LOC=V13")  # INSIGHT_MPD 9
+  PORT GPIO1[16]  = sysace_mpd_10_, 	UCF_NET_STRING=("LOC=U13")  # INSIGHT_MPD 10
+  PORT GPIO1[13]  = sysace_mpd_11_, 	UCF_NET_STRING=("LOC=V15")  # INSIGHT_MPD 11
+  PORT GPIO1[14]  = sysace_mpd_12_, 	UCF_NET_STRING=("LOC=V14")  # INSIGHT_MPD 12
+  PORT GPIO1[11]  = sysace_mpd_13_, 	UCF_NET_STRING=("LOC=Y13")  # INSIGHT_MPD 13
+  PORT GPIO1[12]  = sysace_mpd_14_, 	UCF_NET_STRING=("LOC=V16")  # INSIGHT_MPD 14
+  PORT GPIO1[9]   = sysace_mpd_15_, 	UCF_NET_STRING=("LOC=W14")  # INSIGHT_MPD 15
+
+  PORT GPIO1[5]   = sysace_mpce,    	UCF_NET_STRING=("LOC=W16")
+  PORT GPIO1[31]  = sysace_mpoe,    	UCF_NET_STRING=("LOC=W5")
+  PORT GPIO1[29]  = sysace_mpwe,    	UCF_NET_STRING=("LOC=W7")
+  PORT GPIO1[6]   = sysace_mpirq,   	UCF_NET_STRING=("LOC=Y16")
+
+END       
+          
+

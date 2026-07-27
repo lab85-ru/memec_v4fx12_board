@@ -1,0 +1,611 @@
+Release 7.1.02i - xst H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+--> Parameter TMPDIR set to __projnav
+CPU : 0.02 / 0.41 s | Elapsed : 0.00 / 0.00 s
+ 
+--> Parameter xsthdpdir set to ./xst
+CPU : 0.00 / 0.41 s | Elapsed : 0.00 / 0.00 s
+ 
+--> Reading design: ultracontroller_demo.prj
+
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Compilation
+  3) HDL Analysis
+  4) HDL Synthesis
+  5) Advanced HDL Synthesis
+     5.1) HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Final Report
+     7.1) Device utilization summary
+     7.2) TIMING REPORT
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input File Name                    : "ultracontroller_demo.prj"
+Input Format                       : mixed
+Ignore Synthesis Constraint File   : NO
+
+---- Target Parameters
+Output File Name                   : "ultracontroller_demo"
+Output Format                      : NGC
+Target Device                      : xc4vfx12-10-ff668
+
+---- Source Options
+Top Module Name                    : ultracontroller_demo
+Automatic FSM Extraction           : YES
+FSM Encoding Algorithm             : Auto
+FSM Style                          : lut
+RAM Extraction                     : Yes
+RAM Style                          : Auto
+ROM Extraction                     : Yes
+ROM Style                          : Auto
+Mux Extraction                     : YES
+Mux Style                          : Auto
+Decoder Extraction                 : YES
+Priority Encoder Extraction        : YES
+Shift Register Extraction          : YES
+Logical Shifter Extraction         : YES
+XOR Collapsing                     : YES
+Resource Sharing                   : YES
+Automatic Register Balancing       : No
+
+---- Target Options
+Add IO Buffers                     : YES
+Global Maximum Fanout              : 500
+Add Generic Clock Buffer(BUFG)     : 32
+Number of Regional Clock Buffers   : Default
+Register Duplication               : YES
+Equivalent register Removal        : YES
+Slice Packing                      : YES
+Pack IO Registers into IOBs        : auto
+
+---- General Options
+Optimization Goal                  : Speed
+Optimization Effort                : 1
+Keep Hierarchy                     : NO
+Global Optimization                : AllClockNets
+RTL Output                         : Yes
+Write Timing Constraints           : NO
+Hierarchy Separator                : /
+Bus Delimiter                      : <>
+Case Specifier                     : maintain
+Slice Utilization Ratio            : 100
+Slice Utilization Ratio Delta      : 5
+
+---- Other Options
+lso                                : ultracontroller_demo.lso
+Read Cores                         : YES
+cross_clock_analysis               : NO
+verilog2001                        : YES
+safe_implementation                : No
+use_dsp48                          : auto
+Optimize Instantiated Primitives   : NO
+use_clock_enable                   : Auto
+use_sync_set                       : Auto
+use_sync_reset                     : Auto
+enable_auto_floorplanning          : No
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+Compiling vhdl file "D:/Devel/MEMEC_FX12LC/FrequencyCounter/projnav/../hdl/system.vhd" in Library work.
+Entity <system> compiled.
+Entity <system> (Architecture <structure>) compiled.
+Compiling vhdl file "D:/Devel/MEMEC_FX12LC/FrequencyCounter/projnav/UC_Demo.vhd" in Library work.
+Architecture rtl of Entity ultracontroller_demo is up to date.
+Compiling verilog file "freq_ctr.v"
+Module <freq_if> compiled
+Module <freq_ctr> compiled
+No errors in compilation
+Analysis of file <"ultracontroller_demo.prj"> succeeded.
+ 
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+Analyzing Entity <ultracontroller_demo> (Architecture <rtl>).
+WARNING:Xst:766 - "D:/Devel/MEMEC_FX12LC/FrequencyCounter/projnav/UC_Demo.vhd" line 141: Generating a Black Box for component <BUFGP>.
+Entity <ultracontroller_demo> analyzed. Unit <ultracontroller_demo> generated.
+
+Analyzing Entity <system> (Architecture <structure>).
+Entity <system> analyzed. Unit <system> generated.
+
+Analyzing module <freq_if>.
+Module <freq_if> is correct for synthesis.
+ 
+Analyzing module <freq_ctr>.
+	PER_CNT = 100000000
+Module <freq_ctr> is correct for synthesis.
+ 
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <freq_ctr>.
+    Related source file is "freq_ctr.v".
+    Found 32-bit up counter for signal <period_ctr>.
+    Found 32-bit up counter for signal <event_ctr>.
+    Found 1-bit register for signal <ctr_done>.
+    Found 1-bit register for signal <event_run>.
+    Found 1-bit register for signal <per_done>.
+    Summary:
+	inferred   2 Counter(s).
+	inferred   3 D-type flip-flop(s).
+Unit <freq_ctr> synthesized.
+
+
+Synthesizing Unit <freq_if>.
+    Related source file is "freq_ctr.v".
+WARNING:Xst:647 - Input <ppc_ctl<2:31>> is never used.
+Unit <freq_if> synthesized.
+
+
+Synthesizing Unit <system>.
+    Related source file is "D:/Devel/MEMEC_FX12LC/FrequencyCounter/projnav/../hdl/system.vhd".
+Unit <system> synthesized.
+
+
+Synthesizing Unit <ultracontroller_demo>.
+    Related source file is "D:/Devel/MEMEC_FX12LC/FrequencyCounter/projnav/UC_Demo.vhd".
+WARNING:Xst:1780 - Signal <JTGC405TMS> is never used or assigned.
+WARNING:Xst:646 - Signal <sys_rst> is assigned but never used.
+WARNING:Xst:1780 - Signal <control> is never used or assigned.
+WARNING:Xst:1780 - Signal <trig0> is never used or assigned.
+WARNING:Xst:1780 - Signal <JTGC405TCK> is never used or assigned.
+Unit <ultracontroller_demo> synthesized.
+
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Advanced RAM inference ...
+MAC inference ...
+Advanced multiplier inference ...
+Advanced Registered AddSub inference ...
+DSP optimizations ...
+Dynamic shift register inference ...
+
+=========================================================================
+HDL Synthesis Report
+
+Macro Statistics
+# Counters                         : 2
+ 32-bit up counter                 : 2
+# Registers                        : 3
+ 1-bit register                    : 3
+
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+Reading core <counter_logic_wrapper.ngc>.
+Reading core <opb_gpio_0_wrapper.ngc>.
+Reading core <dcm_0_wrapper.ngc>.
+Reading core <docm_wrapper.ngc>.
+Reading core <plb_bram_if_cntlr_1_bram_wrapper.ngc>.
+Reading core <plb_bram_if_cntlr_1_wrapper.ngc>.
+Reading core <push_buttons_3bit_wrapper.ngc>.
+Reading core <isocm_bram_wrapper.ngc>.
+Reading core <iocm_cntlr_wrapper.ngc>.
+Reading core <iocm_wrapper.ngc>.
+Reading core <reset_block_wrapper.ngc>.
+Reading core <jtagppc_0_wrapper.ngc>.
+Reading core <ppc405_0_wrapper.ngc>.
+Reading core <leds_4bit_wrapper.ngc>.
+Reading core <opb_wrapper.ngc>.
+Reading core <rs232_wrapper.ngc>.
+Reading core <plb_wrapper.ngc>.
+Reading core <plb2opb_wrapper.ngc>.
+Reading core <dsocm_bram_wrapper.ngc>.
+Reading core <docm_cntlr_wrapper.ngc>.
+Loading core <counter_logic_wrapper> for timing and area information for instance <counter_logic>.
+Loading core <opb_gpio_0_wrapper> for timing and area information for instance <opb_gpio_0>.
+Loading core <dcm_0_wrapper> for timing and area information for instance <dcm_0>.
+Loading core <docm_wrapper> for timing and area information for instance <docm>.
+Loading core <plb_bram_if_cntlr_1_bram_wrapper> for timing and area information for instance <plb_bram_if_cntlr_1_bram>.
+Loading core <plb_bram_if_cntlr_1_wrapper> for timing and area information for instance <plb_bram_if_cntlr_1>.
+Loading core <push_buttons_3bit_wrapper> for timing and area information for instance <push_buttons_3bit>.
+Loading core <isocm_bram_wrapper> for timing and area information for instance <isocm_bram>.
+Loading core <iocm_cntlr_wrapper> for timing and area information for instance <iocm_cntlr>.
+Loading core <iocm_wrapper> for timing and area information for instance <iocm>.
+Loading core <reset_block_wrapper> for timing and area information for instance <reset_block>.
+Loading core <jtagppc_0_wrapper> for timing and area information for instance <jtagppc_0>.
+Loading core <ppc405_0_wrapper> for timing and area information for instance <ppc405_0>.
+Loading core <leds_4bit_wrapper> for timing and area information for instance <leds_4bit>.
+Loading core <opb_wrapper> for timing and area information for instance <opb>.
+Loading core <rs232_wrapper> for timing and area information for instance <rs232>.
+Loading core <plb_wrapper> for timing and area information for instance <plb>.
+Loading core <plb2opb_wrapper> for timing and area information for instance <plb2opb>.
+Loading core <dsocm_bram_wrapper> for timing and area information for instance <dsocm_bram>.
+Loading core <docm_cntlr_wrapper> for timing and area information for instance <docm_cntlr>.
+
+Optimizing unit <ultracontroller_demo> ...
+
+Optimizing unit <freq_if> ...
+
+Optimizing unit <freq_ctr> ...
+
+Optimizing unit <system> ...
+Loading device for application Rf_Device from file '4vfx12.nph' in environment C:/Xilinx7.
+
+Mapping all equations...
+Building and optimizing final netlist ...
+Found area constraint ratio of 100 (+ 5) on block ultracontroller_demo, actual ratio is 30.
+WARNING:Xst:382 - Register plb/I_PLB_ARBITER_LOGIC/arbreset_i_1 is equivalent to plb/I_PLB_ARBITER_LOGIC/arbreset_i
+WARNING:Xst:382 - Register plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_1_1 is equivalent to plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_1
+WARNING:Xst:382 - Register plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_1_2 is equivalent to plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_1
+WARNING:Xst:382 - Register plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_1_3 is equivalent to plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_1
+WARNING:Xst:382 - Register plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_0_1 is equivalent to plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_0
+WARNING:Xst:382 - Register plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_0_2 is equivalent to plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_0
+WARNING:Xst:382 - Register plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_0_3 is equivalent to plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_0
+WARNING:Xst:382 - Register plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_0_2 is equivalent to plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_0_1
+WARNING:Xst:382 - Register plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_0_3 is equivalent to plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_0_1
+WARNING:Xst:382 - Register plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_1_2 is equivalent to plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_1_1
+WARNING:Xst:382 - Register plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_1_3 is equivalent to plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_1_1
+WARNING:Xst:382 - Register plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_0_3 is equivalent to plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_0_2
+WARNING:Xst:382 - Register plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_1_3 is equivalent to plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_1_2
+WARNING:Xst:382 - Register counter_logic/OPB_IPIF_I/OPB_BAM_I/bus2ip_addr_s1_29 is equivalent to counter_logic/OPB_IPIF_I/OPB_BAM_I/bus2ip_addr_s1_29_1
+WARNING:Xst:382 - Register counter_logic/OPB_IPIF_I/OPB_BAM_I/bus2ip_cs_s1_0_2 is equivalent to counter_logic/OPB_IPIF_I/OPB_BAM_I/bus2ip_cs_s1_0_1
+WARNING:Xst:382 - Register opb_gpio_0/OPB_IPIF_I/OPB_BAM_I/opb_rnw_s0_1 is equivalent to opb_gpio_0/OPB_IPIF_I/OPB_BAM_I/opb_rnw_s0
+WARNING:Xst:382 - Register opb_gpio_0/OPB_IPIF_I/OPB_BAM_I/opb_rnw_s0_2 is equivalent to opb_gpio_0/OPB_IPIF_I/OPB_BAM_I/opb_rnw_s0
+WARNING:Xst:382 - Register opb_gpio_0/OPB_IPIF_I/OPB_BAM_I/opb_rnw_s0_2 is equivalent to opb_gpio_0/OPB_IPIF_I/OPB_BAM_I/opb_rnw_s0_1
+WARNING:Xst:382 - Register plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_1 is equivalent to plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy
+WARNING:Xst:382 - Register plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_2 is equivalent to plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy
+WARNING:Xst:382 - Register plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_3 is equivalent to plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy
+WARNING:Xst:382 - Register plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_4 is equivalent to plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy
+WARNING:Xst:382 - Register plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_2 is equivalent to plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_1
+WARNING:Xst:382 - Register plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_3 is equivalent to plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_1
+WARNING:Xst:382 - Register plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_4 is equivalent to plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_1
+WARNING:Xst:382 - Register plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_3 is equivalent to plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_2
+WARNING:Xst:382 - Register plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_4 is equivalent to plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_2
+WARNING:Xst:382 - Register plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_4 is equivalent to plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_3
+WARNING:Xst:382 - Register plb/I_PLB_ARBITER_LOGIC/arbreset_i_1 is equivalent to plb/I_PLB_ARBITER_LOGIC/arbreset_i
+WARNING:Xst:382 - Register plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_1_1 is equivalent to plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_1
+WARNING:Xst:382 - Register plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_1_2 is equivalent to plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_1
+WARNING:Xst:382 - Register plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_1_3 is equivalent to plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_1
+WARNING:Xst:382 - Register plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_0_1 is equivalent to plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_0
+WARNING:Xst:382 - Register plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_0_2 is equivalent to plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_0
+WARNING:Xst:382 - Register plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_0_3 is equivalent to plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_0
+WARNING:Xst:382 - Register plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_0_2 is equivalent to plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_0_1
+WARNING:Xst:382 - Register plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_0_3 is equivalent to plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_0_1
+WARNING:Xst:382 - Register plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_1_2 is equivalent to plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_1_1
+WARNING:Xst:382 - Register plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_1_3 is equivalent to plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_1_1
+WARNING:Xst:382 - Register plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_0_3 is equivalent to plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_0_2
+WARNING:Xst:382 - Register plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_1_3 is equivalent to plb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_ARBADDRSEL/arbAddrSelReg_i_1_2
+WARNING:Xst:382 - Register counter_logic/OPB_IPIF_I/OPB_BAM_I/bus2ip_addr_s1_29 is equivalent to counter_logic/OPB_IPIF_I/OPB_BAM_I/bus2ip_addr_s1_29_1
+WARNING:Xst:382 - Register counter_logic/OPB_IPIF_I/OPB_BAM_I/bus2ip_cs_s1_0_2 is equivalent to counter_logic/OPB_IPIF_I/OPB_BAM_I/bus2ip_cs_s1_0_1
+WARNING:Xst:382 - Register opb_gpio_0/OPB_IPIF_I/OPB_BAM_I/opb_rnw_s0_1 is equivalent to opb_gpio_0/OPB_IPIF_I/OPB_BAM_I/opb_rnw_s0
+WARNING:Xst:382 - Register opb_gpio_0/OPB_IPIF_I/OPB_BAM_I/opb_rnw_s0_2 is equivalent to opb_gpio_0/OPB_IPIF_I/OPB_BAM_I/opb_rnw_s0
+WARNING:Xst:382 - Register opb_gpio_0/OPB_IPIF_I/OPB_BAM_I/opb_rnw_s0_2 is equivalent to opb_gpio_0/OPB_IPIF_I/OPB_BAM_I/opb_rnw_s0_1
+WARNING:Xst:382 - Register plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_1 is equivalent to plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy
+WARNING:Xst:382 - Register plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_2 is equivalent to plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy
+WARNING:Xst:382 - Register plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_3 is equivalent to plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy
+WARNING:Xst:382 - Register plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_4 is equivalent to plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy
+WARNING:Xst:382 - Register plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_2 is equivalent to plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_1
+WARNING:Xst:382 - Register plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_3 is equivalent to plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_1
+WARNING:Xst:382 - Register plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_4 is equivalent to plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_1
+WARNING:Xst:382 - Register plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_3 is equivalent to plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_2
+WARNING:Xst:382 - Register plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_4 is equivalent to plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_2
+WARNING:Xst:382 - Register plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_4 is equivalent to plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_3
+
+=========================================================================
+*                            Final Report                               *
+=========================================================================
+Final Results
+RTL Top Level Output File Name     : ultracontroller_demo.ngr
+Top Level Output File Name         : ultracontroller_demo
+Output Format                      : NGC
+Optimization Goal                  : Speed
+Keep Hierarchy                     : NO
+
+Design Statistics
+# IOs                              : 24
+
+Macro Statistics :
+# Registers                        : 5
+#      1-bit register              : 3
+#      32-bit register             : 2
+# Adders/Subtractors               : 2
+#      32-bit adder                : 2
+
+Cell Usage :
+# BELS                             : 2418
+#      GND                         : 21
+#      INV                         : 42
+#      LUT1                        : 67
+#      LUT1_L                      : 34
+#      LUT2                        : 216
+#      LUT2_D                      : 9
+#      LUT2_L                      : 200
+#      LUT3                        : 227
+#      LUT3_D                      : 28
+#      LUT3_L                      : 64
+#      LUT4                        : 657
+#      LUT4_D                      : 97
+#      LUT4_L                      : 300
+#      MUXCY                       : 239
+#      MUXCY_L                     : 15
+#      MUXF5                       : 29
+#      MUXF6                       : 1
+#      VCC                         : 16
+#      XORCY                       : 156
+# FlipFlops/Latches                : 1664
+#      FD                          : 744
+#      FD_1                        : 5
+#      FDC                         : 23
+#      FDCE                        : 82
+#      FDCPE                       : 4
+#      FDE                         : 12
+#      FDP                         : 5
+#      FDPE                        : 50
+#      FDR                         : 263
+#      FDRE                        : 440
+#      FDRS                        : 4
+#      FDRSE                       : 21
+#      FDS                         : 6
+#      FDSE                        : 5
+# RAMS                             : 122
+#      RAM16X1D                    : 110
+#      RAMB16                      : 12
+# Shifters                         : 52
+#      SRL16                       : 33
+#      SRL16E                      : 19
+# Clock Buffers                    : 3
+#      BUFG                        : 1
+#      BUFGP                       : 2
+# IO Buffers                       : 22
+#      IBUF                        : 5
+#      OBUF                        : 17
+# DCMs                             : 1
+#      DCM_ADV                     : 1
+# Others                           : 2
+#      JTAGPPC                     : 1
+#      PPC405_ADV                  : 1
+=========================================================================
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 4vfx12ff668-10 
+
+ Number of Slices:                    1720  out of   5472    31%  
+ Number of Slice Flip Flops:          1664  out of  10944    15%  
+ Number of 4 input LUTs:              2061  out of  10944    18%  
+ Number of bonded IOBs:                 24  out of    320     7%  
+ Number of FIFO16/RAMB16s:              12  out of     36    33%  
+    Number used as RAMB16s:             12
+ Number of GCLKs:                        3  out of     32     9%  
+ Number of PPC405s:                      1  out of      1   100%  
+ Number of DCM_ADVs:                     1  out of      4    25%  
+
+
+=========================================================================
+TIMING REPORT
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+------------------------------------------+------------------------+-------+
+Clock Signal                              | Clock buffer(FF name)  | Load  |
+------------------------------------------+------------------------+-------+
+sys_clk_pin                               | dcm_0/DCM_ADV_INST:CLK0| 1806  |
+sig_in                                    | BUFGP                  | 33    |
+XST_GND:G                                 | NONE                   | 10    |
+XST_VCC:P                                 | NONE                   | 1     |
+uc_4i_4d/jtagppc_0/jtagppc_0/JTAGPPC_i:TCK| NONE                   | 1     |
+------------------------------------------+------------------------+-------+
+INFO:Xst:2169 - HDL ADVISOR - Some clock signals were not automatically buffered by XST with BUFG/BUFR resources. Please use the buffer_type constraint in order to insert these buffers to the clock signals to help prevent skew problems.
+
+Timing Summary:
+---------------
+Speed Grade: -10
+
+   Minimum period: 11.294ns (Maximum Frequency: 88.544MHz)
+   Minimum input arrival time before clock: 2.626ns
+   Maximum output required time after clock: 3.983ns
+   Maximum combinational path delay: No path found
+
+Timing Detail:
+--------------
+All values displayed in nanoseconds (ns)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'sys_clk_pin'
+  Clock period: 11.294ns (frequency: 88.544MHz)
+  Total number of paths / destination ports: 173614 / 4553
+-------------------------------------------------------------------------
+Delay:               11.294ns (Levels of Logic = 17)
+  Source:            uc_4i_4d/leds_4bit/leds_4bit/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0_0 (FF)
+  Destination:       uc_4i_4d/plb2opb/plb2opb/PLB_IF_I/access_valid (FF)
+  Source Clock:      sys_clk_pin rising
+  Destination Clock: sys_clk_pin rising
+
+  Data Path: uc_4i_4d/leds_4bit/leds_4bit/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0_0 to uc_4i_4d/plb2opb/plb2opb/PLB_IF_I/access_valid
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FD:C->Q               1   0.360   0.765  leds_4bit/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0_0 (leds_4bit/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0<0>)
+     LUT4_L:I0->LO         1   0.195   0.000  leds_4bit/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/_n00521 (leds_4bit/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/_n0052)
+     MUXCY:S->O            1   0.366   0.000  leds_4bit/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I0 (leds_4bit/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/carry_chain<1>)
+     MUXCY:CI->O           1   0.045   0.000  leds_4bit/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I1 (leds_4bit/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/carry_chain<2>)
+     MUXCY:CI->O           1   0.045   0.000  leds_4bit/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I2 (leds_4bit/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/carry_chain<3>)
+     MUXCY:CI->O           1   0.045   0.000  leds_4bit/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I3 (leds_4bit/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/carry_chain<4>)
+     MUXCY:CI->O           1   0.045   0.000  leds_4bit/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I4 (leds_4bit/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/carry_chain<5>)
+     MUXCY:CI->O           1   0.045   0.000  leds_4bit/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I5 (leds_4bit/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/carry_chain<6>)
+     MUXCY:CI->O          13   0.264   0.803  leds_4bit/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I6 (leds_4bit/OPB_IPIF_I/OPB_BAM_I/devicesel_s0)
+     LUT4:I2->O            1   0.195   0.765  leds_4bit/OPB_IPIF_I/OPB_BAM_I/Sln_retry1 (Sln_retry)
+     end scope: 'uc_4i_4d/leds_4bit'
+     begin scope: 'uc_4i_4d/opb'
+     LUT4:I0->O            1   0.195   0.712  opb/OPB_retry_I/_n00051 (opb/N4)
+     LUT2:I1->O           10   0.195   0.910  opb/OPB_retry_I/_n00052 (OPB_retry)
+     end scope: 'uc_4i_4d/opb'
+     begin scope: 'uc_4i_4d/plb2opb'
+     LUT3_D:I0->O         14   0.195   0.935  plb2opb/OPB_retry_onRd1 (plb2opb/OPB_retry_onRd)
+     LUT3_D:I1->O         73   0.195   1.427  plb2opb/rst1 (plb2opb/rst)
+     LUT3:I2->O            1   0.195   0.547  plb2opb/PLB_IF_I/_n00592_SW0 (N671)
+     LUT4:I3->O            1   0.195   0.534  plb2opb/PLB_IF_I/_n00592 (plb2opb/PLB_IF_I/_n0059)
+     FDR:R                     1.127          plb2opb/PLB_IF_I/access_valid
+    ----------------------------------------
+    Total                     11.294ns (3.899ns logic, 7.395ns route)
+                                       (34.5% logic, 65.5% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'sig_in'
+  Clock period: 3.667ns (frequency: 272.702MHz)
+  Total number of paths / destination ports: 528 / 32
+-------------------------------------------------------------------------
+Delay:               3.667ns (Levels of Logic = 33)
+  Source:            freq_unit/uc_ctr/event_ctr_31 (FF)
+  Destination:       freq_unit/uc_ctr/event_ctr_0 (FF)
+  Source Clock:      sig_in rising
+  Destination Clock: sig_in rising
+
+  Data Path: freq_unit/uc_ctr/event_ctr_31 to freq_unit/uc_ctr/event_ctr_0
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDCE:C->Q             2   0.360   0.552  freq_unit/uc_ctr/event_ctr_31 (freq_unit/uc_ctr/event_ctr_31)
+     INV:I->O              2   0.426   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<0>lut_INV_0 (freq_unit/uc_ctr/N4)
+     MUXCY:S->O            1   0.366   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<0>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<0>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<1>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<1>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<2>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<2>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<3>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<3>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<4>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<4>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<5>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<5>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<6>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<6>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<7>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<7>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<8>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<8>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<9>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<9>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<10>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<10>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<11>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<11>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<12>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<12>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<13>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<13>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<14>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<14>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<15>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<15>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<16>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<16>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<17>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<17>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<18>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<18>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<19>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<19>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<20>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<20>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<21>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<21>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<22>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<22>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<23>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<23>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<24>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<24>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<25>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<25>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<26>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<26>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<27>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<27>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<28>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<28>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<29>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<29>_cyo)
+     MUXCY:CI->O           0   0.044   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<30>cy (freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<30>_cyo)
+     XORCY:CI->O           1   0.360   0.000  freq_unit/uc_ctr/freq_ctr_event_ctr__n0000<31>_xor (freq_unit/uc_ctr/event_ctr__n0000<31>)
+     FDCE:D                    0.268          freq_unit/uc_ctr/event_ctr_0
+    ----------------------------------------
+    Total                      3.667ns (3.115ns logic, 0.552ns route)
+                                       (84.9% logic, 15.1% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'sys_clk_pin'
+  Total number of paths / destination ports: 5 / 5
+-------------------------------------------------------------------------
+Offset:              2.626ns (Levels of Logic = 2)
+  Source:            sys_rst_pin (PAD)
+  Destination:       uc_4i_4d/reset_block/reset_block/EXT_LPF/exr_d1 (FF)
+  Destination Clock: sys_clk_pin rising
+
+  Data Path: sys_rst_pin to uc_4i_4d/reset_block/reset_block/EXT_LPF/exr_d1
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     IBUF:I->O             1   0.965   0.534  sys_rst_pin_IBUF (sys_rst_pin_IBUF)
+     begin scope: 'uc_4i_4d/reset_block'
+     FDR:R                     1.127          reset_block/EXT_LPF/exr_d1
+    ----------------------------------------
+    Total                      2.626ns (2.092ns logic, 0.534ns route)
+                                       (79.7% logic, 20.3% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'uc_4i_4d/jtagppc_0/jtagppc_0/JTAGPPC_i:TCK'
+  Total number of paths / destination ports: 2 / 2
+-------------------------------------------------------------------------
+Offset:              0.690ns (Levels of Logic = 1)
+  Source:            uc_4i_4d/jtagppc_0/jtagppc_0/JTAGPPC_i:TDIPPC (PAD)
+  Destination:       uc_4i_4d/ppc405_0/ppc405_0/PPC405_ADV_i (CPU)
+  Destination Clock: uc_4i_4d/jtagppc_0/jtagppc_0/JTAGPPC_i:TCK rising
+
+  Data Path: uc_4i_4d/jtagppc_0/jtagppc_0/JTAGPPC_i:TDIPPC to uc_4i_4d/ppc405_0/ppc405_0/PPC405_ADV_i
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+    JTAGPPC:TDIPPC         0   0.000   0.000  jtagppc_0/JTAGPPC_i (JTGC405TDI0)
+     end scope: 'uc_4i_4d/jtagppc_0'
+     begin scope: 'uc_4i_4d/ppc405_0'
+     PPC405_ADV:JTGC405TDI        0.690          ppc405_0/PPC405_ADV_i
+    ----------------------------------------
+    Total                      0.690ns (0.690ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'sys_clk_pin'
+  Total number of paths / destination ports: 16 / 16
+-------------------------------------------------------------------------
+Offset:              3.983ns (Levels of Logic = 2)
+  Source:            uc_4i_4d/rs232/rs232/OPB_UARTLITE_Core_I/OPB_UARTLITE_TX_I/TX (FF)
+  Destination:       fpga_0_RS232_TX_pin (PAD)
+  Source Clock:      sys_clk_pin rising
+
+  Data Path: uc_4i_4d/rs232/rs232/OPB_UARTLITE_Core_I/OPB_UARTLITE_TX_I/TX to fpga_0_RS232_TX_pin
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDP:C->Q              1   0.360   0.534  rs232/OPB_UARTLITE_Core_I/OPB_UARTLITE_TX_I/TX (TX)
+     end scope: 'uc_4i_4d/rs232'
+     OBUF:I->O                 3.089          fpga_0_RS232_TX_pin_OBUF (fpga_0_RS232_TX_pin)
+    ----------------------------------------
+    Total                      3.983ns (3.449ns logic, 0.534ns route)
+                                       (86.6% logic, 13.4% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'uc_4i_4d/jtagppc_0/jtagppc_0/JTAGPPC_i:TCK'
+  Total number of paths / destination ports: 1 / 1
+-------------------------------------------------------------------------
+Offset:              2.300ns (Levels of Logic = 1)
+  Source:            uc_4i_4d/ppc405_0/ppc405_0/PPC405_ADV_i (CPU)
+  Destination:       uc_4i_4d/jtagppc_0/jtagppc_0/JTAGPPC_i:TDOPPC (PAD)
+  Source Clock:      uc_4i_4d/jtagppc_0/jtagppc_0/JTAGPPC_i:TCK rising
+
+  Data Path: uc_4i_4d/ppc405_0/ppc405_0/PPC405_ADV_i to uc_4i_4d/jtagppc_0/jtagppc_0/JTAGPPC_i:TDOPPC
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     PPC405_ADV:JTGC405TCK->C405JTGTDO    0   2.300   0.000  ppc405_0/PPC405_ADV_i (C405JTGTDO)
+     end scope: 'uc_4i_4d/ppc405_0'
+     begin scope: 'uc_4i_4d/jtagppc_0'
+    JTAGPPC:TDOPPC             0.000          jtagppc_0/JTAGPPC_i
+    ----------------------------------------
+    Total                      2.300ns (2.300ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+CPU : 91.14 / 91.60 s | Elapsed : 91.00 / 91.00 s
+ 
+--> 
+
+Total memory usage is 218820 kilobytes
+
+Number of errors   :    0 (   0 filtered)
+Number of warnings :   63 (   0 filtered)
+Number of infos    :    1 (   0 filtered)
+

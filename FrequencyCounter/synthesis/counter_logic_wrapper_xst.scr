@@ -1,0 +1,11 @@
+run
+-opt_level 2
+-opt_mode speed
+-ifmt MIXED
+-ifn counter_logic_wrapper_xst.prj
+-top counter_logic_wrapper
+-p xc4vfx12ff668-10
+-ofn ../implementation/counter_logic_wrapper/counter_logic_wrapper.ngc
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /

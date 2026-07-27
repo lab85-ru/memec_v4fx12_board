@@ -1,0 +1,245 @@
+--------------------------------------------------------------------------------
+Release 7.1.02i Trace H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+C:/Xilinx7/bin/nt/trce.exe -ise
+d:\devel\memec_fx12lc\frequencycounter\projnav\PPC_Lite.ise -intstyle ise -e 3
+-l 3 -s 10 -xml ultracontroller_demo ultracontroller_demo.ncd -o
+ultracontroller_demo.twr ultracontroller_demo.pcf
+
+
+Design file:              ultracontroller_demo.ncd
+Physical constraint file: ultracontroller_demo.pcf
+Device,speed:             xc4vfx12,-10 (ADVANCED 1.53 2005-03-25, STEPPING level 0)
+Report level:             error report
+
+Environment Variable      Effect 
+--------------------      ------ 
+NONE                      No environment variables were set
+--------------------------------------------------------------------------------
+
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths
+   option. All paths that are not constrained will be reported in the
+   unconstrained paths section(s) of the report.
+
+================================================================================
+Timing constraint: TS_sys_clk_pin = PERIOD TIMEGRP "sys_clk_pin" 10 ns HIGH 50%;
+
+ 595 items analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+ Minimum period is   4.281ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: TS_uc_4i_4d_dcm_0_dcm_0_CLK0_BUF = PERIOD TIMEGRP
+        "uc_4i_4d_dcm_0_dcm_0_CLK0_BUF" TS_sys_clk_pin HIGH 
+50%;
+
+ 118922 items analyzed, 91 timing errors detected. (91 setup errors, 0 hold errors)
+ Minimum period is  11.117ns.
+--------------------------------------------------------------------------------
+Slack:                  -1.117ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/opb_select_s0 (FF)
+  Destination:          uc_4i_4d/plb2opb/plb2opb/XFER_IF_I/RAM_FF_I22 (FF)
+  Requirement:          10.000ns
+  Data Path Delay:      10.938ns (Levels of Logic = 10)
+  Clock Path Skew:      -0.084ns
+  Source Clock:         uc_4i_4d/dsocm_porta_BRAM_Clk rising at 0.000ns
+  Destination Clock:    uc_4i_4d/dsocm_porta_BRAM_Clk rising at 10.000ns
+  Clock Uncertainty:    0.095ns
+
+  Data Path: uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/opb_select_s0 to uc_4i_4d/plb2opb/plb2opb/XFER_IF_I/RAM_FF_I22
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X23Y100.YQ     Tcko                  0.340   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/opb_select_s0
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/opb_select_s0
+    SLICE_X14Y102.BX     net (fanout=3)        0.814   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/opb_select_s0
+    SLICE_X14Y102.COUT   Tbxcy                 0.524   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/carry_chain<2>
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I0
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I1
+    SLICE_X14Y103.CIN    net (fanout=1)        0.000   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/carry_chain<2>
+    SLICE_X14Y103.COUT   Tbyp                  0.089   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/carry_chain<4>
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I2
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I3
+    SLICE_X14Y104.CIN    net (fanout=1)        0.000   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/carry_chain<4>
+    SLICE_X14Y104.COUT   Tbyp                  0.089   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/carry_chain<6>
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I4
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I5
+    SLICE_X14Y105.CIN    net (fanout=1)        0.000   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/carry_chain<6>
+    SLICE_X14Y105.XB     Tcinxb                0.399   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/devicesel_s0
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I6
+    SLICE_X32Y92.F3      net (fanout=12)       1.257   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/devicesel_s0
+    SLICE_X32Y92.X       Tilo                  0.195   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/N7
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/Sln_xferAck1
+    SLICE_X24Y108.G4     net (fanout=1)        1.026   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/N7
+    SLICE_X24Y108.Y      Tilo                  0.195   uc_4i_4d/opb/opb/N6
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/Sln_xferAck2
+    SLICE_X24Y108.F4     net (fanout=1)        0.159   uc_4i_4d/opb_Sl_xferAck<4>
+    SLICE_X24Y108.X      Tilo                  0.195   uc_4i_4d/opb/opb/N6
+                                                       uc_4i_4d/opb/opb/OPB_xferAck_I/_n00051
+    SLICE_X24Y96.G4      net (fanout=1)        0.726   uc_4i_4d/opb/opb/N6
+    SLICE_X24Y96.Y       Tilo                  0.195   uc_4i_4d/opb/CHOICE30
+                                                       uc_4i_4d/opb/opb/OPB_xferAck_I/_n00052
+    SLICE_X18Y85.G4      net (fanout=14)       1.247   uc_4i_4d/opb_OPB_xferAck
+    SLICE_X18Y85.Y       Tilo                  0.195   uc_4i_4d/plb2opb/plb2opb/Block_OPB_retry_onRd_CE
+                                                       uc_4i_4d/plb2opb/plb2opb/OPB_IF_I/OPB_xfer_rd_addr<2>1
+    SLICE_X30Y46.F2      net (fanout=68)       1.831   uc_4i_4d/plb2opb/plb2opb/opb_xfer_rd_addr<2>
+    SLICE_X30Y46.X       Tilo                  0.195   uc_4i_4d/plb2opb/plb2opb/XFER_IF_I/dout<22>
+                                                       uc_4i_4d/plb2opb/plb2opb/XFER_IF_I/DPRAM_I22.SLICEM_F
+    SLICE_X30Y72.BY      net (fanout=1)        0.938   uc_4i_4d/plb2opb/plb2opb/XFER_IF_I/dout<22>
+    SLICE_X30Y72.CLK     Tdick                 0.329   uc_4i_4d/opb_M_DBus<23>
+                                                       uc_4i_4d/plb2opb/plb2opb/XFER_IF_I/RAM_FF_I22
+    -------------------------------------------------  ---------------------------
+    Total                                     10.938ns (2.940ns logic, 7.998ns route)
+                                                       (26.9% logic, 73.1% route)
+
+--------------------------------------------------------------------------------
+Slack:                  -1.074ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/opb_select_s0 (FF)
+  Destination:          uc_4i_4d/plb2opb/plb2opb/XFER_IF_I/RAM_FF_I10 (FF)
+  Requirement:          10.000ns
+  Data Path Delay:      10.932ns (Levels of Logic = 10)
+  Clock Path Skew:      -0.047ns
+  Source Clock:         uc_4i_4d/dsocm_porta_BRAM_Clk rising at 0.000ns
+  Destination Clock:    uc_4i_4d/dsocm_porta_BRAM_Clk rising at 10.000ns
+  Clock Uncertainty:    0.095ns
+
+  Data Path: uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/opb_select_s0 to uc_4i_4d/plb2opb/plb2opb/XFER_IF_I/RAM_FF_I10
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X23Y100.YQ     Tcko                  0.340   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/opb_select_s0
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/opb_select_s0
+    SLICE_X14Y102.BX     net (fanout=3)        0.814   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/opb_select_s0
+    SLICE_X14Y102.COUT   Tbxcy                 0.524   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/carry_chain<2>
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I0
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I1
+    SLICE_X14Y103.CIN    net (fanout=1)        0.000   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/carry_chain<2>
+    SLICE_X14Y103.COUT   Tbyp                  0.089   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/carry_chain<4>
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I2
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I3
+    SLICE_X14Y104.CIN    net (fanout=1)        0.000   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/carry_chain<4>
+    SLICE_X14Y104.COUT   Tbyp                  0.089   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/carry_chain<6>
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I4
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I5
+    SLICE_X14Y105.CIN    net (fanout=1)        0.000   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/carry_chain<6>
+    SLICE_X14Y105.XB     Tcinxb                0.399   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/devicesel_s0
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I6
+    SLICE_X32Y92.F3      net (fanout=12)       1.257   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/devicesel_s0
+    SLICE_X32Y92.X       Tilo                  0.195   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/N7
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/Sln_xferAck1
+    SLICE_X24Y108.G4     net (fanout=1)        1.026   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/N7
+    SLICE_X24Y108.Y      Tilo                  0.195   uc_4i_4d/opb/opb/N6
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/Sln_xferAck2
+    SLICE_X24Y108.F4     net (fanout=1)        0.159   uc_4i_4d/opb_Sl_xferAck<4>
+    SLICE_X24Y108.X      Tilo                  0.195   uc_4i_4d/opb/opb/N6
+                                                       uc_4i_4d/opb/opb/OPB_xferAck_I/_n00051
+    SLICE_X24Y96.G4      net (fanout=1)        0.726   uc_4i_4d/opb/opb/N6
+    SLICE_X24Y96.Y       Tilo                  0.195   uc_4i_4d/opb/CHOICE30
+                                                       uc_4i_4d/opb/opb/OPB_xferAck_I/_n00052
+    SLICE_X18Y85.G4      net (fanout=14)       1.247   uc_4i_4d/opb_OPB_xferAck
+    SLICE_X18Y85.Y       Tilo                  0.195   uc_4i_4d/plb2opb/plb2opb/Block_OPB_retry_onRd_CE
+                                                       uc_4i_4d/plb2opb/plb2opb/OPB_IF_I/OPB_xfer_rd_addr<2>1
+    SLICE_X22Y23.F2      net (fanout=68)       1.631   uc_4i_4d/plb2opb/plb2opb/opb_xfer_rd_addr<2>
+    SLICE_X22Y23.X       Tilo                  0.195   uc_4i_4d/plb2opb/plb2opb/XFER_IF_I/dout<10>
+                                                       uc_4i_4d/plb2opb/plb2opb/XFER_IF_I/DPRAM_I10.SLICEM_F
+    SLICE_X30Y30.BY      net (fanout=1)        1.132   uc_4i_4d/plb2opb/plb2opb/XFER_IF_I/dout<10>
+    SLICE_X30Y30.CLK     Tdick                 0.329   uc_4i_4d/opb_M_DBus<11>
+                                                       uc_4i_4d/plb2opb/plb2opb/XFER_IF_I/RAM_FF_I10
+    -------------------------------------------------  ---------------------------
+    Total                                     10.932ns (2.940ns logic, 7.992ns route)
+                                                       (26.9% logic, 73.1% route)
+
+--------------------------------------------------------------------------------
+Slack:                  -1.051ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/opb_select_s0 (FF)
+  Destination:          uc_4i_4d/plb2opb/plb2opb/XFER_IF_I/RAM_FF_I20 (FF)
+  Requirement:          10.000ns
+  Data Path Delay:      10.852ns (Levels of Logic = 10)
+  Clock Path Skew:      -0.104ns
+  Source Clock:         uc_4i_4d/dsocm_porta_BRAM_Clk rising at 0.000ns
+  Destination Clock:    uc_4i_4d/dsocm_porta_BRAM_Clk rising at 10.000ns
+  Clock Uncertainty:    0.095ns
+
+  Data Path: uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/opb_select_s0 to uc_4i_4d/plb2opb/plb2opb/XFER_IF_I/RAM_FF_I20
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X23Y100.YQ     Tcko                  0.340   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/opb_select_s0
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/opb_select_s0
+    SLICE_X14Y102.BX     net (fanout=3)        0.814   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/opb_select_s0
+    SLICE_X14Y102.COUT   Tbxcy                 0.524   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/carry_chain<2>
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I0
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I1
+    SLICE_X14Y103.CIN    net (fanout=1)        0.000   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/carry_chain<2>
+    SLICE_X14Y103.COUT   Tbyp                  0.089   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/carry_chain<4>
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I2
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I3
+    SLICE_X14Y104.CIN    net (fanout=1)        0.000   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/carry_chain<4>
+    SLICE_X14Y104.COUT   Tbyp                  0.089   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/carry_chain<6>
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I4
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I5
+    SLICE_X14Y105.CIN    net (fanout=1)        0.000   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/carry_chain<6>
+    SLICE_X14Y105.XB     Tcinxb                0.399   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/devicesel_s0
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I6
+    SLICE_X32Y92.F3      net (fanout=12)       1.257   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/devicesel_s0
+    SLICE_X32Y92.X       Tilo                  0.195   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/N7
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/Sln_xferAck1
+    SLICE_X24Y108.G4     net (fanout=1)        1.026   uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/N7
+    SLICE_X24Y108.Y      Tilo                  0.195   uc_4i_4d/opb/opb/N6
+                                                       uc_4i_4d/counter_logic/counter_logic/OPB_IPIF_I/OPB_BAM_I/Sln_xferAck2
+    SLICE_X24Y108.F4     net (fanout=1)        0.159   uc_4i_4d/opb_Sl_xferAck<4>
+    SLICE_X24Y108.X      Tilo                  0.195   uc_4i_4d/opb/opb/N6
+                                                       uc_4i_4d/opb/opb/OPB_xferAck_I/_n00051
+    SLICE_X24Y96.G4      net (fanout=1)        0.726   uc_4i_4d/opb/opb/N6
+    SLICE_X24Y96.Y       Tilo                  0.195   uc_4i_4d/opb/CHOICE30
+                                                       uc_4i_4d/opb/opb/OPB_xferAck_I/_n00052
+    SLICE_X18Y85.G4      net (fanout=14)       1.247   uc_4i_4d/opb_OPB_xferAck
+    SLICE_X18Y85.Y       Tilo                  0.195   uc_4i_4d/plb2opb/plb2opb/Block_OPB_retry_onRd_CE
+                                                       uc_4i_4d/plb2opb/plb2opb/OPB_IF_I/OPB_xfer_rd_addr<2>1
+    SLICE_X22Y46.F2      net (fanout=68)       1.541   uc_4i_4d/plb2opb/plb2opb/opb_xfer_rd_addr<2>
+    SLICE_X22Y46.X       Tilo                  0.195   uc_4i_4d/plb2opb/plb2opb/XFER_IF_I/dout<20>
+                                                       uc_4i_4d/plb2opb/plb2opb/XFER_IF_I/DPRAM_I20.SLICEM_F
+    SLICE_X30Y36.BY      net (fanout=1)        1.142   uc_4i_4d/plb2opb/plb2opb/XFER_IF_I/dout<20>
+    SLICE_X30Y36.CLK     Tdick                 0.329   uc_4i_4d/opb_M_DBus<21>
+                                                       uc_4i_4d/plb2opb/plb2opb/XFER_IF_I/RAM_FF_I20
+    -------------------------------------------------  ---------------------------
+    Total                                     10.852ns (2.940ns logic, 7.912ns route)
+                                                       (27.1% logic, 72.9% route)
+
+--------------------------------------------------------------------------------
+
+
+1 constraint not met.
+
+
+Data Sheet report:
+-----------------
+All values displayed in nanoseconds (ns)
+
+Clock to Setup on destination clock sys_clk_pin
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+sys_clk_pin    |   11.117|    1.483|    1.955|         |
+---------------+---------+---------+---------+---------+
+
+
+Timing summary:
+---------------
+
+Timing errors: 91  Score: 38472
+
+Constraints cover 119517 paths, 0 nets, and 8955 connections
+
+Design statistics:
+   Minimum period:  11.117ns (Maximum frequency:  89.952MHz)
+
+
+Analysis completed Thu Jun 09 12:22:15 2005
+--------------------------------------------------------------------------------
+
+
+
+Peak Memory Usage: 179 MB

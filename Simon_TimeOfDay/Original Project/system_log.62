@@ -1,0 +1,2282 @@
+Saved contents of this file to system_log.61 during revup to EDK 6.2.
+
+Xilinx Platform Studio (XPS)
+Xilinx EDK 6.2 Build EDK_Gm.10.1
+
+Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+
+Reving up design from EDK 6.1 to 6.2...
+revup
+Xilinx EDK 6.2
+Copyright (c) 1995-2004 Xilinx, Inc. All rights reserved.
+
+Input File: system.xmp
+Creating backup of system.xmp as system_xmp.61
+Creating backup of system.log as system_log.61
+Creating backup of  system.mhs as  system_mhs.61
+Creating backup of  system.mss as  system_mss.61
+Rev'ing up  for EDK 6.2...
+MSS Revup Completed !!!
+Congratulations!! Your project has been successfully updated to EDK 6.2
+Project Opened.
+Project Opened.
+Command bash -c "cd /xygdrive/c/UltraController_Workshop/UltraController_Lab1/UC_4i_4d_1ppc_vhdl/; make -f system.make program; exit;" Started...
+*********************************************
+Creating software libraries...
+*********************************************
+libgen -mhs system.mhs -p virtex2p  system.mss
+libgen
+Xilinx EDK 6.2 Build EDK_Gm.10.1
+Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+
+Command Line: libgen -mhs system.mhs -p virtex2p system.mss 
+
+Output Directory (-od)		:
+C:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\
+Part (-p)			: virtex2p
+
+Software Specification file	: system.mss
+
+Overriding IP level properties ...
+bram_block (ISOCM_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:31 - overriding c_family value virtex2 to virtex2p
+bram_block (DSOCM_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:31 - overriding c_family value virtex2 to virtex2p
+
+Performing IP level DRCs on properties...
+
+Performing IP level DRCs on the complete IP ...
+Address Map for Processor ppc405_1
+
+Check platform configuration ...
+WARNING:MDT - ppc405 (ppc405_1) -
+   C:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\system.mh
+   s:15 - deprecated core!
+WARNING:MDT - dsbram_if_cntlr (dsbram_if_cntlr_1) -
+   C:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\system.mh
+   s:60 - deprecated core!
+WARNING:MDT - isbram_if_cntlr (isbram_if_cntlr_1) -
+   C:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\system.mh
+   s:72 - deprecated core!
+
+Check port drivers...
+
+Check platform address map ...
+
+Overriding system level properties ...
+bram_block (isocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:27 - overriding c_memsize value 2048 to 8192
+bram_block (isocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:28 - overriding c_port_dwidth value 32 to 64
+bram_block (isocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:30 - overriding c_num_we value 4 to 2
+bram_block (dsocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:27 - overriding c_memsize value 2048 to 8192
+
+Performing System level DRCs on the complete IP...
+
+Performing System level DRCs on properties...
+INFO:MDT - List of peripherals addressable from processor instance ppc405_1 : 
+  - dsbram_if_cntlr_1
+WARNING:MDT -
+   C:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\system.mh
+   s:60 - No Driver Found for instance dsbram_if_cntlr_1. To avoid seeing this
+   warning assign approriate driver or driver "generic 1.00.a " to instance
+   dsbram_if_cntlr_1
+
+  - isbram_if_cntlr_1
+WARNING:MDT -
+   C:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\system.mh
+   s:72 - No Driver Found for instance isbram_if_cntlr_1. To avoid seeing this
+   warning assign approriate driver or driver "generic 1.00.a " to instance
+   isbram_if_cntlr_1
+
+Building Directory Structure for ppc405_1
+
+Generating platform libraries and device drivers ...
+
+Running CopyFiles ...
+
+Copying files for os standalone_v1_00_a from
+C:\EDK_62\sw\lib\bsp\standalone_v1_00_a\src\ to
+C:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\ppc405_1\lib
+src\standalone_v1_00_a\ ...
+
+Copying files for driver cpu_ppc405_v1_00_a from
+C:\EDK_62\sw\XilinxProcessorIPLib\drivers\cpu_ppc405_v1_00_a\src\ to
+C:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\ppc405_1\lib
+src\cpu_ppc405_v1_00_a\ ...
+
+Running DRCs for OSes, Drivers and Libraries ... 
+
+Running generate for OS'es, Drivers and Libraries ... 
+
+Running post_generate for OS'es, Drivers and Libraries ... 
+
+Running make for Drivers and Libraries ... 
+
+Configuring make for target include using:
+
+make -s include "COMPILER=powerpc-eabi-gcc" "ARCHIVER=powerpc-eabi-ar"
+"COMPILER_FLAGS= -O2 -c" "EXTRA_COMPILER_FLAGS=-g" 
+
+Configuring make for target libs using:
+
+make -s libs "COMPILER=powerpc-eabi-gcc" "ARCHIVER=powerpc-eabi-ar"
+"COMPILER_FLAGS= -O2 -c" "EXTRA_COMPILER_FLAGS=-g" 
+Compiling common
+Compiling bsp
+Compiling cpu_ppc405
+
+Libraries generated in
+C:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\ppc405_1\lib
+\ directory
+
+Running execs_generate for OS'es, Drivers and Libraries ... 
+
+LibGen Done. 
+powerpc-eabi-gcc -O0 sw/gpio.c sw/lcd.c C:/UltraController_Workshop/UltraController_Lab1/time_of_day.c sw/sim_sleep.c  -o ppc405_1/code/executable.elf \
+ -Wl,-defsym -Wl,_START_ADDR=0xFFFFE000 -Wl,-defsym -Wl,_STACK_SIZE=1024 -Wl,-defsym -Wl,_HEAP_SIZE=4   -Wl,-print-map  -Wl,-T -Wl,sw/linker_script  -g    -I./ppc405_1/include/  -L./ppc405_1/lib/  \
+  
+Archive member included       because of file (symbol)
+
+./ppc405_1/lib//libxil.a(crt0.o)
+                              ./ppc405_1/lib//boot.o (_start)
+./ppc405_1/lib//libxil.a(eabi.o)
+                              /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccXVSJP7.o (__eabi)
+/xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(exit.o)
+                              ./ppc405_1/lib//libxil.a(crt0.o) (exit)
+/xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(impure.o)
+                              /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(exit.o) (_impure_ptr)
+/xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strcpy.o)
+                              /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccXVSJP7.o (strcpy)
+/xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strlen.o)
+                              /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cc0EtrkJ.o (strlen)
+
+Allocating common symbols
+Common symbol       size              file
+
+time_hours          0x4               /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccXVSJP7.o
+line1               0x10              /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccXVSJP7.o
+line2               0x10              /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccXVSJP7.o
+am_pm_index         0x4               /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccXVSJP7.o
+time_seconds        0x4               /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccXVSJP7.o
+time_minutes        0x4               /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccXVSJP7.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+isocm            0xffffe000         0x00001ffc
+bootm            0xfffffffc         0x00000004
+io_reg_mem       0xfe000000         0x00000008
+dsocm            0xfe000008         0x00001ff8
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD ./ppc405_1/lib//boot.o
+LOAD /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccpFDhDq.o
+LOAD /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cc0EtrkJ.o
+LOAD /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccXVSJP7.o
+LOAD /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccuxdF8C.o
+                0xffffe000                _START_ADDR=0xffffe000
+                0x00000400                _STACK_SIZE=0x400
+                0x00000004                _HEAP_SIZE=0x4
+                0x00000400                _STACK_SIZE=DEFINED(_STACK_SIZE)?_STACK_SIZE:0x400
+                0x00000004                _HEAP_SIZE=DEFINED(_HEAP_SIZE)?_HEAP_SIZE:0x400
+                0x00002000                _IOCM_SIZE=0x2000
+                0x00002000                _DOCM_SIZE=0x2000
+                0x00000008                _IO_REG_SIZE=0x8
+START GROUP
+LOAD ./ppc405_1/lib//libxil.a
+LOAD /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a
+END GROUP
+
+.text           0xffffe000      0xc58
+ *(.text)
+ .text          0xffffe000      0x130 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccpFDhDq.o
+                0xffffe054                GPIO_writeSound
+                0xffffe000                GPIO_writeLED
+                0xffffe0f0                GPIO_readSwitch
+                0xffffe0a4                GPIO_writeLCD
+ .text          0xffffe130      0x2b0 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cc0EtrkJ.o
+                0xffffe130                lcd_out
+                0xffffe198                LCD_Init
+                0xffffe258                LCD_Write
+ .text          0xffffe3e0      0x5e4 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccXVSJP7.o
+                0xffffe3e0                timer_update
+                0xffffe824                main
+ .text          0xffffe9c4       0x60 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccuxdF8C.o
+                0xffffe9e4         
+       usleep
+                0xffffea04                sleep
+                0xffffe9c4                nanosleep
+ .text          0xffffea24       0x84 ./ppc405_1/lib//libxil.a(crt0.o)
+                0xffffea24                _start
+                0xffffeaa4                _exit
+ .text          0xffffeaa8       0x14 ./ppc405_1/lib//libxil.a(eabi.o)
+                0xffffeaa8                __eabi
+ .text          0xffffeabc       0xac /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(exit.o)
+                0xffffeac0                exit
+ .text          0xffffeb68       0x84 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strcpy.o)
+                0xffffeb68                strcpy
+ .text          0xffffebec       0x6c /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strlen.o)
+                0xffffebec                strlen
+
+.io_reg         0xfe000000        0x8
+ *(.io_reg)
+ .io_reg        0xfe000000        0x8 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccpFDhDq.o
+                0xfe000000                OUT_PORT
+                0xfe000004                IN_PORT
+
+.data           0xfe000008      0x38c
+ *(.data)
+ .data          0xfe000008        0xc /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccXVSJP7.o
+ *fill*         0xfe000014        0x4
+ .data          0xfe000018      0x2f8 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(impure.o)
+ *(.got2)
+ .got2          0xfe000310       0x14 ./ppc405_1/lib//libxil.a(crt0.o)
+ .got2          0xfe000324        0x8 ./ppc405_1/lib//libxil.a(eabi.o)
+ .got2          0xfe00032c        0x4 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(exit.o)
+ *(.rodata)
+ .rodata        0xfe000330       0x50 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccXVSJP7.o
+ *(.fixup)
+ .fixup         0xfe000380       0x14 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(impure.o)
+
+.sdata          0xfe000394        0x8
+ *(.sdata)
+ .sdata         0xfe000394        0x4 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccXVSJP7.o
+ .sdata         0xfe000398        0x4 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(impure.o)
+                0xfe000398                _impure_ptr
+
+.sbss           0xfe00039c       0x10
+                0xfe00039c                .=ALIGN(0x4)
+ *(.sbss)
+ .sbss          0xfe00039c       0x10 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccXVSJP7.o
+                                  0x0 (size before relaxing)
+                0xfe00039c                time_hours
+                0xfe0003a0                am_pm_index
+                0xfe0003a4                time_seconds
+                0xfe0003a8                time_minutes
+                0xfe0003ac                .=ALIGN(0x4)
+                0xfe00039c                __sbss_start=ADDR(.sbss)
+                0xfe0003ac                __sbss_end=(ADDR(.sbss)+SIZEOF(.sbss))
+
+.sdata2         0xfe0003ac        0x0
+ *(.sdata2)
+
+.bss            0xfe0003ac      0x434
+                0xfe0003ac                .=ALIGN(0x4)
+ *(.bss)
+ *(COMMON)
+ COMMON         0xfe0003ac       0x20 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccXVSJP7.o
+                                  0x0 (size before relaxing)
+                0xfe0003ac                line1
+                0xfe0003bc                line2
+                0xfe0003cc                .=ALIGN(0x4)
+                0xfe0003cc                __bss_end=.
+ *fill*         0xfe0003cc      0x400
+                0xfe000bcc                .=(.+_STACK_SIZE)
+ *fill*         0xfe0007cc        0x4
+                0xfe0007d0                .=ALIGN(0x10)
+                0xfe0007d0                __stack=.
+                0xfe0007d0                _heap_start=.
+ *fill*         0xfe0007d0
+        0x4
+                0xfe0007d8                .=(.+_HEAP_SIZE)
+ *fill*         0xfe0007d4        0xc
+                0xfe0007e0                .=ALIGN(0x10)
+                0xfe0007e0                _heap_end=.
+                0xfe0003ac                __bss_start=ADDR(.bss)
+
+.boot0          0xffffec58       0x10
+ *(.boot0)
+ .boot0         0xffffec58       0x10 ./ppc405_1/lib//boot.o
+                0xffffec58                _boot0
+                0xffffec68                _end=.
+
+.boot           0xfffffffc        0x4
+ *(.boot)
+ .boot          0xfffffffc        0x4 ./ppc405_1/lib//boot.o
+                0xfffffffc                _boot
+LOAD /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/libgcc.a
+START GROUP
+LOAD ./ppc405_1/lib//libxil.a
+LOAD /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a
+LOAD /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libm.a
+END GROUP
+LOAD /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/libgcc.a
+OUTPUT(ppc405_1/code/executable.elf elf32-powerpc)
+
+.stab           0x00000000     0x1e00
+ .stab          0x00000000      0x438 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccpFDhDq.o
+ .stab          0x00000438      0x354 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cc0EtrkJ.o
+                                0x360 (size before relaxing)
+ .stab          0x0000078c      0x750 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccXVSJP7.o
+                                0x810 (size before relaxing)
+ .stab          0x00000edc      0x204 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccuxdF8C.o
+                                0x228 (size before relaxing)
+ .stab          0x000010e0      0x5a0 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(exit.o)
+                                0x5c4 (size before relaxing)
+ .stab          0x00001680      0x210 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(impure.o)
+                                0x468 (size before relaxing)
+ .stab          0x00001890      0x2f4 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strcpy.o)
+                                0x564 (size before relaxing)
+ .stab          0x00001b84      0x27c /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strlen.o)
+                                0x504 (size before relaxing)
+
+.stabstr        0x00000000     0x203c
+ .stabstr       0x00000000     0x203c /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccpFDhDq.o
+                                  0x0 (size before relaxing)
+
+.comment        0x00000000      0x1a0
+ .comment       0x00000000       0x34 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccpFDhDq.o
+ .comment       0x00000034       0x34 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cc0EtrkJ.o
+ .comment       0x00000068       0x34 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccXVSJP7.o
+ .comment       0x0000009c       0x34 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccuxdF8C.o
+ .comment       0x000000d0       0x34 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(exit.o)
+ .comment       0x00000104       0x34 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(impure.o)
+ .comment       0x00000138       0x34 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strcpy.o)
+ .comment       0x0000016c       0x34 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strlen.o)
+powerpc-eabi-size ppc405_1/code/executable.elf 
+   text	   data	    bss	    dec	    hex	filename
+   3180	    924	   1092	   5196	   144c	ppc405_1/code/executable.elf
+Done.
+Command bash -c "cd /xygdrive/c/UltraController_Workshop/UltraController_Lab1/UC_4i_4d_1ppc_vhdl/; make -f system.make init_bram; exit;" Started...
+You have chosen ProjNav for your implementation flow.
+'Import From ProjNav' functionality to import the bit and bmm files into XPS from ProjNav.
+cp: cannot stat `implementation/system_bd.bmm': No such file or directory
+make: *** [implementation/download.bit] Error 1
+Done.
+Command bash -c "cd /xygdrive/c/UltraController_Workshop/UltraController_Lab1/UC_4i_4d_1ppc_vhdl/; make -f system.make netlist; exit;" Started...
+****************************************************
+Creating system netlist for hardware specification..
+****************************************************
+platgen -p xc2vp4fg456-6 -lang vhdl  -toplevel no -ti uc_4i_4d -st xst system.mhs
+
+Release Xilinx EDK 6.2 - platgen EDK_Gm.10.1
+Copyright (c) 1995-2003 Xilinx, Inc.  All rights reserved.
+
+Command Line: platgen -p xc2vp4fg456-6 -lang vhdl -toplevel no -ti uc_4i_4d -st
+xst system.mhs 
+
+Parse system.mhs ...
+
+Read MPD definitions ...
+
+Overriding IP level properties ...
+bram_block (ISOCM_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:31 - overriding c_family value virtex2 to virtex2p
+bram_block (DSOCM_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:31 - overriding c_family value virtex2 to virtex2p
+
+Performing IP level DRCs on properties...
+
+Performing IP level DRCs on the complete IP ...
+Address Map for Processor ppc405_1
+
+Check platform configuration ...
+WARNING:MDT - ppc405 (ppc405_1) -
+   C:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\system.mh
+   s:15 - deprecated core!
+WARNING:MDT - dsbram_if_cntlr (dsbram_if_cntlr_1) -
+   C:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\system.mh
+   s:60 - deprecated core!
+WARNING:MDT - isbram_if_cntlr (isbram_if_cntlr_1) -
+   C:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\system.mh
+   s:72 - deprecated core!
+
+Check port drivers...
+
+Check platform address map ...
+
+Overriding system level properties ...
+bram_block (isocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:27 - overriding c_memsize value 2048 to 8192
+bram_block (isocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:28 - overriding c_port_dwidth value 32 to 64
+bram_block (isocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:30 - overriding c_num_we value 4 to 2
+bram_block (dsocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:27 - overriding c_memsize value 2048 to 8192
+
+Performing System level DRCs on the complete IP...
+
+Performing System level DRCs on properties...
+
+Modify defaults ...
+
+Define platform ...
+
+Creating stub ...
+
+Performing XLPP processing on licensed instances ...
+Completion time: 0.00 seconds
+
+Creating hardware output directories ...
+
+Managing hardware (BBD-specified) netlist files ...
+
+Managing cache ...
+ppc405 (ppc405_1) -
+C:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\system.mhs:1
+5 - Copying cache implementation netlist
+dsbram_if_cntlr (dsbram_if_cntlr_1) -
+C:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\system.mhs:6
+0 - Copying cache implementation netlist
+isbram_if_cntlr (isbram_if_cntlr_1) -
+C:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\system.mhs:7
+2 - Copying cache implementation netlist
+bram_block (isocm_bram) -
+C:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\system.mhs:8
+5 - Copying cache implementation netlist
+proc_sys_reset (proc_sys_reset_1) -
+C:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\system.mhs:9
+2 - Copying cache implementation netlist
+bram_block (dsocm_bram) -
+C:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\system.mhs:1
+11 - Copying cache implementation netlist
+uc_gpio_ref (uc_gpio) -
+C:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\system.mhs:1
+18 - Copying cache implementation netlist
+jtagppc_cntlr (jtagppc_cntlr_0) -
+C:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\system.mhs:1
+28 - Copying cache implementation netlist
+
+Elaborating instances ...
+bram_block (isocm_bram) -
+C:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\system.mhs:8
+5 - elaborating IP
+bram_block (dsocm_bram) -
+C:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\system.mhs:1
+11 - elaborating IP
+
+Writing HDL for elaborated instances ...
+
+Inserting wrapper level ...
+Completion time: 3.00 seconds
+
+Constructing platform-level signal connectivity ...
+Completion time: 2.00 seconds
+
+Writing (top-level) BMM ...
+Writing BMM -
+C:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\implementati
+on\system.bmm
+
+Writing (top-level and wrappers) HDL ...
+
+Generating synthesis project file ...
+
+Running XST synthesis ...
+INFO:MDT - The following instances are synthesized with XST. The MPD option
+   IMP_NETLIST=TRUE indicates that a NGC file is to be produced using XST
+   synthesis. IMP_NETLIST=FALSE (default) instances are not synthesized. A batch
+   file, synthesis.sh, has been created that allows you to synthesize those
+   instances in your specified synthesis tool of choice.
+
+Running NGCBUILD ...
+
+Rebuilding cache ...
+
+Writing (stub) BMM ...
+Writing BMM -
+C:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\implementati
+on\system_stub.bmm
+
+Writing (stub) HDL ...
+Total run time: 10.00 seconds
+Running synthesis...
+bash -c "cd synthesis; ./synthesis.sh; cd .."
+Release 6.2i - xst G.28
+Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+--> 
+
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Compilation
+  3) HDL Analysis
+  4) HDL Synthesis
+  5) Advanced HDL Synthesis
+     5.1) HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Final Report
+     7.1) Device utilization summary
+     7.2) TIMING REPORT
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input Format                       : VHDL
+Input File Name                    : C:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\synthesis\system_xst.prj
+
+---- Target Parameters
+Target Device                      : xc2vp4fg456-6
+Output File Name                   : C:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\implementation\system.ngc
+
+---- Source Options
+Top Module Name                    : system
+
+---- Target Options
+Add IO Buffers                     : NO
+
+---- General Options
+Optimization Effort                : 2
+Optimization Goal                  : speed
+RTL Output                         : YES
+Hierarchy Separator                : /
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+Compiling vhdl file C:/UltraController_Workshop/UltraController_Lab1/UC_4i_4d_1ppc_vhdl/hdl/system.vhd in Library work.
+Entity <system> (Architecture <structure>) compiled.
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+Analyzing Entity <system> (Architecture <structure>).
+Entity <system> analyzed. Unit <system> generated.
+
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <system>.
+    Related source file is C:/UltraController_Workshop/UltraController_Lab1/UC_4i_4d_1ppc_vhdl/hdl/system.vhd.
+Unit <system> synthesized.
+
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Advanced RAM inference ...
+Advanced multiplier inference ...
+Dynamic shift register inference ...
+
+=========================================================================
+HDL Synthesis Report
+
+Found no macro
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+
+Optimizing unit <system> ...
+Loading device for application Xst from file '2vp4.nph' in environment C:/Xilinx_62.
+
+Mapping all equations...
+Building and optimizing final netlist ...
+
+=========================================================================
+*                            Final Report                               *
+=========================================================================
+Final Results
+RTL Top Level Output File Name     : C:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\implementation\system.ngr
+Top Level Output File Name         : C:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\implementation\system.ngc
+Output Format                      : ngc
+Optimization Goal                  : speed
+Keep Hierarchy                     : no
+
+Design Statistics
+# IOs                              : 66
+
+Cell Usage :
+# BELS                             : 2
+#      GND                         : 1
+#      VCC                         : 1
+# Others                           : 8
+#      dsbram_if_cntlr_1_wrapper   : 1
+#      dsocm_bram_wrapper          : 1
+#      isbram_if_cntlr_1_wrapper   : 1
+#      isocm_bram_wrapper          : 1
+#      jtagppc_cntlr_0_wrapper     : 1
+#      ppc405_1_wrapper            : 1
+#      proc_sys_reset_1_wrapper    : 1
+#      uc_gpio_wrapper             : 1
+=========================================================================
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 2vp4fg456-6 
+
+
+
+=========================================================================
+TIMING REPORT
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+No clock signals found in this design
+
+Timing Summary:
+---------------
+Speed Grade: -6
+
+   Minimum period: No path found
+   Minimum input arrival time before clock: No path found
+   Maximum output required time after clock: No path found
+   Maximum combinational path delay: 0.000ns
+
+Timing Detail:
+--------------
+All values displayed in nanoseconds (ns)
+
+-------------------------------------------------------------------------
+Timing constraint: Default path analysis
+Delay:               0.000ns (Levels of Logic = 0)
+  Source:            uc_gpio:UC_GPIO_Dout_A<0> (PAD)
+  Destination:       gpio_out<0> (PAD)
+
+  Data Path: uc_gpio:UC_GPIO_Dout_A<0> to gpio_out<0>
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+    uc_gpio_wrapper:UC_GPIO_Dout_A<0>    0   0.000   0.000  uc_gpio (gpio_out<0>)
+    ----------------------------------------
+    Total                      0.000ns (0.000ns logic, 0.000ns route)
+
+=========================================================================
+CPU : 21.19 / 22.49 s | Elapsed : 21.00 / 23.00 s
+ 
+--> 
+
+Total memory usage is 87696 kilobytes
+Done.
+Command bash -c "cd /xygdrive/c/UltraController_Workshop/UltraController_Lab1/UC_4i_4d_1ppc_vhdl/; make -f system.make program; exit;" Started...
+powerpc-eabi-gcc -O0 sw/gpio.c sw/lcd.c C:/UltraController_Workshop/UltraController_Lab1/time_of_day.c  -o ppc405_1/code/executable.elf \
+ -Wl,-defsym -Wl,_START_ADDR=0xFFFFE000 -Wl,-defsym -Wl,_STACK_SIZE=1024 -Wl,-defsym -Wl,_HEAP_SIZE=4   -Wl,-print-map  -Wl,-T -Wl,sw/linker_script  -g    -I./ppc405_1/include/  -L./ppc405_1/lib/  \
+  
+Archive member included       because of file (symbol)
+
+./ppc405_1/lib//libxil.a(crt0.o)
+                              ./ppc405_1/lib//boot.o (_start)
+./ppc405_1/lib//libxil.a(eabi.o)
+                              /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cciyt8Pj.o (__eabi)
+./ppc405_1/lib//libxil.a(sleep.o)
+                              /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccs9wmuE.o (usleep)
+./ppc405_1/lib//libxil.a(xtime_l.o)
+                              ./ppc405_1/lib//libxil.a(sleep.o) (XTime_GetTime)
+/xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(exit.o)
+                              ./ppc405_1/lib//libxil.a(crt0.o) (exit)
+/xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(impure.o)
+                              /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(exit.o) (_impure_ptr)
+/xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strcpy.o)
+                              /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cciyt8Pj.o (strcpy)
+/xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strlen.o)
+                              /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccs9wmuE.o (strlen)
+
+Allocating common symbols
+Common symbol       size              file
+
+time_hours          0x4               /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cciyt8Pj.o
+line1               0x10              /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cciyt8Pj.o
+line2               0x10              /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cciyt8Pj.o
+am_pm_index         0x4               /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cciyt8Pj.o
+time_seconds        0x4               /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cciyt8Pj.o
+time_minutes        0x4               /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cciyt8Pj.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+isocm            0xffffe000         0x00001ffc
+bootm            0xfffffffc         0x00000004
+io_reg_mem       0xfe000000         0x00000008
+dsocm            0xfe000008         0x00001ff8
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD ./ppc405_1/lib//boot.o
+LOAD /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cc2dpoD9.o
+LOAD /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccs9wmuE.o
+LOAD /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cciyt8Pj.o
+                0xffffe000                _START_ADDR=0xffffe000
+                0x00000400                _STACK_SIZE=0x400
+                0x00000004                _HEAP_SIZE=0x4
+                0x00000400                _STACK_SIZE=DEFINED(_STACK_SIZE)?_STACK_SIZE:0x400
+                0x00000004                _HEAP_SIZE=DEFINED(_HEAP_SIZE)?_HEAP_SIZE:0x400
+                0x00002000                _IOCM_SIZE=0x2000
+                0x00002000                _DOCM_SIZE=0x2000
+                0x00000008                _IO_REG_SIZE=0x8
+START GROUP
+LOAD ./ppc405_1/lib//libxil.a
+LOAD /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a
+END GROUP
+
+.text           0xffffe000      0xee8
+ *(.text)
+ .text          0xffffe000      0x130 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cc2dpoD9.o
+                0xffffe054                GPIO_writeSound
+                0xffffe000                GPIO_writeLED
+                0xffffe0f0                GPIO_readSwitch
+                0xffffe0a4                GPIO_writeLCD
+ .text          0xffffe130      0x2b0 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccs9wmuE.o
+                0xffffe130                lcd_out
+                0xffffe198                LCD_Init
+                0xffffe258                LCD_Write
+ .text          0xffffe3e0      0x5dc /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cciyt8Pj.o
+                0xffffe3e0                timer_update
+
+                0xffffe824                main
+ .text          0xffffe9bc       0x84 ./ppc405_1/lib//libxil.a(crt0.o)
+                0xffffe9bc                _start
+                0xffffea3c                _exit
+ .text          0xffffea40       0x14 ./ppc405_1/lib//libxil.a(eabi.o)
+                0xffffea40                __eabi
+ .text          0xffffea54      0x128 ./ppc405_1/lib//libxil.a(sleep.o)
+                0xffffea58                usleep
+                0xffffeae8                sleep
+                0xffffea54                nanosleep
+ .text          0xffffeb7c      0x1d0 ./ppc405_1/lib//libxil.a(xtime_l.o)
+                0xffffed04                XTime_WDTEnableNextWatchdog
+                0xffffecf0                XTime_WDTResetControl
+                0xffffec40                XTime_FITEnableInterrupt
+                0xffffec60                XTime_FITClearInterrupt
+                0xffffebfc                XTime_PITEnableAutoReload
+                0xffffec1c                XTime_PITClearInterrupt
+                0xffffebdc                XTime_PITEnableInterrupt
+                0xffffec98                XTime_WDTEnableInterrupt
+                0xffffeca8                XTime_WDTDisableInterrupt
+                0xffffec50                XTime_FITDisableInterrupt
+                0xffffebcc                XTime_TSRClearStatusBits
+                0xffffec84                XTime_FITSetPeriod
+                0xffffeb7c                XTime_SetTime
+                0xffffebd4                XTime_PITSetInterval
+                0xffffecdc                XTime_WDTSetPeriod
+                0xffffebec                XTime_PITDisableInterrupt
+                0xffffed28                XTime_WDTClearResetStatus
+                0xffffec0c                XTime_PITDisableAutoReload
+                0xffffecb8                XTime_WDTClearInterrupt
+                0xffffeb94                XTime_GetTime
+ .text          0xffffed4c       0xac /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(exit.o)
+                0xffffed50                exit
+ .text          0xffffedf8       0x84 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strcpy.o)
+                0xffffedf8                strcpy
+ .text          0xffffee7c       0x6c /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strlen.o)
+                0xffffee7c                strlen
+
+.io_reg         0xfe000000        0x8
+ *(.io_reg)
+ .io_reg        0xfe000000        0x8 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cc2dpoD9.o
+                0xfe000000                OUT_PORT
+                0xfe000004                IN_PORT
+
+.data           0xfe000008      0x38c
+ *(.data)
+ .data          0xfe000008        0xc /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cciyt8Pj.o
+ *fill*         0xfe000014        0x4
+ .data          0xfe000018      0x2f8 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(impure.o)
+ *(.got2)
+ .got2          0xfe000310       0x14 ./ppc405_1/lib//libxil.a(crt0.o)
+ .got2          0xfe000324        0x8 ./ppc405_1/lib//libxil.a(eabi.o)
+ .got2          0xfe00032c        0x4 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(exit.o)
+ *(.rodata)
+ .rodata        0xfe000330       0x50 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cciyt8Pj.o
+ *(.fixup)
+ .fixup         0xfe000380       0x14 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(impure.o)
+
+.sdata          0xfe000394        0x8
+ *(.sdata)
+ .sdata         0xfe000394        0x4 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cciyt8Pj.o
+ .sdata         0xfe000398        0x4 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(impure.o)
+                0xfe000398             
+   _impure_ptr
+
+.sbss           0xfe00039c       0x10
+                0xfe00039c                .=ALIGN(0x4)
+ *(.sbss)
+ .sbss          0xfe00039c       0x10 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cciyt8Pj.o
+                                  0x0 (size before relaxing)
+                0xfe00039c                time_hours
+                0xfe0003a0                am_pm_index
+                0xfe0003a4                time_seconds
+                0xfe0003a8                time_minutes
+                0xfe0003ac                .=ALIGN(0x4)
+                0xfe00039c                __sbss_start=ADDR(.sbss)
+                0xfe0003ac                __sbss_end=(ADDR(.sbss)+SIZEOF(.sbss))
+
+.sdata2         0xfe0003ac        0x0
+ *(.sdata2)
+
+.bss            0xfe0003ac      0x434
+                0xfe0003ac                .=ALIGN(0x4)
+ *(.bss)
+ *(COMMON)
+ COMMON         0xfe0003ac       0x20 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cciyt8Pj.o
+                                  0x0 (size before relaxing)
+                0xfe0003ac                line1
+                0xfe0003bc                line2
+                0xfe0003cc                .=ALIGN(0x4)
+                0xfe0003cc                __bss_end=.
+ *fill*         0xfe0003cc      0x400
+                0xfe000bcc                .=(.+_STACK_SIZE)
+ *fill*         0xfe0007cc        0x4
+                0xfe0007d0                .=ALIGN(0x10)
+                0xfe0007d0                __stack=.
+                0xfe0007d0                _heap_start=.
+ *fill*         0xfe0007d0        0x4
+                0xfe0007d8                .=(.+_HEAP_SIZE)
+ *fill*         0xfe0007d4        0xc
+                0xfe0007e0                .=ALIGN(0x10)
+                0xfe0007e0                _heap_end=.
+                0xfe0003ac                __bss_start=ADDR(.bss)
+
+.boot0          0xffffeee8       0x10
+ *(.boot0)
+ .boot0         0xffffeee8       0x10 ./ppc405_1/lib//boot.o
+                0xffffeee8                _boot0
+                0xffffeef8                _end=.
+
+.boot           0xfffffffc        0x4
+ *(.boot)
+ .boot          0xfffffffc        0x4 ./ppc405_1/lib//boot.o
+                0xfffffffc                _boot
+LOAD /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/libgcc.a
+START GROUP
+LOAD ./ppc405_1/lib//libxil.a
+LOAD /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a
+LOAD /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libm.a
+END GROUP
+LOAD /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/libgcc.a
+OUTPUT(ppc405_1/code/executable.elf elf32-powerpc)
+
+.stab           0x00000000     0x29ac
+ .stab          0x00000000      0x438 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cc2dpoD9.o
+ .stab          0x00000438      0x354 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccs9wmuE.o
+                                0x360 (size before relaxing)
+ .stab          0x0000078c      0x744 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cciyt8Pj.o
+                                0x804 (size before relaxing)
+ .stab          0x00000ed0      0x30c ./ppc405_1/lib//libxil.a(sleep.o)
+                                0x318 (size before relaxing)
+ .stab          0x000011dc      0xab0 ./ppc405_1/lib//libxil.a(xtime_l.o)
+                                0xad4 (size before relaxing)
+ .stab          0x00001c8c      0x5a0 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(exit.o)
+                                0x5c4 (size before relaxing)
+ .stab          0x0000222c      0x210 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(impure.o)
+                                0x468 (size before relaxing)
+ .stab          0x0000243c      0x2f4 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strcpy.o)
+                                0x564 (size before relaxing
+)
+ .stab          0x00002730      0x27c /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strlen.o)
+                                0x504 (size before relaxing)
+
+.stabstr        0x00000000     0x2464
+ .stabstr       0x00000000     0x2464 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cc2dpoD9.o
+                                  0x0 (size before relaxing)
+
+.comment        0x00000000      0x1d4
+ .comment       0x00000000       0x34 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cc2dpoD9.o
+ .comment       0x00000034       0x34 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccs9wmuE.o
+ .comment       0x00000068       0x34 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cciyt8Pj.o
+ .comment       0x0000009c       0x34 ./ppc405_1/lib//libxil.a(sleep.o)
+ .comment       0x000000d0       0x34 ./ppc405_1/lib//libxil.a(xtime_l.o)
+ .comment       0x00000104       0x34 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(exit.o)
+ .comment       0x00000138       0x34 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(impure.o)
+ .comment       0x0000016c       0x34 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strcpy.o)
+ .comment       0x000001a0       0x34 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strlen.o)
+powerpc-eabi-size ppc405_1/code/executable.elf 
+   text	   data	    bss	    dec	    hex	filename
+   3836	    924	   1092	   5852	   16dc	ppc405_1/code/executable.elf
+Done.
+Project Opened.
+Command bash -c "cd /xygdrive/c/UltraController_Workshop/UltraController_Lab1/UC_4i_4d_1ppc_vhdl/; make -f system.make clean; exit;" Started...
+rm -f implementation/system.ngc
+rm -f implementation/system.bit
+rm -f implementation/system.ncd
+rm -f implementation/system_bd.bmm 
+rm -rf implementation synthesis xst hdl
+rm -rf xst.srp system.srp
+rm -rf ppc405_1/lib/
+rm -f ppc405_1/code/executable.elf 
+rm -rf simulation/structural
+rm -f _impact.cmd
+Done.
+Xilinx Platform Studio (XPS)
+Xilinx EDK 6.2 Build EDK_Gm.10.1
+
+Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+
+Command bash -c "cd /xygdrive/c/UltraController_Workshop_Original/FAE_CD/UltraController_Lab1_EDK62/UC_4i_4d_1ppc_vhdl/; make -f system.make program; exit;" Started...
+*********************************************
+Creating software libraries...
+*********************************************
+libgen -mhs system.mhs -p virtex2p  system.mss
+libgen
+Xilinx EDK 6.2 Build EDK_Gm.10.1
+Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+
+Command Line: libgen -mhs system.mhs -p virtex2p system.mss 
+
+Output Directory (-od)		:
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\
+Part (-p)			: virtex2p
+
+Software Specification file	: system.mss
+
+Overriding IP level properties ...
+bram_block (ISOCM_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:31 - overriding c_family value virtex2 to virtex2p
+bram_block (DSOCM_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:31 - overriding c_family value virtex2 to virtex2p
+
+Performing IP level DRCs on properties...
+
+Performing IP level DRCs on the complete IP ...
+Address Map for Processor ppc405_1
+
+Check platform configuration ...
+WARNING:MDT - ppc405 (ppc405_1) -
+   C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_
+   4d_1ppc_vhdl\system.mhs:15 - deprecated core!
+WARNING:MDT - dsbram_if_cntlr (dsbram_if_cntlr_1) -
+   C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_
+   4d_1ppc_vhdl\system.mhs:60 - deprecated core!
+WARNING:MDT - isbram_if_cntlr (isbram_if_cntlr_1) -
+   C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_
+   4d_1ppc_vhdl\system.mhs:72 - deprecated core!
+
+Check port drivers...
+
+Check platform address map ...
+
+Overriding system level properties ...
+bram_block (isocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:27 - overriding c_memsize value 2048 to 8192
+bram_block (isocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:28 - overriding c_port_dwidth value 32 to 64
+bram_block (isocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:30 - overriding c_num_we value 4 to 2
+bram_block (dsocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:27 - overriding c_memsize value 2048 to 8192
+
+Performing System level DRCs on the complete IP...
+
+Performing System level DRCs on properties...
+INFO:MDT - List of peripherals addressable from processor instance ppc405_1 : 
+  - dsbram_if_cntlr_1
+WARNING:MDT -
+   C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_
+   4d_1ppc_vhdl\system.mhs:60 - No Driver Found for instance dsbram_if_cntlr_1.
+   To avoid seeing this warning assign approriate driver or driver "generic
+   1.00.a " to instance dsbram_if_cntlr_1
+
+  - isbram_if_cntlr_1
+WARNING:MDT -
+   C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_
+   4d_1ppc_vhdl\system.mhs:72 - No Driver Found for instance isbram_if_cntlr_1.
+   To avoid seeing this warning assign approriate driver or driver "generic
+   1.00.a " to instance isbram_if_cntlr_1
+
+
+Building Directory Structure for ppc405_1
+
+Generating platform libraries and device drivers ...
+
+Running CopyFiles ...
+
+Copying files for os standalone_v1_00_a from
+C:\EDK_62\sw\lib\bsp\standalone_v1_00_a\src\ to
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\ppc405_1\libsrc\standalone_v1_00_a\ ...
+
+Copying files for driver cpu_ppc405_v1_00_a from
+C:\EDK_62\sw\XilinxProcessorIPLib\drivers\cpu_ppc405_v1_00_a\src\ to
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\ppc405_1\libsrc\cpu_ppc405_v1_00_a\ ...
+
+Running DRCs for OSes, Drivers and Libraries ... 
+
+Running generate for OS'es, Drivers and Libraries ... 
+
+Running post_generate for OS'es, Drivers and Libraries ... 
+
+Running make for Drivers and Libraries ... 
+
+Configuring make for target include using:
+
+make -s include "COMPILER=powerpc-eabi-gcc" "ARCHIVER=powerpc-eabi-ar"
+"COMPILER_FLAGS= -O2 -c" "EXTRA_COMPILER_FLAGS=-g" 
+
+Configuring make for target libs using:
+
+make -s libs "COMPILER=powerpc-eabi-gcc" "ARCHIVER=powerpc-eabi-ar"
+"COMPILER_FLAGS= -O2 -c" "EXTRA_COMPILER_FLAGS=-g" 
+Compiling common
+Compiling bsp
+Compiling cpu_ppc405
+
+Libraries generated in
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\ppc405_1\lib\ directory
+
+Running execs_generate for OS'es, Drivers and Libraries ... 
+
+LibGen Done. 
+powerpc-eabi-gcc -O0 sw/simon.c sw/gpio.c sw/lcd.c  -o ppc405_1/code/executable.elf \
+ -Wl,-defsym -Wl,_START_ADDR=0xFFFFE000 -Wl,-defsym -Wl,_STACK_SIZE=1024 -Wl,-defsym -Wl,_HEAP_SIZE=4   -Wl,-print-map  -Wl,-T -Wl,sw/linker_script  -g    -I./ppc405_1/include/  -L./ppc405_1/lib/  \
+  
+Archive member included       because of file (symbol)
+
+./ppc405_1/lib//libxil.a(crt0.o)
+                              ./ppc405_1/lib//boot.o (_start)
+./ppc405_1/lib//libxil.a(eabi.o)
+                              /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccJsgXMz.o (__eabi)
+./ppc405_1/lib//libxil.a(sleep.o)
+                              /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccJsgXMz.o (usleep)
+./ppc405_1/lib//libxil.a(xtime_l.o)
+                              ./ppc405_1/lib//libxil.a(sleep.o) (XTime_GetTime)
+/xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(exit.o)
+                              ./ppc405_1/lib//libxil.a(crt0.o) (exit)
+/xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(impure.o)
+                              /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(exit.o) (_impure_ptr)
+/xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strcpy.o)
+                              /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccJsgXMz.o (strcpy)
+/xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strlen.o)
+                              /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccd5ceOD.o (strlen)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+isocm            0xffffe000         0x00001ffc
+bootm            0xfffffffc         0x00000004
+io_reg_mem       0xfe000000         0x00000008
+dsocm            0xfe000008         0x00001ff8
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD ./ppc405_1/lib//boot.o
+LOAD /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccJsgXMz.o
+LOAD /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cckLVzk0.o
+LOAD /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccd5ceOD.o
+                0xffffe000                _START_ADDR=0xffffe000
+                0x00000400                _STACK_SIZE=0x400
+                0x00000004                _HEAP_SIZE=0x4
+                0x00000400                _STACK_SIZE=DEFINED(_STACK_SIZE)?_STACK_SIZE:0x400
+                0x00000004                _HEAP_SIZE=DEFINED(_HEAP_SIZE)?_HEAP_SIZE:0x400
+                0x00002000                _IOCM_SIZE=0x2000
+                0x00002000                _DOCM_SIZE=0x2000
+                0x00000008                _IO_REG_SIZE=0x8
+START GROUP
+LOAD ./ppc405_1/lib//libxil.a
+LOAD /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a
+END GROUP
+
+.text           0xffffe000     0x1258
+ *(.text)
+ .text          0xffffe000      0x94c /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccJsgXMz.o
+                0xffffe59c                tone
+                0xffffe6c4                ran_num_gen
+                0xffffe85c                example_3
+                0xffffe000                main
+                0xffffe648                tone_blink
+ .text          0xffffe94c      0x130 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cckLVzk0.o
+                0xffffe9a0                GPIO_writeSound
+                0xffffe94c                GPIO_writeLED
+                0xffffea3c                GPIO_readSwitch
+                0xffffe9f0                GPIO_writeLCD
+ .text          0xffffea7c      0x2b0 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccd5ceOD.o
+                0xffffea7c                lcd_out
+                0xffffeae4                LCD_Init
+                0xffffeba4                LCD_Write
+ .text          0xffffed2c       0x84 ./ppc405_1/lib//libxil.a(crt0.o)
+                0xffffed2c                _start
+                0xffffedac                _exit
+ .text          0xffffedb0       0x14 ./ppc405_1/lib//libxil.a(eabi.o)
+                0xffffedb0                __eabi
+ .text          0xffffedc4      0x128 ./ppc405_1/lib//libxil.a(sleep.o)
+                0xffffedc8                usleep
+      
+          0xffffee58                sleep
+                0xffffedc4                nanosleep
+ .text          0xffffeeec      0x1d0 ./ppc405_1/lib//libxil.a(xtime_l.o)
+                0xfffff074                XTime_WDTEnableNextWatchdog
+                0xfffff060                XTime_WDTResetControl
+                0xffffefb0                XTime_FITEnableInterrupt
+                0xffffefd0                XTime_FITClearInterrupt
+                0xffffef6c                XTime_PITEnableAutoReload
+                0xffffef8c                XTime_PITClearInterrupt
+                0xffffef4c                XTime_PITEnableInterrupt
+                0xfffff008                XTime_WDTEnableInterrupt
+                0xfffff018                XTime_WDTDisableInterrupt
+                0xffffefc0                XTime_FITDisableInterrupt
+                0xffffef3c                XTime_TSRClearStatusBits
+                0xffffeff4                XTime_FITSetPeriod
+                0xffffeeec                XTime_SetTime
+                0xffffef44                XTime_PITSetInterval
+                0xfffff04c                XTime_WDTSetPeriod
+                0xffffef5c                XTime_PITDisableInterrupt
+                0xfffff098                XTime_WDTClearResetStatus
+                0xffffef7c                XTime_PITDisableAutoReload
+                0xfffff028                XTime_WDTClearInterrupt
+                0xffffef04                XTime_GetTime
+ .text          0xfffff0bc       0xac /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(exit.o)
+                0xfffff0c0                exit
+ .text          0xfffff168       0x84 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strcpy.o)
+                0xfffff168                strcpy
+ .text          0xfffff1ec       0x6c /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strlen.o)
+                0xfffff1ec                strlen
+
+.io_reg         0xfe000000        0x8
+ *(.io_reg)
+ .io_reg        0xfe000000        0x8 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cckLVzk0.o
+                0xfe000000                OUT_PORT
+                0xfe000004                IN_PORT
+
+.data           0xfe000008      0x374
+ *(.data)
+ .data          0xfe000008      0x2f8 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(impure.o)
+ *(.got2)
+ .got2          0xfe000300       0x14 ./ppc405_1/lib//libxil.a(crt0.o)
+ .got2          0xfe000314        0x8 ./ppc405_1/lib//libxil.a(eabi.o)
+ .got2          0xfe00031c        0x4 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(exit.o)
+ *(.rodata)
+ .rodata        0xfe000320       0x48 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccJsgXMz.o
+ *(.fixup)
+ .fixup         0xfe000368       0x14 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(impure.o)
+
+.sdata          0xfe00037c        0x4
+ *(.sdata)
+ .sdata         0xfe00037c        0x4 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(impure.o)
+                0xfe00037c                _impure_ptr
+
+.sbss           0xfe000380        0x0
+                0xfe000380                .=ALIGN(0x4)
+ *(.sbss)
+                0xfe000380                .=ALIGN(0x4)
+                0xfe000380                __sbss_start=ADDR(.sbss)
+                0xfe000380                __sbss_end=(ADDR(.sbss)+SIZEOF(.sbss))
+
+.sdata2         0xfe000380        0x0
+ *(.sdata2)
+
+.bss            0xfe000380      0x410
+                0xfe000380                .=ALIGN(0x4)
+ *(.bss)
+ *(COMMON)
+                0xfe000380                .=ALIGN(0x4)
+                0xfe000380                __bss_end=.
+ *fill*         0xfe000380      0x400
+                0xfe000b80                .=(.+_STACK_SIZE
+)
+                0xfe000780                .=ALIGN(0x10)
+                0xfe000780                __stack=.
+                0xfe000780                _heap_start=.
+ *fill*         0xfe000780        0x4
+                0xfe000788                .=(.+_HEAP_SIZE)
+ *fill*         0xfe000784        0xc
+                0xfe000790                .=ALIGN(0x10)
+                0xfe000790                _heap_end=.
+                0xfe000380                __bss_start=ADDR(.bss)
+
+.boot0          0xfffff258       0x10
+ *(.boot0)
+ .boot0         0xfffff258       0x10 ./ppc405_1/lib//boot.o
+                0xfffff258                _boot0
+                0xfffff268                _end=.
+
+.boot           0xfffffffc        0x4
+ *(.boot)
+ .boot          0xfffffffc        0x4 ./ppc405_1/lib//boot.o
+                0xfffffffc                _boot
+LOAD /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/libgcc.a
+START GROUP
+LOAD ./ppc405_1/lib//libxil.a
+LOAD /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a
+LOAD /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libm.a
+END GROUP
+LOAD /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/libgcc.a
+OUTPUT(ppc405_1/code/executable.elf elf32-powerpc)
+
+.stab           0x00000000     0x2cdc
+ .stab          0x00000000      0xb34 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccJsgXMz.o
+ .stab          0x00000b34      0x390 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cckLVzk0.o
+                                0x438 (size before relaxing)
+ .stab          0x00000ec4      0x33c /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccd5ceOD.o
+                                0x360 (size before relaxing)
+ .stab          0x00001200      0x30c ./ppc405_1/lib//libxil.a(sleep.o)
+                                0x318 (size before relaxing)
+ .stab          0x0000150c      0xab0 ./ppc405_1/lib//libxil.a(xtime_l.o)
+                                0xad4 (size before relaxing)
+ .stab          0x00001fbc      0x5a0 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(exit.o)
+                                0x5c4 (size before relaxing)
+ .stab          0x0000255c      0x210 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(impure.o)
+                                0x468 (size before relaxing)
+ .stab          0x0000276c      0x2f4 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strcpy.o)
+                                0x564 (size before relaxing)
+ .stab          0x00002a60      0x27c /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strlen.o)
+                                0x504 (size before relaxing)
+
+.stabstr        0x00000000     0x2414
+ .stabstr       0x00000000     0x2414 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccJsgXMz.o
+                                  0x0 (size before relaxing)
+
+.comment        0x00000000      0x1d4
+ .comment       0x00000000       0x34 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccJsgXMz.o
+ .comment       0x00000034       0x34 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cckLVzk0.o
+ .comment       0x00000068       0x34 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccd5ceOD.o
+ .comment       0x0000009c       0x34 ./ppc405_1/lib//libxil.a(sleep.o)
+ .comment       0x000000d0       0x34 ./ppc405_1/lib//libxil.a(xtime_l.o)
+ .comment       0x00000104       0x34 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(exit.o)
+ .comment       0x00000138       0x34 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(impure.o)
+ .comment       0x0000016c       0x34 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi
+/lib/libc.a(strcpy.o)
+ .comment       0x000001a0       0x34 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strlen.o)
+powerpc-eabi-size ppc405_1/code/executable.elf 
+   text	   data	    bss	    dec	    hex	filename
+   4716	    896	   1040	   6652	   19fc	ppc405_1/code/executable.elf
+Done.
+Command bash -c "cd /xygdrive/c/UltraController_Workshop_Original/FAE_CD/UltraController_Lab1_EDK62/UC_4i_4d_1ppc_vhdl/; make -f system.make netlist; exit;" Started...
+****************************************************
+Creating system netlist for hardware specification..
+****************************************************
+platgen -p xc2vp4fg456-6 -lang vhdl  -toplevel no -ti uc_4i_4d -st xst system.mhs
+
+Release Xilinx EDK 6.2 - platgen EDK_Gm.10.1
+Copyright (c) 1995-2003 Xilinx, Inc.  All rights reserved.
+
+Command Line: platgen -p xc2vp4fg456-6 -lang vhdl -toplevel no -ti uc_4i_4d -st
+xst system.mhs 
+
+Parse system.mhs ...
+
+Read MPD definitions ...
+
+Overriding IP level properties ...
+bram_block (ISOCM_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:31 - overriding c_family value virtex2 to virtex2p
+bram_block (DSOCM_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:31 - overriding c_family value virtex2 to virtex2p
+
+Performing IP level DRCs on properties...
+
+Performing IP level DRCs on the complete IP ...
+Address Map for Processor ppc405_1
+
+Check platform configuration ...
+WARNING:MDT - ppc405 (ppc405_1) -
+   C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_
+   4d_1ppc_vhdl\system.mhs:15 - deprecated core!
+WARNING:MDT - dsbram_if_cntlr (dsbram_if_cntlr_1) -
+   C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_
+   4d_1ppc_vhdl\system.mhs:60 - deprecated core!
+WARNING:MDT - isbram_if_cntlr (isbram_if_cntlr_1) -
+   C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_
+   4d_1ppc_vhdl\system.mhs:72 - deprecated core!
+
+Check port drivers...
+
+Check platform address map ...
+
+Overriding system level properties ...
+bram_block (isocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:27 - overriding c_memsize value 2048 to 8192
+bram_block (isocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:28 - overriding c_port_dwidth value 32 to 64
+bram_block (isocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:30 - overriding c_num_we value 4 to 2
+bram_block (dsocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:27 - overriding c_memsize value 2048 to 8192
+
+Performing System level DRCs on the complete IP...
+
+Performing System level DRCs on properties...
+
+Modify defaults ...
+
+Define platform ...
+
+Creating stub ...
+
+Performing XLPP processing on licensed instances ...
+Completion time: 0.00 seconds
+
+Creating hardware output directories ...
+
+Managing hardware (BBD-specified) netlist files ...
+
+Managing cache ...
+
+Elaborating instances ...
+bram_block (isocm_bram) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\system.mhs:85 - elaborating IP
+bram_block (dsocm_bram) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\system.mhs:111 - elaborating IP
+
+Writing HDL for elaborated instances ...
+
+Inserting wrapper level ...
+Completion time: 2.00 seconds
+
+Constructing platform-level signal connectivity ...
+Completion time: 2.00 seconds
+
+Writing (top-level) BMM ...
+Writing BMM -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\implementation\system.bmm
+
+Writing (top-level and wrappers) HDL ...
+
+Generating synthesis project file ...
+
+Running XST synthesis ...
+INFO:MDT - The following instances are synthesized with XST. The MPD option
+   IMP_NETLIST=TRUE indicates that a NGC file is to be produced using XST
+   synthesis. IMP_NETLIST=FALSE (default) instances are not synthesized. A batch
+   file, synthesis.sh, has been created that allows you to synthesize those
+   instances in your specified synthesis tool of choice.
+ppc405_1_wrapper (ppc405_1) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\system.mhs:15 - Running XST synthesis
+dsbram_if_cntlr_1_wrapper (dsbram_if_cntlr_1) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\system.mhs:60 - Running XST synthesis
+isbram_if_cntlr_1_wrapper (isbram_if_cntlr_1) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\system.mhs:72 - Running XST synthesis
+isocm_bram_wrapper (isocm_bram) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\system.mhs:85 - Running XST synthesis
+proc_sys_reset_1_wrapper (proc_sys_reset_1) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\system.mhs:92 - Running XST synthesis
+dsocm_bram_wrapper (dsocm_bram) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\system.mhs:111 - Running XST synthesis
+uc_gpio_wrapper (uc_gpio) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\system.mhs:118 - Running XST synthesis
+jtagppc_cntlr_0_wrapper (jtagppc_cntlr_0) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\system.mhs:128 - Running XST synthesis
+
+Running NGCBUILD ...
+
+Rebuilding cache ...
+
+Writing (stub) BMM ...
+Writing BMM -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\implementation\system_stub.bmm
+
+Writing (stub) HDL ...
+Total run time: 89.00 seconds
+Running synthesis...
+bash -c "cd synthesis; ./synthesis.sh; cd .."
+Release 6.2i - xst G.28
+Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+--> 
+
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Compilation
+  3) HDL Analysis
+  4) HDL Synthesis
+  5) Advanced HDL Synthesis
+     5.1) HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Final Report
+     7.1) Device utilization summary
+     7.2) TIMING REPORT
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input Format                       : VHDL
+Input File Name                    : C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_1ppc_vhdl\synthesis\system_xst.prj
+
+---- Target Parameters
+Target Device                      : xc2vp4fg456-6
+Output File Name                   : C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_1ppc_vhdl\implementation\system.ngc
+
+---- Source Options
+Top Module Name                    : system
+
+---- Target Options
+Add IO Buffers                     : NO
+
+---- General Options
+Optimization Effort                : 2
+Optimization Goal                  : speed
+RTL Output                         : YES
+Hierarchy Separator                : /
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+Compiling vhdl file C:/UltraController_Workshop_Original/FAE_CD/UltraController_Lab1_EDK62/UC_4i_4d_1ppc_vhdl/hdl/system.vhd in Library work.
+Entity <system> (Architecture <STRUCTURE>) compiled.
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+Analyzing Entity <system> (Architecture <STRUCTURE>).
+Entity <system> analyzed. Unit <system> generated.
+
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <system>.
+    Related source file is C:/UltraController_Workshop_Original/FAE_CD/UltraController_Lab1_EDK62/UC_4i_4d_1ppc_vhdl/hdl/system.vhd.
+Unit <system> synthesized.
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Advanced RAM inference ...
+Advanced multiplier inference ...
+Dynamic shift register inference ...
+
+=========================================================================
+HDL Synthesis Report
+
+Found no macro
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+
+Optimizing unit <system> ...
+Loading device for application Xst from file '2vp4.nph' in environment C:/Xilinx_62.
+
+Mapping all equations...
+Building and optimizing final netlist ...
+
+=========================================================================
+*                            Final Report                               *
+=========================================================================
+Final Results
+RTL Top Level Output File Name     : C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_1ppc_vhdl\implementation\system.ngr
+Top Level Output File Name         : C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_1ppc_vhdl\implementation\system.ngc
+Output Format                      : ngc
+Optimization Goal                  : speed
+Keep Hierarchy                     : no
+
+Design Statistics
+# IOs                              : 66
+
+Cell Usage :
+# BELS                             : 2
+#      GND                         : 1
+#      VCC                         : 1
+# Others                           : 8
+#      dsbram_if_cntlr_1_wrapper   : 1
+#      dsocm_bram_wrapper          : 1
+#      isbram_if_cntlr_1_wrapper   : 1
+#      isocm_bram_wrapper          : 1
+#      jtagppc_cntlr_0_wrapper     : 1
+#      ppc405_1_wrapper            : 1
+#      proc_sys_reset_1_wrapper    : 1
+#      uc_gpio_wrapper             : 1
+=========================================================================
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 2vp4fg456-6 
+
+=========================================================================
+TIMING REPORT
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+No clock signals found in this design
+
+Timing Summary:
+---------------
+Speed Grade: -6
+
+   Minimum period: No path found
+   Minimum input arrival time before clock: No path found
+   Maximum output required time after clock: No path found
+   Maximum combinational path delay: 0.000ns
+
+Timing Detail:
+--------------
+All values displayed in nanoseconds (ns)
+
+-------------------------------------------------------------------------
+Timing constraint: Default path analysis
+Delay:               0.000ns (Levels of Logic = 0)
+  Source:            uc_gpio:UC_GPIO_Dout_A<0> (PAD)
+  Destination:       gpio_out<0> (PAD)
+
+  Data Path: uc_gpio:UC_GPIO_Dout_A<0> to gpio_out<0>
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+    uc_gpio_wrapper:UC_GPIO_Dout_A<0>    0   0.000   0.000  uc_gpio (gpio_out<0>)
+    ----------------------------------------
+    Total                      0.000ns (0.000ns logic, 0.000ns route)
+
+=========================================================================
+CPU : 19.02 / 19.75 s | Elapsed : 19.00 / 19.00 s
+ 
+--> 
+
+Total memory usage is 87696 kilobytes
+Done.
+Command bash -c "cd /xygdrive/c/UltraController_Workshop_Original/FAE_CD/UltraController_Lab1_EDK62/UC_4i_4d_1ppc_vhdl/; make -f system.make clean; exit;" Started...
+rm -f implementation/system.ngc
+rm -f implementation/system.bit
+rm -f implementation/system.ncd
+rm -f implementation/system_bd.bmm 
+rm -rf implementation synthesis xst hdl
+rm -rf xst.srp system.srp
+rm -rf ppc405_1/lib/
+rm -f ppc405_1/code/executable.elf 
+rm -rf simulation/structural
+rm -f _impact.cmd
+Done.
+Xilinx Platform Studio (XPS)
+Xilinx EDK 6.2 Build EDK_Gm.11
+
+Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+
+Command bash -c "cd /xygdrive/c/UltraController_Workshop_Original/FAE_CD/UltraController_Lab1_EDK62/UC_4i_4d_1ppc_vhdl/; make -f system.make program; exit;" Started...
+*********************************************
+Creating software libraries...
+*********************************************
+libgen -mhs system.mhs -p virtex2p  system.mss
+libgen
+Xilinx EDK 6.2 Build EDK_Gm.11
+Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+
+Command Line: libgen -mhs system.mhs -p virtex2p system.mss 
+
+Output Directory (-od)		:
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\
+Part (-p)			: virtex2p
+
+Software Specification file	: system.mss
+
+Overriding IP level properties ...
+bram_block (ISOCM_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:32 - overriding c_family value virtex2 to virtex2p
+bram_block (DSOCM_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:32 - overriding c_family value virtex2 to virtex2p
+
+Performing IP level DRCs on properties...
+
+Performing IP level DRCs on the complete IP ...
+Address Map for Processor ppc405_1
+
+Check platform configuration ...
+WARNING:MDT - ppc405 (ppc405_1) -
+   C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_
+   4d_1ppc_vhdl\system.mhs:15 - deprecated core!
+WARNING:MDT - dsbram_if_cntlr (dsbram_if_cntlr_1) -
+   C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_
+   4d_1ppc_vhdl\system.mhs:60 - deprecated core!
+WARNING:MDT - isbram_if_cntlr (isbram_if_cntlr_1) -
+   C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_
+   4d_1ppc_vhdl\system.mhs:72 - deprecated core!
+WARNING:MDT - jtagppc_cntlr (jtagppc_cntlr_0) -
+   C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_
+   4d_1ppc_vhdl\system.mhs:128 - deprecated core!
+
+Check port drivers...
+
+Check platform address map ...
+
+Overriding system level properties ...
+bram_block (isocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:28 - overriding c_memsize value 2048 to 8192
+bram_block (isocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:29 - overriding c_port_dwidth value 32 to 64
+bram_block (isocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:31 - overriding c_num_we value 4 to 2
+bram_block (dsocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:28 - overriding c_memsize value 2048 to 8192
+
+Performing System level DRCs on the complete IP...
+
+Performing System level DRCs on properties...
+INFO:MDT - List of peripherals addressable from processor instance ppc405_1 : 
+  - dsbram_if_cntlr_1
+WARNING:MDT -
+   C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_
+   4d_1ppc_vhdl\system.mhs:60 - No Driver Found for instance dsbram_if_cntlr_1.
+   To avoid seeing this warning assign approriate driver or driver "generic
+   1.00.a " to instance dsbram_if_cntlr_1
+
+  - isbram_if_cntlr_1
+WARNING:MDT -
+   C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_
+   4d_1ppc_vhdl\system.mhs:72 - No Driver Found for instance isbram_if_cntlr_1.
+   To avoid seeing this warning assign approriate driver or driver "generic
+   1.00.a " to instance isbram_if_cntlr_1
+
+Building Directory Structure for ppc405_1
+
+Generating platform libraries and device drivers ...
+
+Running CopyFiles ...
+
+Copying files for os standalone_v1_00_a from
+C:\EDK_62\sw\lib\bsp\standalone_v1_00_a\src\ to
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\ppc405_1\libsrc\standalone_v1_00_a\ ...
+
+Copying files for driver cpu_ppc405_v1_00_a from
+C:\EDK_62\sw\XilinxProcessorIPLib\drivers\cpu_ppc405_v1_00_a\src\ to
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\ppc405_1\libsrc\cpu_ppc405_v1_00_a\ ...
+
+Running DRCs for OSes, Drivers and Libraries ... 
+
+Running generate for OS'es, Drivers and Libraries ... 
+
+Running post_generate for OS'es, Drivers and Libraries ... 
+
+Running make for Drivers and Libraries ... 
+
+Configuring make for target include using:
+
+make -s include "COMPILER=powerpc-eabi-gcc" "ARCHIVER=powerpc-eabi-ar"
+"COMPILER_FLAGS= -O2 -c" "EXTRA_COMPILER_FLAGS=-g" 
+
+Configuring make for target libs using:
+
+make -s libs "COMPILER=powerpc-eabi-gcc" "ARCHIVER=powerpc-eabi-ar"
+"COMPILER_FLAGS= -O2 -c" "EXTRA_COMPILER_FLAGS=-g" 
+Compiling common
+Compiling bsp
+Compiling cpu_ppc405
+
+Libraries generated in
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\ppc405_1\lib\ directory
+
+Running execs_generate for OS'es, Drivers and Libraries ... 
+
+LibGen Done. 
+powerpc-eabi-gcc -O0 sw/gpio.c sw/lcd.c C:/UltraController_Workshop_Original/FAE_CD/UltraController_Lab1_EDK62/time_of_day.c  -o ppc405_1/code/executable.elf \
+ -Wl,-defsym -Wl,_START_ADDR=0xFFFFE000 -Wl,-defsym -Wl,_STACK_SIZE=1024 -Wl,-defsym -Wl,_HEAP_SIZE=4   -Wl,-print-map  -Wl,-T -Wl,sw/linker_script  -g    -I./ppc405_1/include/  -L./ppc405_1/lib/  \
+  
+Archive member included       because of file (symbol)
+
+./ppc405_1/lib//libxil.a(crt0.o)
+                              ./ppc405_1/lib//boot.o (_start)
+./ppc405_1/lib//libxil.a(eabi.o)
+                              /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccuHu9by.o (__eabi)
+./ppc405_1/lib//libxil.a(sleep.o)
+                              /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cc1AEHhm.o (usleep)
+./ppc405_1/lib//libxil.a(xtime_l.o)
+                              ./ppc405_1/lib//libxil.a(sleep.o) (XTime_GetTime)
+/xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(exit.o)
+                              ./ppc405_1/lib//libxil.a(crt0.o) (exit)
+/xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(impure.o)
+                              /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(exit.o) (_impure_ptr)
+/xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strcpy.o)
+                              /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccuHu9by.o (strcpy)
+/xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strlen.o)
+                              /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cc1AEHhm.o (strlen)
+
+Allocating common symbols
+Common symbol       size              file
+
+time_hours          0x4               /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccuHu9by.o
+line1               0x10              /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccuHu9by.o
+line2               0x10              /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccuHu9by.o
+am_pm_index         0x4               /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccuHu9by.o
+time_seconds        0x4               /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccuHu9by.o
+time_minutes        0x4               /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccuHu9by.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+isocm            0xffffe000         0x00001ffc
+bootm            0xfffffffc         0x00000004
+io_reg_mem       0xfe000000         0x00000008
+dsocm            0xfe000008         0x00001ff8
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD ./ppc405_1/lib//boot.o
+LOAD /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccULnobg.o
+LOAD /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cc1AEHhm.o
+LOAD /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccuHu9by.o
+                0xffffe000                _START_ADDR=0xffffe000
+                0x00000400                _STACK_SIZE=0x400
+                0x00000004                _HEAP_SIZE=0x4
+                0x00000400                _STACK_SIZE=DEFINED(_STACK_SIZE)?_STACK_SIZE:0x400
+                0x00000004                _HEAP_SIZE=DEFINED(_HEAP_SIZE)?_HEAP_SIZE:0x400
+                0x00002000                _IOCM_SIZE=0x2000
+                0x00002000                _DOCM_SIZE=0x2000
+                0x00000008                _IO_REG_SIZE=0x8
+START GROUP
+LOAD ./ppc405_1/lib//libxil.a
+LOAD /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a
+END GROUP
+
+.text           0xffffe000      0xee8
+ *(.text)
+ .text          0xffffe000      0x130 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccULnobg.o
+                0xffffe054                GPIO_writeSound
+                0xffffe000                GPIO_writeLED
+                0xffffe0f0                GPIO_readSwitch
+                0xffffe0a4                GPIO_writeLCD
+ .text          0xffffe130      0x2b0 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cc1AEHhm.o
+                0xffffe130                lcd_out
+                0xffffe198                LCD_Init
+                0xffffe258                LCD_Write
+ .text          0xffffe3e0      0x5dc /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccuHu9by.o
+                0xffffe3e0                timer_update
+
+                0xffffe824                main
+ .text          0xffffe9bc       0x84 ./ppc405_1/lib//libxil.a(crt0.o)
+                0xffffe9bc                _start
+                0xffffea3c                _exit
+ .text          0xffffea40       0x14 ./ppc405_1/lib//libxil.a(eabi.o)
+                0xffffea40                __eabi
+ .text          0xffffea54      0x128 ./ppc405_1/lib//libxil.a(sleep.o)
+                0xffffea58                usleep
+                0xffffeae8                sleep
+                0xffffea54                nanosleep
+ .text          0xffffeb7c      0x1d0 ./ppc405_1/lib//libxil.a(xtime_l.o)
+                0xffffed04                XTime_WDTEnableNextWatchdog
+                0xffffecf0                XTime_WDTResetControl
+                0xffffec40                XTime_FITEnableInterrupt
+                0xffffec60                XTime_FITClearInterrupt
+                0xffffebfc                XTime_PITEnableAutoReload
+                0xffffec1c                XTime_PITClearInterrupt
+                0xffffebdc                XTime_PITEnableInterrupt
+                0xffffec98                XTime_WDTEnableInterrupt
+                0xffffeca8                XTime_WDTDisableInterrupt
+                0xffffec50                XTime_FITDisableInterrupt
+                0xffffebcc                XTime_TSRClearStatusBits
+                0xffffec84                XTime_FITSetPeriod
+                0xffffeb7c                XTime_SetTime
+                0xffffebd4                XTime_PITSetInterval
+                0xffffecdc                XTime_WDTSetPeriod
+                0xffffebec                XTime_PITDisableInterrupt
+                0xffffed28                XTime_WDTClearResetStatus
+                0xffffec0c                XTime_PITDisableAutoReload
+                0xffffecb8                XTime_WDTClearInterrupt
+                0xffffeb94                XTime_GetTime
+ .text          0xffffed4c       0xac /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(exit.o)
+                0xffffed50                exit
+ .text          0xffffedf8       0x84 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strcpy.o)
+                0xffffedf8                strcpy
+ .text          0xffffee7c       0x6c /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strlen.o)
+                0xffffee7c                strlen
+
+.io_reg         0xfe000000        0x8
+ *(.io_reg)
+ .io_reg        0xfe000000        0x8 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccULnobg.o
+                0xfe000000                OUT_PORT
+                0xfe000004                IN_PORT
+
+.data           0xfe000008      0x38c
+ *(.data)
+ .data          0xfe000008        0xc /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccuHu9by.o
+ *fill*         0xfe000014        0x4
+ .data          0xfe000018      0x2f8 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(impure.o)
+ *(.got2)
+ .got2          0xfe000310       0x14 ./ppc405_1/lib//libxil.a(crt0.o)
+ .got2          0xfe000324        0x8 ./ppc405_1/lib//libxil.a(eabi.o)
+ .got2          0xfe00032c        0x4 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(exit.o)
+ *(.rodata)
+ .rodata        0xfe000330       0x50 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccuHu9by.o
+ *(.fixup)
+ .fixup         0xfe000380       0x14 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(impure.o)
+
+.sdata          0xfe000394        0x8
+ *(.sdata)
+ .sdata         0xfe000394        0x4 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccuHu9by.o
+ .sdata         0xfe000398        0x4 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(impure.o)
+                0xfe000398             
+   _impure_ptr
+
+.sbss           0xfe00039c       0x10
+                0xfe00039c                .=ALIGN(0x4)
+ *(.sbss)
+ .sbss          0xfe00039c       0x10 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccuHu9by.o
+                                  0x0 (size before relaxing)
+                0xfe00039c                time_hours
+                0xfe0003a0                am_pm_index
+                0xfe0003a4                time_seconds
+                0xfe0003a8                time_minutes
+                0xfe0003ac                .=ALIGN(0x4)
+                0xfe00039c                __sbss_start=ADDR(.sbss)
+                0xfe0003ac                __sbss_end=(ADDR(.sbss)+SIZEOF(.sbss))
+
+.sdata2         0xfe0003ac        0x0
+ *(.sdata2)
+
+.bss            0xfe0003ac      0x434
+                0xfe0003ac                .=ALIGN(0x4)
+ *(.bss)
+ *(COMMON)
+ COMMON         0xfe0003ac       0x20 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccuHu9by.o
+                                  0x0 (size before relaxing)
+                0xfe0003ac                line1
+                0xfe0003bc                line2
+                0xfe0003cc                .=ALIGN(0x4)
+                0xfe0003cc                __bss_end=.
+ *fill*         0xfe0003cc      0x400
+                0xfe000bcc                .=(.+_STACK_SIZE)
+ *fill*         0xfe0007cc        0x4
+                0xfe0007d0                .=ALIGN(0x10)
+                0xfe0007d0                __stack=.
+                0xfe0007d0                _heap_start=.
+ *fill*         0xfe0007d0        0x4
+                0xfe0007d8                .=(.+_HEAP_SIZE)
+ *fill*         0xfe0007d4        0xc
+                0xfe0007e0                .=ALIGN(0x10)
+                0xfe0007e0                _heap_end=.
+                0xfe0003ac                __bss_start=ADDR(.bss)
+
+.boot0          0xffffeee8       0x10
+ *(.boot0)
+ .boot0         0xffffeee8       0x10 ./ppc405_1/lib//boot.o
+                0xffffeee8                _boot0
+                0xffffeef8                _end=.
+
+.boot           0xfffffffc        0x4
+ *(.boot)
+ .boot          0xfffffffc        0x4 ./ppc405_1/lib//boot.o
+                0xfffffffc                _boot
+LOAD /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/libgcc.a
+START GROUP
+LOAD ./ppc405_1/lib//libxil.a
+LOAD /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a
+LOAD /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libm.a
+END GROUP
+LOAD /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/libgcc.a
+OUTPUT(ppc405_1/code/executable.elf elf32-powerpc)
+
+.stab           0x00000000     0x29ac
+ .stab          0x00000000      0x438 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccULnobg.o
+ .stab          0x00000438      0x354 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cc1AEHhm.o
+                                0x360 (size before relaxing)
+ .stab          0x0000078c      0x744 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccuHu9by.o
+                                0x804 (size before relaxing)
+ .stab          0x00000ed0      0x30c ./ppc405_1/lib//libxil.a(sleep.o)
+                                0x318 (size before relaxing)
+ .stab          0x000011dc      0xab0 ./ppc405_1/lib//libxil.a(xtime_l.o)
+                                0xad4 (size before relaxing)
+ .stab          0x00001c8c      0x5a0 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(exit.o)
+                                0x5c4 (size before relaxing)
+ .stab          0x0000222c      0x210 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(impure.o)
+                                0x468 (size before relaxing)
+ .stab          0x0000243c      0x2f4 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strcpy.o)
+                                0x564 (size before relaxing
+)
+ .stab          0x00002730      0x27c /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strlen.o)
+                                0x504 (size before relaxing)
+
+.stabstr        0x00000000     0x24d4
+ .stabstr       0x00000000     0x24d4 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccULnobg.o
+                                  0x0 (size before relaxing)
+
+.comment        0x00000000      0x1d4
+ .comment       0x00000000       0x34 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccULnobg.o
+ .comment       0x00000034       0x34 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/cc1AEHhm.o
+ .comment       0x00000068       0x34 /xygdrive/c/DOCUME~1/npoureh/LOCALS~1/Temp/ccuHu9by.o
+ .comment       0x0000009c       0x34 ./ppc405_1/lib//libxil.a(sleep.o)
+ .comment       0x000000d0       0x34 ./ppc405_1/lib//libxil.a(xtime_l.o)
+ .comment       0x00000104       0x34 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(exit.o)
+ .comment       0x00000138       0x34 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(impure.o)
+ .comment       0x0000016c       0x34 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strcpy.o)
+ .comment       0x000001a0       0x34 /xygdrive/c/EDK_62/gnu/powerpc-eabi/nt/bin/../lib/gcc-lib/powerpc-eabi/2.95.3-4/../../../../powerpc-eabi/lib/libc.a(strlen.o)
+powerpc-eabi-size ppc405_1/code/executable.elf 
+   text	   data	    bss	    dec	    hex	filename
+   3836	    924	   1092	   5852	   16dc	ppc405_1/code/executable.elf
+Done.
+Command bash -c "cd /xygdrive/c/UltraController_Workshop_Original/FAE_CD/UltraController_Lab1_EDK62/UC_4i_4d_1ppc_vhdl/; make -f system.make netlist; exit;" Started...
+****************************************************
+Creating system netlist for hardware specification..
+****************************************************
+platgen -p xc2vp4fg456-6 -lang vhdl  -toplevel no -ti uc_4i_4d -st xst system.mhs
+
+Release Xilinx EDK 6.2 - platgen EDK_Gm.11
+Copyright (c) 1995-2003 Xilinx, Inc.  All rights reserved.
+
+Command Line: platgen -p xc2vp4fg456-6 -lang vhdl -toplevel no -ti uc_4i_4d -st
+xst system.mhs 
+
+Parse system.mhs ...
+
+Read MPD definitions ...
+
+Overriding IP level properties ...
+bram_block (ISOCM_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:32 - overriding c_family value virtex2 to virtex2p
+bram_block (DSOCM_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:32 - overriding c_family value virtex2 to virtex2p
+
+Performing IP level DRCs on properties...
+
+Performing IP level DRCs on the complete IP ...
+Address Map for Processor ppc405_1
+
+Check platform configuration ...
+WARNING:MDT - ppc405 (ppc405_1) -
+   C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_
+   4d_1ppc_vhdl\system.mhs:15 - deprecated core!
+WARNING:MDT - dsbram_if_cntlr (dsbram_if_cntlr_1) -
+   C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_
+   4d_1ppc_vhdl\system.mhs:60 - deprecated core!
+WARNING:MDT - isbram_if_cntlr (isbram_if_cntlr_1) -
+   C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_
+   4d_1ppc_vhdl\system.mhs:72 - deprecated core!
+WARNING:MDT - jtagppc_cntlr (jtagppc_cntlr_0) -
+   C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_
+   4d_1ppc_vhdl\system.mhs:128 - deprecated core!
+
+Check port drivers...
+
+Check platform address map ...
+
+Overriding system level properties ...
+bram_block (isocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:28 - overriding c_memsize value 2048 to 8192
+bram_block (isocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:29 - overriding c_port_dwidth value 32 to 64
+bram_block (isocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:31 - overriding c_num_we value 4 to 2
+bram_block (dsocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:28 - overriding c_memsize value 2048 to 8192
+
+Performing System level DRCs on the complete IP...
+
+Performing System level DRCs on properties...
+
+Modify defaults ...
+
+Define platform ...
+
+Creating stub ...
+
+Performing XLPP processing on licensed instances ...
+Completion time: 0.00 seconds
+
+Creating hardware output directories ...
+
+Managing hardware (BBD-specified) netlist files ...
+
+Managing cache ...
+
+Elaborating instances ...
+bram_block (isocm_bram) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\system.mhs:85 - elaborating IP
+bram_block (dsocm_bram) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\system.mhs:111 - elaborating IP
+
+Writing HDL for elaborated instances ...
+
+Inserting wrapper level ...
+Completion time: 3.00 seconds
+
+Constructing platform-level signal connectivity ...
+Completion time: 2.00 seconds
+
+Writing (top-level) BMM ...
+Writing BMM -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\implementation\system.bmm
+
+Writing (top-level and wrappers) HDL ...
+
+Generating synthesis project file ...
+
+Running XST synthesis ...
+INFO:MDT - The following instances are synthesized with XST. The MPD option
+   IMP_NETLIST=TRUE indicates that a NGC file is to be produced using XST
+   synthesis. IMP_NETLIST=FALSE (default) instances are not synthesized. A batch
+   file, synthesis.sh, has been created that allows you to synthesize those
+   instances in your specified synthesis tool of choice.
+ppc405_1_wrapper (ppc405_1) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\system.mhs:15 - Running XST synthesis
+dsbram_if_cntlr_1_wrapper (dsbram_if_cntlr_1) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\system.mhs:60 - Running XST synthesis
+isbram_if_cntlr_1_wrapper (isbram_if_cntlr_1) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\system.mhs:72 - Running XST synthesis
+isocm_bram_wrapper (isocm_bram) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\system.mhs:85 - Running XST synthesis
+proc_sys_reset_1_wrapper (proc_sys_reset_1) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\system.mhs:92 - Running XST synthesis
+dsocm_bram_wrapper (dsocm_bram) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\system.mhs:111 - Running XST synthesis
+uc_gpio_wrapper (uc_gpio) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\system.mhs:118 - Running XST synthesis
+jtagppc_cntlr_0_wrapper (jtagppc_cntlr_0) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\system.mhs:128 - Running XST synthesis
+
+Running NGCBUILD ...
+
+Rebuilding cache ...
+
+Writing (stub) BMM ...
+Writing BMM -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\implementation\system_stub.bmm
+
+Writing (stub) HDL ...
+Total run time: 91.00 seconds
+Running synthesis...
+bash -c "cd synthesis; ./synthesis.sh; cd .."
+Release 6.2i - xst G.28
+Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+--> 
+
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Compilation
+  3) HDL Analysis
+  4) HDL Synthesis
+  5) Advanced HDL Synthesis
+     5.1) HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Final Report
+     7.1) Device utilization summary
+     7.2) TIMING REPORT
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input Format                       : VHDL
+Input File Name                    : C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_1ppc_vhdl\synthesis\system_xst.prj
+
+---- Target Parameters
+Target Device                      : xc2vp4fg456-6
+Output File Name                   : C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_1ppc_vhdl\implementation\system.ngc
+
+---- Source Options
+Top Module Name                    : system
+
+---- Target Options
+Add IO Buffers                     : NO
+
+---- General Options
+Optimization Effort                : 2
+Optimization Goal                  : speed
+RTL Output                         : YES
+Hierarchy Separator                : /
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+Compiling vhdl file C:/UltraController_Workshop_Original/FAE_CD/UltraController_Lab1_EDK62/UC_4i_4d_1ppc_vhdl/hdl/system.vhd in Library work.
+Entity <system> (Architecture <STRUCTURE>) compiled.
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+Analyzing Entity <system> (Architecture <STRUCTURE>).
+Entity <system> analyzed. Unit <system> generated.
+
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <system>.
+    Related source file is C:/UltraController_Workshop_Original/FAE_CD/UltraController_Lab1_EDK62/UC_4i_4d_1ppc_vhdl/hdl/system.vhd.
+Unit <system> synthesized.
+
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Advanced RAM inference ...
+Advanced multiplier inference ...
+Dynamic shift register inference ...
+
+=========================================================================
+HDL Synthesis Report
+
+Found no macro
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+
+Optimizing unit <system> ...
+Loading device for application Xst from file '2vp4.nph' in environment C:/Xilinx_62.
+
+Mapping all equations...
+Building and optimizing final netlist ...
+
+=========================================================================
+*                            Final Report                               *
+=========================================================================
+Final Results
+RTL Top Level Output File Name     : C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_1ppc_vhdl\implementation\system.ngr
+Top Level Output File Name         : C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_1ppc_vhdl\implementation\system.ngc
+Output Format                      : ngc
+Optimization Goal                  : speed
+Keep Hierarchy                     : no
+
+Design Statistics
+# IOs                              : 66
+
+Cell Usage :
+# BELS                             : 2
+#      GND                         : 1
+#      VCC                         : 1
+# Others                           : 8
+#      dsbram_if_cntlr_1_wrapper   : 1
+#      dsocm_bram_wrapper          : 1
+#      isbram_if_cntlr_1_wrapper   : 1
+#      isocm_bram_wrapper          : 1
+#      jtagppc_cntlr_0_wrapper     : 1
+#      ppc405_1_wrapper            : 1
+#      proc_sys_reset_1_wrapper    : 1
+#      uc_gpio_wrapper             : 1
+=========================================================================
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 2vp4fg456-6 
+
+
+
+=========================================================================
+TIMING REPORT
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+No clock signals found in this design
+
+Timing Summary:
+---------------
+Speed Grade: -6
+
+   Minimum period: No path found
+   Minimum input arrival time before clock: No path found
+   Maximum output required time after clock: No path found
+   Maximum combinational path delay: 0.000ns
+
+Timing Detail:
+--------------
+All values displayed in nanoseconds (ns)
+
+-------------------------------------------------------------------------
+Timing constraint: Default path analysis
+Delay:               0.000ns (Levels of Logic = 0)
+  Source:            uc_gpio:UC_GPIO_Dout_A<0> (PAD)
+  Destination:       gpio_out<0> (PAD)
+
+  Data Path: uc_gpio:UC_GPIO_Dout_A<0> to gpio_out<0>
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+    uc_gpio_wrapper:UC_GPIO_Dout_A<0>    0   0.000   0.000  uc_gpio (gpio_out<0>)
+    ----------------------------------------
+    Total                      0.000ns (0.000ns logic, 0.000ns route)
+
+=========================================================================
+CPU : 19.61 / 20.41 s | Elapsed : 20.00 / 21.00 s
+ 
+--> 
+
+Total memory usage is 87696 kilobytes
+Done.
+Project Opened.
+Command bash -c "cd /xygdrive/c/UltraController_Workshop_Original/FAE_CD/UltraController_Lab1_EDK62/UC_4i_4d_1ppc_vhdl/; make -f system.make clean; exit;" Started...
+rm -f implementation/system.ngc
+rm -f implementation/system.bit
+rm -f implementation/system.ncd
+rm -f implementation/system_bd.bmm 
+rm -rf implementation synthesis xst hdl
+rm -rf xst.srp system.srp
+rm -rf ppc405_1/lib/
+rm -f ppc405_1/code/executable.elf 
+rm -rf simulation/structural
+rm -f _impact.cmd
+Done.

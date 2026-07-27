@@ -1,0 +1,2559 @@
+Release 7.1.01i Map H.40
+Xilinx Mapping Report File for Design 'system'
+
+Design Information
+------------------
+Command Line   : map -o system_map.ncd -pr b system.ngd system.pcf 
+Target Device  : xc4vfx12
+Target Package : ff668
+Target Speed   : -10
+Mapper Version : virtex4 -- $Revision: 1.26.6.4 $
+Mapped Date    : Fri Jun 03 12:05:15 2005
+
+Design Summary
+--------------
+Number of errors:      0
+Number of warnings:    3
+Logic Utilization:
+  Number of Slice Flip Flops:         838 out of  10,944    7%
+  Number of 4 input LUTs:             900 out of  10,944    8%
+Logic Distribution:
+  Number of occupied Slices:                          873 out of   5,472   15%
+    Number of Slices containing only related logic:     873 out of     873  100%
+    Number of Slices containing unrelated logic:          0 out of     873    0%
+      *See NOTES below for an explanation of the effects of unrelated logic
+Total Number 4 input LUTs:          1,149 out of  10,944   10%
+  Number used as logic:                900
+  Number used as a route-thru:          23
+  Number used for Dual Port RAMs:      196
+    (Two LUTs used per Dual Port RAM)
+  Number used as Shift registers:       30
+  Number of bonded IOBs:               12 out of     320    3%
+  Number of BUFG/BUFGCTRLs:             1 out of      32    3%
+    Number used as BUFGs:                1
+    Number used as BUFGCTRLs:            0
+  Number of FIFO16/RAMB16s:             8 out of      36   22%
+    Number used as FIFO16s:              0
+    Number used as RAMB16s:              8
+  Number of PPC405_ADVs:                1 out of       1  100%
+  Number of JTAGPPCs:                   1 out of       1  100%
+
+Total equivalent gate count for design:  27,030
+Additional JTAG gate count for IOBs:  576
+Peak Memory Usage:  183 MB
+
+NOTES:
+
+   Related logic is defined as being logic that shares connectivity - e.g. two
+   LUTs are "related" if they share common inputs.  When assembling slices,
+   Map gives priority to combine logic that is related.  Doing so results in
+   the best timing performance.
+
+   Unrelated logic shares no connectivity.  Map will only begin packing
+   unrelated logic into a slice once 99% of the slices are occupied through
+   related logic packing.
+
+   Note that once logic distribution reaches the 99% level through related
+   logic packing, this does not mean the device is completely utilized.
+   Unrelated logic packing will then begin, continuing until all usable LUTs
+   and FFs are occupied.  Depending on your timing budget, increased levels of
+   unrelated logic packing may adversely affect the overall timing performance
+   of your design.
+
+Table of Contents
+-----------------
+Section 1 - Errors
+Section 2 - Warnings
+Section 3 - Informational
+Section 4 - Removed Logic Summary
+Section 5 - Removed Logic
+Section 6 - IOB Properties
+Section 7 - RPMs
+Section 8 - Guide Report
+Section 9 - Area Group Summary
+Section 10 - Modular Design Summary
+Section 11 - Timing Report
+Section 12 - Configuration String Information
+Section 13 - Additional Device Resource Counts
+
+Section 1 - Errors
+------------------
+
+Section 2 - Warnings
+--------------------
+WARNING:LIT:243 - Logical network myplb_PLB_pendReq has no load.
+WARNING:LIT:374 - The above warning message base_net_load_rule is repeated 658
+   more times for the following (max. 5 shown):
+   myopb_M_seqAddr,
+   myplb_PLB_wrPrim,
+   myplb_PLB_ordered,
+   myplb_PLB_lockErr,
+   myplb_PLB_rdPrim
+   To see the details of these warning messages, please use the -detail switch.
+WARNING:PhysDesignRules:812 - Dangling pin <TDOTSPPC> on
+   block:<jtagppc_0/jtagppc_0/JTAGPPC_i/jtagppc_0/jtagppc_0/JTAGPPC_i>:<JTAGPPC_
+   JTAGPPC>.
+
+Section 3 - Informational
+-------------------------
+INFO:MapLib:562 - No environment variables are currently set.
+INFO:MapLib:159 - Net Timing constraints on signal sys_clk are pushed forward
+   through input buffer.
+INFO:LIT:244 - All of the single ended outputs in this design are using slew
+   rate limited output drivers. The delay on speed critical single ended outputs
+   can be dramatically reduced by designating them as fast outputs in the
+   schematic.
+
+Section 4 - Removed Logic Summary
+---------------------------------
+ 402 block(s) removed
+ 141 block(s) optimized away
+ 917 signal(s) removed
+
+Section 5 - Removed Logic
+-------------------------
+
+The trimmed logic report below shows the logic removed from your design due to
+sourceless or loadless signals, and VCC or ground connections.  If the removal
+of a signal or symbol results in the subsequent removal of an additional signal
+or symbol, the message explaining that second removal will be indented.  This
+indentation will be repeated as a chain of related logic is removed.
+
+To quickly locate the original cause for the removal of a chain of logic, look
+above the place where that logic is listed in the trimming report, then locate
+the lines that are least indented (begin at the leftmost edge).
+
+The signal "myplb_PLB_pendReq" is loadless and has been removed.
+ Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_REQ/I_MASTERREQ_MUX3"
+(MUX) removed.
+  The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_REQ/req_mux<2>" is
+loadless and has been removed.
+   Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_REQ/I_MASTERREQ_MUX2"
+(MUX) removed.
+    The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_REQ/req_mux<1>" is
+loadless and has been removed.
+     Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_REQ/I_REQ_MUX1" (MUX)
+removed.
+      The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_REQ/_n0000" is
+loadless and has been removed.
+       Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_REQ/I_REQ_MUX0" (MUX)
+removed.
+        The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_REQ/arbSecWrInProgReg
+_n" is loadless and has been removed.
+         Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_REQ/arbSecWrInProgReg
+_n1_INV_0" (BUF) removed.
+      The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_REQ/arbSecRdInProgReg
+_n" is loadless and has been removed.
+       Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_REQ/arbSecRdInProgReg
+_n1_INV_0" (BUF) removed.
+    The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_REQ/_n0010" is
+loadless and has been removed.
+     Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_REQ/_n00101_INV_0"
+(BUF) removed.
+  The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_REQ/m_request_n<1>"
+is loadless and has been removed.
+   Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_REQ/_n00121_INV_0"
+(BUF) removed.
+The signal "myopb_M_seqAddr" is loadless and has been removed.
+ Loadless block "myplb2opb/myplb2opb/XFER_IF_I/RAM_FF_I70" (SFF) removed.
+  The signal "myplb2opb/myplb2opb/XFER_IF_I/dout<70>" is loadless and has been
+removed.
+The signal "myplb_PLB_wrPrim" is loadless and has been removed.
+ Loadless block "myplb/myplb/I_PLB_ARBITER_LOGIC/PLB_wrPrim" (ROM) removed.
+  The signal "myplb/N497" is loadless and has been removed.
+   Loadless block "myplb/myplb/I_PLB_ARBITER_LOGIC/PLB_wrPrim_SW1" (ROM) removed.
+The signal "myplb_PLB_ordered" is loadless and has been removed.
+ Loadless block "myplb/myplb/I_PLB_ADDRPATH/I_PLBORDERED_MUX/_n00021" (ROM)
+removed.
+The signal "myplb_PLB_lockErr" is loadless and has been removed.
+ Loadless block "myplb/myplb/I_PLB_ADDRPATH/I_PLBLOCKERR_MUX/_n00021" (ROM)
+removed.
+The signal "myplb_PLB_rdPrim" is loadless and has been removed.
+ Loadless block "myplb/myplb/I_PLB_ARBITER_LOGIC/PLB_rdPrim1" (ROM) removed.
+  The signal "myplb/myplb/I_PLB_ARBITER_LOGIC/plb_rdprimreg_i" is loadless and has
+been removed.
+   Loadless block "myplb/myplb/I_PLB_ARBITER_LOGIC/plb_rdprimreg_i" (SFF) removed.
+The signal "myplb_PLB_compress" is loadless and has been removed.
+ Loadless block "myplb/myplb/I_PLB_ADDRPATH/I_PLBCMPRS_MUX/_n00021" (ROM)
+removed.
+  The signal "myplb_M_compress<0>" is loadless and has been removed.
+  The signal "myplb_M_compress<1>" is loadless and has been removed.
+The signal "myopb_M_busLock" is loadless and has been removed.
+ Loadless block "myplb2opb/myplb2opb/OPB_IF_I/BGO_busLock1" (ROM) removed.
+  The signal "myplb2opb/myplb2opb/OPB_IF_I/hold_buslock" is loadless and has been
+removed.
+   Loadless block "myplb2opb/myplb2opb/OPB_IF_I/hold_buslock" (SFF) removed.
+    The signal "myplb2opb/myplb2opb/OPB_IF_I/_n0006" is loadless and has been
+removed.
+     Loadless block "myplb2opb/myplb2opb/OPB_IF_I/_n00062" (ROM) removed.
+    The signal "myplb2opb/myplb2opb/OPB_IF_I/_n0007" is loadless and has been
+removed.
+     Loadless block "myplb2opb/myplb2opb/OPB_IF_I/_n00071" (ROM) removed.
+      The signal "myplb2opb/myplb2opb/XFER_IF_I/PLB_hold_buslock_d3" is loadless and
+has been removed.
+       Loadless block "myplb2opb/myplb2opb/XFER_IF_I/PLB_hold_buslock_d3" (FF) removed.
+        The signal "myplb2opb/myplb2opb/XFER_IF_I/PLB_hold_buslock_d2" is loadless and
+has been removed.
+         Loadless block "myplb2opb/myplb2opb/XFER_IF_I/PLB_hold_buslock_d2" (FF) removed.
+          The signal "myplb2opb/myplb2opb/XFER_IF_I/PLB_hold_buslock_d1" is loadless and
+has been removed.
+           Loadless block "myplb2opb/myplb2opb/XFER_IF_I/PLB_hold_buslock_d1" (FF) removed.
+            The signal "myplb2opb/myplb2opb/PLB_IF_I/PLB_hold_buslock" is loadless and has
+been removed.
+             Loadless block "myplb2opb/myplb2opb/PLB_IF_I/PLB_hold_buslock" (SFF) removed.
+  The signal "myplb2opb/myplb2opb/opb_xfer_rd_data<69>" is loadless and has been
+removed.
+   Loadless block "myplb2opb/myplb2opb/XFER_IF_I/RAM_FF_I69" (SFF) removed.
+    The signal "myplb2opb/myplb2opb/XFER_IF_I/dout<69>" is loadless and has been
+removed.
+  The signal "myplb2opb/myplb2opb/OPB_IF_I/timeout_last" is loadless and has been
+removed.
+   Loadless block "myplb2opb/myplb2opb/OPB_IF_I/timeout_last" (SFF) removed.
+    The signal "myplb2opb/N583" is loadless and has been removed.
+     Loadless block "myplb2opb/myplb2opb/OPB_IF_I/_n000211" (ROM) removed.
+The signal "myopb_M_ABus<25>" is loadless and has been removed.
+ Loadless block "myplb2opb/myplb2opb/XFER_IF_I/RAM_FF_I57" (SFF) removed.
+  The signal "myplb2opb/myplb2opb/XFER_IF_I/dout<57>" is loadless and has been
+removed.
+The signal "myopb_M_ABus<24>" is loadless and has been removed.
+ Loadless block "myplb2opb/myplb2opb/XFER_IF_I/RAM_FF_I56" (SFF) removed.
+  The signal "myplb2opb/myplb2opb/XFER_IF_I/dout<56>" is loadless and has been
+removed.
+The signal "myplb_PLB_SMBusy<1>" is loadless and has been removed.
+ Loadless block "myplb/myplb/I_PLB_SLAVE_ORS/MBUSY_OR/_n00021" (ROM) removed.
+The signal "myplb_PLB_SMBusy<0>" is loadless and has been removed.
+ Loadless block "myplb/myplb/I_PLB_SLAVE_ORS/MBUSY_OR/_n00051" (ROM) removed.
+The signal "myplb_PLB_SMErr<1>" is loadless and has been removed.
+ Loadless block "myplb/myplb/I_PLB_SLAVE_ORS/MERR_OR/_n00021" (ROM) removed.
+The signal "myplb_PLB_SMErr<0>" is loadless and has been removed.
+ Loadless block "myplb/myplb/I_PLB_SLAVE_ORS/MERR_OR/_n00051" (ROM) removed.
+The signal "myplb_PLB_MSSize<2>" is loadless and has been removed.
+ Loadless block "myplb/myplb/I_PLB_ARBITER_LOGIC/I_MUXEDSIGNALS/_n00461" (ROM)
+removed.
+The signal "myplb_PLB_MSSize<0>" is loadless and has been removed.
+ Loadless block "myplb/myplb/I_PLB_ARBITER_LOGIC/I_MUXEDSIGNALS/_n00381" (ROM)
+removed.
+The signal "myplb_PLB_MWrDAck<1>" is loadless and has been removed.
+ Loadless block "myplb/myplb/I_PLB_WR_DATAPATH/_n00041" (ROM) removed.
+The signal "myplb_PLB_MWrBTerm<1>" is loadless and has been removed.
+ Loadless block "myplb/myplb/I_PLB_ARBITER_LOGIC/I_MUXEDSIGNALS/_n00451" (ROM)
+removed.
+  The signal "myplb_Sl_wrBTerm<0>" is loadless and has been removed.
+   Loadless block "myplb2opb/myplb2opb/PLB_IF_I/BGO_wrBTerm1" (ROM) removed.
+    The signal "myplb2opb/myplb2opb/PLB_IF_I/wrBTerm_if_PAValid" is loadless and has
+been removed.
+     Loadless block "myplb2opb/myplb2opb/PLB_IF_I/wrBTerm_if_PAValid" (FF) removed.
+      The signal "myplb2opb/N684" is loadless and has been removed.
+       Loadless block "myplb2opb/myplb2opb/PLB_IF_I/wrBTerm_if_PAValid2/LUT2_L_BUF"
+(BUF) removed.
+        The signal "myplb2opb/myplb2opb/PLB_IF_I/wrBTerm_if_PAValid2/O" is loadless and
+has been removed.
+         Loadless block "myplb2opb/myplb2opb/PLB_IF_I/wrBTerm_if_PAValid2" (ROM) removed.
+          The signal "myplb2opb/myplb2opb/PLB_IF_I/wrBTerm_if_PAValid_rst" is loadless and
+has been removed.
+           Loadless block "myplb2opb/myplb2opb/PLB_IF_I/_n0121/LUT4_L_BUF" (BUF) removed.
+            The signal "myplb2opb/myplb2opb/PLB_IF_I/_n0121/O" is loadless and has been
+removed.
+             Loadless block "myplb2opb/myplb2opb/PLB_IF_I/_n0121" (ROM) removed.
+              The signal "myplb2opb/N390" is loadless and has been removed.
+               Loadless block "myplb2opb/myplb2opb/PLB_IF_I/_n0121_SW0" (ROM) removed.
+                The signal "myplb2opb/myplb2opb/PLB_IF_I/_n0158" is loadless and has been
+removed.
+                 Loadless block "myplb2opb/myplb2opb/PLB_IF_I/Neq_stagecy_rn_2" (MUX) removed.
+                  The signal "myplb2opb/myplb2opb/PLB_IF_I/Neq_stage_cyo2" is loadless and has
+been removed.
+                   Loadless block "myplb2opb/myplb2opb/PLB_IF_I/Neq_stagecy_rn_1" (MUX) removed.
+                    The signal "myplb2opb/myplb2opb/PLB_IF_I/Neq_stage_cyo1" is loadless and has
+been removed.
+                     Loadless block "myplb2opb/myplb2opb/PLB_IF_I/Neq_stagecy_rn_0" (MUX) removed.
+                      The signal "myplb2opb/myplb2opb/PLB_IF_I/Neq_stage_cyo" is loadless and has been
+removed.
+                       Loadless block "myplb2opb/myplb2opb/PLB_IF_I/Neq_stagecy" (MUX) removed.
+                        The signal "myplb2opb/myplb2opb/PLB_IF_I/N7" is loadless and has been removed.
+                         Loadless block "myplb2opb/myplb2opb/PLB_IF_I/Neq_stagelut" (ROM) removed.
+                          The signal "myplb2opb/myplb2opb/PLB_IF_I/bndry_PLB_ABus<7>" is loadless and has
+been removed.
+                           Loadless block "myplb2opb/myplb2opb/PLB_IF_I/bndry_PLB_ABus<7>2" (ROM) removed.
+                      The signal "myplb2opb/myplb2opb/PLB_IF_I/N8" is loadless and has been removed.
+                       Loadless block "myplb2opb/myplb2opb/PLB_IF_I/Neq_stagelut1" (ROM) removed.
+                    The signal "myplb2opb/myplb2opb/PLB_IF_I/N9" is loadless and has been removed.
+                     Loadless block "myplb2opb/myplb2opb/PLB_IF_I/Neq_stagelut2" (ROM) removed.
+                  The signal "myplb2opb/myplb2opb/PLB_IF_I/N10" is loadless and has been removed.
+                   Loadless block "myplb2opb/myplb2opb/PLB_IF_I/Neq_stagelut3" (ROM) removed.
+          The signal "myplb2opb/N681" is loadless and has been removed.
+           Loadless block "myplb2opb/myplb2opb/PLB_IF_I/wrBTerm_if_PAValid1" (ROM) removed.
+            The signal "myplb2opb/myplb2opb/PLB_IF_I/wrBTerm_if_PAValid_d" is loadless and
+has been removed.
+             Loadless block "myplb2opb/myplb2opb/PLB_IF_I/wrBTerm_if_PAValid_d562" (ROM)
+removed.
+              The signal "myplb2opb/CHOICE135" is loadless and has been removed.
+               Loadless block "myplb2opb/myplb2opb/PLB_IF_I/wrBTerm_if_PAValid_d54" (ROM)
+removed.
+              The signal "myplb2opb/CHOICE138" is loadless and has been removed.
+               Loadless block "myplb2opb/myplb2opb/PLB_IF_I/wrBTerm_if_PAValid_d59" (ROM)
+removed.
+              The signal "myplb2opb/CHOICE153" is loadless and has been removed.
+               Loadless block "myplb2opb/myplb2opb/PLB_IF_I/wrBTerm_if_PAValid_d551" (ROM)
+removed.
+                The signal "myplb2opb/CHOICE152" is loadless and has been removed.
+                 Loadless block "myplb2opb/myplb2opb/PLB_IF_I/wrBTerm_if_PAValid_d541" (ROM)
+removed.
+                  The signal "myplb2opb/CHOICE148" is loadless and has been removed.
+                   Loadless block "myplb2opb/myplb2opb/PLB_IF_I/wrBTerm_if_PAValid_d535" (ROM)
+removed.
+                  The signal "myplb2opb/CHOICE151" is loadless and has been removed.
+                   Loadless block "myplb2opb/myplb2opb/PLB_IF_I/wrBTerm_if_PAValid_d540" (ROM)
+removed.
+            The signal "myplb2opb/myplb2opb/PLB_IF_I/wrBTerm_if_PAValid_set" is loadless and
+has been removed.
+             Loadless block "myplb2opb/myplb2opb/PLB_IF_I/_n01111" (ROM) removed.
+              The signal "myplb_PLB_guarded" is loadless and has been removed.
+               Loadless block "myplb/myplb/I_PLB_ADDRPATH/I_PLBGUARDED_MUX/_n00021" (ROM)
+removed.
+                The signal "myplb_M_guarded<0>" is loadless and has been removed.
+    The signal "myplb2opb/myplb2opb/PLB_IF_I/end_of_wr_burst" is loadless and has
+been removed.
+     Loadless block "myplb2opb/myplb2opb/PLB_IF_I/end_of_wr_burst" (SFF) removed.
+      The signal "myplb2opb/myplb2opb/PLB_IF_I/_n0084" is loadless and has been
+removed.
+       Loadless block "myplb2opb/myplb2opb/PLB_IF_I/_n008497/LUT4_L_BUF" (BUF) removed.
+        The signal "myplb2opb/myplb2opb/PLB_IF_I/_n008497/O" is loadless and has been
+removed.
+         Loadless block "myplb2opb/myplb2opb/PLB_IF_I/_n008497" (ROM) removed.
+          The signal "myplb2opb/CHOICE237" is loadless and has been removed.
+           Loadless block "myplb2opb/myplb2opb/PLB_IF_I/_n008494" (ROM) removed.
+          The signal "myplb2opb/CHOICE219" is loadless and has been removed.
+           Loadless block "myplb2opb/myplb2opb/PLB_IF_I/_n008418" (ROM) removed.
+            The signal "myplb2opb/myplb2opb/PLB_IF_I/_n0146" is loadless and has been
+removed.
+             Loadless block "myplb2opb/myplb2opb/PLB_IF_I/Eq_stagecy_rn_2" (MUX) removed.
+              The signal "myplb2opb/myplb2opb/PLB_IF_I/Eq_stage_cyo2" is loadless and has been
+removed.
+               Loadless block "myplb2opb/myplb2opb/PLB_IF_I/Eq_stagecy_rn_1" (MUX) removed.
+                The signal "myplb2opb/myplb2opb/PLB_IF_I/Eq_stage_cyo1" is loadless and has been
+removed.
+                 Loadless block "myplb2opb/myplb2opb/PLB_IF_I/Eq_stagecy_rn_0" (MUX) removed.
+                  The signal "myplb2opb/myplb2opb/PLB_IF_I/Eq_stage_cyo" is loadless and has been
+removed.
+                   Loadless block "myplb2opb/myplb2opb/PLB_IF_I/Eq_stagecy" (MUX) removed.
+      The signal "myplb2opb/myplb2opb/PLB_IF_I/_n0083" is loadless and has been
+removed.
+       Loadless block "myplb2opb/myplb2opb/PLB_IF_I/_n00831" (ROM) removed.
+        The signal "myplb2opb/myplb2opb/PLB_IF_I/wr_active" is loadless and has been
+removed.
+         Loadless block "myplb2opb/myplb2opb/PLB_IF_I/wr_active" (SFF) removed.
+          The signal "myplb2opb/CHOICE207" is loadless and has been removed.
+           Loadless block "myplb2opb/myplb2opb/PLB_IF_I/_n0371<1>1_INV_0" (BUF) removed.
+          The signal "myplb2opb/myplb2opb/PLB_IF_I/_n0066" is loadless and has been
+removed.
+           Loadless block "myplb2opb/myplb2opb/PLB_IF_I/_n00661" (ROM) removed.
+  The signal "myplb_Sl_wrBTerm<1>" is loadless and has been removed.
+   Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_wrbterm_i"
+(SFF) removed.
+    The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_wrbterm_ns0"
+is loadless and has been removed.
+     Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_wrbterm_ns0"
+(ROM) removed.
+      The signal "myplbbram_cntlr/N56" is loadless and has been removed.
+       Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_wrbterm_ns0_SW
+0" (ROM) removed.
+        The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/burst_transfer_re
+g" is loadless and has been removed.
+         Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/burst_transfer_re
+g" (FF) removed.
+  The signal "myplb/myplb/I_PLB_ARBITER_LOGIC/wdtWrBTerm" is loadless and has been
+removed.
+   Loadless block "myplb/myplb/I_PLB_ARBITER_LOGIC/I_WDT/wdtWrBTerm_i1" (ROM)
+removed.
+The signal "myplb_PLB_MWrBTerm<0>" is loadless and has been removed.
+ Loadless block "myplb/myplb/I_PLB_ARBITER_LOGIC/I_MUXEDSIGNALS/_n00401" (ROM)
+removed.
+The signal "myplb_PLB_MRearbitrate<1>" is loadless and has been removed.
+ Loadless block "myplb/myplb/I_PLB_ARBITER_LOGIC/I_MUXEDSIGNALS/_n00471" (ROM)
+removed.
+The signal "myplb_PLB_MRearbitrate<0>" is loadless and has been removed.
+ Loadless block "myplb/myplb/I_PLB_ARBITER_LOGIC/I_MUXEDSIGNALS/_n00431" (ROM)
+removed.
+The signal "myplb_PLB_MRdWdAddr<0>" is loadless and has been removed.
+ Loadless block "myplb/myplb/I_PLB_RD_DATAPATH/PLB_MRdWdAddr<4>1" (ROM) removed.
+  The signal "myplb/myplb/I_PLB_ARBITER_LOGIC/I_WDT/N14" is loadless and has been
+removed.
+   Loadless block "myplb/myplb/I_PLB_ARBITER_LOGIC/I_WDT/PLB_rdWdAddrWDT<0>1" (ROM)
+removed.
+  The signal "myplb/PLB_SrdWdAddr<0>" is loadless and has been removed.
+   Loadless block "myplb/myplb/I_PLB_SLAVE_ORS/RDWDADDR_OR/_n00111" (ROM) removed.
+    The signal "myplb_Sl_rdWdAddr<0>" is loadless and has been removed.
+     Loadless block "myplb2opb/myplb2opb/PLB_IF_I/BGO_rdWdAddr_0" (SFF) removed.
+      The signal "myplb2opb/myplb2opb/RCV_DATA_IF_I/PLB_rcv_data<32>" is loadless and
+has been removed.
+       Loadless block "myplb2opb/myplb2opb/RCV_DATA_IF_I/PLB_rcv_data_32" (SFF)
+removed.
+        The signal "myplb2opb/myplb2opb/RCV_DATA_IF_I/async_fifo_dout<32>" is loadless
+and has been removed.
+    The signal "myplb_Sl_rdWdAddr<4>" is loadless and has been removed.
+     Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_rdwdaddr_i_0"
+(SFF) removed.
+      The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_rdwdaddr_ns0<0
+>" is loadless and has been removed.
+       Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_rdwdaddr_ns0<0
+>2" (ROM) removed.
+The signal "myopb_M_ABus<30>" is loadless and has been removed.
+ Loadless block "myplb2opb/myplb2opb/XFER_IF_I/RAM_FF_I62" (SFF) removed.
+  The signal "myplb2opb/myplb2opb/XFER_IF_I/dout<62>" is loadless and has been
+removed.
+The signal "myopb_M_ABus<31>" is loadless and has been removed.
+ Loadless block "myplb2opb/myplb2opb/XFER_IF_I/RAM_FF_I63" (SFF) removed.
+  The signal "myplb2opb/myplb2opb/XFER_IF_I/dout<63>" is loadless and has been
+removed.
+The signal "myopb_M_BE<0>" is loadless and has been removed.
+ Loadless block "myplb2opb/myplb2opb/XFER_IF_I/RAM_FF_I64" (SFF) removed.
+  The signal "myplb2opb/myplb2opb/XFER_IF_I/dout<64>" is loadless and has been
+removed.
+The signal "myopb_M_BE<1>" is loadless and has been removed.
+ Loadless block "myplb2opb/myplb2opb/XFER_IF_I/RAM_FF_I65" (SFF) removed.
+  The signal "myplb2opb/myplb2opb/XFER_IF_I/dout<65>" is loadless and has been
+removed.
+The signal "myopb_M_BE<2>" is loadless and has been removed.
+ Loadless block "myplb2opb/myplb2opb/XFER_IF_I/RAM_FF_I66" (SFF) removed.
+  The signal "myplb2opb/myplb2opb/XFER_IF_I/dout<66>" is loadless and has been
+removed.
+The signal "myopb_M_BE<3>" is loadless and has been removed.
+ Loadless block "myplb2opb/myplb2opb/XFER_IF_I/RAM_FF_I67" (SFF) removed.
+  The signal "myplb2opb/myplb2opb/XFER_IF_I/dout<67>" is loadless and has been
+removed.
+The signal "myplb_PLB_MRdBTerm<0>" is loadless and has been removed.
+ Loadless block "myplb/myplb/I_PLB_ARBITER_LOGIC/I_MUXEDSIGNALS/_n00261" (ROM)
+removed.
+  The signal "myplb_Sl_rdBTerm<0>" is loadless and has been removed.
+   Loadless block "myplb2opb/myplb2opb/PLB_IF_I/BGO_rdBTerm1" (ROM) removed.
+  The signal "myplb_Sl_rdBTerm<1>" is loadless and has been removed.
+   Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_rdbterm_i"
+(SFF) removed.
+    The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_rdbterm_ns0"
+is loadless and has been removed.
+     Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_rdbterm_ns0"
+(ROM) removed.
+      The signal "myplbbram_cntlr/N58" is loadless and has been removed.
+       Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_rdbterm_ns0_SW
+0" (ROM) removed.
+  The signal "myplb/myplb/I_PLB_ARBITER_LOGIC/wdtRdBTerm" is loadless and has been
+removed.
+   Loadless block "myplb/myplb/I_PLB_ARBITER_LOGIC/I_WDT/wdtRdBTerm_i1" (ROM)
+removed.
+The signal "myplb_PLB_MRdBTerm<1>" is loadless and has been removed.
+ Loadless block "myplb/myplb/I_PLB_ARBITER_LOGIC/I_MUXEDSIGNALS/_n00301" (ROM)
+removed.
+The signal "myplb_PLB_pendPri<1>" is loadless and has been removed.
+ Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/_n00011" (ROM)
+removed.
+  The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/lvl3_mux<3>" is
+loadless and has been removed.
+   Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/I_MASTER_MUX3"
+(MUX) removed.
+    The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/lvl3_mux<2>" is
+loadless and has been removed.
+     Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/I_MASTER_MUX2"
+(MUX) removed.
+      The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/lvl3_mux<1>" is
+loadless and has been removed.
+       Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/I_LVL3_MUX1"
+(MUX) removed.
+        The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/_n0013" is
+loadless and has been removed.
+         Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/I_LVL3_MUX0"
+(MUX) removed.
+          The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/secwr_lvl3_n"
+is loadless and has been removed.
+           Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/I_SECWR_LVL/Lvl
+3_n1" (ROM) removed.
+            The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_ARBREGISTERS/ArbSecWrInProgPriorReg<0>" is
+loadless and has been removed.
+             Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_ARBREGISTERS/ArbSecWrInProgPriorReg_0" (SFF)
+removed.
+              The signal "myplb_PLB_reqPri<0>" is loadless and has been removed.
+               Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_REQ_PRIOR/_n00041" (ROM)
+removed.
+            The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_ARBREGISTERS/ArbSecWrInProgPriorReg<1>" is
+loadless and has been removed.
+             Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_ARBREGISTERS/ArbSecWrInProgPriorReg_1" (SFF)
+removed.
+              The signal "myplb_PLB_reqPri<1>" is loadless and has been removed.
+               Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_REQ_PRIOR/_n00051" (ROM)
+removed.
+        The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/secrd_lvl3_n"
+is loadless and has been removed.
+         Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/I_SECRD_LVL/Lvl
+3_n1" (ROM) removed.
+          The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_ARBREGISTERS/ArbSecRdInProgPriorReg<0>" is
+loadless and has been removed.
+           Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_ARBREGISTERS/ArbSecRdInProgPriorReg_0" (SFF)
+removed.
+          The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_ARBREGISTERS/ArbSecRdInProgPriorReg<1>" is
+loadless and has been removed.
+           Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_ARBREGISTERS/ArbSecRdInProgPriorReg_1" (SFF)
+removed.
+      The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/_n0007" is
+loadless and has been removed.
+       Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/I_QUAL_MASTERS_
+PRIORITY0/Lvl3_n1" (ROM) removed.
+    The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/m_lvl3_n<1>" is
+loadless and has been removed.
+     Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/I_QUAL_MASTERS_
+PRIORITY1/Lvl3_n1" (ROM) removed.
+  The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/lvl1_mux<3>" is
+loadless and has been removed.
+   Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/I_MASTER_MUX31"
+(MUX) removed.
+    The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/lvl1_mux<2>" is
+loadless and has been removed.
+     Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/I_MASTER_MUX21"
+(MUX) removed.
+      The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/lvl1_mux<1>" is
+loadless and has been removed.
+       Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/I_LVL1_MUX1"
+(MUX) removed.
+        The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/_n0031" is
+loadless and has been removed.
+         Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/I_LVL1_MUX0"
+(MUX) removed.
+          The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/secwr_lvl1_n"
+is loadless and has been removed.
+           Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/I_SECWR_LVL/Lvl
+1_n1" (ROM) removed.
+        The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/secrd_lvl1_n"
+is loadless and has been removed.
+         Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/I_SECRD_LVL/Lvl
+1_n1" (ROM) removed.
+      The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/_n0005" is
+loadless and has been removed.
+       Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/I_QUAL_MASTERS_
+PRIORITY0/Lvl1_n1" (ROM) removed.
+    The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/m_lvl1_n<1>" is
+loadless and has been removed.
+     Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/I_QUAL_MASTERS_
+PRIORITY1/Lvl1_n1" (ROM) removed.
+  The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/lvl2_mux<3>" is
+loadless and has been removed.
+   Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/I_MASTER_MUX30"
+(MUX) removed.
+    The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/lvl2_mux<2>" is
+loadless and has been removed.
+     Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/I_MASTER_MUX20"
+(MUX) removed.
+      The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/lvl2_mux<1>" is
+loadless and has been removed.
+       Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/I_LVL2_MUX1"
+(MUX) removed.
+        The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/_n0022" is
+loadless and has been removed.
+         Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/I_LVL2_MUX0"
+(MUX) removed.
+          The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/secwr_lvl2_n"
+is loadless and has been removed.
+           Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/I_SECWR_LVL/Lvl
+2_n1" (ROM) removed.
+        The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/secrd_lvl2_n"
+is loadless and has been removed.
+         Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/I_SECRD_LVL/Lvl
+2_n1" (ROM) removed.
+      The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/_n0006" is
+loadless and has been removed.
+       Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/I_QUAL_MASTERS_
+PRIORITY0/Lvl2_n1" (ROM) removed.
+    The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/m_lvl2_n<1>" is
+loadless and has been removed.
+     Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/I_QUAL_MASTERS_
+PRIORITY1/Lvl2_n1" (ROM) removed.
+The signal "myplb_PLB_pendPri<0>" is loadless and has been removed.
+ Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PEND_PRIOR/_n00001" (ROM)
+removed.
+The signal "myplb2opb/BGI_Trans_Abort" is loadless and has been removed.
+ Loadless block "myplb2opb/myplb2opb/OPB_IF_I/bgi_trans_abort_i" (SFF) removed.
+  The signal "myplb2opb/myplb2opb/OPB_IF_I/_n0008" is loadless and has been
+removed.
+   Loadless block "myplb2opb/myplb2opb/OPB_IF_I/_n00082" (ROM) removed.
+    The signal "myplb2opb/myplb2opb/OPB_IF_I/bgi_transabort_cntr<0>" is loadless and
+has been removed.
+     Loadless block "myplb2opb/myplb2opb/OPB_IF_I/bgi_transabort_cntr_0" (SFF)
+removed.
+      The signal "myplb2opb/myplb2opb/OPB_IF_I/bgi_transabort_cntr__n0000<4>" is
+loadless and has been removed.
+       Loadless block
+"myplb2opb/myplb2opb/OPB_IF_I/bgi_transabort_cntr_Madd__n0000_Mxor_Result<4>_Res
+ult2" (ROM) removed.
+        The signal "myplb2opb/myplb2opb/OPB_IF_I/N34" is loadless and has been removed.
+         Loadless block
+"myplb2opb/myplb2opb/OPB_IF_I/bgi_transabort_cntr_Madd__n0000_Mxor_Result<4>_Res
+ult1" (ROM) removed.
+          The signal "myplb2opb/myplb2opb/OPB_IF_I/bgi_transabort_cntr<1>" is loadless and
+has been removed.
+           Loadless block "myplb2opb/myplb2opb/OPB_IF_I/bgi_transabort_cntr_1" (SFF)
+removed.
+            The signal "myplb2opb/myplb2opb/OPB_IF_I/bgi_transabort_cntr__n0000<3>" is
+loadless and has been removed.
+             Loadless block
+"myplb2opb/myplb2opb/OPB_IF_I/bgi_transabort_cntr_Madd__n0000_Mxor_Result<3>_Res
+ult1" (ROM) removed.
+              The signal "myplb2opb/myplb2opb/OPB_IF_I/bgi_transabort_cntr<2>" is loadless and
+has been removed.
+               Loadless block "myplb2opb/myplb2opb/OPB_IF_I/bgi_transabort_cntr_2" (SFF)
+removed.
+                The signal "myplb2opb/myplb2opb/OPB_IF_I/bgi_transabort_cntr__n0000<2>" is
+loadless and has been removed.
+                 Loadless block
+"myplb2opb/myplb2opb/OPB_IF_I/bgi_transabort_cntr_Madd__n0000_Mxor_Result<2>_Res
+ult1" (ROM) removed.
+                  The signal "myplb2opb/myplb2opb/OPB_IF_I/bgi_transabort_cntr<3>" is loadless and
+has been removed.
+                   Loadless block "myplb2opb/myplb2opb/OPB_IF_I/bgi_transabort_cntr_3" (SFF)
+removed.
+                    The signal "myplb2opb/myplb2opb/OPB_IF_I/bgi_transabort_cntr__n0000<1>" is
+loadless and has been removed.
+                     Loadless block
+"myplb2opb/myplb2opb/OPB_IF_I/bgi_transabort_cntr_Madd__n0000_Mxor_Result<1>_Res
+ult1" (ROM) removed.
+                      The signal "myplb2opb/myplb2opb/OPB_IF_I/bgi_transabort_cntr<4>" is loadless and
+has been removed.
+                       Loadless block "myplb2opb/myplb2opb/OPB_IF_I/bgi_transabort_cntr_4" (SFF)
+removed.
+                        The signal "myplb2opb/myplb2opb/OPB_IF_I/bgi_transabort_cntr__n0000<0>" is
+loadless and has been removed.
+                         Loadless block
+"myplb2opb/myplb2opb/OPB_IF_I/bgi_transabort_cntr_Madd__n0000__n00121_INV_0"
+(BUF) removed.
+                        The signal "myplb2opb/myplb2opb/OPB_IF_I/_n0004" is loadless and has been
+removed.
+                         Loadless block "myplb2opb/myplb2opb/OPB_IF_I/_n00041" (ROM) removed.
+                          The signal "myopb_M_request" is loadless and has been removed.
+                           Loadless block "myplb2opb/myplb2opb/OPB_IF_I/BGO_request_fdr" (SFF) removed.
+                            The signal "myplb2opb/myplb2opb/OPB_IF_I/BGO_request_rst" is loadless and has
+been removed.
+                             Loadless block "myplb2opb/myplb2opb/OPB_IF_I/_n00121" (ROM) removed.
+                            The signal "myplb2opb/myplb2opb/OPB_IF_I/BGO_request_set" is loadless and has
+been removed.
+                             Loadless block "myplb2opb/myplb2opb/OPB_IF_I/BGO_request_set2" (ROM) removed.
+                            The signal "myplb2opb/myplb2opb/OPB_IF_I/BGO_request_ce" is loadless and has
+been removed.
+                             Loadless block "myplb2opb/myplb2opb/OPB_IF_I/BGO_request_ce1" (ROM) removed.
+                        The signal "myplb2opb/myplb2opb/OPB_IF_I/_n0028" is loadless and has been
+removed.
+                         Loadless block "myplb2opb/myplb2opb/OPB_IF_I/_n00282" (ROM) removed.
+                          The signal "myplb2opb/myplb2opb/OPB_IF_I/N8" is loadless and has been removed.
+                           Loadless block "myplb2opb/myplb2opb/OPB_IF_I/_n00081" (ROM) removed.
+The signal "myplb/PLB_SrdBTerm" is loadless and has been removed.
+ Loadless block "myplb/myplb/I_PLB_SLAVE_ORS/RDBTERM_OR/_n00021" (ROM) removed.
+The signal "myplb/PLB_SrdDAck" is loadless and has been removed.
+ Loadless block "myplb/myplb/I_PLB_SLAVE_ORS/RDDACK_OR/_n00021" (ROM) removed.
+The signal "myplb/PLB_SwrBTerm" is loadless and has been removed.
+ Loadless block "myplb/myplb/I_PLB_SLAVE_ORS/WRBTERM_OR/_n00021" (ROM) removed.
+The signal "myplb/PLB_SwrDAck" is loadless and has been removed.
+ Loadless block "myplb/myplb/I_PLB_SLAVE_ORS/WRDACK_OR/_n00021" (ROM) removed.
+The signal "myplb/PLB_SrdWdAddr<1>" is loadless and has been removed.
+ Loadless block "myplb/myplb/I_PLB_SLAVE_ORS/RDWDADDR_OR/_n00021" (ROM) removed.
+The signal "myplb/PLB_SrdWdAddr<2>" is loadless and has been removed.
+ Loadless block "myplb/myplb/I_PLB_SLAVE_ORS/RDWDADDR_OR/_n00051" (ROM) removed.
+The signal "myplb/PLB_SrdWdAddr<3>" is loadless and has been removed.
+ Loadless block "myplb/myplb/I_PLB_SLAVE_ORS/RDWDADDR_OR/_n00081" (ROM) removed.
+The signal "myplb/PLB_Sssize<0>" is loadless and has been removed.
+ Loadless block "myplb/myplb/I_PLB_SLAVE_ORS/SSIZE_OR/_n00051" (ROM) removed.
+The signal "myplb/PLB_Sssize<1>" is loadless and has been removed.
+ Loadless block "myplb/myplb/I_PLB_SLAVE_ORS/SSIZE_OR/_n00021" (ROM) removed.
+The signal "reset_block/Peripheral_Reset<0>" is loadless and has been removed.
+ Loadless block "reset_block/reset_block/Peripheral_Reset_0" (FF) removed.
+The signal "jtagppc_0/DBGC405DEBUGHALT0" is loadless and has been removed.
+ Loadless block "jtagppc_0/jtagppc_0/DBGC405DEBUGHALT01_INV_0" (BUF) removed.
+The signal "jtagppc_0/DBGC405DEBUGHALT1" is loadless and has been removed.
+ Loadless block "jtagppc_0/jtagppc_0/DBGC405DEBUGHALT11_INV_0" (BUF) removed.
+The signal "jtagppc_0/JTGC405TMS1" is loadless and has been removed.
+ Loadless block "jtagppc_0/XST_GND" (ZERO) removed.
+The signal "ppc405_i/ISOCMBRAMEN" is loadless and has been removed.
+The signal "ppc405_i/APUFCMWRITEBACKOK" is loadless and has been removed.
+The signal "ppc405_i/C405CPMTIMERRESETREQ" is loadless and has been removed.
+The signal "ppc405_i/APUFCMFLUSH" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRREAD" is loadless and has been removed.
+The signal "ppc405_i/C405PLBDCUWRITETHRU" is loadless and has been removed.
+The signal "ppc405_i/DSOCMWRADDRVALID" is loadless and has been removed.
+The signal "ppc405_i/C405JTGSHIFTDR" is loadless and has been removed.
+The signal "ppc405_i/APUFCMDECUDIVALID" is loadless and has been removed.
+The signal "ppc405_i/DCREMACCLK" is loadless and has been removed.
+The signal "ppc405_i/C405PLBICUCACHEABLE" is loadless and has been removed.
+The signal "ppc405_i/C405DBGMSRWE" is loadless and has been removed.
+The signal "ppc405_i/DCREMACWRITE" is loadless and has been removed.
+The signal "ppc405_i/C405JTGTDOEN" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRVALID" is loadless and has been removed.
+The signal "ppc405_i/ISOCMDCRBRAMEVENEN" is loadless and has been removed.
+The signal "ppc405_i/C405JTGCAPTUREDR" is loadless and has been removed.
+The signal "ppc405_i/DCREMACENABLER" is loadless and has been removed.
+The signal "ppc405_i/ISOCMDCRBRAMODDEN" is loadless and has been removed.
+The signal "ppc405_i/APUFCMXERCA" is loadless and has been removed.
+The signal "ppc405_i/APUFCMOPERANDVALID" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMODDWRITEEN" is loadless and has been removed.
+The signal "ppc405_i/C405PLBDCUCACHEABLE" is loadless and has been removed.
+The signal "ppc405_i/C405JTGPGMOUT" is loadless and has been removed.
+The signal "ppc405_i/ISOCMDCRBRAMRDSELECT" is loadless and has been removed.
+The signal "ppc405_i/C405TRCTRIGGEREVENTOUT" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBFULL" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBUSY" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMEVENWRITEEN" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBCOMPLETE" is loadless and has been removed.
+The signal "ppc405_i/DSOCMRDADDRVALID" is loadless and has been removed.
+The signal "ppc405_i/DCREMACREAD" is loadless and has been removed.
+The signal "ppc405_i/C405DBGLOADDATAONAPUDBUS" is loadless and has been removed.
+The signal "ppc405_i/C405DBGSTOPACK" is loadless and has been removed.
+The signal "ppc405_i/C405CPMCORESLEEPREQ" is loadless and has been removed.
+The signal "ppc405_i/C405CPMMSRCE" is loadless and has been removed.
+The signal "ppc405_i/C405CPMMSREE" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRWRITE" is loadless and has been removed.
+The signal "ppc405_i/APUFCMENDIAN" is loadless and has been removed.
+The signal "ppc405_i/C405XXXMACHINECHECK" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMEN" is loadless and has been removed.
+The signal "ppc405_i/C405CPMTIMERIRQ" is loadless and has been removed.
+The signal "ppc405_i/C405JTGUPDATEDR" is loadless and has been removed.
+The signal "ppc405_i/C405TRCCYCLE" is loadless and has been removed.
+The signal "ppc405_i/C405JTGEXTEST" is loadless and has been removed.
+The signal "ppc405_i/APUFCMDECODED" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDVALID" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRABUS<8>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRABUS<9>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRABUS<10>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRABUS<11>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRABUS<12>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRABUS<13>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRABUS<14>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRABUS<15>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRABUS<16>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRABUS<17>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRABUS<18>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRABUS<19>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRABUS<20>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRABUS<21>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRABUS<22>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRABUS<23>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRABUS<24>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRABUS<25>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRABUS<26>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRABUS<27>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRABUS<28>" is loadless and has been removed.
+The signal "ppc405_i/C405TRCODDEXECUTIONSTATUS<0>" is loadless and has been
+removed.
+The signal "ppc405_i/C405TRCODDEXECUTIONSTATUS<1>" is loadless and has been
+removed.
+The signal "ppc405_i/C405DBGWBIAR<0>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<1>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<2>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<3>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<4>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<5>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<6>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<7>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<8>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<9>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<10>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<11>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<12>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<13>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<14>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<15>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<16>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<17>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<18>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<19>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<20>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<21>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<22>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<23>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<24>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<25>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<26>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<27>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<28>" is loadless and has been removed.
+The signal "ppc405_i/C405DBGWBIAR<29>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<0>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<1>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<2>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<3>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<4>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<5>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<6>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<7>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<8>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<9>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<10>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<11>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<12>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<13>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<14>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<15>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<16>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<17>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<18>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<19>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<20>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<21>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<22>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<23>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<24>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<25>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<26>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<27>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<28>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<29>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<30>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRADATA<31>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<0>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<1>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<2>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<3>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<4>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<5>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<6>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<7>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<8>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<9>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<10>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<11>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<12>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<13>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<14>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<15>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<16>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<17>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<18>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<19>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<20>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<21>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<22>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<23>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<24>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<25>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<26>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<27>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<28>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<29>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<30>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACDBUS<31>" is loadless and has been removed.
+The signal "ppc405_i/C405TRCEVENEXECUTIONSTATUS<0>" is loadless and has been
+removed.
+The signal "ppc405_i/C405TRCEVENEXECUTIONSTATUS<1>" is loadless and has been
+removed.
+The signal "ppc405_i/DSOCMBRAMABUS<8>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMABUS<9>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMABUS<10>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMABUS<11>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMABUS<12>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMABUS<13>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMABUS<14>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMABUS<15>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMABUS<16>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMABUS<17>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMABUS<18>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMABUS<19>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMABUS<20>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMABUS<21>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMABUS<22>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMABUS<23>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMABUS<24>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMABUS<25>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMABUS<26>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMABUS<27>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMABUS<28>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMABUS<29>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMBYTEWRITE<0>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMBYTEWRITE<1>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMBYTEWRITE<2>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMBYTEWRITE<3>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACABUS<8>" is loadless and has been removed.
+The signal "ppc405_i/DCREMACABUS<9>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMRDABUS<8>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMRDABUS<9>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMRDABUS<10>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMRDABUS<11>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMRDABUS<12>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMRDABUS<13>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMRDABUS<14>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMRDABUS<15>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMRDABUS<16>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMRDABUS<17>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMRDABUS<18>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMRDABUS<19>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMRDABUS<20>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMRDABUS<21>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMRDABUS<22>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMRDABUS<23>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMRDABUS<24>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMRDABUS<25>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMRDABUS<26>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMRDABUS<27>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMRDABUS<28>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADBYTEEN<0>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADBYTEEN<1>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADBYTEEN<2>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADBYTEEN<3>" is loadless and has been removed.
+The signal "ppc405_i/C405TRCTRIGGEREVENTTYPE<0>" is loadless and has been
+removed.
+The signal "ppc405_i/C405TRCTRIGGEREVENTTYPE<1>" is loadless and has been
+removed.
+The signal "ppc405_i/C405TRCTRIGGEREVENTTYPE<2>" is loadless and has been
+removed.
+The signal "ppc405_i/C405TRCTRIGGEREVENTTYPE<3>" is loadless and has been
+removed.
+The signal "ppc405_i/C405TRCTRIGGEREVENTTYPE<4>" is loadless and has been
+removed.
+The signal "ppc405_i/C405TRCTRIGGEREVENTTYPE<5>" is loadless and has been
+removed.
+The signal "ppc405_i/C405TRCTRIGGEREVENTTYPE<6>" is loadless and has been
+removed.
+The signal "ppc405_i/C405TRCTRIGGEREVENTTYPE<7>" is loadless and has been
+removed.
+The signal "ppc405_i/C405TRCTRIGGEREVENTTYPE<8>" is loadless and has been
+removed.
+The signal "ppc405_i/C405TRCTRIGGEREVENTTYPE<9>" is loadless and has been
+removed.
+The signal "ppc405_i/C405TRCTRIGGEREVENTTYPE<10>" is loadless and has been
+removed.
+The signal "ppc405_i/APUFCMLOADDATA<0>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<1>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<2>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<3>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<4>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<5>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<6>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<7>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<8>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<9>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<10>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<11>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<12>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<13>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<14>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<15>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<16>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<17>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<18>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<19>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<20>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<21>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<22>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<23>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<24>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<25>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<26>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<27>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<28>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<29>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<30>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMLOADDATA<31>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<0>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<1>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<2>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<3>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<4>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<5>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<6>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<7>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<8>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<9>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<10>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<11>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<12>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<13>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<14>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<15>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<16>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<17>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<18>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<19>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<20>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<21>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<22>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<23>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<24>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<25>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<26>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<27>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<28>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<29>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<30>" is loadless and has been removed.
+The signal "ppc405_i/DSOCMBRAMWRDBUS<31>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<0>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<1>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<2>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<3>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<4>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<5>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<6>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<7>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<8>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<9>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<10>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<11>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<12>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<13>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<14>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<15>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<16>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<17>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<18>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<19>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<20>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<21>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<22>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<23>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<24>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<25>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<26>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<27>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<28>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<29>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<30>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMINSTRUCTION<31>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<0>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<1>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<2>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<3>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<4>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<5>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<6>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<7>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<8>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<9>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<10>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<11>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<12>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<13>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<14>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<15>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<16>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<17>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<18>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<19>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<20>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<21>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<22>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<23>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<24>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<25>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<26>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<27>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<28>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<29>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<30>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMRBDATA<31>" is loadless and has been removed.
+The signal "ppc405_i/C405TRCTRACESTATUS<0>" is loadless and has been removed.
+The signal "ppc405_i/C405TRCTRACESTATUS<1>" is loadless and has been removed.
+The signal "ppc405_i/C405TRCTRACESTATUS<2>" is loadless and has been removed.
+The signal "ppc405_i/C405TRCTRACESTATUS<3>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRABUS<0>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRABUS<1>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRABUS<2>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRABUS<3>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRABUS<4>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRABUS<5>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRABUS<6>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRABUS<7>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRABUS<8>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRABUS<9>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMDECUDI<0>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMDECUDI<1>" is loadless and has been removed.
+The signal "ppc405_i/APUFCMDECUDI<2>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<0>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<1>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<2>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<3>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<4>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<5>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<6>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<7>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<8>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<9>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<10>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<11>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<12>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<13>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<14>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<15>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<16>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<17>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<18>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<19>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<20>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<21>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<22>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<23>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<24>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<25>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<26>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<27>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<28>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<29>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<30>" is loadless and has been removed.
+The signal "ppc405_i/EXTDCRDBUSOUT<31>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<0>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<1>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<2>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<3>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<4>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<5>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<6>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<7>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<8>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<9>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<10>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<11>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<12>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<13>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<14>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<15>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<16>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<17>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<18>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<19>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<20>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<21>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<22>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<23>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<24>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<25>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<26>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<27>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<28>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<29>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<30>" is loadless and has been removed.
+The signal "ppc405_i/ISOCMBRAMWRDBUS<31>" is loadless and has been removed.
+Loadless block "mylcd/mylcd/OPB_IPIF_I/OPB_BAM_I/CE_I01/MUXCY_I0" (MUX) removed.
+ The signal "mylcd/mylcd/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0_29_rt" is loadless and
+has been removed.
+  Loadless block "mylcd/mylcd/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0_29_rt" (ROM)
+removed.
+Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/AVOID_MAP_ERR_LUT" (ROM)
+removed.
+ The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/prioencdrOutput<3>" is
+loadless and has been removed.
+  Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PRIOR_ENC/MUXES036" (MUX)
+removed.
+   The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PRIOR_ENC/cyout<0><3><5>"
+is loadless and has been removed.
+    Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PRIOR_ENC/MUXES035" (MUX)
+removed.
+     The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PRIOR_ENC/cyout<0><3><4>"
+is loadless and has been removed.
+      Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PRIOR_ENC/MUXES034" (MUX)
+removed.
+       The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PRIOR_ENC/cyout<0><3><3>"
+is loadless and has been removed.
+        Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PRIOR_ENC/MUXES033" (MUX)
+removed.
+         The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PRIOR_ENC/cyout<0><3><2>"
+is loadless and has been removed.
+          Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PRIOR_ENC/MUXES032" (MUX)
+removed.
+           The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PRIOR_ENC/cyout<0><3><1>"
+is loadless and has been removed.
+            Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PRIOR_ENC/MUXES031" (MUX)
+removed.
+             The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PRIOR_ENC/_n0103" is
+loadless and has been removed.
+              Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PRIOR_ENC/FIRSTMUX03"
+(MUX) removed.
+ The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/prioencdrOutput<2>" is
+loadless and has been removed.
+  Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PRIOR_ENC/MUXES026" (MUX)
+removed.
+   The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PRIOR_ENC/cyout<0><2><5>"
+is loadless and has been removed.
+    Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PRIOR_ENC/MUXES025" (MUX)
+removed.
+     The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PRIOR_ENC/cyout<0><2><4>"
+is loadless and has been removed.
+      Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PRIOR_ENC/MUXES024" (MUX)
+removed.
+       The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PRIOR_ENC/cyout<0><2><3>"
+is loadless and has been removed.
+        Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PRIOR_ENC/MUXES023" (MUX)
+removed.
+         The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PRIOR_ENC/cyout<0><2><2>"
+is loadless and has been removed.
+          Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PRIOR_ENC/MUXES022" (MUX)
+removed.
+           The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PRIOR_ENC/cyout<0><2><1>"
+is loadless and has been removed.
+            Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PRIOR_ENC/MUXES021" (MUX)
+removed.
+             The signal
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PRIOR_ENC/_n0083" is
+loadless and has been removed.
+              Loadless block
+"myplb/myplb/I_PLB_ARBITER_LOGIC/I_PRIORITY_ENCODER/I_PRIOR_ENC/FIRSTMUX02"
+(MUX) removed.
+Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_MUXCY_N31" (MUX) removed.
+ The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/Cout<31>" is loadless and has been removed.
+  Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_MUXCY_N30" (MUX) removed.
+   The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/Cout<30>" is loadless and has been removed.
+    Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_MUXCY_N29" (MUX) removed.
+     The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/Cout<29>" is loadless and has been removed.
+      Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_MUXCY_N28" (MUX) removed.
+       The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/Cout<28>" is loadless and has been removed.
+        Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_MUXCY_N27" (MUX) removed.
+         The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/Cout<27>" is loadless and has been removed.
+          Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_MUXCY_N26" (MUX) removed.
+           The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/Cout<26>" is loadless and has been removed.
+            Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_MUXCY_N25" (MUX) removed.
+             The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/Cout<25>" is loadless and has been removed.
+              Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_MUXCY_N24" (MUX) removed.
+               The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/Cout<24>" is loadless and has been removed.
+                Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_MUXCY_N23" (MUX) removed.
+                 The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/Cout<23>" is loadless and has been removed.
+                  Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_MUXCY_N22" (MUX) removed.
+                   The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/Cout<22>" is loadless and has been removed.
+                    Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_MUXCY_N21" (MUX) removed.
+                     The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/Cout<21>" is loadless and has been removed.
+                      Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_MUXCY_N20" (MUX) removed.
+                       The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/Cout<20>" is loadless and has been removed.
+                        Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_MUXCY_N19" (MUX) removed.
+                         The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/Cout<19>" is loadless and has been removed.
+                          Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_MUXCY_N18" (MUX) removed.
+                           The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/Cout<18>" is loadless and has been removed.
+                            Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_MUXCY_N17" (MUX) removed.
+                             The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/Cout<17>" is loadless and has been removed.
+                              Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_MUXCY_N16" (MUX) removed.
+                               The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/Cout<16>" is loadless and has been removed.
+                                Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_MUXCY_N15" (MUX) removed.
+                                 The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/Cout<15>" is loadless and has been removed.
+                                  Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_MUXCY_N14" (MUX) removed.
+                                   The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/Cout<14>" is loadless and has been removed.
+                                    Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_MUXCY_N13" (MUX) removed.
+                                   The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/lut_out<14>" is loadless and has been removed.
+                                    Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_LUT_N14" (ROM) removed.
+                                     The signal "porta_BRAM_Addr<17>" is loadless and has been removed.
+                                      Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_FDRE_N14" (SFF) removed.
+                                       The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/next_addr_i<14>" is loadless and has been removed.
+                                        Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_XOR_N14" (XOR) removed.
+                                 The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/lut_out<15>" is loadless and has been removed.
+                                  Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_LUT_N15" (ROM) removed.
+                                   The signal "porta_BRAM_Addr<16>" is loadless and has been removed.
+                                    Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_FDRE_N15" (SFF) removed.
+                                     The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/next_addr_i<15>" is loadless and has been removed.
+                                      Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_XOR_N15" (XOR) removed.
+                               The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/lut_out<16>" is loadless and has been removed.
+                                Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_LUT_N16" (ROM) removed.
+                                 The signal "porta_BRAM_Addr<15>" is loadless and has been removed.
+                                  Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_FDRE_N16" (SFF) removed.
+                                   The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/next_addr_i<16>" is loadless and has been removed.
+                                    Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_XOR_N16" (XOR) removed.
+                             The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/lut_out<17>" is loadless and has been removed.
+                              Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_LUT_N17" (ROM) removed.
+                               The signal "porta_BRAM_Addr<14>" is loadless and has been removed.
+                                Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_FDRE_N17" (SFF) removed.
+                                 The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/next_addr_i<17>" is loadless and has been removed.
+                                  Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_XOR_N17" (XOR) removed.
+                           The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/lut_out<18>" is loadless and has been removed.
+                            Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_LUT_N18" (ROM) removed.
+                             The signal "porta_BRAM_Addr<13>" is loadless and has been removed.
+                              Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_FDRE_N18" (SFF) removed.
+                               The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/next_addr_i<18>" is loadless and has been removed.
+                                Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_XOR_N18" (XOR) removed.
+                         The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/lut_out<19>" is loadless and has been removed.
+                          Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_LUT_N19" (ROM) removed.
+                           The signal "porta_BRAM_Addr<12>" is loadless and has been removed.
+                            Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_FDRE_N19" (SFF) removed.
+                             The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/next_addr_i<19>" is loadless and has been removed.
+                              Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_XOR_N19" (XOR) removed.
+                             The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/clr_addr_be11" is loadless and has been removed.
+                              Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/clr_addr_be1_2" (ROM) removed.
+                       The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/lut_out<20>" is loadless and has been removed.
+                        Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_LUT_N20" (ROM) removed.
+                         The signal "porta_BRAM_Addr<11>" is loadless and has been removed.
+                          Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_FDRE_N20" (SFF) removed.
+                           The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/next_addr_i<20>" is loadless and has been removed.
+                            Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_XOR_N20" (XOR) removed.
+                     The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/lut_out<21>" is loadless and has been removed.
+                      Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_LUT_N21" (ROM) removed.
+                       The signal "porta_BRAM_Addr<10>" is loadless and has been removed.
+                        Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_FDRE_N21" (SFF) removed.
+                         The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/next_addr_i<21>" is loadless and has been removed.
+                          Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_XOR_N21" (XOR) removed.
+                   The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/lut_out<22>" is loadless and has been removed.
+                    Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_LUT_N22" (ROM) removed.
+                     The signal "porta_BRAM_Addr<9>" is loadless and has been removed.
+                      Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_FDRE_N22" (SFF) removed.
+                       The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/next_addr_i<22>" is loadless and has been removed.
+                        Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_XOR_N22" (XOR) removed.
+                 The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/lut_out<23>" is loadless and has been removed.
+                  Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_LUT_N23" (ROM) removed.
+                   The signal "porta_BRAM_Addr<8>" is loadless and has been removed.
+                    Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_FDRE_N23" (SFF) removed.
+                     The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/next_addr_i<23>" is loadless and has been removed.
+                      Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_XOR_N23" (XOR) removed.
+               The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/lut_out<24>" is loadless and has been removed.
+                Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_LUT_N24" (ROM) removed.
+                 The signal "porta_BRAM_Addr<7>" is loadless and has been removed.
+                  Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_FDRE_N24" (SFF) removed.
+                   The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/next_addr_i<24>" is loadless and has been removed.
+                    Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_XOR_N24" (XOR) removed.
+             The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/lut_out<25>" is loadless and has been removed.
+              Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_LUT_N25" (ROM) removed.
+               The signal "porta_BRAM_Addr<6>" is loadless and has been removed.
+                Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_FDRE_N25" (SFF) removed.
+                 The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/next_addr_i<25>" is loadless and has been removed.
+                  Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_XOR_N25" (XOR) removed.
+           The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/lut_out<26>" is loadless and has been removed.
+            Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_LUT_N26" (ROM) removed.
+             The signal "porta_BRAM_Addr<5>" is loadless and has been removed.
+              Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_FDRE_N26" (SFF) removed.
+               The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/next_addr_i<26>" is loadless and has been removed.
+                Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_XOR_N26" (XOR) removed.
+         The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/lut_out<27>" is loadless and has been removed.
+          Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_LUT_N27" (ROM) removed.
+           The signal "porta_BRAM_Addr<4>" is loadless and has been removed.
+            Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_FDRE_N27" (SFF) removed.
+             The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/next_addr_i<27>" is loadless and has been removed.
+              Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_XOR_N27" (XOR) removed.
+       The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/lut_out<28>" is loadless and has been removed.
+        Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_LUT_N28" (ROM) removed.
+         The signal "porta_BRAM_Addr<3>" is loadless and has been removed.
+          Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_FDRE_N28" (SFF) removed.
+           The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/next_addr_i<28>" is loadless and has been removed.
+            Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_XOR_N28" (XOR) removed.
+     The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/lut_out<29>" is loadless and has been removed.
+      Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_LUT_N29" (ROM) removed.
+       The signal "porta_BRAM_Addr<2>" is loadless and has been removed.
+        Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_FDRE_N29" (SFF) removed.
+         The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/next_addr_i<29>" is loadless and has been removed.
+          Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_XOR_N29" (XOR) removed.
+   The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/lut_out<30>" is loadless and has been removed.
+    Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_LUT_N30" (ROM) removed.
+     The signal "porta_BRAM_Addr<1>" is loadless and has been removed.
+      Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_FDRE_N30" (SFF) removed.
+       The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/next_addr_i<30>" is loadless and has been removed.
+        Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_XOR_N30" (XOR) removed.
+ The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/lut_out<31>" is loadless and has been removed.
+  Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_LUT_N31" (ROM) removed.
+   The signal "porta_BRAM_Addr<0>" is loadless and has been removed.
+    Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_FDRE_N31" (SFF) removed.
+     The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/next_addr_i<31>" is loadless and has been removed.
+      Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_FLEX_ADDR_CNTR/I_XOR_N31" (XOR) removed.
+Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_SIZE_S_H_REG0" (SFF) removed.
+Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/I_SIZE_S_H_REG1" (SFF) removed.
+Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECODER/I_ADDR_
+S_H_REG0" (SFF) removed.
+Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECODER/I_ADDR_
+S_H_REG1" (SFF) removed.
+Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECODER/I_ADDR_
+S_H_REG2" (SFF) removed.
+Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECODER/I_BKEND
+_CE_REG0" (SFF) removed.
+Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECODER/I_BKEND
+_RDCE_REG0" (SFF) removed.
+ The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECODER/rdce_cl
+r" is loadless and has been removed.
+  Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECODER/rdce_cl
+r1" (ROM) removed.
+   The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECODER/RNW_S_H
+" is loadless and has been removed.
+    Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECODER/I_RNW_S
+_H_REG" (SFF) removed.
+   The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/decode_clr_rw_ce"
+is loadless and has been removed.
+    Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/decode_clr_rw_ce2
+" (ROM) removed.
+ The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/decode_ld_rw_ce"
+is loadless and has been removed.
+  Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/decode_ld_rw_ce"
+(ROM) removed.
+Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECODER/I_BKEND
+_WRCE_REG0" (SFF) removed.
+ The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECODER/wrce_cl
+r" is loadless and has been removed.
+  Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECODER/wrce_cl
+r1" (ROM) removed.
+Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECODER/I_CS_SI
+ZE_REG0" (SFF) removed.
+Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECODER/I_CS_SI
+ZE_REG1" (SFF) removed.
+Loadless block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECODER/I_CS_SI
+ZE_REG2" (SFF) removed.
+The signal "bram/BRAM_Din_B<0>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<1>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<2>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<3>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<4>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<5>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<6>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<7>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<8>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<9>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<10>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<11>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<12>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<13>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<14>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<15>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<16>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<17>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<18>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<19>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<20>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<21>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<22>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<23>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<24>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<25>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<26>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<27>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<28>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<29>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<30>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<31>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<32>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<33>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<34>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<35>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<36>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<37>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<38>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<39>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<40>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<41>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<42>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<43>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<44>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<45>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<46>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<47>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<48>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<49>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<50>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<51>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<52>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<53>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<54>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<55>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<56>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<57>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<58>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<59>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<60>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<61>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<62>" is sourceless and has been removed.
+The signal "bram/BRAM_Din_B<63>" is sourceless and has been removed.
+
+The trimmed logic reported below is either:
+   1. part of a cycle
+   2. part of disabled logic
+   3. a side-effect of other trimmed logic
+
+The signal "myplb_PLB_busLock" is unused and has been removed.
+ Unused block "myplb/myplb/I_PLB_ARBITER_LOGIC/I_BUSLOCK_SM/PLB_busLock1" (ROM)
+removed.
+The signal "net_gnd1" is unused and has been removed.
+The signal "myopb_M_ABus<26>" is unused and has been removed.
+ Unused block "myplb2opb/myplb2opb/XFER_IF_I/RAM_FF_I58" (SFF) removed.
+  The signal "myplb2opb/myplb2opb/XFER_IF_I/dout<58>" is unused and has been
+removed.
+The signal "porta_BRAM_Addr<29>" is unused and has been removed.
+The signal "porta_BRAM_Addr<30>" is unused and has been removed.
+The signal "porta_BRAM_Addr<31>" is unused and has been removed.
+The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/data_cntl_state_F
+Fd4-In" is unused and has been removed.
+The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/data_cntl_state_F
+Fd1-In" is unused and has been removed.
+The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTER
+/cntx1" is unused and has been removed.
+The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/burst_transfer"
+is unused and has been removed.
+The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_2" is
+unused and has been removed.
+ Unused block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/sl_busy_2" (SFF)
+removed.
+The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/data_cntl_state_F
+Fd4-In1/O" is unused and has been removed.
+ Unused block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/data_cntl_state_F
+Fd4-In1" (ROM) removed.
+The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/data_cntl_state_F
+Fd1-In1/O" is unused and has been removed.
+ Unused block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/data_cntl_state_F
+Fd1-In1" (ROM) removed.
+The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/burst_transfer_re
+g1/O" is unused and has been removed.
+ Unused block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/burst_transfer_re
+g1" (ROM) removed.
+The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/decode_ld_rw_ce_S
+W0/O" is unused and has been removed.
+ Unused block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/decode_ld_rw_ce_S
+W0" (ROM) removed.
+The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/decode_clr_rw_ce1
+/O" is unused and has been removed.
+ Unused block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/decode_clr_rw_ce1
+" (ROM) removed.
+The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/_n0156_SW0/O" is
+unused and has been removed.
+ Unused block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/_n0156_SW0" (ROM)
+removed.
+The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/Addr_cntr_load_en
+1_1/O" is unused and has been removed.
+ Unused block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/Addr_cntr_load_en
+1_1" (ROM) removed.
+The signal
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/Addr_cntr_load_en
+1_2/O" is unused and has been removed.
+ Unused block
+"myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/Addr_cntr_load_en
+1_2" (ROM) removed.
+The signal "myplb2opb/Bus_Error_Det" is unused and has been removed.
+ Unused block "myplb2opb/myplb2opb/BUSERR_INTR_I/INTERRUPT_REFF_I" (SFF) removed.
+  The signal "myplb2opb/myplb2opb/BUSERR_INTR_I/bus_error_det_d" is unused and has
+been removed.
+   Unused block "myplb2opb/myplb2opb/BUSERR_INTR_I/bus_error_det_d1" (ROM) removed.
+    The signal "myplb2opb/myplb2opb/OPB_IF_I/Err_ack_det" is unused and has been
+removed.
+     Unused block "myplb2opb/myplb2opb/OPB_IF_I/Err_ack_det" (FF) removed.
+      The signal "myplb2opb/myplb2opb/OPB_IF_I/_n0003" is unused and has been removed.
+       Unused block "myplb2opb/myplb2opb/OPB_IF_I/_n00031" (ROM) removed.
+The signal "myplb2opb/myplb2opb/plb_xfer_data<56>" is unused and has been
+removed.
+The signal "myplb2opb/myplb2opb/plb_xfer_data<57>" is unused and has been
+removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/opb_BE<4>" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/opb_BE_4" (SFF) removed.
+  The signal "myplb2opb/myplb2opb/PLB_IF_I/_n0064<3>" is unused and has been
+removed.
+   Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n0064<3>1" (ROM) removed.
+    The signal "myplb2opb/myplb2opb/PLB_IF_I/N43" is unused and has been removed.
+     Unused block "myplb2opb/myplb2opb/PLB_IF_I/Ker431" (ROM) removed.
+      The signal "myplb2opb/myplb2opb/PLB_IF_I/N51" is unused and has been removed.
+       Unused block "myplb2opb/myplb2opb/PLB_IF_I/Ker52" (ROM) removed.
+      The signal "myplb2opb/myplb2opb/PLB_IF_I/N20" is unused and has been removed.
+       Unused block "myplb2opb/myplb2opb/PLB_IF_I/Ker201" (ROM) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/opb_BE<6>" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/opb_BE_6" (SFF) removed.
+  The signal "myplb2opb/myplb2opb/PLB_IF_I/_n0064<1>" is unused and has been
+removed.
+   Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n0064<1>1" (ROM) removed.
+    The signal "myplb2opb/myplb2opb/PLB_IF_I/N411" is unused and has been removed.
+     Unused block "myplb2opb/myplb2opb/PLB_IF_I/Ker411" (ROM) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/opb_BE<5>" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/opb_BE_5" (SFF) removed.
+  The signal "myplb2opb/myplb2opb/PLB_IF_I/_n0064<2>" is unused and has been
+removed.
+   Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n0064<2>1" (ROM) removed.
+    The signal "myplb2opb/myplb2opb/PLB_IF_I/N42" is unused and has been removed.
+     Unused block "myplb2opb/myplb2opb/PLB_IF_I/Ker421" (ROM) removed.
+      The signal "myplb2opb/myplb2opb/PLB_IF_I/N41" is unused and has been removed.
+       Unused block "myplb2opb/myplb2opb/PLB_IF_I/Ker42" (ROM) removed.
+The signal "myplb2opb/N687" is unused and has been removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n0442111_G" (ROM) removed.
+The signal "myplb2opb/N640" is unused and has been removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/opb_busLock1_SW0" (ROM) removed.
+  The signal "myplb2opb/myplb2opb/PLB_IF_I/at_1k_bndry_d2" is unused and has been
+removed.
+   Unused block "myplb2opb/myplb2opb/PLB_IF_I/at_1k_bndry_d2" (SFF) removed.
+    The signal "myplb2opb/myplb2opb/PLB_IF_I/at_1k_bndry_d1" is unused and has been
+removed.
+     Unused block "myplb2opb/myplb2opb/PLB_IF_I/at_1k_bndry_d1" (SFF) removed.
+      The signal "myplb2opb/myplb2opb/PLB_IF_I/at_1k_bndry" is unused and has been
+removed.
+       Unused block "myplb2opb/myplb2opb/PLB_IF_I/at_1k_bndry" (FF) removed.
+The signal "myplb2opb/myplb2opb/plb_xfer_data<69>" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/opb_busLock1" (ROM) removed.
+The signal "myplb2opb/CHOICE160" is unused and has been removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n01389" (ROM) removed.
+The signal "myplb2opb/N670" is unused and has been removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n0060<0>103_SW0" (ROM) removed.
+  The signal "myplb2opb/N654" is unused and has been removed.
+   Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n0060<0>81_SW0" (ROM) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/_n0064<5>" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n0064<5>1" (ROM) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/opb_BE<2>" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/opb_BE_2" (SFF) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/N73" is unused and has been removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n00541" (ROM) removed.
+The signal "myplb2opb/CHOICE157" is unused and has been removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n01384" (ROM) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/_n0064<6>" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n0064<6>1" (ROM) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/opb_BE<1>" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/opb_BE_1" (SFF) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/_n0064<0>" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n0064<0>1" (ROM) removed.
+  The signal "myplb2opb/myplb2opb/PLB_IF_I/N40" is unused and has been removed.
+   Unused block "myplb2opb/myplb2opb/PLB_IF_I/Ker401" (ROM) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/opb_BE<7>" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/opb_BE_7" (SFF) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/_n0064<4>" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n0064<4>1" (ROM) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/opb_BE<3>" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/opb_BE_3" (SFF) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/_n0357<3>" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n0357<3>1" (ROM) removed.
+The signal "myplb2opb/CHOICE231" is unused and has been removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n008453" (ROM) removed.
+The signal "myplb2opb/CHOICE191" is unused and has been removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/opb_seqAddr18" (ROM) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/size<3>" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/size_3" (FF) removed.
+The signal "myplb2opb/CHOICE195" is unused and has been removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/opb_seqAddr23" (ROM) removed.
+  The signal "myplb2opb/myplb2opb/PLB_IF_I/size<1>" is unused and has been
+removed.
+   Unused block "myplb2opb/myplb2opb/PLB_IF_I/size_1" (FF) removed.
+  The signal "myplb2opb/myplb2opb/PLB_IF_I/size<2>" is unused and has been
+removed.
+   Unused block "myplb2opb/myplb2opb/PLB_IF_I/size_2" (FF) removed.
+The signal "myplb2opb/N656" is unused and has been removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n0060<1>76_SW0" (ROM) removed.
+The signal "myplb2opb/CHOICE77" is unused and has been removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n0060<2>30" (ROM) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/_n0135" is unused and has been removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/xfer_is_32_1" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/xfer_is_32_1" (FF) removed.
+The signal "myplb2opb/CHOICE162" is unused and has been removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n013818" (ROM) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/_n0064<7>" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n0064<7>1" (ROM) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/_n0063" is unused and has been removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n00631" (ROM) removed.
+The signal "myplb2opb/CHOICE167" is unused and has been removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n013832" (ROM) removed.
+The signal "myplb2opb/CHOICE171" is unused and has been removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n013840" (ROM) removed.
+The signal "myplb2opb/CHOICE99" is unused and has been removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n0060<1>33" (ROM) removed.
+The signal "myplb2opb/CHOICE56" is unused and has been removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n0060<3>29" (ROM) removed.
+The signal "myplb2opb/myplb2opb/plb_xfer_data<70>" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/opb_seqAddr34" (ROM) removed.
+The signal "myplb2opb/CHOICE57" is unused and has been removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n0060<3>30" (ROM) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/PLB_wrBurst_d1" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/PLB_wrBurst_d1" (SFF) removed.
+The signal "myplb2opb/myplb2opb/plb_xfer_abort_flag" is unused and has been
+removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/valid_term1" is unused and has been
+removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/muxcy_o1" is unused and has been
+removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/valid_term2" is unused and has been
+removed.
+The signal "myplb2opb/myplb2opb/plb_xfer_data<58>" is unused and has been
+removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/opb_BE<0>" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/opb_BE_0" (SFF) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/stop_wrburst" is unused and has been
+removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/stop_rdburst" is unused and has been
+removed.
+The signal "myplb2opb/myplb2opb/plb_xfer_data<67>" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n04471" (ROM) removed.
+The signal "myplb2opb/myplb2opb/plb_xfer_data<66>" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n04371" (ROM) removed.
+The signal "myplb2opb/myplb2opb/plb_xfer_data<62>" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n04342" (ROM) removed.
+The signal "myplb2opb/myplb2opb/plb_xfer_data<65>" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n04291" (ROM) removed.
+The signal "myplb2opb/myplb2opb/plb_xfer_data<64>" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n04261" (ROM) removed.
+The signal "myplb2opb/myplb2opb/OPB_IF_I/_n0010" is unused and has been removed.
+ Unused block "myplb2opb/myplb2opb/OPB_IF_I/_n00101" (ROM) removed.
+The signal "myplb2opb/myplb2opb/OPB_IF_I/retry_last" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/OPB_IF_I/retry_last" (FF) removed.
+The signal "myplb2opb/myplb2opb/XFER_IF_I/OPB_xfer_abort_ack_d1" is unused and
+has been removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/xfer_is_32_2" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/xfer_is_32_2" (FF) removed.
+The signal "myplb2opb/N652" is unused and has been removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n0060<2>73_SW0" (ROM) removed.
+The signal "myplb2opb/myplb2opb/plb_xfer_data<63>" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n0442111" (MUX) removed.
+  The signal "myplb2opb/N686" is unused and has been removed.
+   Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n0442111_F" (ROM) removed.
+The signal "myplb2opb/myplb2opb/XFER_IF_I/PLB_xfer_abort_flag_d2" is unused and
+has been removed.
+The signal "myplb2opb/myplb2opb/XFER_IF_I/PLB_xfer_abort_flag_d1" is unused and
+has been removed.
+The signal "myplb2opb/myplb2opb/XFER_IF_I/OPB_xfer_abort_ack_d2" is unused and
+has been removed.
+The signal "myplb2opb/CHOICE49" is unused and has been removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n0060<3>10" (ROM) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/Eq_stagelut3/O" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/Eq_stagelut3" (ROM) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/opb_seqAddr32/O" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/opb_seqAddr32" (ROM) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/_n013852/O" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n013852" (ROM) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/_n0357<3>1_SW0/O" is unused and has
+been removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n0357<3>1_SW0" (ROM) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/Eq_stagelut1/O" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/Eq_stagelut1" (ROM) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/Eq_stagelut2/O" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/Eq_stagelut2" (ROM) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/_n04341/O" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n04341" (ROM) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/_n01941/O" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n01941" (ROM) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/Eq_stagelut/O" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/Eq_stagelut" (ROM) removed.
+The signal "myplb2opb/myplb2opb/OPB_IF_I/BGO_request_set1/O" is unused and has
+been removed.
+ Unused block "myplb2opb/myplb2opb/OPB_IF_I/BGO_request_set1" (ROM) removed.
+The signal "myplb2opb/myplb2opb/OPB_IF_I/_n00061/O" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/OPB_IF_I/_n00061" (ROM) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/_n008452/O" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n008452" (ROM) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/_n008468/O" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/_n008468" (ROM) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/PLB_hold_buslock1/O" is unused and has
+been removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/PLB_hold_buslock1" (ROM) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/at_1k_bndry1/O" is unused and has been
+removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/at_1k_bndry1" (ROM) removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/OPB_ABUS_SRL_I/SRL_I24/CE" is unused
+and has been removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/OPB_ABUS_SRL_I/SRL_I24/VCC" (ONE)
+removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/OPB_ABUS_SRL_I/SRL_I25/CE" is unused
+and has been removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/OPB_ABUS_SRL_I/SRL_I25/VCC" (ONE)
+removed.
+The signal "myplb2opb/myplb2opb/PLB_IF_I/OPB_ABUS_SRL_I/SRL_I26/CE" is unused
+and has been removed.
+ Unused block "myplb2opb/myplb2opb/PLB_IF_I/OPB_ABUS_SRL_I/SRL_I26/VCC" (ONE)
+removed.
+The signal "myplb/Bus_Error_Det" is unused and has been removed.
+ Unused block "myplb/myplb/I_PLB_ARBITER_LOGIC/PLB_INTR_I/INTERRUPT_REFF_I" (SFF)
+removed.
+  The signal "myplb/myplb/I_PLB_ARBITER_LOGIC/PLB_INTR_I/bus_error_det_d" is
+unused and has been removed.
+   Unused block "myplb/myplb/I_PLB_ARBITER_LOGIC/PLB_INTR_I/bus_error_det_d1" (ROM)
+removed.
+    The signal "myplb/myplb/I_PLB_ARBITER_LOGIC/PLB_INTR_I/sl_addrack_d1" is unused
+and has been removed.
+     Unused block "myplb/myplb/I_PLB_ARBITER_LOGIC/PLB_INTR_I/sl_addrack_d1" (SFF)
+removed.
+    The signal "myplb/myplb/I_PLB_ARBITER_LOGIC/PLB_INTR_I/wdtaddrack_d1" is unused
+and has been removed.
+     Unused block "myplb/myplb/I_PLB_ARBITER_LOGIC/PLB_INTR_I/wdtaddrack_d1" (SFF)
+removed.
+    The signal "myplb/myplb/I_PLB_ARBITER_LOGIC/PLB_INTR_I/wdtcountiszero_d1" is
+unused and has been removed.
+     Unused block "myplb/myplb/I_PLB_ARBITER_LOGIC/PLB_INTR_I/wdtcountiszero_d1"
+(SFF) removed.
+The signal "myplb/N543" is unused and has been removed.
+The signal "myplb/myplb/I_PLB_ARBITER_LOGIC/I_ARBREGISTERS/ArbPriRdBurstReg" is
+unused and has been removed.
+ Unused block "myplb/myplb/I_PLB_ARBITER_LOGIC/I_ARBREGISTERS/ArbPriRdBurstReg"
+(SFF) removed.
+The signal "myplb/myplb/I_PLB_ARBITER_LOGIC/I_ARBREGISTERS/arbPriRdBurstIn" is
+unused and has been removed.
+ Unused block "myplb/myplb/I_PLB_ARBITER_LOGIC/I_ARBREGISTERS/arbPriRdBurstIn1"
+(ROM) removed.
+  The signal "myplb/myplb/I_PLB_ARBITER_LOGIC/I_ARBREGISTERS/arbSecRdBurstReg" is
+unused and has been removed.
+   Unused block "myplb/myplb/I_PLB_ARBITER_LOGIC/I_ARBREGISTERS/arbSecRdBurstReg"
+(SFF) removed.
+The signal "myplb/N414" is unused and has been removed.
+The signal "myplb/N513" is unused and has been removed.
+ Unused block "myplb/myplb/I_PLB_ARBITER_LOGIC/I_BUSLOCK_SM/_n0003_SW0_SW0_SW0"
+(ROM) removed.
+The signal "myplb/myplb/I_PLB_ARBITER_LOGIC/rdPrimIn2/O" is unused and has been
+removed.
+ Unused block "myplb/myplb/I_PLB_ARBITER_LOGIC/rdPrimIn2" (ROM) removed.
+The signal "myplb/myplb/I_PLB_ARBITER_LOGIC/rdPrimIn1/O" is unused and has been
+removed.
+ Unused block "myplb/myplb/I_PLB_ARBITER_LOGIC/rdPrimIn1" (ROM) removed.
+The signal "myplb/myplb/I_PLB_ARBITER_LOGIC/I_ARBREGISTERS/ArbPriRdBurstReg1/O"
+is unused and has been removed.
+ Unused block "myplb/myplb/I_PLB_ARBITER_LOGIC/I_ARBREGISTERS/ArbPriRdBurstReg1"
+(ROM) removed.
+The signal "myplb/myplb/I_PLB_ARBITER_LOGIC/I_BUSLOCK_SM/_n0003_SW0_SW0/O" is
+unused and has been removed.
+ Unused block "myplb/myplb/I_PLB_ARBITER_LOGIC/I_BUSLOCK_SM/_n0003_SW0_SW0" (ROM)
+removed.
+The signal "reset_block/reset_block/EXT_LPF/asr_d1" is unused and has been
+removed.
+The signal "reset_block/N137" is unused and has been removed.
+Unused block "myplb2opb/myplb2opb/PLB_IF_I/OPB_ABUS_SRL_I/SRL_I24/SRL16E" ()
+removed.
+Unused block "myplb2opb/myplb2opb/PLB_IF_I/OPB_ABUS_SRL_I/SRL_I25/SRL16E" ()
+removed.
+Unused block "myplb2opb/myplb2opb/PLB_IF_I/OPB_ABUS_SRL_I/SRL_I26/SRL16E" ()
+removed.
+Unused block "myplb2opb/myplb2opb/RCV_DATA_IF_I/ASYNC_FIFO_I/RAM_I32" ()
+removed.
+Unused block "myplb2opb/myplb2opb/XFER_IF_I/DPRAM_I56" () removed.
+Unused block "myplb2opb/myplb2opb/XFER_IF_I/DPRAM_I57" () removed.
+Unused block "myplb2opb/myplb2opb/XFER_IF_I/DPRAM_I58" () removed.
+Unused block "myplb2opb/myplb2opb/XFER_IF_I/DPRAM_I62" () removed.
+Unused block "myplb2opb/myplb2opb/XFER_IF_I/DPRAM_I63" () removed.
+Unused block "myplb2opb/myplb2opb/XFER_IF_I/DPRAM_I64" () removed.
+Unused block "myplb2opb/myplb2opb/XFER_IF_I/DPRAM_I65" () removed.
+Unused block "myplb2opb/myplb2opb/XFER_IF_I/DPRAM_I66" () removed.
+Unused block "myplb2opb/myplb2opb/XFER_IF_I/DPRAM_I67" () removed.
+Unused block "myplb2opb/myplb2opb/XFER_IF_I/DPRAM_I69" () removed.
+Unused block "myplb2opb/myplb2opb/XFER_IF_I/DPRAM_I70" () removed.
+
+Optimized Block(s):
+TYPE 		BLOCK
+GND 		XST_GND
+VCC 		XST_VCC
+GND 		mylcd/XST_GND
+VCC 		mylcd/XST_VCC
+GND 		myopb/XST_GND
+VCC 		myopb/XST_VCC
+GND 		myplb/XST_GND
+VCC 		myplb/XST_VCC
+LUT4 		myplb/myplb/I_PLB_ADDRPATH/I_PLBMSIZE_MUX/_n00041
+LUT4_D 		myplb/myplb/I_PLB_ADDRPATH/I_PLBSIZE_MUX/_n00081
+LOCALBUF 		myplb/myplb/I_PLB_ADDRPATH/I_PLBSIZE_MUX/_n00081/LUT4_D_BUF
+LUT4 		myplb/myplb/I_PLB_ADDRPATH/I_PLBSIZE_MUX/_n00091
+LUT4 		myplb/myplb/I_PLB_ADDRPATH/I_PLBTYPE_MUX/_n00061
+LUT4 		myplb/myplb/I_PLB_ADDRPATH/I_PLBTYPE_MUX/_n00071
+LUT4 		myplb/myplb/I_PLB_ADDRPATH/I_PLBTYPE_MUX/_n00081
+LUT4_L 		myplb/myplb/I_PLB_ARBITER_LOGIC/I_ARBCONTROL_SM/arbctrl_sm_cs_FFd5-In36
+LOCALBUF
+		myplb/myplb/I_PLB_ARBITER_LOGIC/I_ARBCONTROL_SM/arbctrl_sm_cs_FFd5-In36/LUT4_L
+_BUF
+LUT4
+		myplb/myplb/I_PLB_ARBITER_LOGIC/I_ARBCONTROL_SM/arbctrl_sm_cs_FFd5-In36_SW0
+LUT4
+		myplb/myplb/I_PLB_ARBITER_LOGIC/I_ARBCONTROL_SM/arbctrl_sm_cs_FFd5-In36_SW1
+LUT4 		myplb/myplb/I_PLB_ARBITER_LOGIC/I_BUSLOCK_SM/_n0003_SW0_SW1
+FD 		myplb/myplb/I_PLB_ARBITER_LOGIC/I_BUSLOCK_SM/plb_buslock_reg
+   optimized to 0
+LUT4_L 		myplb/myplb/I_PLB_ARBITER_LOGIC/I_BUSLOCK_SM/plb_buslock_reg11
+LOCALBUF
+		myplb/myplb/I_PLB_ARBITER_LOGIC/I_BUSLOCK_SM/plb_buslock_reg11/LUT4_L_BUF
+FDR 		myplb/myplb/I_PLB_ARBITER_LOGIC/I_BUSLOCK_SM/sm_buslock_reg
+   optimized to 0
+LUT4_D 		myplb/myplb/I_PLB_ARBITER_LOGIC/I_MUXEDSIGNALS/BUSLOCK_MUX/_n00021
+LOCALBUF
+		myplb/myplb/I_PLB_ARBITER_LOGIC/I_MUXEDSIGNALS/BUSLOCK_MUX/_n00021/LUT4_D_BUF
+LUT3 		myplb/myplb/I_PLB_ARBITER_LOGIC/I_MUXEDSIGNALS/_n0000
+LUT4 		myplb/myplb/I_PLB_ARBITER_LOGIC/I_MUXEDSIGNALS/_n0000_SW0
+LUT3 		myplb/myplb/I_PLB_ARBITER_LOGIC/I_MUXEDSIGNALS/_n0001
+LUT4 		myplb/myplb/I_PLB_ARBITER_LOGIC/I_MUXEDSIGNALS/_n0001_SW2
+FDRE 		myplb/myplb/I_PLB_ARBITER_LOGIC/I_WDT/wdtBurstAccReg
+   optimized to 0
+GND 		myplb2opb/XST_GND
+VCC 		myplb2opb/XST_VCC
+LUT4_D 		myplb2opb/myplb2opb/PLB_IF_I/Ker551
+LOCALBUF 		myplb2opb/myplb2opb/PLB_IF_I/Ker551/LUT4_D_BUF
+LUT4 		myplb2opb/myplb2opb/PLB_IF_I/Ker581
+LUT4 		myplb2opb/myplb2opb/PLB_IF_I/_n0060<1>57
+LUT4 		myplb2opb/myplb2opb/PLB_IF_I/_n0060<2>54
+LUT4 		myplb2opb/myplb2opb/PLB_IF_I/_n0060<3>50
+LUT4_L 		myplb2opb/myplb2opb/PLB_IF_I/_n00721
+LOCALBUF 		myplb2opb/myplb2opb/PLB_IF_I/_n00721/LUT4_L_BUF
+LUT3 		myplb2opb/myplb2opb/PLB_IF_I/_n01161
+LUT3 		myplb2opb/myplb2opb/PLB_IF_I/_n01171
+LUT4 		myplb2opb/myplb2opb/PLB_IF_I/_n012319
+LUT3 		myplb2opb/myplb2opb/PLB_IF_I/_n01351
+FDRE 		myplb2opb/myplb2opb/PLB_IF_I/abort_flag_hold
+   optimized to 0
+FDE 		myplb2opb/myplb2opb/PLB_IF_I/guarded_i
+   optimized to 0
+LUT4_D 		myplb2opb/myplb2opb/PLB_IF_I/master_rd_abort1
+LOCALBUF 		myplb2opb/myplb2opb/PLB_IF_I/master_rd_abort1/LUT4_D_BUF
+FDRE 		myplb2opb/myplb2opb/PLB_IF_I/msize_0
+   optimized to 0
+LUT2_L 		myplb2opb/myplb2opb/PLB_IF_I/plb_xfer_abort_flag_i1
+LOCALBUF 		myplb2opb/myplb2opb/PLB_IF_I/plb_xfer_abort_flag_i1/LUT2_L_BUF
+LUT3 		myplb2opb/myplb2opb/PLB_IF_I/rdDAck_com1
+FDE 		myplb2opb/myplb2opb/PLB_IF_I/size_0
+   optimized to 0
+LUT4 		myplb2opb/myplb2opb/PLB_IF_I/stop_rdburst1
+FDR 		myplb2opb/myplb2opb/PLB_IF_I/stop_rdburst_d1
+   optimized to 0
+LUT4 		myplb2opb/myplb2opb/PLB_IF_I/stop_wrburst1
+LUT2_L 		myplb2opb/myplb2opb/PLB_IF_I/stop_wrburst2
+LOCALBUF 		myplb2opb/myplb2opb/PLB_IF_I/stop_wrburst2/LUT2_L_BUF
+FDR 		myplb2opb/myplb2opb/PLB_IF_I/stop_wrburst_d1
+   optimized to 0
+FDR 		myplb2opb/myplb2opb/XFER_IF_I/OPB_xfer_abort_ack_d1
+   optimized to 0
+FD_1 		myplb2opb/myplb2opb/XFER_IF_I/OPB_xfer_abort_ack_d2
+   optimized to 0
+FD 		myplb2opb/myplb2opb/XFER_IF_I/OPB_xfer_abort_ack_d3
+   optimized to 0
+FD 		myplb2opb/myplb2opb/XFER_IF_I/PLB_xfer_abort_flag_d1
+   optimized to 0
+FD_1 		myplb2opb/myplb2opb/XFER_IF_I/PLB_xfer_abort_flag_d2
+   optimized to 0
+FD 		myplb2opb/myplb2opb/XFER_IF_I/PLB_xfer_abort_flag_d3
+   optimized to 0
+GND 		myplbbram_cntlr/XST_GND
+VCC 		myplbbram_cntlr/XST_VCC
+FDRE
+		myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTE
+R/I_BURST_S_H_REG
+   optimized to 0
+LUT4
+		myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTE
+R/cntx11
+LUT4
+		myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTE
+R/cntx21
+LUT4
+		myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTE
+R/cntx41
+LUT3_D
+		myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTE
+R/hwrds1
+LOCALBUF
+		myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTE
+R/hwrds1/LUT3_D_BUF
+LUT3_D
+		myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTE
+R/words1
+LOCALBUF
+		myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTE
+R/words1/LUT3_D_BUF
+LUT2 		myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/_n01501
+LUT4 		myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/_n0156
+FDR
+		myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/data_cntl_state_
+FFd1
+   optimized to 0
+LUT2_L
+		myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/data_cntl_state_
+FFd1-In2
+LOCALBUF
+		myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/data_cntl_state_
+FFd1-In2/LUT2_L_BUF
+FDR
+		myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/data_cntl_state_
+FFd3
+   optimized to 0
+FDR
+		myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/data_cntl_state_
+FFd4
+   optimized to 0
+LUT2_L
+		myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/data_cntl_state_
+FFd4-In2
+LOCALBUF
+		myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/data_cntl_state_
+FFd4-In2/LUT2_L_BUF
+LUT3
+		myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/data_cycle_count
+__n0001<3>_F
+FDR
+		myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/plb_size_reg_0
+   optimized to 0
+FDR
+		myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/plb_size_reg_1
+   optimized to 0
+FDR
+		myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/plb_type_reg_0
+   optimized to 0
+FDR
+		myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/plb_type_reg_1
+   optimized to 0
+FDR
+		myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/plb_type_reg_2
+   optimized to 0
+GND 		ppc405_i/XST_GND
+VCC 		ppc405_i/XST_VCC
+GND 		reset_block/XST_GND
+VCC 		reset_block/XST_VCC
+LUT4 		reset_block/reset_block/EXT_LPF/asr_and1
+FD 		reset_block/reset_block/EXT_LPF/asr_d1
+   optimized to 0
+FD 		reset_block/reset_block/EXT_LPF/asr_lpf_0
+   optimized to 0
+FD 		reset_block/reset_block/EXT_LPF/asr_lpf_1
+   optimized to 0
+FD 		reset_block/reset_block/EXT_LPF/asr_lpf_2
+   optimized to 0
+FD 		reset_block/reset_block/EXT_LPF/asr_lpf_3
+   optimized to 0
+LUT4_L 		reset_block/reset_block/EXT_LPF/asr_nand1
+LOCALBUF 		reset_block/reset_block/EXT_LPF/asr_nand1/LUT4_L_BUF
+FD 		reset_block/reset_block/EXT_LPF/lpf_asr
+   optimized to 0
+LUT4_L 		reset_block/reset_block/EXT_LPF/lpf_asr1
+LOCALBUF 		reset_block/reset_block/EXT_LPF/lpf_asr1/LUT4_L_BUF
+MUXCY 		myplb2opb/myplb2opb/PLB_IF_I/MUXCY1_I
+MUXCY 		myplb2opb/myplb2opb/PLB_IF_I/MUXCY2_I
+MUXCY
+		myplbbram_cntlr/myplbbram_cntlr/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDRESS_COUNTE
+R/I_FLEX_ADDR_CNTR/I_MUXCY
+GND 		bram/bram/XST_GND
+VCC 		bram/bram/XST_VCC
+
+To enable printing of redundant blocks removed and signals merged, set the
+detailed map report option and rerun map.
+
+Section 6 - IOB Properties
+--------------------------
+
++----------------------------------------------------------------------------------------------------------------------------------------+
+| IOB Name                           | Type             | Direction | IO Standard | Drive    | Slew | Reg (s)      | Resistor | IOB      |
+|                                    |                  |           |             | Strength | Rate |              |          | Delay    |
++----------------------------------------------------------------------------------------------------------------------------------------+
+| lcd_data<0>                        | IOB              | OUTPUT    | LVCMOS25    | 12       | SLOW |              |          |          |
+| lcd_data<1>                        | IOB              | OUTPUT    | LVCMOS25    | 12       | SLOW |              |          |          |
+| lcd_data<2>                        | IOB              | OUTPUT    | LVCMOS25    | 12       | SLOW |              |          |          |
+| lcd_data<3>                        | IOB              | OUTPUT    | LVCMOS25    | 12       | SLOW |              |          |          |
+| lcd_data<4>                        | IOB              | OUTPUT    | LVCMOS25    | 12       | SLOW |              |          |          |
+| lcd_data<5>                        | IOB              | OUTPUT    | LVCMOS25    | 12       | SLOW |              |          |          |
+| lcd_data<6>                        | IOB              | OUTPUT    | LVCMOS25    | 12       | SLOW |              |          |          |
+| lcd_data<7>                        | IOB              | OUTPUT    | LVCMOS25    | 12       | SLOW |              |          |          |
+| lcd_en                             | IOB              | OUTPUT    | LVCMOS25    | 12       | SLOW |              |          |          |
+| lcd_rs                             | IOB              | OUTPUT    | LVCMOS25    | 12       | SLOW |              |          |          |
+| sys_clk                            | IOB              | INPUT     | LVCMOS25    |          |      |              |          |          |
+| system_reset                       | IOB              | INPUT     | LVCMOS25    |          |      |              | PULLUP   |          |
++----------------------------------------------------------------------------------------------------------------------------------------+
+
+Section 7 - RPMs
+----------------
+
+Section 8 - Guide Report
+------------------------
+Guide not run on this design.
+
+Section 9 - Area Group Summary
+------------------------------
+No area groups were found in this design.
+
+Section 10 - Modular Design Summary
+-----------------------------------
+Modular Design not used for this design.
+
+Section 11 - Timing Report
+--------------------------
+This design was not run using timing mode.
+
+Section 12 - Configuration String Details
+--------------------------
+Use the "-detail" map option to print out Configuration Strings
+
+Section 13 - Additional Device Resource Counts
+----------------------------------------------
+Number of JTAG Gates for IOBs = 12
+Number of Equivalent Gates for Design = 27,030
+Number of RPM Macros = 0
+Number of Hard Macros = 0
+PMV = 0
+USR_ACCESS_VIRTEX4 = 0
+BUFIO = 0
+GT11CLK = 0
+GT11 = 0
+IDELAYCTRL = 0
+FRAME_ECC_VIRTEX4 = 0
+STARTUP_VIRTEX4 = 0
+JTAGPPC = 1
+ICAP_VIRTEX4 = 0
+DPM = 0
+DCI_TEST = 0
+DCIRESET = 0
+CAPTURE_VIRTEX4 = 0
+BSCAN_VIRTEX4 = 0
+OSERDES = 0
+ISERDES = 0
+BUFR = 0
+EMAC = 0
+PPC405_ADV = 1
+MONITOR = 0
+PMCD = 0
+DCM_ADV = 0
+DSP48 = 0
+Unbonded IOBs = 0
+Bonded IOBs = 12
+XORs = 62
+CARRY_INITs = 50
+CARRY_SKIPs = 6
+CARRY_MUXes = 89
+Shift Registers = 30
+Static Shift Registers = 3
+Dynamic Shift Registers = 27
+16x1 ROMs = 0
+16x1 RAMs = 0
+32x1 RAMs = 0
+Dual Port RAMs = 98
+MUXFs = 4
+MULT_ANDs = 0
+4 input LUTs used as Route-Thrus = 23
+4 input LUTs = 900
+Slice Latches not driven by LUTs = 0
+Slice Latches = 0
+Slice Flip Flops not driven by LUTs = 239
+Slice Flip Flops = 838
+SliceMs = 115
+SliceLs = 758
+Slices = 873
+F6 Muxes = 0
+F5 Muxes = 4
+F8 Muxes = 0
+F7 Muxes = 0
+Xilinx Core proc_sys_reset_v1_00_a = 1
+Xilinx Core ppc405_virtex4_v1_00_a = 1
+Xilinx Core plb_v34_v1_01_a = 1
+Xilinx Core plb_bram_if_cntlr_v1_00_b = 1
+Xilinx Core plb2opb_bridge_v1_00_b = 1
+Xilinx Core opb_v20_v1_10_c = 1
+Xilinx Core opb_lcd_controller_v1_00_a = 1
+Xilinx Core jtagppc_cntlr_v2_00_a = 1
+Number of LUT signals with 4 loads = 21
+Number of LUT signals with 3 loads = 18
+Number of LUT signals with 2 loads = 293
+Number of LUT signals with 1 load = 491
+NGM Average fanout of LUT = 2.59
+NGM Maximum fanout of LUT = 64
+NGM Average fanin for LUT = 3.0778
+Number of LUT symbols = 900

@@ -1,0 +1,180 @@
+Saved contents of this file to system_log.63 during revup to EDK 7.1.
+
+Xilinx Platform Studio (XPS)
+Xilinx EDK 7.1.1 Build EDK_H.11.3
+
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+Copied file bitgen_spartan3.ut from $XILINX_EDK/data directory to etc directory
+Copied file fast_runtime.opt from $XILINX_EDK/data/xflow directory to etc directory
+WARNING:MDT - Created an empty D:\Devel\XilinxDemos\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\data\system.ucf. If your design needs any constraints, please make changes to this UCF file.
+ERROR:MDT - Can not find valid MPD for Ip ppc405 1.00.a
+INFO:MDT - Check the following for possible causes of not finding MPD:
+ - If HW_VER is specified in MHS, it must follow literal form X.YY.Z
+ - There is no Ip with given name
+ - Ip exists but not that version
+ - Ip (directory) exists but 2.1.0 MPD file is not available
+ - Ip exist in myip directory (only pcores is supported)
+ERROR:MDT - Can not find valid MPD for Ip dsbram_if_cntlr 1.00.a
+INFO:MDT - Check the following for possible causes of not finding MPD:
+ - If HW_VER is specified in MHS, it must follow literal form X.YY.Z
+ - There is no Ip with given name
+ - Ip exists but not that version
+ - Ip (directory) exists but 2.1.0 MPD file is not available
+ - Ip exist in myip directory (only pcores is supported)
+ERROR:MDT - Can not find valid MPD for Ip isbram_if_cntlr 1.00.a
+INFO:MDT - Check the following for possible causes of not finding MPD:
+ - If HW_VER is specified in MHS, it must follow literal form X.YY.Z
+ - There is no Ip with given name
+ - Ip exists but not that version
+ - Ip (directory) exists but 2.1.0 MPD file is not available
+ - Ip exist in myip directory (only pcores is supported)
+ERROR:MDT - Can not find valid MPD for Ip jtagppc_cntlr 1.00.a
+INFO:MDT - Check the following for possible causes of not finding MPD:
+ - If HW_VER is specified in MHS, it must follow literal form X.YY.Z
+ - There is no Ip with given name
+ - Ip exists but not that version
+ - Ip (directory) exists but 2.1.0 MPD file is not available
+ - Ip exist in myip directory (only pcores is supported)
+ERROR:MDT - Can not find valid MPD for Ip ppc405 1.00.a
+INFO:MDT - Check the following for possible causes of not finding MPD:
+ - If HW_VER is specified in MHS, it must follow literal form X.YY.Z
+ - There is no Ip with given name
+ - Ip exists but not that version
+ - Ip (directory) exists but 2.1.0 MPD file is not available
+ - Ip exist in myip directory (only pcores is supported)
+ERROR:MDT - Can not find valid MPD for Ip dsbram_if_cntlr 1.00.a
+INFO:MDT - Check the following for possible causes of not finding MPD:
+ - If HW_VER is specified in MHS, it must follow literal form X.YY.Z
+ - There is no Ip with given name
+ - Ip exists but not that version
+ - Ip (directory) exists but 2.1.0 MPD file is not available
+ - Ip exist in myip directory (only pcores is supported)
+ERROR:MDT - Can not find valid MPD for Ip isbram_if_cntlr 1.00.a
+INFO:MDT - Check the following for possible causes of not finding MPD:
+ - If HW_VER is specified in MHS, it must follow literal form X.YY.Z
+ - There is no Ip with given name
+ - Ip exists but not that version
+ - Ip (directory) exists but 2.1.0 MPD file is not available
+ - Ip exist in myip directory (only pcores is supported)
+ERROR:MDT - Can not find valid MPD for Ip jtagppc_cntlr 1.00.a
+INFO:MDT - Check the following for possible causes of not finding MPD:
+ - If HW_VER is specified in MHS, it must follow literal form X.YY.Z
+ - There is no Ip with given name
+ - Ip exists but not that version
+ - Ip (directory) exists but 2.1.0 MPD file is not available
+ - Ip exist in myip directory (only pcores is supported)
+Project Opened.
+ERROR:MDT - Can not find valid MPD for Ip ppc405 1.00.a
+INFO:MDT - Check the following for possible causes of not finding MPD:
+ - If HW_VER is specified in MHS, it must follow literal form X.YY.Z
+ - There is no Ip with given name
+ - Ip exists but not that version
+ - Ip (directory) exists but 2.1.0 MPD file is not available
+ - Ip exist in myip directory (only pcores is supported)
+ERROR:MDT - Can not find valid MPD for Ip dsbram_if_cntlr 1.00.a
+INFO:MDT - Check the following for possible causes of not finding MPD:
+ - If HW_VER is specified in MHS, it must follow literal form X.YY.Z
+ - There is no Ip with given name
+ - Ip exists but not that version
+ - Ip (directory) exists but 2.1.0 MPD file is not available
+ - Ip exist in myip directory (only pcores is supported)
+ERROR:MDT - Can not find valid MPD for Ip isbram_if_cntlr 1.00.a
+INFO:MDT - Check the following for possible causes of not finding MPD:
+ - If HW_VER is specified in MHS, it must follow literal form X.YY.Z
+ - There is no Ip with given name
+ - Ip exists but not that version
+ - Ip (directory) exists but 2.1.0 MPD file is not available
+ - Ip exist in myip directory (only pcores is supported)
+ERROR:MDT - Can not find valid MPD for Ip jtagppc_cntlr 1.00.a
+INFO:MDT - Check the following for possible causes of not finding MPD:
+ - If HW_VER is specified in MHS, it must follow literal form X.YY.Z
+ - There is no Ip with given name
+ - Ip exists but not that version
+ - Ip (directory) exists but 2.1.0 MPD file is not available
+ - Ip exist in myip directory (only pcores is supported)
+ERROR:MDT - Can not find valid MPD for Ip ppc405 1.00.a
+INFO:MDT - Check the following for possible causes of not finding MPD:
+ - If HW_VER is specified in MHS, it must follow literal form X.YY.Z
+ - There is no Ip with given name
+ - Ip exists but not that version
+ - Ip (directory) exists but 2.1.0 MPD file is not available
+ - Ip exist in myip directory (only pcores is supported)
+ERROR:MDT - Can not find valid MPD for Ip dsbram_if_cntlr 1.00.a
+INFO:MDT - Check the following for possible causes of not finding MPD:
+ - If HW_VER is specified in MHS, it must follow literal form X.YY.Z
+ - There is no Ip with given name
+ - Ip exists but not that version
+ - Ip (directory) exists but 2.1.0 MPD file is not available
+ - Ip exist in myip directory (only pcores is supported)
+ERROR:MDT - Can not find valid MPD for Ip isbram_if_cntlr 1.00.a
+INFO:MDT - Check the following for possible causes of not finding MPD:
+ - If HW_VER is specified in MHS, it must follow literal form X.YY.Z
+ - There is no Ip with given name
+ - Ip exists but not that version
+ - Ip (directory) exists but 2.1.0 MPD file is not available
+ - Ip exist in myip directory (only pcores is supported)
+ERROR:MDT - Can not find valid MPD for Ip jtagppc_cntlr 1.00.a
+INFO:MDT - Check the following for possible causes of not finding MPD:
+ - If HW_VER is specified in MHS, it must follow literal form X.YY.Z
+ - There is no Ip with given name
+ - Ip exists but not that version
+ - Ip (directory) exists but 2.1.0 MPD file is not available
+ - Ip exist in myip directory (only pcores is supported)
+ERROR:MDT - Can not find valid MPD for Ip ppc405 1.00.a
+INFO:MDT - Check the following for possible causes of not finding MPD:
+ - If HW_VER is specified in MHS, it must follow literal form X.YY.Z
+ - There is no Ip with given name
+ - Ip exists but not that version
+ - Ip (directory) exists but 2.1.0 MPD file is not available
+ - Ip exist in myip directory (only pcores is supported)
+ERROR:MDT - Can not find valid MPD for Ip dsbram_if_cntlr 1.00.a
+INFO:MDT - Check the following for possible causes of not finding MPD:
+ - If HW_VER is specified in MHS, it must follow literal form X.YY.Z
+ - There is no Ip with given name
+ - Ip exists but not that version
+ - Ip (directory) exists but 2.1.0 MPD file is not available
+ - Ip exist in myip directory (only pcores is supported)
+ERROR:MDT - Can not find valid MPD for Ip isbram_if_cntlr 1.00.a
+INFO:MDT - Check the following for possible causes of not finding MPD:
+ - If HW_VER is specified in MHS, it must follow literal form X.YY.Z
+ - There is no Ip with given name
+ - Ip exists but not that version
+ - Ip (directory) exists but 2.1.0 MPD file is not available
+ - Ip exist in myip directory (only pcores is supported)
+ERROR:MDT - Can not find valid MPD for Ip jtagppc_cntlr 1.00.a
+INFO:MDT - Check the following for possible causes of not finding MPD:
+ - If HW_VER is specified in MHS, it must follow literal form X.YY.Z
+ - There is no Ip with given name
+ - Ip exists but not that version
+ - Ip (directory) exists but 2.1.0 MPD file is not available
+ - Ip exist in myip directory (only pcores is supported)
+ERROR:MDT - Can not find valid MPD for Ip ppc405 1.00.a
+INFO:MDT - Check the following for possible causes of not finding MPD:
+ - If HW_VER is specified in MHS, it must follow literal form X.YY.Z
+ - There is no Ip with given name
+ - Ip exists but not that version
+ - Ip (directory) exists but 2.1.0 MPD file is not available
+ - Ip exist in myip directory (only pcores is supported)
+ERROR:MDT - Can not find valid MPD for Ip dsbram_if_cntlr 1.00.a
+INFO:MDT - Check the following for possible causes of not finding MPD:
+ - If HW_VER is specified in MHS, it must follow literal form X.YY.Z
+ - There is no Ip with given name
+ - Ip exists but not that version
+ - Ip (directory) exists but 2.1.0 MPD file is not available
+ - Ip exist in myip directory (only pcores is supported)
+ERROR:MDT - Can not find valid MPD for Ip isbram_if_cntlr 1.00.a
+INFO:MDT - Check the following for possible causes of not finding MPD:
+ - If HW_VER is specified in MHS, it must follow literal form X.YY.Z
+ - There is no Ip with given name
+ - Ip exists but not that version
+ - Ip (directory) exists but 2.1.0 MPD file is not available
+ - Ip exist in myip directory (only pcores is supported)
+ERROR:MDT - Can not find valid MPD for Ip jtagppc_cntlr 1.00.a
+INFO:MDT - Check the following for possible causes of not finding MPD:
+ - If HW_VER is specified in MHS, it must follow literal form X.YY.Z
+ - There is no Ip with given name
+ - Ip exists but not that version
+ - Ip (directory) exists but 2.1.0 MPD file is not available
+ - Ip exist in myip directory (only pcores is supported)
+Saved project XMP file

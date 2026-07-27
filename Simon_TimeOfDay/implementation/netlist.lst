@@ -1,0 +1,21 @@
+D:\Devel\MEMEC_FX12LC\UltraController_Lab1\4vfx12\implementation\system.ngc 1117841075
+D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/opb_gpio_0_wrapper.ngc 1117841056
+D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/dcm_0_wrapper.ngc 1117841019
+D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/leds_4bit_wrapper.ngc 1117841019
+D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/rs232_wrapper.ngc 1117841019
+D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/plb2opb_wrapper.ngc 1117841019
+D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/opb_wrapper.ngc 1117841019
+D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/plb_wrapper.ngc 1117841019
+D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/dsocm_bram_wrapper.ngc 1117841019
+D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/docm_cntlr_wrapper.ngc 1117841018
+D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/docm_wrapper.ngc 1117841018
+D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/ppc405_0_wrapper.ngc 1117841018
+D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/jtagppc_0_wrapper.ngc 1117841018
+D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/reset_block_wrapper.ngc 1117841018
+D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/iocm_wrapper.ngc 1117841018
+D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/iocm_cntlr_wrapper.ngc 1117841018
+D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/isocm_bram_wrapper.ngc 1117841018
+D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/plb_bram_if_cntlr_1_bram_wrapper.ngc 1117841019
+D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/plb_bram_if_cntlr_1_wrapper.ngc 1117841019
+D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/push_buttons_3bit_wrapper.ngc 1117841019
+OK

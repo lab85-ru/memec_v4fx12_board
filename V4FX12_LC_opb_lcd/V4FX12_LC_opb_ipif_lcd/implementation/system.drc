@@ -1,0 +1,4 @@
+WARNING:PhysDesignRules:812 - Dangling pin <TDOTSPPC> on
+   block:<jtagppc_0/jtagppc_0/JTAGPPC_i/jtagppc_0/jtagppc_0/JTAGPPC_i>:<JTAGPPC_
+   JTAGPPC>.
+DRC detected 0 errors and 1 warnings.

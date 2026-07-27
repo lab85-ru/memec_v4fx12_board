@@ -1,0 +1,28 @@
+# XST flow : Creating project file
+ultracontroller_demo.prj
+# xst flow : RunXST
+ultracontroller_demo.prj
+__projnav/ultracontroller_demo.xst
+./xst
+# XST flow : Creating project file
+ultracontroller_demo.prj
+# xst flow : RunXST
+ultracontroller_demo.prj
+__projnav/ultracontroller_demo.xst
+./xst
+# XST flow : Creating project file
+ultracontroller_demo.prj
+# xst flow : RunXST
+ultracontroller_demo.prj
+__projnav/ultracontroller_demo.xst
+./xst
+# XST flow : Creating project file
+ultracontroller_demo.prj
+# xst flow : RunXST
+ultracontroller_demo.prj
+__projnav/ultracontroller_demo.xst
+./xst
+# xst flow : RunXST
+ultracontroller_demo.prj
+__projnav/ultracontroller_demo.xst
+./xst

@@ -1,0 +1,8 @@
+Build the software platform and PPC-405 drivers in XPS.
+	then, Generate the Netlist
+Compile the software in XPS.
+	then, Build Software Projects
+Edit and build the HDL logic in Project Navigator (ISE).
+	then, Generate Programming File
+	Update Bitstream with software
+	Program the PROM or FPGA

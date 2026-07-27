@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE twReport [
+<!ELEMENT twReport (twHead, (twWarn | twDebug | twInfo)*, twBody, twSum?, twFoot, twClientInfo?)>
+<!ELEMENT twHead (twExecVer?, twCopyright, twCmdLine?, twDesign?, twPCF?, twDevInfo, twRptInfo, twEnvVar*)>
+<!ELEMENT twExecVer (#PCDATA)>
+<!ELEMENT twCopyright (#PCDATA)>
+<!ELEMENT twCmdLine (#PCDATA)>
+<!ELEMENT twDesign (#PCDATA)>
+<!ELEMENT twPCF (#PCDATA)>
+<!ELEMENT twDevInfo (twDevName, twSpeedGrade, twSpeedVer?)>
+<!ELEMENT twDevName (#PCDATA)>
+<!ATTLIST twDevInfo arch CDATA #IMPLIED>
+<!ELEMENT twSpeedGrade (#PCDATA)>
+<!ELEMENT twSpeedVer (#PCDATA)>
+<!ELEMENT twRptInfo (twItemLimit?, (twUnconst, twUnconstLimit?)?)>
+<!ATTLIST twRptInfo twRptLvl (twErr | twVerbose | twTerseErr | twSum | twTimeGrp) #REQUIRED>
+<!ATTLIST twRptInfo twAdvRpt  (TRUE | FALSE) "FALSE">
+<!ATTLIST twRptInfo twTimeUnits (twPsec | twNsec | twUsec | twMsec | twSec) "twNsec">
+<!ATTLIST twRptInfo twFreqUnits (twGHz | twMHz | twHz) "twMHz">
+<!ELEMENT twItemLimit (#PCDATA)>
+<!ELEMENT twUnconst EMPTY>
+<!ELEMENT twUnconstLimit (#PCDATA)>
+<!ELEMENT twEnvVar EMPTY>
+<!ATTLIST twEnvVar name CDATA #REQUIRED>
+<!ATTLIST twEnvVar description CDATA #REQUIRED>
+<!ELEMENT twWarn (#PCDATA)>
+<!ELEMENT twInfo (#PCDATA)>
+<!ELEMENT twDebug (#PCDATA)>
+<!ELEMENT twBody (twDerating?, (twSumRpt | twVerboseRpt | twErrRpt | twTerseErrRpt | twTimeGrpRpt), twNonDedClks?)>
+<!ATTLIST twBody twFastPaths CDATA #IMPLIED>
+<!ELEMENT twDerating (twProc?, twTemp?, twVolt?)>
+<!ELEMENT twProc (#PCDATA)>
+<!ELEMENT twTemp (#PCDATA)>
+<!ELEMENT twVolt (#PCDATA)>
+<!ELEMENT twSumRpt (twConstList?, twUnmetConstCnt?, twDebug*, twDataSheet?, twClkTbl?)>
+<!ELEMENT twErrRpt (twCycles?, (twConst | twTIG)*, twUnmetConstCnt?, twDataSheet?, twClkTbl?, twTimeGrp*)>
+<!ELEMENT twTerseErrRpt (twConstList, twUnmetConstCnt?, twDataSheet?, twClkTbl?)>
+<!ELEMENT twVerboseRpt (twCycles?, (twConst | twTIG)*, twUnmetConstCnt?, twDataSheet?, twClkTbl?, twTimeGrp*)>
+<!ELEMENT twCycles (twSigConn+)>
+<!ATTLIST twCycles twNum CDATA #REQUIRED>
+<!ELEMENT twSigConn (twSig, twDriver, twLoad)>
+<!ELEMENT twSig (#PCDATA)>
+<!ELEMENT twDriver (#PCDATA)>
+<!ELEMENT twLoad (#PCDATA)> 
+<!ELEMENT twConst (twConstHead, ((twPathRpt*, twPathRptBanner, twPathRpt*) |  (twPathRpt*, twRacePathRpt?) |  (twNetRpt*)))>
+<!ATTLIST twConst twConstType (twPathConst | twNetConst) "twPathConst">
+<!ELEMENT twConstHead (twConstName, twItemCnt, twErrCntSetup, twErrCntHold, twMinPer?, twMaxDel?, twMaxFreq?, twMaxNetDel?, twMaxNetSkew?, twMinOff?, twMaxOff?)>
+<!ELEMENT twConstName (#PCDATA)>
+<!ELEMENT twItemCnt (#PCDATA)>
+<!ELEMENT twErrCnt (#PCDATA)>
+<!ELEMENT twErrCntSetup (#PCDATA)>
+<!ELEMENT twErrCntHold (#PCDATA)>
+<!ATTLIST twErrCntHold twRaceChecked (TRUE | FALSE) "FALSE">
+<!ELEMENT twMinPer (#PCDATA) >
+<!ELEMENT twFootnote EMPTY>
+<!ATTLIST twFootnote number CDATA #REQUIRED>
+<!ELEMENT twMaxDel (#PCDATA)>
+<!ELEMENT twMaxFreq (#PCDATA)>
+<!ELEMENT twMinOff (#PCDATA)>
+<!ELEMENT twMaxOff (#PCDATA)>
+<!ELEMENT twTIG (twTIGHead, (twPathRpt*,twRacePathRpt?))>
+<!ELEMENT twTIGHead (twTIGName, twInstantiated, twBlocked)>
+<!ELEMENT twTIGName (#PCDATA)>
+<!ELEMENT twInstantiated (#PCDATA)>
+<!ELEMENT twBlocked (#PCDATA)>
+<!ELEMENT twRacePathRpt (twRacePath+)>
+<!ELEMENT twPathRpt (twUnconstPath | twConstPath | twUnconstOffIn | twConstOffIn | twUnconstOffOut | twConstOffOut | twModOffOut)>
+<!ELEMENT twUnconstPath (twTotDel, twSrc, twDest,  (twDel, twSUTime)?, twTotPathDel?, twClkSkew?, tw2Phase?, twClkUncert?, twDetPath?)>
+<!ELEMENT twTotDel (#PCDATA)>
+<!ELEMENT twSrc (#PCDATA)>
+<!ATTLIST twSrc BELType CDATA #IMPLIED>
+<!ELEMENT twDest (#PCDATA)>
+<!ATTLIST twDest BELType CDATA #IMPLIED>
+<!ELEMENT twDel (#PCDATA)>
+<!ELEMENT twSUTime (#PCDATA)>
+<!ELEMENT twTotPathDel (#PCDATA)>
+<!ELEMENT twClkSkew (#PCDATA)>
+<!ELEMENT twClkSkew (#PCDATA)>
+<!ELEMENT twConstPath (twSlack, twSrc, twDest, twTotPathDel?, twClkSkew?, twDelConst, tw2Phase?, twClkUncert?, twDetPath?)>
+<!ATTLIST twConstPath twDataPathType CDATA "twDataPathMaxDelay">
+<!ATTLIST twConstPath constType (period | fromto | unknown) "unknown">
+<!ELEMENT twSlack (#PCDATA)>
+<!ELEMENT twDelConst (#PCDATA)>
+<!ELEMENT tw2Phase EMPTY>
+<!ELEMENT twRacePath (twSlack, twSrc, twDest, twClkSkew, twDelConst?, twClkUncert?, twDetPath)>
+<!ELEMENT twPathRptBanner (#PCDATA)>
+<!ELEMENT twUnconstOffIn (twOff, twSrc, twDest, twGuaranteed?, twClkUncert?, (twDataPath, twClkPath)?)>
+<!ELEMENT twOff (#PCDATA)>
+<!ELEMENT twGuaranteed EMPTY>
+<!ELEMENT twConstOffIn (twSlack, twSrc, twDest, ((twClkDel, twClkSrc, twClkDest) | twGuarInSetup), twOff, twOffSrc, twOffDest, twClkUncert?, (twDataPath, twClkPath)?)>
+<!ATTLIST twConstOffIn twDataPathType CDATA "twDataPathMaxDelay">
+<!ATTLIST twConstOffIn twDurationNotSpecified CDATA #IMPLIED>
+<!ELEMENT twClkDel (#PCDATA)>
+<!ELEMENT twClkSrc (#PCDATA)>
+<!ELEMENT twClkDest (#PCDATA)>
+<!ELEMENT twGuarInSetup (#PCDATA)>
+<!ELEMENT twOffSrc (#PCDATA)>
+<!ELEMENT twOffDest (#PCDATA)>
+<!ELEMENT twUnconstOffOut (twOff, twSrc, twDest, twClkUncert?, (twClkPath, twDataPath)?)>
+<!ELEMENT twConstOffOut (twSlack, twSrc, twDest, twClkDel, twClkSrc, twClkDest, twDataDel, twDataSrc, twDataDest, twOff, twOffSrc, twOffDest, twClkUncert?, (twClkPath, twDataPath)?)>
+<!ATTLIST twConstOffOut twDataPathType CDATA "twDataPathMaxDelay">
+<!ELEMENT twDataDel (#PCDATA)>
+<!ELEMENT twDataSrc (#PCDATA)>
+<!ELEMENT twDataDest (#PCDATA)>
+<!ELEMENT twModOffOut (twSlack, twDest, twDataDel, twDataSrc, twDataDest, twClkUncert?, twDataPath?)>
+<!ELEMENT twDetPath (twSrc, twDest, twLogLvls, twSrcSite, twSrcClk?, twPathDel*, (twLogDel, twRouteDel, twTotDel)?, twDestClk?, (twPctLog, twPctRoute)?)>
+<!ATTLIST twDetPath maxSiteLen CDATA #IMPLIED>
+<!ELEMENT twDataPath (twSrc, twDest, twLogLvls, twSrcSite, twSrcClk?, twPathDel*, (twLogDel, twRouteDel, twTotDel)?, twDestClk?, (twPctLog, twPctRoute)?)>
+<!ATTLIST twDataPath maxSiteLen CDATA #IMPLIED>
+<!ELEMENT twClkPath (twSrc, twDest, twLogLvls, twSrcSite, twSrcClk?, twPathDel*, (twLogDel, twRouteDel, twTotDel)?, twDestClk?, (twPctLog, twPctRoute)?)>
+<!ATTLIST twClkPath maxSiteLen CDATA #IMPLIED>
+<!ELEMENT twLogLvls (#PCDATA)>
+<!ELEMENT twSrcSite (#PCDATA)>
+<!ELEMENT twSrcClk (#PCDATA)>
+<!ATTLIST twSrcClk twEdge (twRising | twFalling) "twRising">
+<!ATTLIST twSrcClk twArriveTime CDATA #IMPLIED>
+<!ATTLIST twSrcClk twClkRes CDATA #IMPLIED>
+<!ELEMENT twPathDel (twSite, twDelType, twFanCnt?, twDelInfo?, twComp, twNet?, twBEL*)>
+<!ATTLIST twPathDel twHoldTime (TRUE | FALSE) "FALSE">
+<!ELEMENT twDelInfo (#PCDATA)>
+<!ATTLIST twDelInfo twEdge (twRising | twFalling | twIndet) #REQUIRED>
+<!ATTLIST twDelInfo twAcc (twRouted | twEst | twApprox) "twRouted">
+<!ELEMENT twSite (#PCDATA)>
+<!ELEMENT twDelType (#PCDATA)>
+<!ELEMENT twFanCnt (#PCDATA)>
+<!ELEMENT twComp (#PCDATA)>
+<!ELEMENT twNet (#PCDATA)>
+<!ELEMENT twBEL (#PCDATA)>
+<!ELEMENT twLogDel (#PCDATA)>
+<!ELEMENT twRouteDel (#PCDATA)>
+<!ELEMENT twDestClk (#PCDATA)>
+<!ATTLIST twDestClk twEdge (twRising | twFalling) "twRising">
+<!ATTLIST twDestClk twArriveTime CDATA #IMPLIED>
+<!ATTLIST twDestClk twClkRes CDATA #IMPLIED>
+<!ELEMENT twPctLog (#PCDATA)>
+<!ELEMENT twPctRoute (#PCDATA)>
+<!ELEMENT twNetRpt (twDelNet | twSlackNet | twSkewNet)>
+<!ELEMENT twDelNet (twDel, twNet, twDetNet?)>
+<!ELEMENT twSlackNet (twSlack, twNet, twDel, twNotMet?, twTimeConst, twAbsSlack, twDetNet?)>
+<!ELEMENT twTimeConst (#PCDATA)>
+<!ELEMENT twAbsSlack (#PCDATA)>
+<!ELEMENT twSkewNet (twSlack, twNet, twSkew, twNotMet?, twTimeConst, twAbsSlack, twDetSkewNet?)>
+<!ELEMENT twSkew (#PCDATA)>
+<!ELEMENT twDetNet (twNetDel*)>
+<!ELEMENT twNetDel (twSrc, twDest, twNetDelInfo)>
+<!ELEMENT twNetDelInfo (#PCDATA)>
+<!ATTLIST twNetDelInfo twAcc (twRouted | twEst | twApprox) "twRouted">
+<!ELEMENT twDetSkewNet (twNetSkew*)>
+<!ELEMENT twNetSkew (twSrc, twDest, twNetDelInfo, twSkew)>
+<!ELEMENT twConstList (twConstListItem)*>
+<!ELEMENT twConstListItem (twConstName, twNotMet?, twReqVal?, twActVal?, twLogLvls?)> 
+<!ATTLIST twConstListItem twUnits (twTime | twFreq) "twTime">
+<!ELEMENT twNotMet EMPTY>
+<!ELEMENT twReqVal (#PCDATA)>
+<!ELEMENT twActVal (#PCDATA)>
+<!ELEMENT twTimeGrp (twTimeGrpName, twCompList?, twBELList?, twMacList?, twBlockList?, twSigList?, twPinList?)>
+<!ELEMENT twTimeGrpName (#PCDATA)>
+<!ELEMENT twCompList (twCompName+)>
+<!ELEMENT twCompName (#PCDATA)>
+<!ELEMENT twSigList (twSigName+)>
+<!ELEMENT twSigName (#PCDATA)>
+<!ELEMENT twBELList (twBELName+)>
+<!ELEMENT twBELName (#PCDATA)>
+<!ELEMENT twBlockList (twBlockName+)>
+<!ELEMENT twBlockName (#PCDATA)>
+<!ELEMENT twMacList (twMacName+)>
+<!ELEMENT twMacName (#PCDATA)>
+<!ELEMENT twPinList (twPinName+)>
+<!ELEMENT twPinName (#PCDATA)>
+<!ELEMENT twUnmetConstCnt (#PCDATA)>
+<!ELEMENT twDataSheet (twSUH2ClkList*, (twClk2PadList|twClk2OutList)*, twClk2SUList*, twPad2PadList?)>
+<!ATTLIST twDataSheet twNameLen CDATA #REQUIRED>
+<!ELEMENT twSUH2ClkList (twDest, twSUH2Clk+)>
+<!ATTLIST twSUH2ClkList twDestWidth CDATA #IMPLIED>
+<!ATTLIST twSUH2ClkList twPhaseWidth CDATA #IMPLIED>
+<!ELEMENT twSUH2Clk (twSrc, twSUHTime, twSUHTime?)>
+<!ELEMENT twSUHTime (twSU2ClkTime?,twH2ClkTime?)>
+<!ATTLIST twSUHTime twInternalClk CDATA #IMPLIED>
+<!ATTLIST twSUHTime twClkPhase CDATA #IMPLIED>
+<!ELEMENT twSU2ClkTime (#PCDATA)>
+<!ATTLIST twSU2ClkTime twEdge (twRising | twFalling | twIndet) #REQUIRED>
+<!ELEMENT twH2ClkTime (#PCDATA)>
+<!ATTLIST twH2ClkTime twEdge (twRising | twFalling | twIndet) #REQUIRED>
+<!ELEMENT twClk2PadList (twSrc, twClk2Pad+)>
+<!ELEMENT twClk2Pad (twDest, twTime)>
+<!ELEMENT twTime (#PCDATA)>
+<!ATTLIST twTime twEdge (twRising | twFalling | twIndet) #REQUIRED>
+<!ELEMENT twClk2OutList (twSrc, twClk2Out+)>
+<!ATTLIST twClk2OutList twDestWidth CDATA #REQUIRED>
+<!ATTLIST twClk2OutList twPhaseWidth CDATA #REQUIRED>
+<!ELEMENT twClk2Out EMPTY>
+<!ATTLIST twClk2Out twOutPad CDATA #REQUIRED>
+<!ATTLIST twClk2Out twMinTime CDATA #REQUIRED>
+<!ATTLIST twClk2Out twMinEdge CDATA #REQUIRED>
+<!ATTLIST twClk2Out twMaxTime CDATA #REQUIRED>
+<!ATTLIST twClk2Out twMaxEdge CDATA #REQUIRED>
+<!ATTLIST twClk2Out twInternalClk CDATA #REQUIRED>
+<!ATTLIST twClk2Out twClkPhase CDATA #REQUIRED>
+<!ELEMENT twClk2SUList (twDest, twClk2SU+)>
+<!ATTLIST twClk2SUList twDestWidth CDATA #IMPLIED>
+<!ELEMENT twClk2SU (twSrc, twRiseRise?, twFallRise?, twRiseFall?, twFallFall?)>
+<!ELEMENT twRiseRise (#PCDATA)>
+<!ELEMENT twFallRise (#PCDATA)>
+<!ELEMENT twRiseFall (#PCDATA)>
+<!ELEMENT twFallFall (#PCDATA)>
+<!ELEMENT twPad2PadList (twPad2Pad+)>
+<!ATTLIST twPad2PadList twSrcWidth CDATA #IMPLIED>
+<!ATTLIST twPad2PadList twDestWidth CDATA #IMPLIED>
+<!ELEMENT twPad2Pad (twSrc, twDest, twDel)>
+<!ELEMENT twNonDedClks ((twWarn | twInfo), twNonDedClk+)>
+<!ELEMENT twNonDedClk (#PCDATA)>
+<!ELEMENT twSum ( twErrCnt, twScore, twConstCov, twStats)>
+<!ELEMENT twScore (#PCDATA)>
+<!ELEMENT twConstCov (twPathCnt, twNetCnt, twConnCnt, twPct?)>
+<!ELEMENT twPathCnt (#PCDATA)>
+<!ELEMENT twNetCnt (#PCDATA)>
+<!ELEMENT twConnCnt (#PCDATA)>
+<!ELEMENT twPct (#PCDATA)>
+<!ELEMENT twStats ( twMinPer?, twFootnote?, twMaxFreq?, twMaxCombDel?, twMaxFromToDel?, twMaxNetDel?, twMaxNetSkew?, twMaxInAfterClk?, twMinInBeforeClk?, twMaxOutBeforeClk?, twMinOutAfterClk?, (twInfo | twWarn)*)>
+<!ELEMENT twMaxCombDel (#PCDATA)>
+<!ELEMENT twMaxFromToDel (#PCDATA)>
+<!ELEMENT twMaxNetDel (#PCDATA)>
+<!ELEMENT twMaxNetSkew (#PCDATA)>
+<!ELEMENT twMaxInAfterClk (#PCDATA)>
+<!ELEMENT twMinInBeforeClk (#PCDATA)>
+<!ELEMENT twMaxOutBeforeClk (#PCDATA)>
+<!ELEMENT twMinOutAfterClk (#PCDATA)>
+<!ELEMENT twFoot (twFootnoteExplanation*, twTimestamp)>
+<!ELEMENT twTimestamp (#PCDATA)>
+<!ELEMENT twFootnoteExplanation EMPTY>
+<!ATTLIST twFootnoteExplanation number CDATA #REQUIRED>
+<!ATTLIST twFootnoteExplanation text CDATA #REQUIRED>
+<!ELEMENT twClientInfo (twClientName, twAttrList?)>
+<!ELEMENT twClientName (#PCDATA)>
+<!ELEMENT twAttrList (twAttrListItem)*>
+<!ELEMENT twAttrListItem (twName, twValue*)>
+<!ELEMENT twName (#PCDATA)>
+<!ELEMENT twValue (#PCDATA)>
+]>
+<twReport><twHead><twExecVer>Release 7.1.01i Trace H.40</twExecVer><twCopyright>Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.</twCopyright><twCmdLine>trce -e 3 -xml system.twx system.ncd system.pcf
+
+</twCmdLine><twDesign>system.ncd</twDesign><twPCF>system.pcf</twPCF><twDevInfo arch="virtex4"><twDevName>xc4vfx12</twDevName><twSpeedGrade>-10</twSpeedGrade><twSpeedVer>ADVANCED 1.53 2005-03-25, STEPPING level 0</twSpeedVer></twDevInfo><twRptInfo twRptLvl="twErr"></twRptInfo><twEnvVar name="NONE" description="No environment variables were set" /></twHead><twWarn>WARNING:Timing:2666 - Constraint ignored: PATH &quot;TS_RST2_path&quot; TIG;</twWarn><twInfo>INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths option. All paths that are not constrained will be reported in the unconstrained paths section(s) of the report.</twInfo><twBody><twErrRpt><twConst twConstType="twNetConst"><twConstHead><twConstName>NET &quot;fpga_0_Ethernet_MAC_PHY_rx_clk&quot; MAXSKEW = 1 ns;</twConstName><twItemCnt>1</twItemCnt><twErrCntSetup>0</twErrCntSetup><twErrCntHold twRaceChecked="FALSE">0</twErrCntHold><twMaxNetSkew>0.992</twMaxNetSkew></twConstHead></twConst><twConst twConstType="twPathConst"><twConstHead><twConstName>NET &quot;fpga_0_Ethernet_MAC_PHY_rx_clk&quot; PERIOD = 40 ns HIGH 14 ns;</twConstName><twItemCnt>114</twItemCnt><twErrCntSetup>0</twErrCntSetup><twErrCntHold twRaceChecked="TRUE">0</twErrCntHold><twMinPer>12.525</twMinPer></twConstHead></twConst><twConst twConstType="twNetConst"><twConstHead><twConstName>NET &quot;fpga_0_Ethernet_MAC_PHY_tx_clk&quot; MAXSKEW = 1 ns;</twConstName><twItemCnt>1</twItemCnt><twErrCntSetup>1</twErrCntSetup><twErrCntHold twRaceChecked="FALSE">0</twErrCntHold><twMaxNetSkew>1.097</twMaxNetSkew></twConstHead><twNetRpt><twSkewNet><twSlack>-0.097</twSlack><twNet>fpga_0_Ethernet_MAC_PHY_tx_clk</twNet><twSkew>1.097</twSkew><twNotMet></twNotMet><twTimeConst>1.000</twTimeConst><twAbsSlack>0.097</twAbsSlack><twDetSkewNet><twNetSkew><twSrc>A10.I</twSrc><twDest>SLICE_X9Y126.CLK</twDest><twNetDelInfo twAcc="twRouted">2.304</twNetDelInfo><twSkew>0.934</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>SLICE_X9Y127.CLK</twDest><twNetDelInfo twAcc="twRouted">2.304</twNetDelInfo><twSkew>0.934</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>SLICE_X16Y127.CLK</twDest><twNetDelInfo twAcc="twRouted">1.656</twNetDelInfo><twSkew>0.286</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>SLICE_X33Y114.CLK</twDest><twNetDelInfo twAcc="twRouted">2.020</twNetDelInfo><twSkew>0.650</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>SLICE_X32Y104.CLK</twDest><twNetDelInfo twAcc="twRouted">2.079</twNetDelInfo><twSkew>0.709</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>SLICE_X32Y105.CLK</twDest><twNetDelInfo twAcc="twRouted">2.087</twNetDelInfo><twSkew>0.717</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>SLICE_X12Y109.CLK</twDest><twNetDelInfo twAcc="twRouted">1.657</twNetDelInfo><twSkew>0.287</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>SLICE_X15Y108.CLK</twDest><twNetDelInfo twAcc="twRouted">1.912</twNetDelInfo><twSkew>0.542</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>SLICE_X14Y109.CLK</twDest><twNetDelInfo twAcc="twRouted">2.090</twNetDelInfo><twSkew>0.720</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>OLOGIC_X0Y79.CLK</twDest><twNetDelInfo twAcc="twRouted">2.399</twNetDelInfo><twSkew>1.029</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>OLOGIC_X0Y97.CLK</twDest><twNetDelInfo twAcc="twRouted">1.960</twNetDelInfo><twSkew>0.590</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>OLOGIC_X0Y65.CLK</twDest><twNetDelInfo twAcc="twRouted">2.344</twNetDelInfo><twSkew>0.974</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>OLOGIC_X0Y69.CLK</twDest><twNetDelInfo twAcc="twRouted">2.423</twNetDelInfo><twSkew>1.053</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>OLOGIC_X0Y67.CLK</twDest><twNetDelInfo twAcc="twRouted">2.467</twNetDelInfo><twSkew>1.097</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>OLOGIC_X0Y73.CLK</twDest><twNetDelInfo twAcc="twRouted">2.432</twNetDelInfo><twSkew>1.062</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>SLICE_X30Y107.CLK</twDest><twNetDelInfo twAcc="twRouted">1.647</twNetDelInfo><twSkew>0.277</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>SLICE_X18Y127.CLK</twDest><twNetDelInfo twAcc="twRouted">1.612</twNetDelInfo><twSkew>0.242</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>SLICE_X14Y126.CLK</twDest><twNetDelInfo twAcc="twRouted">1.870</twNetDelInfo><twSkew>0.500</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>SLICE_X17Y124.CLK</twDest><twNetDelInfo twAcc="twRouted">1.669</twNetDelInfo><twSkew>0.299</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>SLICE_X14Y127.CLK</twDest><twNetDelInfo twAcc="twRouted">1.870</twNetDelInfo><twSkew>0.500</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>SLICE_X14Y124.CLK</twDest><twNetDelInfo twAcc="twRouted">1.737</twNetDelInfo><twSkew>0.367</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>SLICE_X15Y125.CLK</twDest><twNetDelInfo twAcc="twRouted">1.737</twNetDelInfo><twSkew>0.367</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>SLICE_X33Y107.CLK</twDest><twNetDelInfo twAcc="twRouted">1.710</twNetDelInfo><twSkew>0.340</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>SLICE_X31Y115.CLK</twDest><twNetDelInfo twAcc="twRouted">1.802</twNetDelInfo><twSkew>0.432</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>SLICE_X33Y108.CLK</twDest><twNetDelInfo twAcc="twRouted">1.617</twNetDelInfo><twSkew>0.247</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>SLICE_X28Y109.CLK</twDest><twNetDelInfo twAcc="twRouted">1.839</twNetDelInfo><twSkew>0.469</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>SLICE_X28Y107.CLK</twDest><twNetDelInfo twAcc="twRouted">1.990</twNetDelInfo><twSkew>0.620</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>SLICE_X28Y106.CLK</twDest><twNetDelInfo twAcc="twRouted">1.993</twNetDelInfo><twSkew>0.623</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>SLICE_X26Y107.CLK</twDest><twNetDelInfo twAcc="twRouted">1.648</twNetDelInfo><twSkew>0.278</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>SLICE_X26Y106.CLK</twDest><twNetDelInfo twAcc="twRouted">1.648</twNetDelInfo><twSkew>0.278</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>SLICE_X25Y126.G4</twDest><twNetDelInfo twAcc="twRouted">1.922</twNetDelInfo><twSkew>0.552</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>SLICE_X17Y125.CLK</twDest><twNetDelInfo twAcc="twRouted">1.687</twNetDelInfo><twSkew>0.317</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>SLICE_X19Y127.CLK</twDest><twNetDelInfo twAcc="twRouted">1.642</twNetDelInfo><twSkew>0.272</twSkew></twNetSkew><twNetSkew><twSrc>A10.I</twSrc><twDest>SLICE_X32Y107.CLK</twDest><twNetDelInfo twAcc="twRouted">1.710</twNetDelInfo><twSkew>0.340</twSkew></twNetSkew></twDetSkewNet></twSkewNet></twNetRpt></twConst><twConst twConstType="twPathConst"><twConstHead><twConstName>NET &quot;fpga_0_Ethernet_MAC_PHY_tx_clk&quot; PERIOD = 40 ns HIGH 14 ns;</twConstName><twItemCnt>228</twItemCnt><twErrCntSetup>0</twErrCntSetup><twErrCntHold twRaceChecked="TRUE">0</twErrCntHold><twMinPer>5.610</twMinPer></twConstHead></twConst><twConst twConstType="twPathConst"><twConstHead><twConstName>TSTXOUT_Ethernet_MAC = MAXDELAY FROM TIMEGRP &quot;TXCLK_GRP_Ethernet_MAC&quot; TO
+        TIMEGRP &quot;PADS&quot; 10 ns;</twConstName><twItemCnt>6</twItemCnt><twErrCntSetup>0</twErrCntSetup><twErrCntHold twRaceChecked="TRUE">0</twErrCntHold><twMaxDel>3.530</twMaxDel></twConstHead></twConst><twConst twConstType="twPathConst"><twConstHead><twConstName>TSRXIN_Ethernet_MAC = MAXDELAY FROM TIMEGRP &quot;PADS&quot; TO TIMEGRP
+        &quot;RXCLK_GRP_Ethernet_MAC&quot; 6 ns;</twConstName><twItemCnt>43</twItemCnt><twErrCntSetup>0</twErrCntSetup><twErrCntHold twRaceChecked="TRUE">0</twErrCntHold><twMaxDel>3.006</twMaxDel></twConstHead></twConst><twConst twConstType="twPathConst"><twConstHead><twConstName>TSCLK2CLK90_DDR_SDRAM_32Mx16 = MAXDELAY FROM TIMEGRP
+        &quot;OPB_Clk_DDR_SDRAM_32Mx16&quot; TO TIMEGRP &quot;Clk90_in_DDR_SDRAM_32Mx16&quot;
+        3.08325 ns;</twConstName><twItemCnt>140</twItemCnt><twErrCntSetup>0</twErrCntSetup><twErrCntHold twRaceChecked="TRUE">0</twErrCntHold><twMaxDel>2.572</twMaxDel></twConstHead></twConst><twConst twConstType="twPathConst"><twConstHead><twConstName>TSSYSCLK = PERIOD TIMEGRP &quot;sys_clk&quot; 9.9 ns HIGH 50%;</twConstName><twItemCnt>0</twItemCnt><twErrCntSetup>0</twErrCntSetup><twErrCntHold twRaceChecked="FALSE">0</twErrCntHold></twConstHead></twConst><twConst twConstType="twPathConst"><twConstHead><twConstName>PATH &quot;TS_RST1_path&quot; TIG;</twConstName><twItemCnt>3</twItemCnt><twErrCntSetup>0</twErrCntSetup><twErrCntHold twRaceChecked="TRUE">0</twErrCntHold></twConstHead></twConst><twConst twConstType="twPathConst"><twConstHead><twConstName>PATH &quot;TS_RST2_path&quot; TIG;</twConstName><twItemCnt>0</twItemCnt><twErrCntSetup>0</twErrCntSetup><twErrCntHold twRaceChecked="FALSE">0</twErrCntHold></twConstHead></twConst><twConst twConstType="twPathConst"><twConstHead><twConstName>PATH &quot;TS_RST3_path&quot; TIG;</twConstName><twItemCnt>3</twItemCnt><twErrCntSetup>0</twErrCntSetup><twErrCntHold twRaceChecked="TRUE">0</twErrCntHold></twConstHead></twConst><twConst twConstType="twPathConst"><twConstHead><twConstName>TS_dcm_0_dcm_0_CLK0_BUF = PERIOD TIMEGRP &quot;dcm_0_dcm_0_CLK0_BUF&quot; TSSYSCLK HIGH
+        50%;</twConstName><twItemCnt>570622</twItemCnt><twErrCntSetup>0</twErrCntSetup><twErrCntHold twRaceChecked="TRUE">0</twErrCntHold><twMinPer>9.887</twMinPer></twConstHead></twConst><twConst twConstType="twPathConst"><twConstHead><twConstName>TS_dcm_0_dcm_0_CLKFX_BUF = PERIOD TIMEGRP &quot;dcm_0_dcm_0_CLKFX_BUF&quot; TSSYSCLK / 3
+        HIGH 50%;</twConstName><twItemCnt>4</twItemCnt><twErrCntSetup>0</twErrCntSetup><twErrCntHold twRaceChecked="TRUE">0</twErrCntHold><twMinPer>3.229</twMinPer></twConstHead></twConst><twConst twConstType="twPathConst"><twConstHead><twConstName>TS_dcm_1_dcm_1_CLK90_BUF = PERIOD TIMEGRP &quot;dcm_1_dcm_1_CLK90_BUF&quot; TSSYSCLK
+        PHASE 2.475 ns HIGH 50%;</twConstName><twItemCnt>18</twItemCnt><twErrCntSetup>4</twErrCntSetup><twErrCntHold twRaceChecked="TRUE">0</twErrCntHold><twMinPer>11.312</twMinPer></twConstHead><twPathRpt><twConstPath twDataPathType = "twDataPathMaxDelay" constType="period"><twSlack>-0.353</twSlack><twSrc BELType="FF">ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/WR_DQS_REG1</twSrc><twDest BELType="FF">ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/DDR_DQS_REG_V4_I1/FF0</twDest><twTotPathDel>2.363</twTotPathDel><twDelConst>2.475</twDelConst><twClkUncert>0.465</twClkUncert><twDetPath maxSiteLen="17"><twSrc BELType='FF'>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/WR_DQS_REG1</twSrc><twDest BELType='FF'>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/DDR_DQS_REG_V4_I1/FF0</twDest><twLogLvls>1</twLogLvls><twSrcSite>SLICE_X1Y108.CLK</twSrcSite><twSrcClk twEdge ="twRising" twArriveTime ="0.000">plb_bram_if_cntlr_1_port_BRAM_Clk</twSrcClk><twPathDel><twSite>SLICE_X1Y108.YQ</twSite><twDelType>Tcko</twDelType><twDelInfo twEdge="twRising">0.340</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_write_dqs_en&lt;1&gt;</twComp><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/WR_DQS_REG1</twBEL></twPathDel><twPathDel><twSite>SLICE_X0Y109.G4</twSite><twDelType>net</twDelType><twFanCnt>1</twFanCnt><twDelInfo twEdge="twRising">0.348</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_write_dqs_en&lt;1&gt;</twComp></twPathDel><twPathDel><twSite>SLICE_X0Y109.Y</twSite><twDelType>Tilo</twDelType><twDelInfo twEdge="twRising">0.195</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_dqs_setrst&lt;1&gt;</twComp><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/_n01791</twBEL></twPathDel><twPathDel><twSite>OLOGIC_X0Y111.OCE</twSite><twDelType>net</twDelType><twFanCnt>1</twFanCnt><twDelInfo twEdge="twRising">0.717</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/write_dqs_en_iob&lt;1&gt;</twComp></twPathDel><twPathDel><twSite>OLOGIC_X0Y111.CLK</twSite><twDelType>Tooceck</twDelType><twDelInfo twEdge="twRising">0.763</twDelInfo><twComp>fpga_0_DDR_SDRAM_32Mx16_DDR_DQS_O&lt;1&gt;</twComp><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/DDR_DQS_REG_V4_I1/FF0</twBEL></twPathDel><twLogDel>1.298</twLogDel><twRouteDel>1.065</twRouteDel><twTotDel>2.363</twTotDel><twDestClk twEdge ="twRising" twArriveTime ="2.475">clk_90_s</twDestClk><twPctLog>54.9</twPctLog><twPctRoute>45.1</twPctRoute></twDetPath></twConstPath></twPathRpt><twPathRpt><twConstPath twDataPathType = "twDataPathMaxDelay" constType="period"><twSlack>-0.333</twSlack><twSrc BELType="FF">ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_RST_I1</twSrc><twDest BELType="FF">ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/DDR_DQS_REG_V4_I1/FF1</twDest><twTotPathDel>2.573</twTotPathDel><twDelConst>2.475</twDelConst><twClkUncert>0.235</twClkUncert><twDetPath maxSiteLen="17"><twSrc BELType='FF'>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_RST_I1</twSrc><twDest BELType='FF'>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/DDR_DQS_REG_V4_I1/FF1</twDest><twLogLvls>1</twLogLvls><twSrcSite>SLICE_X0Y110.CLK</twSrcSite><twSrcClk twEdge ="twRising" twArriveTime ="4.950">sys_clk_n_s</twSrcClk><twPathDel><twSite>SLICE_X0Y110.YQ</twSite><twDelType>Tcko</twDelType><twDelInfo twEdge="twRising">0.360</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_dqs_rst&lt;1&gt;</twComp><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_RST_I1</twBEL></twPathDel><twPathDel><twSite>SLICE_X0Y109.G2</twSite><twDelType>net</twDelType><twFanCnt>2</twFanCnt><twDelInfo twEdge="twRising">0.538</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_dqs_rst&lt;1&gt;</twComp></twPathDel><twPathDel><twSite>SLICE_X0Y109.Y</twSite><twDelType>Tilo</twDelType><twDelInfo twEdge="twRising">0.195</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_dqs_setrst&lt;1&gt;</twComp><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/_n01791</twBEL></twPathDel><twPathDel><twSite>OLOGIC_X0Y111.OCE</twSite><twDelType>net</twDelType><twFanCnt>1</twFanCnt><twDelInfo twEdge="twRising">0.717</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/write_dqs_en_iob&lt;1&gt;</twComp></twPathDel><twPathDel><twSite>OLOGIC_X0Y111.CLK</twSite><twDelType>Tooceck</twDelType><twDelInfo twEdge="twRising">0.763</twDelInfo><twComp>fpga_0_DDR_SDRAM_32Mx16_DDR_DQS_O&lt;1&gt;</twComp><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/DDR_DQS_REG_V4_I1/FF1</twBEL></twPathDel><twLogDel>1.318</twLogDel><twRouteDel>1.255</twRouteDel><twTotDel>2.573</twTotDel><twDestClk twEdge ="twFalling" twArriveTime ="7.425">clk_90_s</twDestClk><twPctLog>51.2</twPctLog><twPctRoute>48.8</twPctRoute></twDetPath></twConstPath></twPathRpt><twPathRpt><twConstPath twDataPathType = "twDataPathMaxDelay" constType="period"><twSlack>-0.247</twSlack><twSrc BELType="FF">ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_SETRST_I1</twSrc><twDest BELType="FF">ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/DDR_DQS_REG_V4_I1/FF1</twDest><twTotPathDel>2.487</twTotPathDel><twDelConst>2.475</twDelConst><twClkUncert>0.235</twClkUncert><twDetPath maxSiteLen="17"><twSrc BELType='FF'>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_SETRST_I1</twSrc><twDest BELType='FF'>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/DDR_DQS_REG_V4_I1/FF1</twDest><twLogLvls>1</twLogLvls><twSrcSite>SLICE_X0Y109.CLK</twSrcSite><twSrcClk twEdge ="twRising" twArriveTime ="4.950">sys_clk_n_s</twSrcClk><twPathDel><twSite>SLICE_X0Y109.YQ</twSite><twDelType>Tcko</twDelType><twDelInfo twEdge="twRising">0.360</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_dqs_setrst&lt;1&gt;</twComp><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_SETRST_I1</twBEL></twPathDel><twPathDel><twSite>SLICE_X0Y109.G3</twSite><twDelType>net</twDelType><twFanCnt>2</twFanCnt><twDelInfo twEdge="twRising">0.452</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_dqs_setrst&lt;1&gt;</twComp></twPathDel><twPathDel><twSite>SLICE_X0Y109.Y</twSite><twDelType>Tilo</twDelType><twDelInfo twEdge="twRising">0.195</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_dqs_setrst&lt;1&gt;</twComp><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/_n01791</twBEL></twPathDel><twPathDel><twSite>OLOGIC_X0Y111.OCE</twSite><twDelType>net</twDelType><twFanCnt>1</twFanCnt><twDelInfo twEdge="twRising">0.717</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/write_dqs_en_iob&lt;1&gt;</twComp></twPathDel><twPathDel><twSite>OLOGIC_X0Y111.CLK</twSite><twDelType>Tooceck</twDelType><twDelInfo twEdge="twRising">0.763</twDelInfo><twComp>fpga_0_DDR_SDRAM_32Mx16_DDR_DQS_O&lt;1&gt;</twComp><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/IO_REG_I/DDR_DQS_REG_V4_I1/FF1</twBEL></twPathDel><twLogDel>1.318</twLogDel><twRouteDel>1.169</twRouteDel><twTotDel>2.487</twTotDel><twDestClk twEdge ="twFalling" twArriveTime ="7.425">clk_90_s</twDestClk><twPctLog>53.0</twPctLog><twPctRoute>47.0</twPctRoute></twDetPath></twConstPath></twPathRpt></twConst><twConst twConstType="twPathConst"><twConstHead><twConstName>TS_dcm_1_dcm_1_CLK180_BUF = PERIOD TIMEGRP &quot;dcm_1_dcm_1_CLK180_BUF&quot; TSSYSCLK
+        PHASE 4.95 ns HIGH 50%;</twConstName><twItemCnt>206</twItemCnt><twErrCntSetup>1</twErrCntSetup><twErrCntHold twRaceChecked="TRUE">0</twErrCntHold><twMinPer>10.588</twMinPer></twConstHead><twPathRpt><twConstPath twDataPathType = "twDataPathMaxDelay" constType="period"><twSlack>-0.344</twSlack><twSrc BELType="FF">ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0_1</twSrc><twDest BELType="FF">ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_OE_REG_I1</twDest><twTotPathDel>4.829</twTotPathDel><twDelConst>4.950</twDelConst><twClkUncert>0.465</twClkUncert><twDetPath maxSiteLen="18"><twSrc BELType='FF'>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0_1</twSrc><twDest BELType='FF'>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_OE_REG_I1</twDest><twLogLvls>4</twLogLvls><twSrcSite>SLICE_X33Y115.CLK</twSrcSite><twSrcClk twEdge ="twRising" twArriveTime ="0.000">plb_bram_if_cntlr_1_port_BRAM_Clk</twSrcClk><twPathDel><twSite>SLICE_X33Y115.XQ</twSite><twDelType>Tcko</twDelType><twDelInfo twEdge="twRising">0.340</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0&lt;1&gt;</twComp><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0_1</twBEL></twPathDel><twPathDel><twSite>SLICE_X32Y115.F1</twSite><twDelType>net</twDelType><twFanCnt>1</twFanCnt><twDelInfo twEdge="twRising">0.563</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0&lt;1&gt;</twComp></twPathDel><twPathDel><twSite>SLICE_X32Y115.COUT</twSite><twDelType>Topcyf</twDelType><twDelInfo twEdge="twRising">0.576</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_select_s0</twComp><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/_n00221</twBEL><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I0</twBEL><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I1</twBEL></twPathDel><twPathDel><twSite>SLICE_X32Y112.F2</twSite><twDelType>net</twDelType><twFanCnt>17</twFanCnt><twDelInfo twEdge="twRising">1.048</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/devicesel_s0</twComp></twPathDel><twPathDel><twSite>SLICE_X32Y112.X</twSite><twDelType>Tilo</twDelType><twDelInfo twEdge="twRising">0.195</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/ip2bus_postedwrinh_s2_d1&lt;0&gt;</twComp><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/Ker41</twBEL></twPathDel><twPathDel><twSite>SLICE_X32Y117.G4</twSite><twDelType>net</twDelType><twFanCnt>6</twFanCnt><twDelInfo twEdge="twRising">0.372</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/N4</twComp></twPathDel><twPathDel><twSite>SLICE_X32Y117.Y</twSite><twDelType>Tilo</twDelType><twDelInfo twEdge="twRising">0.195</twDelInfo><twComp>ddr_sdram_32mx16/CHOICE417</twComp><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/Ker1001</twBEL></twPathDel><twPathDel><twSite>SLICE_X31Y114.G3</twSite><twDelType>net</twDelType><twFanCnt>6</twFanCnt><twDelInfo twEdge="twRising">0.663</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/N100</twComp></twPathDel><twPathDel><twSite>SLICE_X31Y114.Y</twSite><twDelType>Tilo</twDelType><twDelInfo twEdge="twRising">0.194</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_dqs_oe&lt;0&gt;</twComp><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/DQ_oe_cmb</twBEL></twPathDel><twPathDel><twSite>SLICE_X31Y112.BY</twSite><twDelType>net</twDelType><twFanCnt>17</twFanCnt><twDelInfo twEdge="twRising">0.341</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/dq_oe_cmb_i</twComp></twPathDel><twPathDel><twSite>SLICE_X31Y112.CLK</twSite><twDelType>Tdick</twDelType><twDelInfo twEdge="twRising">0.342</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_dqs_oe&lt;1&gt;</twComp><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_OE_REG_I1</twBEL></twPathDel><twLogDel>1.842</twLogDel><twRouteDel>2.987</twRouteDel><twTotDel>4.829</twTotDel><twDestClk twEdge ="twRising" twArriveTime ="4.950">sys_clk_n_s</twDestClk><twPctLog>38.1</twPctLog><twPctRoute>61.9</twPctRoute></twDetPath></twConstPath></twPathRpt><twPathRpt><twConstPath twDataPathType = "twDataPathMaxDelay" constType="period"><twSlack>-0.339</twSlack><twSrc BELType="FF">ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0_3</twSrc><twDest BELType="FF">ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_OE_REG_I1</twDest><twTotPathDel>4.824</twTotPathDel><twDelConst>4.950</twDelConst><twClkUncert>0.465</twClkUncert><twDetPath maxSiteLen="18"><twSrc BELType='FF'>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0_3</twSrc><twDest BELType='FF'>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_OE_REG_I1</twDest><twLogLvls>4</twLogLvls><twSrcSite>SLICE_X32Y114.CLK</twSrcSite><twSrcClk twEdge ="twRising" twArriveTime ="0.000">plb_bram_if_cntlr_1_port_BRAM_Clk</twSrcClk><twPathDel><twSite>SLICE_X32Y114.XQ</twSite><twDelType>Tcko</twDelType><twDelInfo twEdge="twRising">0.360</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0&lt;3&gt;</twComp><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0_3</twBEL></twPathDel><twPathDel><twSite>SLICE_X32Y115.F2</twSite><twDelType>net</twDelType><twFanCnt>1</twFanCnt><twDelInfo twEdge="twRising">0.538</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_abus_s0&lt;3&gt;</twComp></twPathDel><twPathDel><twSite>SLICE_X32Y115.COUT</twSite><twDelType>Topcyf</twDelType><twDelInfo twEdge="twRising">0.576</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_select_s0</twComp><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/_n00221</twBEL><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I0</twBEL><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I1</twBEL></twPathDel><twPathDel><twSite>SLICE_X32Y112.F2</twSite><twDelType>net</twDelType><twFanCnt>17</twFanCnt><twDelInfo twEdge="twRising">1.048</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/devicesel_s0</twComp></twPathDel><twPathDel><twSite>SLICE_X32Y112.X</twSite><twDelType>Tilo</twDelType><twDelInfo twEdge="twRising">0.195</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/ip2bus_postedwrinh_s2_d1&lt;0&gt;</twComp><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/Ker41</twBEL></twPathDel><twPathDel><twSite>SLICE_X32Y117.G4</twSite><twDelType>net</twDelType><twFanCnt>6</twFanCnt><twDelInfo twEdge="twRising">0.372</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/N4</twComp></twPathDel><twPathDel><twSite>SLICE_X32Y117.Y</twSite><twDelType>Tilo</twDelType><twDelInfo twEdge="twRising">0.195</twDelInfo><twComp>ddr_sdram_32mx16/CHOICE417</twComp><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/Ker1001</twBEL></twPathDel><twPathDel><twSite>SLICE_X31Y114.G3</twSite><twDelType>net</twDelType><twFanCnt>6</twFanCnt><twDelInfo twEdge="twRising">0.663</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/N100</twComp></twPathDel><twPathDel><twSite>SLICE_X31Y114.Y</twSite><twDelType>Tilo</twDelType><twDelInfo twEdge="twRising">0.194</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_dqs_oe&lt;0&gt;</twComp><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/DQ_oe_cmb</twBEL></twPathDel><twPathDel><twSite>SLICE_X31Y112.BY</twSite><twDelType>net</twDelType><twFanCnt>17</twFanCnt><twDelInfo twEdge="twRising">0.341</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/dq_oe_cmb_i</twComp></twPathDel><twPathDel><twSite>SLICE_X31Y112.CLK</twSite><twDelType>Tdick</twDelType><twDelInfo twEdge="twRising">0.342</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_dqs_oe&lt;1&gt;</twComp><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_OE_REG_I1</twBEL></twPathDel><twLogDel>1.862</twLogDel><twRouteDel>2.962</twRouteDel><twTotDel>4.824</twTotDel><twDestClk twEdge ="twRising" twArriveTime ="4.950">sys_clk_n_s</twDestClk><twPctLog>38.6</twPctLog><twPctRoute>61.4</twPctRoute></twDetPath></twConstPath></twPathRpt><twPathRpt><twConstPath twDataPathType = "twDataPathMaxDelay" constType="period"><twSlack>-0.257</twSlack><twSrc BELType="FF">ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_select_s0</twSrc><twDest BELType="FF">ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_OE_REG_I1</twDest><twTotPathDel>4.742</twTotPathDel><twDelConst>4.950</twDelConst><twClkUncert>0.465</twClkUncert><twDetPath maxSiteLen="18"><twSrc BELType='FF'>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_select_s0</twSrc><twDest BELType='FF'>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_OE_REG_I1</twDest><twLogLvls>4</twLogLvls><twSrcSite>SLICE_X32Y115.CLK</twSrcSite><twSrcClk twEdge ="twRising" twArriveTime ="0.000">plb_bram_if_cntlr_1_port_BRAM_Clk</twSrcClk><twPathDel><twSite>SLICE_X32Y115.YQ</twSite><twDelType>Tcko</twDelType><twDelInfo twEdge="twRising">0.360</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_select_s0</twComp><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_select_s0</twBEL></twPathDel><twPathDel><twSite>SLICE_X32Y115.BX</twSite><twDelType>net</twDelType><twFanCnt>1</twFanCnt><twDelInfo twEdge="twRising">0.508</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_select_s0</twComp></twPathDel><twPathDel><twSite>SLICE_X32Y115.COUT</twSite><twDelType>Tbxcy</twDelType><twDelInfo twEdge="twRising">0.524</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/opb_select_s0</twComp><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I0</twBEL><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/DEVICESEL_S0_I/MUXCY_I1</twBEL></twPathDel><twPathDel><twSite>SLICE_X32Y112.F2</twSite><twDelType>net</twDelType><twFanCnt>17</twFanCnt><twDelInfo twEdge="twRising">1.048</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/devicesel_s0</twComp></twPathDel><twPathDel><twSite>SLICE_X32Y112.X</twSite><twDelType>Tilo</twDelType><twDelInfo twEdge="twRising">0.195</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/OPB_IPIF_I/OPB_BAM_I/ip2bus_postedwrinh_s2_d1&lt;0&gt;</twComp><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/Ker41</twBEL></twPathDel><twPathDel><twSite>SLICE_X32Y117.G4</twSite><twDelType>net</twDelType><twFanCnt>6</twFanCnt><twDelInfo twEdge="twRising">0.372</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/N4</twComp></twPathDel><twPathDel><twSite>SLICE_X32Y117.Y</twSite><twDelType>Tilo</twDelType><twDelInfo twEdge="twRising">0.195</twDelInfo><twComp>ddr_sdram_32mx16/CHOICE417</twComp><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/Ker1001</twBEL></twPathDel><twPathDel><twSite>SLICE_X31Y114.G3</twSite><twDelType>net</twDelType><twFanCnt>6</twFanCnt><twDelInfo twEdge="twRising">0.663</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/N100</twComp></twPathDel><twPathDel><twSite>SLICE_X31Y114.Y</twSite><twDelType>Tilo</twDelType><twDelInfo twEdge="twRising">0.194</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_dqs_oe&lt;0&gt;</twComp><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/COMMAND_STATEMACHINE_I/DQ_oe_cmb</twBEL></twPathDel><twPathDel><twSite>SLICE_X31Y112.BY</twSite><twDelType>net</twDelType><twFanCnt>17</twFanCnt><twDelInfo twEdge="twRising">0.341</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/dq_oe_cmb_i</twComp></twPathDel><twPathDel><twSite>SLICE_X31Y112.CLK</twSite><twDelType>Tdick</twDelType><twDelInfo twEdge="twRising">0.342</twDelInfo><twComp>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/ddr_dqs_oe&lt;1&gt;</twComp><twBEL>ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/REG_UNREG_I/DQS_OE_REG_I1</twBEL></twPathDel><twLogDel>1.810</twLogDel><twRouteDel>2.932</twRouteDel><twTotDel>4.742</twTotDel><twDestClk twEdge ="twRising" twArriveTime ="4.950">sys_clk_n_s</twDestClk><twPctLog>38.2</twPctLog><twPctRoute>61.8</twPctRoute></twDetPath></twConstPath></twPathRpt></twConst><twUnmetConstCnt>3</twUnmetConstCnt><twDataSheet twNameLen="33"><twSUH2ClkList twDestWidth = "38" twPhaseWidth = "30"><twDest>fpga_0_Ethernet_MAC_PHY_rx_clk_pin</twDest><twSUH2Clk ><twSrc>fpga_0_Ethernet_MAC_PHY_dv_pin</twSrc><twSUHTime twInternalClk ="fpga_0_Ethernet_MAC_PHY_rx_clk" twClkPhase ="0.000" ><twSU2ClkTime twEdge="twRising">-0.759</twSU2ClkTime><twH2ClkTime twEdge="twRising">1.459</twH2ClkTime></twSUHTime></twSUH2Clk><twSUH2Clk ><twSrc>fpga_0_Ethernet_MAC_PHY_rx_data_pin&lt;0&gt;</twSrc><twSUHTime twInternalClk ="fpga_0_Ethernet_MAC_PHY_rx_clk" twClkPhase ="0.000" ><twSU2ClkTime twEdge="twRising">-1.273</twSU2ClkTime><twH2ClkTime twEdge="twRising">2.063</twH2ClkTime></twSUHTime></twSUH2Clk><twSUH2Clk ><twSrc>fpga_0_Ethernet_MAC_PHY_rx_data_pin&lt;1&gt;</twSrc><twSUHTime twInternalClk ="fpga_0_Ethernet_MAC_PHY_rx_clk" twClkPhase ="0.000" ><twSU2ClkTime twEdge="twRising">-1.273</twSU2ClkTime><twH2ClkTime twEdge="twRising">2.063</twH2ClkTime></twSUHTime></twSUH2Clk><twSUH2Clk ><twSrc>fpga_0_Ethernet_MAC_PHY_rx_data_pin&lt;2&gt;</twSrc><twSUHTime twInternalClk ="fpga_0_Ethernet_MAC_PHY_rx_clk" twClkPhase ="0.000" ><twSU2ClkTime twEdge="twRising">-1.094</twSU2ClkTime><twH2ClkTime twEdge="twRising">1.852</twH2ClkTime></twSUHTime></twSUH2Clk><twSUH2Clk ><twSrc>fpga_0_Ethernet_MAC_PHY_rx_data_pin&lt;3&gt;</twSrc><twSUHTime twInternalClk ="fpga_0_Ethernet_MAC_PHY_rx_clk" twClkPhase ="0.000" ><twSU2ClkTime twEdge="twRising">-0.930</twSU2ClkTime><twH2ClkTime twEdge="twRising">1.660</twH2ClkTime></twSUHTime></twSUH2Clk><twSUH2Clk ><twSrc>fpga_0_Ethernet_MAC_PHY_rx_er_pin</twSrc><twSUHTime twInternalClk ="fpga_0_Ethernet_MAC_PHY_rx_clk" twClkPhase ="0.000" ><twSU2ClkTime twEdge="twRising">-1.277</twSU2ClkTime><twH2ClkTime twEdge="twRising">2.068</twH2ClkTime></twSUHTime></twSUH2Clk></twSUH2ClkList><twClk2OutList twDestWidth = "38" twPhaseWidth = "30"><twSrc>fpga_0_Ethernet_MAC_PHY_tx_clk_pin</twSrc><twClk2Out  twOutPad = "fpga_0_Ethernet_MAC_PHY_tx_data_pin&lt;0&gt;" twMinTime = "5.741" twMinEdge ="twRising" twMaxTime = "6.754" twMaxEdge ="twRising" twInternalClk="fpga_0_Ethernet_MAC_PHY_tx_clk" twClkPhase="0.000" ></twClk2Out><twClk2Out  twOutPad = "fpga_0_Ethernet_MAC_PHY_tx_data_pin&lt;1&gt;" twMinTime = "5.808" twMinEdge ="twRising" twMaxTime = "6.833" twMaxEdge ="twRising" twInternalClk="fpga_0_Ethernet_MAC_PHY_tx_clk" twClkPhase="0.000" ></twClk2Out><twClk2Out  twOutPad = "fpga_0_Ethernet_MAC_PHY_tx_data_pin&lt;2&gt;" twMinTime = "5.845" twMinEdge ="twRising" twMaxTime = "6.877" twMaxEdge ="twRising" twInternalClk="fpga_0_Ethernet_MAC_PHY_tx_clk" twClkPhase="0.000" ></twClk2Out><twClk2Out  twOutPad = "fpga_0_Ethernet_MAC_PHY_tx_data_pin&lt;3&gt;" twMinTime = "5.815" twMinEdge ="twRising" twMaxTime = "6.842" twMaxEdge ="twRising" twInternalClk="fpga_0_Ethernet_MAC_PHY_tx_clk" twClkPhase="0.000" ></twClk2Out><twClk2Out  twOutPad = "fpga_0_Ethernet_MAC_PHY_tx_en_pin" twMinTime = "5.787" twMinEdge ="twRising" twMaxTime = "6.809" twMaxEdge ="twRising" twInternalClk="fpga_0_Ethernet_MAC_PHY_tx_clk" twClkPhase="0.000" ></twClk2Out><twClk2Out  twOutPad = "fpga_0_Ethernet_MAC_PHY_tx_er_pin" twMinTime = "5.414" twMinEdge ="twRising" twMaxTime = "6.370" twMaxEdge ="twRising" twInternalClk="fpga_0_Ethernet_MAC_PHY_tx_clk" twClkPhase="0.000" ></twClk2Out></twClk2OutList><twClk2SUList twDestWidth = "11"><twDest>fpga_0_DDR_CLK_FB</twDest><twClk2SU><twSrc>sys_clk_pin</twSrc><twRiseRise>2.572</twRiseRise></twClk2SU></twClk2SUList><twClk2SUList twDestWidth = "34"><twDest>fpga_0_Ethernet_MAC_PHY_rx_clk_pin</twDest><twClk2SU><twSrc>fpga_0_Ethernet_MAC_PHY_rx_clk_pin</twSrc><twRiseFall>4.384</twRiseFall><twFallFall>5.237</twFallFall></twClk2SU></twClk2SUList><twClk2SUList twDestWidth = "34"><twDest>fpga_0_Ethernet_MAC_PHY_tx_clk_pin</twDest><twClk2SU><twSrc>fpga_0_Ethernet_MAC_PHY_tx_clk_pin</twSrc><twFallRise>3.647</twFallRise><twFallFall>4.806</twFallFall></twClk2SU></twClk2SUList><twClk2SUList twDestWidth = "11"><twDest>sys_clk_pin</twDest><twClk2SU><twSrc>sys_clk_pin</twSrc><twRiseRise>9.887</twRiseRise><twFallRise>1.870</twFallRise><twRiseFall>5.058</twRiseFall></twClk2SU></twClk2SUList></twDataSheet></twErrRpt></twBody><twSum><twErrCnt>6</twErrCnt><twScore>1566</twScore><twConstCov><twPathCnt>571387</twPathCnt><twNetCnt>2</twNetCnt><twConnCnt>41191</twConnCnt></twConstCov><twStats><twMinPer>12.525</twMinPer><twMaxFreq>79.840</twMaxFreq><twMaxFromToDel>3.530</twMaxFromToDel><twMaxNetSkew>1.097</twMaxNetSkew></twStats></twSum><twFoot><twTimestamp>Sun May 29 23:21:42 2005</twTimestamp></twFoot><twClientInfo><twClientName>Trace</twClientName><twAttrList><twAttrListItem><twName>Trace Settings</twName><twValue>
+
+Peak Memory Usage: 270 MB
+</twValue></twAttrListItem></twAttrList></twClientInfo></twReport>

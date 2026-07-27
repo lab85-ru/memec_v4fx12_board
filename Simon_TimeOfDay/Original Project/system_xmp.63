@@ -1,0 +1,49 @@
+#Please do not modify this file by hand
+XmpVersion: 6.3
+IntStyle: default
+MHS File: system.mhs
+MSS File: system.mss
+NPL File: projnav/system_stub.npl
+Architecture: virtex2p
+Device: xc2vp4
+Package: fg456
+SpeedGrade: -6
+UseProjNav: 1
+AddToNPL: 0
+PNImportBitFile: C:/Data/EDK_Designs/UltraController_2/uc_20030827_4i_4d_1ppc_vhdl/UC_20030827_4i_4d_1ppc_vhdl/projnav/system_stub.bit
+PNImportBmmFile: implementation/bram_init.bmm
+UserCmd1: 
+UserCmd2: 
+TopInst: uc_4i_4d
+SynProj: xst
+ReloadPbde: 0
+MainMhsEditor: 0
+InsertNoPads: 1
+HdlLang: VHDL
+Simulator: mti
+SimModel: STRUCTURAL
+SimXLib: C:/EDK/simlibs/
+SimEdkLib: C:/EDK/edk_nd_libs
+Processor: ppc405_1
+BootLoop: 0
+XmdStub: 0
+SwProj: ppc405_1_default
+Processor: ppc405_1
+Executable: ppc405_1/code/executable.elf
+Source: sw/simon.c
+Source: sw/gpio.c
+Source: sw/lcd.c
+DefaultInit: executable
+InitBram: 1
+Active: 1
+CompilerOptLevel: 0
+GlobPtrOpt: 0
+DebugSym: 1
+ProfileFlag: 0
+AsmOpt: 
+LinkOpt: -print-map
+ProgStart: 0xFFFFE000
+StackSize: 1024
+HeapSize: 4
+LinkerScript: sw/linker_script
+ProgCCFlags: 

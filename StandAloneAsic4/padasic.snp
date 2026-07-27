@@ -1,0 +1,43 @@
+JDF G
+// Created by Project Navigator ver 1.0
+PROJECT test1
+DESIGN test1
+DEVFAM spartan3
+DEVFAMTIME 0
+DEVICE xc3s400
+DEVICETIME 1099174741
+DEVPKG pq208
+DEVPKGTIME 0
+DEVSPEED -4
+DEVSPEEDTIME 0
+DEVTOPLEVELMODULETYPE HDL
+TOPLEVELMODULETYPETIME 0
+DEVSYNTHESISTOOL XST (VHDL/Verilog)
+SYNTHESISTOOLTIME 0
+DEVSIMULATOR Other
+SIMULATORTIME 0
+DEVGENERATEDSIMULATIONMODEL VHDL
+GENERATEDSIMULATIONMODELTIME 0
+SOURCE sharc_state.vhd
+SOURCE user_interface.vhd
+SOURCE reg_file.vhd
+SOURCE asic_port.vhd
+SOURCE rx_port.vhd
+SOURCE serial_port.vhd
+SOURCE tx_port.vhd
+SOURCE asic2.vhd
+SOURCE dual_ram.xco
+DEPASSOC asic2 asic2.ucf
+[Normal]
+p_ChainDescFile=xstvhd, spartan3, VHDL.t_genImpactFile, 1102204345, C:\Devel\ADSC\ASIC2a\asicprom.cdf
+p_impactBaud=xstvhd, spartan3, Implementation.t_impactProgrammingTool, 1089740028, Auto
+p_impactConfigFileName=xstvhd, spartan3, Implementation.t_impactProgrammingTool, 1102187605, C:\Devel\ADSC\ASIC2\ASIC2.cdf
+p_impactConfigMode=xstvhd, spartan3, Implementation.t_impactProgrammingTool, 1089740028, Boundary Scan
+p_impactPort=xstvhd, spartan3, Implementation.t_impactProgrammingTool, 1089740028, LPT 1 (PC)
+xilxBitgCfg_GenOpt_MaskFile=xstvhd, spartan3, Implementation.t_bitFile, 1089740171, True
+xilxBitgCfg_GenOpt_ReadBack_Spartan3=xstvhd, spartan3, Implementation.t_bitFile, 1089740171, True
+xilxBitgCfg_Unused=xstvhd, spartan3, Implementation.t_bitFile, 1089744579, Pull Up
+xilxBitgStart_Clk=xstvhd, spartan3, Implementation.t_bitFile, 1094232544, JTAG Clock
+xilxBitgStart_Clk_DriveDone=xstvhd, spartan3, Implementation.t_bitFile, 1089739827, True
+[STRATEGY-LIST]
+Normal=True

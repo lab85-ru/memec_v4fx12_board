@@ -1,0 +1,11 @@
+-p
+xc2vp4fg456-6
+-lang
+vhdl
+-toplevel
+no
+-ti
+uc_4i_4d
+-st
+xst
+system.mhs

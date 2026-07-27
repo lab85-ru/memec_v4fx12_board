@@ -1,0 +1,109 @@
+# Parameters
+ PARAMETER VERSION = 2.1.0
+
+ PORT sys_clk = sys_clk_in, DIR = IN
+ PORT sys_rst = system_reset_in, DIR = IN
+ PORT gpio_in = gpio_in, DIR = IN, VEC = [0:31]
+ PORT gpio_out = gpio_out, DIR = OUT, VEC = [0:31]
+ PORT interrupt = interrupt, DIR = IN
+ PORT sys_rst_out = system_reset_req_from_ppc405, DIR = OUT
+ PORT jtag_tck = tck, DIR = IN
+ PORT jtag_tms = tms, DIR = IN
+ PORT jtag_tdi = tdi, DIR = IN
+ PORT jtag_tdo = tdo, DIR = OUT
+ PORT jtag_tdoen = tdoen, DIR = OUT
+ PORT DSOCMBRAMWRDBUS = dsocmbramwrdbus , DIR = OUT, VEC = [0:31]
+ PORT DSOCMRDADDRVALID = dsocmrdaddrvalid, DIR = OUT
+ PORT DSOCMWRADDRVALID = dsocmwraddrvalid, DIR = OUT
+ PORT tx_fifo_full = tx_fifo_full, DIR = IN
+ PORT proc_clk = proc_clk, DIR = IN
+
+BEGIN debughalt
+ PARAMETER INSTANCE = debughalt_0
+ PARAMETER HW_VER = 1.00.a
+ PORT DEBUGHALT_HALT = dbgc405debughalt
+ PORT DEASSERT_HALT = C405DBGMSRWE
+ PORT CPU_HALT = tx_fifo_full
+END
+
+BEGIN util_vector_logic
+ PARAMETER INSTANCE = vl_0
+ PARAMETER HW_VER = 1.00.a
+ PARAMETER C_SIZE = 1
+ PARAMETER C_OPERATION = not
+ PORT Op1 = wdaddr
+ PORT Res = addr_ff_0 
+END
+
+BEGIN util_flipflop
+ PARAMETER INSTANCE = ff_0
+ PARAMETER HW_VER = 1.00.a
+ PARAMETER C_SIZE = 1
+ PARAMETER C_USE_RST = 0
+ PARAMETER C_USE_SET = 0
+ PARAMETER C_USE_CE = 0
+ PORT Clk = sys_clk_in
+ PORT D = addr_ff_0 
+ PORT Q = wdaddr
+END
+
+BEGIN ppc405_virtex4
+ PARAMETER INSTANCE = ppc405_0
+ PARAMETER HW_VER = 1.00.a
+ PORT CPMC405CLOCK = proc_clk
+ PORT PLBCLK = sys_clk_in
+ PORT BRAMISOCMCLK = sys_clk_in
+ PORT BRAMDSOCMCLK = sys_clk_in
+ PORT C405RSTSYSRESETREQ = system_reset_req_from_ppc405
+ PORT RSTC405RESETSYS = proc_sys_reset_0_Rstc405resetsys
+ PORT RSTC405RESETCHIP = proc_sys_reset_0_Rstc405resetsys
+ PORT RSTC405RESETCORE = proc_sys_reset_0_Rstc405resetsys
+ PORT JTGC405TCK = tck
+ PORT JTGC405TDI = tdi
+ PORT JTGC405TMS = tms
+ PORT C405JTGTDO = tdo
+ PORT C405JTGTDOEN = tdoen
+ PORT JTGC405TRSTNEG = net_vcc
+# tie off I-side interfaces for minimal boot code
+ PORT C405PLBICUABUS = icuaddr
+ PORT C405PLBICUREQUEST = icu_req_to_addrack
+ PORT PLBC405ICUADDRACK = icu_req_to_addrack
+ PORT PLBC405ICURDDACK = net_vcc
+ PORT PLBC405ICUSSIZE = 0b01
+ PORT PLBC405ICURDWDADDR = 0b0 & 0b0 & wdaddr & 0b0
+ PORT PLBC405ICURDDBUS = 0x4bff3ffa38000001
+ PORT BRAMISOCMRDDBUS = 0x7C1BFBA64BFF3FFE
+# use the ISFILL as a registered 32 bit output
+ PORT ISOCMBRAMWRDBUS = gpio_out
+ PORT ISARCVALUE = 0x00
+ PORT ISCNTLVALUE = 0x83
+# use DSOCM as 32 bit input
+ PORT BRAMDSOCMRDDBUS = gpio_in
+ PORT DSARCVALUE = 0x01
+ PORT DSCNTLVALUE = 0x83
+ PORT DSOCMRWCOMPLETE = net_vcc
+# use DSOCM as 32 bit output
+PORT DSOCMBRAMWRDBUS = dsocmbramwrdbus
+PORT DSOCMRDADDRVALID = dsocmrdaddrvalid
+PORT DSOCMWRADDRVALID = dsocmwraddrvalid
+# map DCR registers to top of DCR address space
+ PARAMETER C_IDCR_BASEADDR = 0b1111110000
+ PARAMETER C_IDCR_HIGHADDR = 0b1111111111
+# debughalt for clean startup
+ PORT DBGC405DEBUGHALT = dbgc405debughalt
+ PORT C405DBGMSRWE = C405DBGMSRWE
+# external interrupt
+ PORT EICC405EXTINPUTIRQ = interrupt
+ PORT C405DBGSTOPACK = c405dbgstopack
+END
+
+BEGIN uc2_reset
+ PARAMETER INSTANCE = uc2_reset_0
+ PARAMETER HW_VER = 1.00.a
+ PORT UC2_sync_clk = proc_clk
+ PORT Ext_Reset_In = system_reset_in
+ PORT Core_Reset_Req = net_gnd
+ PORT Chip_Reset_Req = net_gnd
+ PORT System_Reset_Req = system_reset_req_from_ppc405
+ PORT Reset405out = proc_sys_reset_0_Rstc405resetsys
+END

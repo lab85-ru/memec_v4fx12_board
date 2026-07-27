@@ -1,0 +1,28 @@
+## Copyright (c) 2005 Xilinx, Inc. All Rights Reserved.
+## You may copy and modify these files for your own internal use solely with
+## Xilinx programmable logic devices and  Xilinx EDK system or create IP
+## modules solely for Xilinx programmable logic devices and Xilinx EDK system.
+## No rights are granted to distribute any files unless they are distributed in
+## Xilinx programmable logic devices.
+###################################################################
+##
+## debughalt.mpd
+##
+## Microprocessor Peripheral Definition file
+##
+################################################################################
+
+BEGIN debughalt
+OPTION  IPTYPE=IP
+
+OPTION STYLE = HDL
+OPTION IMP_NETLIST = TRUE
+OPTION HDL = VERILOG
+OPTION SIM_MODELS = BEHAVIORAL : STRUCTURAL
+
+PORT CPU_HALT_N         = net_vcc, DIR=IN
+PORT CPU_HALT           = net_gnd, DIR=IN
+PORT DEASSERT_HALT      = net_vcc, DIR=IN
+PORT ASSERT_HALT        = net_gnd, DIR=IN
+PORT DEBUGHALT_HALT     = "", DIR=OUT  
+END

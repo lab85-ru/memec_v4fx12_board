@@ -1,0 +1,55 @@
+iMPACT Version: H.40
+
+iMPACT log file started on Sun May 29 23:29:05 2005
+
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 03BCh.
+ ECP base address = FFFFFFFFh.
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT2).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT3).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT4).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Usb Port - USB21).
+Checking cable driver.
+ Driver xusbdfwu.sys version: 1018 (1018).
+ Driver windrvr6.sys version = 6.2.2.2. Max current requested during enumeration is 280 mA.
+ Cable Type = 3, Revision = 0.
+ Setting cable speed to 6 MHz.
+Cable connection established.
+Firmware version = 1018.
+CPLD file version = 0006h.
+CPLD version = 0006h.
+// *** BATCH CMD : identify
+Identifying chain contents ....'1': : Manufacturer's ID =Xilinx xc4vfx12, Version : 0
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+INFO:iMPACT:501 - '1': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+'2': : Manufacturer's ID =Xilinx xcf08p, Version : 15
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/xcfp/data/xcf08p.bsd...
+INFO:iMPACT:501 - '1': Added Device xcf08p successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+done.
+Validating chain...
+Boundary-scan chain validated successfully.
+Elapsed time =      0 sec.
+// *** BATCH CMD : identifyMPM
+Elapsed time =      0 sec.
+ERROR:iMPACT:1062 - Can only assign files to devices between positions 1 to 2
+----------------------------------------------------------------------
+----------------------------------------------------------------------

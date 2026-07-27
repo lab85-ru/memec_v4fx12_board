@@ -1,0 +1,14 @@
+// File: D:\Devel\MEMEC_FX12LC\V4FX12_LC_opb_lcd\V4FX12_LC_opb_ipif_lcd\implementation\system.bmm
+
+ADDRESS_BLOCK bram RAMB16 [0xffffc000:0xffffffff]
+	BUS_BLOCK
+	bram/bram/ramb16_0 [63:56] ;
+	bram/bram/ramb16_1 [55:48] ;
+	bram/bram/ramb16_2 [47:40] ;
+	bram/bram/ramb16_3 [39:32] ;
+	bram/bram/ramb16_4 [31:24] ;
+	bram/bram/ramb16_5 [23:16] ;
+	bram/bram/ramb16_6 [15:8] ;
+	bram/bram/ramb16_7 [7:0] ;
+	END_BUS_BLOCK;
+END_ADDRESS_BLOCK;

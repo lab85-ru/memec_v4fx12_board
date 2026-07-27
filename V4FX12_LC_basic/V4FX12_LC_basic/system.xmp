@@ -1,0 +1,49 @@
+#Please do not modify this file by hand
+XmpVersion: 7.1
+IntStyle: default
+MHS File: system.mhs
+MSS File: system.mss
+NPL File: D:/Data/EDK32_Designs/EDK_Reference_Designs_PPC/ugxps_basic_edk_example_P4_FF672_EDK_3_2/ugxps_basic/projnav/system.ise
+Architecture: virtex4
+Device: xc4vfx12
+Package: ff668
+SpeedGrade: -10
+UseProjNav: 0
+AddToNPL: 0
+PNImportBitFile: D:/Data/EDK32_Designs/EDK_Reference_Designs_PPC/ugxps_basic_edk_example_P4_FF672_EDK_3_2/ugxps_basic/projnav/system.bit
+PNImportBmmFile: implementation/system_bd.bmm
+UserCmd1: 
+UserCmd1Type: 0
+UserCmd2: 
+UserCmd2Type: 0
+SynProj: xst
+ReloadPbde: 0
+MainMhsEditor: 0
+InsertNoPads: 0
+HdlLang: VHDL
+Simulator: mti
+SimModel: BEHAVIORAL
+SimXLib: 
+SimEdkLib: 
+MixLangSim: 1
+UcfFile: data/system.ucf
+Processor: ppc405_i
+BootLoop: 0
+XmdStub: 0
+SwProj: PPC405_i_default
+Processor: ppc405_i
+Executable: ppc405_i/code/executable.elf
+Source: code/system.c
+DefaultInit: EXECUTABLE
+InitBram: 1
+Active: 1
+CompilerOptLevel: 2
+GlobPtrOpt: 0
+DebugSym: 0
+AsmOpt: 
+LinkOpt: 
+ProgStart: 
+StackSize: 
+HeapSize: 
+LinkerScript: code/linker_script
+ProgCCFlags: 

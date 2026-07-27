@@ -1,0 +1,51 @@
+################################################################################
+##
+##     XILINX IS PROVIDING THIS DESIGN, CODE, OR INFORMATION "AS IS"
+##     SOLELY FOR USE IN DEVELOPING PROGRAMS AND SOLUTIONS FOR
+##     XILINX DEVICES.  BY PROVIDING THIS DESIGN, CODE, OR INFORMATION
+##     AS ONE POSSIBLE IMPLEMENTATION OF THIS FEATURE, APPLICATION
+##     OR STANDARD, XILINX IS MAKING NO REPRESENTATION THAT THIS
+##     IMPLEMENTATION IS FREE FROM ANY CLAIMS OF INFRINGEMENT,
+##     AND YOU ARE RESPONSIBLE FOR OBTAINING ANY RIGHTS YOU MAY REQUIRE
+##     FOR YOUR IMPLEMENTATION.  XILINX EXPRESSLY DISCLAIMS ANY
+##     WARRANTY WHATSOEVER WITH RESPECT TO THE ADEQUACY OF THE
+##     IMPLEMENTATION, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OR
+##     REPRESENTATIONS THAT THIS IMPLEMENTATION IS FREE FROM CLAIMS OF
+##     INFRINGEMENT, IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+##     FOR A PARTICULAR PURPOSE.
+##     
+##     (c) Copyright 2004 Xilinx, Inc.
+##     All rights reserved.
+##
+################################################################################
+##
+## Microprocessor Peripheral Definition file
+##
+################################################################################
+
+
+BEGIN clocks
+OPTION  IPTYPE = IP
+
+#OPTION CORE_STATE = DEVELOPMENT
+OPTION STYLE = HDL
+OPTION IMP_NETLIST = TRUE
+OPTION HDL = VERILOG
+OPTION SIM_MODELS = BEHAVIORAL : STRUCTURAL
+
+PORT   dcm_clk       = "", DIR=IN
+PORT   dcm_rst_n     = "", DIR=IN, INITIALVAL=VCC
+PORT   sys_clk       = "", DIR=OUT
+PORT   sys_clk_n     = "", DIR=OUT
+PORT   sys_clk90     = "", DIR=OUT
+PORT   sys_clk270    = "", DIR=OUT
+PORT   ddr_fb_clk    = "", DIR=IN
+PORT   ddr_fb_clk90  = "", DIR=OUT
+PORT   ddr_fb_clk270 = "", DIR=OUT
+PORT   dcm_locked    = "", DIR=OUT
+PORT   proc_clk      = "", DIR=OUT
+
+PORT   ps_in         = "", DIR=IN
+PORT   ps_incdec     = "", DIR=IN
+
+END

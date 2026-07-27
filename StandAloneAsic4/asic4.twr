@@ -1,0 +1,250 @@
+--------------------------------------------------------------------------------
+Release 7.1.02i Trace H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+C:/Xilinx7/bin/nt/trce.exe -ise
+d:\devel\memec_fx12lc\standaloneasic4\padasic.ise -intstyle ise -e 3 -l 3 -s 10
+-xml asic4 asic4.ncd -o asic4.twr asic4.pcf
+
+
+Design file:              asic4.ncd
+Physical constraint file: asic4.pcf
+Device,speed:             xc4vfx12,-10 (ADVANCED 1.53 2005-03-25, STEPPING level 0)
+Report level:             error report
+
+Environment Variable      Effect 
+--------------------      ------ 
+NONE                      No environment variables were set
+--------------------------------------------------------------------------------
+
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths
+   option. All paths that are not constrained will be reported in the
+   unconstrained paths section(s) of the report.
+
+================================================================================
+Timing constraint: TS_clk_osc = PERIOD TIMEGRP "clk_osc" 10 ns HIGH 50%;
+
+ 21504 items analyzed, 4 timing errors detected. (4 setup errors, 0 hold errors)
+ Minimum period is  10.446ns.
+--------------------------------------------------------------------------------
+Slack:                  -0.223ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               DestClk (FF)
+  Destination:          DEST_SClk0 (FF)
+  Requirement:          5.000ns
+  Data Path Delay:      5.008ns (Levels of Logic = 1)
+  Clock Path Skew:      0.000ns
+  Source Clock:         Clk_2osc rising at 5.000ns
+  Destination Clock:    Clk_osc_BUFGP rising at 10.000ns
+  Clock Uncertainty:    0.215ns
+
+  Data Path: DestClk to DEST_SClk0
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X23Y51.YQ      Tcko                  0.340   DestClk1
+                                                       DestClk
+    BUFGCTRL_X0Y2.I0     net (fanout=1)        0.611   DestClk1
+    BUFGCTRL_X0Y2.O      Tbgcko_O              0.332   DestClk_BUFG
+                                                       DestClk_BUFG
+    SLICE_X23Y48.BY      net (fanout=46)       3.383   DestClk
+    SLICE_X23Y48.CLK     Tdick                 0.342   DEST_SClk0
+                                                       DEST_SClk0
+    -------------------------------------------------  ---------------------------
+    Total                                      5.008ns (1.014ns logic, 3.994ns route)
+                                                       (20.2% logic, 79.8% route)
+
+--------------------------------------------------------------------------------
+Slack:                  -0.215ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               DestClk (FF)
+  Destination:          DEST_SClkLo (FF)
+  Requirement:          5.000ns
+  Data Path Delay:      5.000ns (Levels of Logic = 2)
+  Clock Path Skew:      0.000ns
+  Source Clock:         Clk_2osc rising at 5.000ns
+  Destination Clock:    Clk_osc_BUFGP rising at 10.000ns
+  Clock Uncertainty:    0.215ns
+
+  Data Path: DestClk to DEST_SClkLo
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X23Y51.YQ      Tcko                  0.340   DestClk1
+                                                       DestClk
+    BUFGCTRL_X0Y2.I0     net (fanout=1)        0.611   DestClk1
+    BUFGCTRL_X0Y2.O      Tbgcko_O              0.332   DestClk_BUFG
+                                                       DestClk_BUFG
+    SLICE_X22Y48.G4      net (fanout=46)       3.455   DestClk
+    SLICE_X22Y48.CLK     Tas                   0.262   DEST_SClkHi
+                                                       DEST__n00511
+                                                       DEST_SClkLo
+    -------------------------------------------------  ---------------------------
+    Total                                      5.000ns (0.934ns logic, 4.066ns route)
+                                                       (18.7% logic, 81.3% route)
+
+--------------------------------------------------------------------------------
+Slack:                  -0.204ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               DestClk (FF)
+  Destination:          DEST_SClkHi (FF)
+  Requirement:          5.000ns
+  Data Path Delay:      4.989ns (Levels of Logic = 2)
+  Clock Path Skew:      0.000ns
+  Source Clock:         Clk_2osc rising at 5.000ns
+  Destination Clock:    Clk_osc_BUFGP rising at 10.000ns
+  Clock Uncertainty:    0.215ns
+
+  Data Path: DestClk to DEST_SClkHi
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X23Y51.YQ      Tcko                  0.340   DestClk1
+                                                       DestClk
+    BUFGCTRL_X0Y2.I0     net (fanout=1)        0.611   DestClk1
+    BUFGCTRL_X0Y2.O      Tbgcko_O              0.332   DestClk_BUFG
+                                                       DestClk_BUFG
+    SLICE_X22Y48.F4      net (fanout=46)       3.442   DestClk
+    SLICE_X22Y48.CLK     Tas                   0.264   DEST_SClkHi
+                                                       DEST__n00501
+                                                       DEST_SClkHi
+    -------------------------------------------------  ---------------------------
+    Total                                      4.989ns (0.936ns logic, 4.053ns route)
+                                                       (18.8% logic, 81.2% route)
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: TS_DBLCK_CLK2X_BUF = PERIOD TIMEGRP "DBLCK_CLK2X_BUF" TS_clk_osc / 2 HIGH 50%;
+
+ 2812 items analyzed, 5 timing errors detected. (5 setup errors, 0 hold errors)
+ Minimum period is   6.516ns.
+--------------------------------------------------------------------------------
+Slack:                  -1.516ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               DestClk (FF)
+  Destination:          DestClk_hi (FF)
+  Requirement:          5.000ns
+  Data Path Delay:      6.371ns (Levels of Logic = 2)
+  Clock Path Skew:      -0.050ns
+  Source Clock:         Clk_2osc rising at 0.000ns
+  Destination Clock:    Clk_2osc rising at 5.000ns
+  Clock Uncertainty:    0.095ns
+
+  Data Path: DestClk to DestClk_hi
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X23Y51.YQ      Tcko                  0.340   DestClk1
+                                                       DestClk
+    BUFGCTRL_X0Y2.I0     net (fanout=1)        0.611   DestClk1
+    BUFGCTRL_X0Y2.O      Tbgcko_O              0.332   DestClk_BUFG
+                                                       DestClk_BUFG
+    SLICE_X26Y81.G4      net (fanout=46)       3.389   DestClk
+    SLICE_X26Y81.Y       Tilo                  0.195   _n0239
+                                                       _n01031
+    SLICE_X24Y57.CE      net (fanout=1)        0.901   _n0103
+    SLICE_X24Y57.CLK     Tceck                 0.603   DestClk_hi
+                                                       DestClk_hi
+    -------------------------------------------------  ---------------------------
+    Total                                      6.371ns (1.470ns logic, 4.901ns route)
+                                                       (23.1% logic, 76.9% route)
+
+--------------------------------------------------------------------------------
+Slack:                  -0.618ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               PshDreg_11 (FF)
+  Destination:          ASIC_Psh (FF)
+  Requirement:          5.000ns
+  Data Path Delay:      5.523ns (Levels of Logic = 3)
+  Clock Path Skew:      0.000ns
+  Source Clock:         Clk_2osc rising at 0.000ns
+  Destination Clock:    Clk_2osc rising at 5.000ns
+  Clock Uncertainty:    0.095ns
+
+  Data Path: PshDreg_11 to ASIC_Psh
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X32Y119.YQ     Tcko                  0.360   PshDreg<11>
+                                                       PshDreg_11
+    SLICE_X33Y115.F1     net (fanout=2)        0.772   PshDreg<11>
+    SLICE_X33Y115.X      Tilo                  0.194   CHOICE892
+                                                       _n014649
+    SLICE_X36Y104.F4     net (fanout=2)        0.764   CHOICE892
+    SLICE_X36Y104.X      Tilo                  0.195   _n0146
+                                                       _n014676
+    SLICE_X43Y66.F4      net (fanout=3)        1.170   _n0146
+    SLICE_X43Y66.X       Tilo                  0.194   _n00901/O
+                                                       _n00901
+    OLOGIC_X2Y36.D1      net (fanout=1)        1.129   _n00901/O
+    OLOGIC_X2Y36.CLK     Todck                 0.745   ASIC_Psh
+                                                       ASIC_Psh
+    -------------------------------------------------  ---------------------------
+    Total                                      5.523ns (1.688ns logic, 3.835ns route)
+                                                       (30.6% logic, 69.4% route)
+
+--------------------------------------------------------------------------------
+Slack:                  -0.559ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               PshDreg_9 (FF)
+  Destination:          ASIC_Psh (FF)
+  Requirement:          5.000ns
+  Data Path Delay:      5.464ns (Levels of Logic = 3)
+  Clock Path Skew:      0.000ns
+  Source Clock:         Clk_2osc rising at 0.000ns
+  Destination Clock:    Clk_2osc rising at 5.000ns
+  Clock Uncertainty:    0.095ns
+
+  Data Path: PshDreg_9 to ASIC_Psh
+    Location             Delay type         Delay(ns)  Physical Resource
+                                                       Logical Resource(s)
+    -------------------------------------------------  -------------------
+    SLICE_X34Y119.XQ     Tcko                  0.360   PshDreg<9>
+                                                       PshDreg_9
+    SLICE_X33Y115.F2     net (fanout=3)        0.713   PshDreg<9>
+    SLICE_X33Y115.X      Tilo                  0.194   CHOICE892
+                                                       _n014649
+    SLICE_X36Y104.F4     net (fanout=2)        0.764   CHOICE892
+    SLICE_X36Y104.X      Tilo                  0.195   _n0146
+                                                       _n014676
+    SLICE_X43Y66.F4      net (fanout=3)        1.170   _n0146
+    SLICE_X43Y66.X       Tilo                  0.194   _n00901/O
+                                                       _n00901
+    OLOGIC_X2Y36.D1      net (fanout=1)        1.129   _n00901/O
+    OLOGIC_X2Y36.CLK     Todck                 0.745   ASIC_Psh
+                                                       ASIC_Psh
+    -------------------------------------------------  ---------------------------
+    Total                                      5.464ns (1.688ns logic, 3.776ns route)
+                                                       (30.9% logic, 69.1% route)
+
+--------------------------------------------------------------------------------
+
+
+2 constraints not met.
+
+
+Data Sheet report:
+-----------------
+All values displayed in nanoseconds (ns)
+
+Clock to Setup on destination clock Clk_osc
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+Clk_osc        |    7.642|         |         |         |
+---------------+---------+---------+---------+---------+
+
+
+Timing summary:
+---------------
+
+Timing errors: 9  Score: 3513
+
+Constraints cover 24316 paths, 0 nets, and 5478 connections
+
+Design statistics:
+   Minimum period:  10.446ns (Maximum frequency:  95.730MHz)
+
+
+Analysis completed Tue Jun 14 10:14:19 2005
+--------------------------------------------------------------------------------
+
+
+
+Peak Memory Usage: 168 MB

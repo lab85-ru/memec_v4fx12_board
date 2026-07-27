@@ -1,0 +1,14 @@
+################################################################################
+##
+## Copyright (c) 1995-2002 Xilinx, Inc.  All rights reserved.
+##
+## proc_sys_reset_v2_0_0.pao
+##
+## Peripheral Analyze Order
+##
+################################################################################
+
+lib proc_sys_reset_v1_00_a upcnt_n
+lib proc_sys_reset_v1_00_a lpf
+lib proc_sys_reset_v1_00_a sequence
+lib proc_sys_reset_v1_00_a proc_sys_reset

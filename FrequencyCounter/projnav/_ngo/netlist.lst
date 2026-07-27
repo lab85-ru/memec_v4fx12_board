@@ -1,0 +1,22 @@
+D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav\ultracontroller_demo.ngc 1118344645
+D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/plb2opb_wrapper.ngc 1118344553
+D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/rs232_wrapper.ngc 1118344553
+D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/plb_wrapper.ngc 1118344553
+D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/counter_logic_wrapper.ngc 1118344553
+D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/dsocm_bram_wrapper.ngc 1118344553
+D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/opb_gpio_0_wrapper.ngc 1118344553
+D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/dcm_0_wrapper.ngc 1118344553
+D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/docm_wrapper.ngc 1118344553
+D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/plb_bram_if_cntlr_1_bram_wrapper.ngc 1118344553
+D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/plb_bram_if_cntlr_1_wrapper.ngc 1118344553
+D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/docm_cntlr_wrapper.ngc 1118344553
+D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/push_buttons_3bit_wrapper.ngc 1118344553
+D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/isocm_bram_wrapper.ngc 1118344553
+D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/iocm_cntlr_wrapper.ngc 1118344553
+D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/iocm_wrapper.ngc 1118344553
+D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/reset_block_wrapper.ngc 1118344553
+D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/jtagppc_0_wrapper.ngc 1118344553
+D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/ppc405_0_wrapper.ngc 1118344553
+D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/leds_4bit_wrapper.ngc 1118344553
+D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/opb_wrapper.ngc 1118344553
+OK

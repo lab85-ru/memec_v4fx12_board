@@ -1,0 +1,20 @@
+ppc405_0
+TIME_OF_DAY_SOURCES = sw/lcd.c sw/gpio.c sw/time_of_day.c 
+TIME_OF_DAY_HEADERS = 
+TIME_OF_DAY_CC = powerpc-eabi-gcc
+TIME_OF_DAY_CC_SIZE = powerpc-eabi-size
+TIME_OF_DAY_CC_OPT = -O2
+TIME_OF_DAY_CFLAGS = 
+TIME_OF_DAY_CC_SEARCH = # -B
+TIME_OF_DAY_LIBPATH = -L./ppc405_0/lib/ # -L
+TIME_OF_DAY_INCLUDES = -I./ppc405_0/include/ # -I
+TIME_OF_DAY_LFLAGS = # -l
+TIME_OF_DAY_CC_PREPROC_FLAG = # -Wp,
+TIME_OF_DAY_CC_ASM_FLAG = # -Wa,
+TIME_OF_DAY_CC_LINKER_FLAG = # -Wl,
+TIME_OF_DAY_LINKER_SCRIPT = sw/linker_script
+TIME_OF_DAY_CC_DEBUG_FLAG =  -g 
+TIME_OF_DAY_CC_GLOBPTR_FLAG= # -msdata=eabi
+TIME_OF_DAY_CC_START_ADDR_FLAG=  # -Wl,-defsym -Wl,_START_ADDR=
+TIME_OF_DAY_CC_STACK_SIZE_FLAG=  # -Wl,-defsym -Wl,_STACK_SIZE=
+TIME_OF_DAY_CC_HEAP_SIZE_FLAG=  # -Wl,-defsym -Wl,_HEAP_SIZE=

@@ -1,0 +1,10 @@
+# Output products list for <dual_ram>
+dual_ram.asy
+dual_ram.edn
+dual_ram.sym
+dual_ram.v
+dual_ram.veo
+dual_ram.vhd
+dual_ram.vho
+dual_ram.xco
+dual_ram_flist.txt

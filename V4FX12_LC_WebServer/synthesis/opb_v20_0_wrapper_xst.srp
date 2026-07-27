@@ -1,0 +1,585 @@
+Release 7.1i - xst H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+--> 
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Compilation
+  3) HDL Analysis
+  4) HDL Synthesis
+  5) Advanced HDL Synthesis
+     5.1) HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Final Report
+     7.1) Device utilization summary
+     7.2) TIMING REPORT
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input Format                       : MIXED
+Input File Name                    : "opb_v20_0_wrapper_xst.prj"
+
+---- Target Parameters
+Target Device                      : xc4vfx12ff668-10
+Output File Name                   : "../implementation/opb_v20_0_wrapper/opb_v20_0_wrapper.ngc"
+
+---- Source Options
+Top Module Name                    : opb_v20_0_wrapper
+
+---- Target Options
+Add IO Buffers                     : NO
+
+---- General Options
+Optimization Effort                : 2
+Optimization Goal                  : speed
+RTL Output                         : YES
+Hierarchy Separator                : /
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_a/hdl/vhdl/proc_common_pkg.vhd" in Library proc_common_v1_00_a.
+Package <proc_common_pkg> compiled.
+Package body <proc_common_pkg> compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/dma_sg_pkg.vhd" in Library opb_ipif_v1_23_a.
+Package <dma_sg_pkg> compiled.
+Package body <dma_sg_pkg> compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/ipif_control_wr.vhd" in Library opb_ipif_v1_23_a.
+Entity <ipif_control_wr> compiled.
+Entity <ipif_control_wr> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/wrpfifo_dp_cntl.vhd" in Library opb_ipif_v1_23_a.
+Entity <wrpfifo_dp_cntl> compiled.
+Entity <wrpfifo_dp_cntl> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/ipif_control_rd.vhd" in Library opb_ipif_v1_23_a.
+Entity <ipif_control_rd> compiled.
+Entity <ipif_control_rd> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/rdpfifo_dp_cntl.vhd" in Library opb_ipif_v1_23_a.
+Entity <rdpfifo_dp_cntl> compiled.
+Entity <rdpfifo_dp_cntl> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_a/hdl/vhdl/srl_fifo.vhd" in Library proc_common_v1_00_a.
+Entity <SRL_FIFO> compiled.
+Entity <SRL_FIFO> (Architecture <IMP>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_a/hdl/vhdl/valid_be.vhd" in Library proc_common_v1_00_a.
+Entity <valid_be> compiled.
+Entity <valid_be> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_a/hdl/vhdl/ld_arith_reg.vhd" in Library proc_common_v1_00_a.
+Entity <ld_arith_reg> compiled.
+Entity <ld_arith_reg> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/ipif_pkg.vhd" in Library opb_ipif_v1_23_a.
+Package <ipif_pkg> compiled.
+Package body <ipif_pkg> compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_a/hdl/vhdl/pselect.vhd" in Library proc_common_v1_00_a.
+Entity <pselect> compiled.
+Entity <pselect> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/dma_sg_cmp.vhd" in Library opb_ipif_v1_23_a.
+Package <dma_sg_cmp> compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/dma_sg.vhd" in Library opb_ipif_v1_23_a.
+Entity <dma_sg> compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/wrpfifo_top.vhd" in Library opb_ipif_v1_23_a.
+Entity <wrpfifo_top> compiled.
+Entity <wrpfifo_top> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/rdpfifo_top.vhd" in Library opb_ipif_v1_23_a.
+Entity <rpfifo_top> compiled.
+Entity <rpfifo_top> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/ipif_reset.vhd" in Library opb_ipif_v1_23_a.
+Entity <ipif_reset> compiled.
+Entity <ipif_reset> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/ip2bus_dmux.vhd" in Library opb_ipif_v1_23_a.
+Entity <ip2bus_dmux> compiled.
+Entity <ip2bus_dmux> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/ip2bus_srmux.vhd" in Library opb_ipif_v1_23_a.
+Entity <ip2bus_srmux> compiled.
+Entity <ip2bus_srmux> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/sramdecode.vhd" in Library opb_ipif_v1_23_a.
+Entity <sramdecode> compiled.
+Entity <sramdecode> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/regdecode.vhd" in Library opb_ipif_v1_23_a.
+Entity <regdecode> compiled.
+Entity <regdecode> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/mst_attach.vhd" in Library opb_ipif_v1_23_a.
+Entity <mst_attach> compiled.
+Entity <mst_attach> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/master_attachment.vhd" in Library opb_ipif_v1_23_a.
+Entity <master_attachment> compiled.
+Entity <master_attachment> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/addr_decode.vhd" in Library opb_ipif_v1_23_a.
+Entity <addr_decode> compiled.
+Entity <addr_decode> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/ip2bus_srmux_blk.vhd" in Library opb_ipif_v1_23_a.
+Entity <ip2bus_srmux_blk> compiled.
+Entity <ip2bus_srmux_blk> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/bus2ip_amux.vhd" in Library opb_ipif_v1_23_a.
+Entity <bus2ip_amux> compiled.
+Entity <bus2ip_amux> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/ip2bus_dmux_blk.vhd" in Library opb_ipif_v1_23_a.
+Entity <ip2bus_dmux_blk> compiled.
+Entity <ip2bus_dmux_blk> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/slave_attachment.vhd" in Library opb_ipif_v1_23_a.
+Entity <slave_attachment> compiled.
+Entity <slave_attachment> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/reset_control.vhd" in Library opb_ipif_v1_23_a.
+Entity <reset_control> compiled.
+Entity <reset_control> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/interrupt_control.vhd" in Library opb_ipif_v1_23_a.
+Entity <interrupt_control> compiled.
+Entity <interrupt_control> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/rdfifo.vhd" in Library opb_ipif_v1_23_a.
+Entity <rdfifo> compiled.
+Entity <rdfifo> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/wrfifo.vhd" in Library opb_ipif_v1_23_a.
+Entity <wrfifo> compiled.
+Entity <wrfifo> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/dma_sg_blk.vhd" in Library opb_ipif_v1_23_a.
+Entity <dma_sg_blk> compiled.
+Entity <dma_sg_blk> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_arbiter_v1_02_d/hdl/vhdl/opb_arb_pkg.vhd" in Library opb_arbiter_v1_02_d.
+Package <opb_arb_pkg> compiled.
+Package body <opb_arb_pkg> compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_arbiter_v1_02_d/hdl/vhdl/or_muxcy.vhd" in Library opb_arbiter_v1_02_d.
+Entity <or_muxcy> compiled.
+Entity <or_muxcy> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/ipif.vhd" in Library opb_ipif_v1_23_a.
+Entity <ipif> compiled.
+Entity <ipif> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/ctrl_reg.vhd" in Library opb_ipif_v1_23_a.
+Entity <ctrl_reg> compiled.
+Entity <ctrl_reg> (Architecture <sim>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_arbiter_v1_02_d/hdl/vhdl/or_bits.vhd" in Library opb_arbiter_v1_02_d.
+Entity <or_bits> compiled.
+Entity <or_bits> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_arbiter_v1_02_d/hdl/vhdl/or_gate.vhd" in Library opb_arbiter_v1_02_d.
+Entity <or_gate> compiled.
+Entity <or_gate> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_arbiter_v1_02_d/hdl/vhdl/mux_onehot.vhd" in Library opb_arbiter_v1_02_d.
+Entity <mux_onehot> compiled.
+Entity <mux_onehot> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/dma_sg_sim.vhd" in Library opb_ipif_v1_23_a.
+Entity <dma_sg> (Architecture <sim>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_ipif_v1_23_a/hdl/vhdl/opb_ipif.vhd" in Library opb_ipif_v1_23_a.
+Entity <opb_ipif> compiled.
+Entity <opb_ipif> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_arbiter_v1_02_d/hdl/vhdl/onehot2encoded.vhd" in Library opb_arbiter_v1_02_d.
+Entity <onehot2encoded> compiled.
+Entity <onehot2encoded> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_arbiter_v1_02_d/hdl/vhdl/priority_reg.vhd" in Library opb_arbiter_v1_02_d.
+Entity <priority_reg> compiled.
+Entity <priority_reg> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_arbiter_v1_02_d/hdl/vhdl/watchdog_timer.vhd" in Library opb_arbiter_v1_02_d.
+Entity <watchdog_timer> compiled.
+Entity <watchdog_timer> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_arbiter_v1_02_d/hdl/vhdl/control_register_logic.vhd" in Library opb_arbiter_v1_02_d.
+Entity <control_register_logic> compiled.
+Entity <control_register_logic> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_arbiter_v1_02_d/hdl/vhdl/priority_register_logic.vhd" in Library opb_arbiter_v1_02_d.
+Entity <priority_register_logic> compiled.
+Entity <priority_register_logic> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_arbiter_v1_02_d/hdl/vhdl/ipif_regonly_slave.vhd" in Library opb_arbiter_v1_02_d.
+Entity <ipif_regonly_slave> compiled.
+Entity <ipif_regonly_slave> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_arbiter_v1_02_d/hdl/vhdl/arb2bus_data_mux.vhd" in Library opb_arbiter_v1_02_d.
+Entity <arb2bus_data_mux> compiled.
+Entity <arb2bus_data_mux> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_arbiter_v1_02_d/hdl/vhdl/arbitration_logic.vhd" in Library opb_arbiter_v1_02_d.
+Entity <arbitration_logic> compiled.
+Entity <arbitration_logic> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_arbiter_v1_02_d/hdl/vhdl/park_lock_logic.vhd" in Library opb_arbiter_v1_02_d.
+Entity <park_lock_logic> compiled.
+Entity <park_lock_logic> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_utils_v1_00_a/hdl/vhdl/conv_funs_pkg.vhd" in Library proc_utils_v1_00_a.
+Package <conv_funs_pkg> compiled.
+Package body <conv_funs_pkg> compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_arbiter_v1_02_d/hdl/vhdl/opb_arbiter_core.vhd" in Library opb_arbiter_v1_02_d.
+Entity <opb_arbiter_core> compiled.
+Entity <opb_arbiter_core> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/or_gate.vhd" in Library proc_common_v1_00_b.
+Entity <or_gate> compiled.
+Entity <or_gate> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_arbiter_v1_02_d/hdl/vhdl/opb_arbiter.vhd" in Library opb_arbiter_v1_02_d.
+Entity <opb_arbiter> compiled.
+Entity <opb_arbiter> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/or_muxcy.vhd" in Library proc_common_v1_00_b.
+Entity <or_muxcy> compiled.
+Entity <or_muxcy> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/workshops/2005/xfest/v4_temac/lab2/pcores/opb_v20_v1_10_b/hdl/vhdl/opb_v20.vhd" in Library opb_v20_v1_10_b.
+Entity <opb_v20> compiled.
+Entity <opb_v20> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/workshops/2005/xfest/v4_temac/lab2/synthesis/../hdl/opb_v20_0_wrapper.vhd" in Library work.
+Entity <opb_v20_0_wrapper> compiled.
+Entity <opb_v20_0_wrapper> (Architecture <STRUCTURE>) compiled.
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+Analyzing Entity <opb_v20_0_wrapper> (Architecture <STRUCTURE>).
+    Set user-defined property "X_CORE_INFO =  opb_v20_v1_10_b" for unit <opb_v20_0_wrapper>.
+Instantiating component <opb_v20> from Library <opb_v20_v1_10_b>.
+Entity <opb_v20_0_wrapper> analyzed. Unit <opb_v20_0_wrapper> generated.
+
+Analyzing generic Entity <opb_v20> (Architecture <imp>).
+	C_BASEADDR = <u>11111111111111111111111111111111
+	C_HIGHADDR = <u>00000000000000000000000000000000
+	C_OPB_AWIDTH = 32
+	C_OPB_DWIDTH = 32
+	C_NUM_MASTERS = 1
+	C_NUM_SLAVES = 1
+	C_USE_LUT_OR = 1
+	C_EXT_RESET_HIGH = 1
+	C_DYNAM_PRIORITY = 0
+	C_PARK = 0
+	C_PROC_INTRFCE = 0
+	C_REG_GRANTS = 1
+	C_DEV_BLK_ID = 0
+	C_DEV_MIR_ENABLE = 0
+WARNING:Xst:766 - "C:/workshops/2005/xfest/v4_temac/lab2/pcores/opb_v20_v1_10_b/hdl/vhdl/opb_v20.vhd" line 470: Generating a Black Box for component <SRL16>.
+    Set user-defined property "INIT =  FFFF" for instance <POR_SRL_I> in unit <opb_v20>.
+WARNING:Xst:766 - "C:/workshops/2005/xfest/v4_temac/lab2/pcores/opb_v20_v1_10_b/hdl/vhdl/opb_v20.vhd" line 484: Generating a Black Box for component <FDS>.
+Instantiating component <opb_arbiter> from Library <opb_arbiter_v1_02_d>.
+Entity <opb_v20> analyzed. Unit <opb_v20> generated.
+
+Analyzing generic Entity <or_gate> (Architecture <imp>).
+	C_OR_WIDTH = 1
+	C_BUS_WIDTH = 32
+	C_USE_LUT_OR = <u>1
+Entity <or_gate> analyzed. Unit <or_gate> generated.
+
+Analyzing generic Entity <or_gate.0> (Architecture <imp>).
+	C_OR_WIDTH = 1
+	C_BUS_WIDTH = 4
+	C_USE_LUT_OR = <u>1
+Entity <or_gate.0> analyzed. Unit <or_gate.0> generated.
+
+Analyzing generic Entity <or_gate.1> (Architecture <imp>).
+	C_OR_WIDTH = 1
+	C_BUS_WIDTH = 1
+	C_USE_LUT_OR = <u>1
+Entity <or_gate.1> analyzed. Unit <or_gate.1> generated.
+
+Analyzing generic Entity <or_gate.2> (Architecture <imp>).
+	C_OR_WIDTH = 2
+	C_BUS_WIDTH = 32
+	C_USE_LUT_OR = <u>1
+Entity <or_gate.2> analyzed. Unit <or_gate.2> generated.
+
+Analyzing generic Entity <opb_arbiter> (Architecture <implementation>).
+	C_BASEADDR = <u>11111111111111111111111111111111
+	C_HIGHADDR = <u>00000000000000000000000000000000
+	C_NUM_MASTERS = 1
+	C_OPB_DWIDTH = 32
+	C_OPB_AWIDTH = 32
+	C_DYNAM_PRIORITY = 0
+	C_PARK = 0
+	C_PROC_INTRFCE = 0
+	C_REG_GRANTS = 1
+	C_DEV_BLK_ID = 0
+	C_DEV_MIR_ENABLE = 0
+Entity <opb_arbiter> analyzed. Unit <opb_arbiter> generated.
+
+Analyzing generic Entity <opb_arbiter_core> (Architecture <implementation>).
+	C_BASEADDR = <u>11111111111111111111111111111111
+	C_HIGHADDR = <u>00000000000000000000000000000000
+	C_NUM_MASTERS = 1
+	C_OPBDATA_WIDTH = 32
+	C_OPBADDR_WIDTH = 32
+	C_DYNAM_PRIORITY = <u>0
+	C_REG_GRANTS = <u>1
+	C_PARK = <u>0
+	C_PROC_INTRFCE = <u>0
+	C_DEV_BLK_ID = 0
+	C_DEV_MIR_ENABLE = <u>0
+Entity <opb_arbiter_core> analyzed. Unit <opb_arbiter_core> generated.
+
+Analyzing Entity <watchdog_timer> (Architecture <implementation>).
+Entity <watchdog_timer> analyzed. Unit <watchdog_timer> generated.
+
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <watchdog_timer>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_arbiter_v1_02_d/hdl/vhdl/watchdog_timer.vhd".
+    Found 1-bit register for signal <OPB_timeout>.
+    Found 4-bit up counter for signal <timeout_cnt>.
+    Summary:
+	inferred   1 Counter(s).
+	inferred   1 D-type flip-flop(s).
+Unit <watchdog_timer> synthesized.
+
+
+Synthesizing Unit <opb_arbiter_core>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_arbiter_v1_02_d/hdl/vhdl/opb_arbiter_core.vhd".
+WARNING:Xst:647 - Input <M_request<0>> is never used.
+WARNING:Xst:647 - Input <OPB_BE> is never used.
+WARNING:Xst:647 - Input <OPB_RNW> is never used.
+WARNING:Xst:647 - Input <OPB_buslock> is never used.
+WARNING:Xst:647 - Input <OPB_Dbus> is never used.
+WARNING:Xst:647 - Input <OPB_Abus> is never used.
+WARNING:Xst:647 - Input <OPB_seqAddr> is never used.
+WARNING:Xst:1780 - Signal <priority_register> is never used or assigned.
+WARNING:Xst:1780 - Signal <bus_park> is never used or assigned.
+WARNING:Xst:1780 - Signal <bus2ip_data> is never used or assigned.
+WARNING:Xst:1780 - Signal <bus2ip_reg_rdce> is never used or assigned.
+WARNING:Xst:1780 - Signal <bus2ip_reg_wrce> is never used or assigned.
+WARNING:Xst:1780 - Signal <arb2bus_data> is never used or assigned.
+WARNING:Xst:1780 - Signal <arb2bus_rdack> is never used or assigned.
+WARNING:Xst:1780 - Signal <mgrant_n> is never used or assigned.
+WARNING:Xst:1780 - Signal <mgrant> is never used or assigned.
+WARNING:Xst:1780 - Signal <any_mgrant> is never used or assigned.
+WARNING:Xst:1780 - Signal <arb_cycle> is never used or assigned.
+WARNING:Xst:1780 - Signal <priority_IDs> is never used or assigned.
+WARNING:Xst:1780 - Signal <ctrl_reg> is never used or assigned.
+WARNING:Xst:1780 - Signal <arb2bus_wrack> is never used or assigned.
+WARNING:Xst:1780 - Signal <grant> is never used or assigned.
+Unit <opb_arbiter_core> synthesized.
+
+
+Synthesizing Unit <opb_arbiter>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/opb_arbiter_v1_02_d/hdl/vhdl/opb_arbiter.vhd".
+Unit <opb_arbiter> synthesized.
+
+
+Synthesizing Unit <or_gate_2>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/or_gate.vhd".
+WARNING:Xst:1780 - Signal <test> is never used or assigned.
+Unit <or_gate_2> synthesized.
+
+
+Synthesizing Unit <or_gate_1>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/or_gate.vhd".
+WARNING:Xst:1780 - Signal <test> is never used or assigned.
+Unit <or_gate_1> synthesized.
+
+
+Synthesizing Unit <or_gate_0>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/or_gate.vhd".
+WARNING:Xst:1780 - Signal <test> is never used or assigned.
+Unit <or_gate_0> synthesized.
+
+
+Synthesizing Unit <or_gate>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/or_gate.vhd".
+WARNING:Xst:1780 - Signal <test> is never used or assigned.
+Unit <or_gate> synthesized.
+
+
+Synthesizing Unit <opb_v20>.
+    Related source file is "C:/workshops/2005/xfest/v4_temac/lab2/pcores/opb_v20_v1_10_b/hdl/vhdl/opb_v20.vhd".
+WARNING:Xst:647 - Input <Sl_DBusEn<0>> is never used.
+WARNING:Xst:647 - Input <Sl_DBusEn32_63<0>> is never used.
+WARNING:Xst:647 - Input <M_DBusEn32_63<0>> is never used.
+WARNING:Xst:647 - Input <M_DBusEn<0>> is never used.
+WARNING:Xst:646 - Signal <arb_errack> is assigned but never used.
+WARNING:Xst:646 - Signal <arb_dbus> is assigned but never used.
+WARNING:Xst:646 - Signal <arb_toutsup> is assigned but never used.
+WARNING:Xst:646 - Signal <arb_retry> is assigned but never used.
+WARNING:Xst:646 - Signal <arb_xferack> is assigned but never used.
+Unit <opb_v20> synthesized.
+
+
+Synthesizing Unit <opb_v20_0_wrapper>.
+    Related source file is "C:/workshops/2005/xfest/v4_temac/lab2/synthesis/../hdl/opb_v20_0_wrapper.vhd".
+Unit <opb_v20_0_wrapper> synthesized.
+
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Advanced RAM inference ...
+MAC inference ...
+Advanced multiplier inference ...
+Advanced Registered AddSub inference ...
+DSP optimizations ...
+Dynamic shift register inference ...
+
+=========================================================================
+HDL Synthesis Report
+
+Macro Statistics
+# Counters                         : 1
+ 4-bit up counter                  : 1
+# Registers                        : 1
+ 1-bit register                    : 1
+
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+Loading device for application Rf_Device from file '4vfx12.nph' in environment c:/Xilinx_71.
+
+Optimizing unit <opb_v20_0_wrapper> ...
+
+Optimizing unit <or_gate_2> ...
+
+Optimizing unit <watchdog_timer> ...
+
+Mapping all equations...
+Building and optimizing final netlist ...
+
+=========================================================================
+*                            Final Report                               *
+=========================================================================
+Final Results
+RTL Top Level Output File Name     : ../implementation/opb_v20_0_wrapper/opb_v20_0_wrapper.ngr
+Top Level Output File Name         : ../implementation/opb_v20_0_wrapper/opb_v20_0_wrapper.ngc
+Output Format                      : ngc
+Optimization Goal                  : speed
+Keep Hierarchy                     : no
+
+Design Statistics
+# IOs                              : 278
+
+Macro Statistics :
+# Registers                        : 2
+#      1-bit register              : 1
+#      4-bit register              : 1
+
+Cell Usage :
+# BELS                             : 45
+#      GND                         : 1
+#      LUT2                        : 32
+#      LUT3                        : 1
+#      LUT3_L                      : 3
+#      LUT4                        : 1
+#      LUT4_D                      : 1
+#      LUT4_L                      : 5
+#      VCC                         : 1
+# FlipFlops/Latches                : 6
+#      FD                          : 5
+#      FDS                         : 1
+# Shifters                         : 1
+#      SRL16                       : 1
+=========================================================================
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 4vfx12ff668-10 
+
+ Number of Slices:                      25  out of   5472     0%  
+ Number of Slice Flip Flops:             6  out of  10944     0%  
+ Number of 4 input LUTs:                44  out of  10944     0%  
+ Number of bonded IOBs:                278  out of    320    86%  
+
+
+=========================================================================
+TIMING REPORT
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+-----------------------------------+------------------------+-------+
+Clock Signal                       | Clock buffer(FF name)  | Load  |
+-----------------------------------+------------------------+-------+
+OPB_Clk                            | NONE                   | 7     |
+-----------------------------------+------------------------+-------+
+INFO:Xst:2169 - HDL ADVISOR - Some clock signals were not automatically buffered by XST with BUFG/BUFR resources. Please use the buffer_type constraint in order to insert these buffers to the clock signals to help prevent skew problems.
+
+Timing Summary:
+---------------
+Speed Grade: -10
+
+   Minimum period: 3.005ns (Maximum Frequency: 332.823MHz)
+   Minimum input arrival time before clock: 2.087ns
+   Maximum output required time after clock: 0.360ns
+   Maximum combinational path delay: 0.426ns
+
+Timing Detail:
+--------------
+All values displayed in nanoseconds (ns)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'OPB_Clk'
+  Clock period: 3.005ns (frequency: 332.823MHz)
+  Total number of paths / destination ports: 22 / 6
+-------------------------------------------------------------------------
+Delay:               3.005ns (Levels of Logic = 0)
+  Source:            opb_v20_0/POR_SRL_I (FF)
+  Destination:       opb_v20_0/POR_FF_I (FF)
+  Source Clock:      OPB_Clk rising
+  Destination Clock: OPB_Clk rising
+
+  Data Path: opb_v20_0/POR_SRL_I to opb_v20_0/POR_FF_I
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     SRL16:CLK->Q          1   2.203   0.534  opb_v20_0/POR_SRL_I (opb_v20_0/srl_time_out)
+     FDS:D                     0.268          opb_v20_0/POR_FF_I
+    ----------------------------------------
+    Total                      3.005ns (2.471ns logic, 0.534ns route)
+                                       (82.2% logic, 17.8% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'OPB_Clk'
+  Total number of paths / destination ports: 23 / 6
+-------------------------------------------------------------------------
+Offset:              2.087ns (Levels of Logic = 1)
+  Source:            Debug_SYS_Rst (PAD)
+  Destination:       opb_v20_0/POR_FF_I (FF)
+  Destination Clock: OPB_Clk rising
+
+  Data Path: Debug_SYS_Rst to opb_v20_0/POR_FF_I
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     LUT3:I0->O            1   0.195   0.534  opb_v20_0/sys_rst_i1 (opb_v20_0/sys_rst_i)
+     FDS:S                     1.127          opb_v20_0/POR_FF_I
+    ----------------------------------------
+    Total                      2.087ns (1.553ns logic, 0.534ns route)
+                                       (74.4% logic, 25.6% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'OPB_Clk'
+  Total number of paths / destination ports: 2 / 2
+-------------------------------------------------------------------------
+Offset:              0.360ns (Levels of Logic = 0)
+  Source:            opb_v20_0/OPB_ARBITER_I/OPB_ARBITER_CORE_I/WATCHDOG_TIMER_I/OPB_timeout (FF)
+  Destination:       OPB_timeout (PAD)
+  Source Clock:      OPB_Clk rising
+
+  Data Path: opb_v20_0/OPB_ARBITER_I/OPB_ARBITER_CORE_I/WATCHDOG_TIMER_I/OPB_timeout to OPB_timeout
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FD:C->Q               0   0.360   0.000  opb_v20_0/OPB_ARBITER_I/OPB_ARBITER_CORE_I/WATCHDOG_TIMER_I/OPB_timeout (OPB_timeout)
+    ----------------------------------------
+    Total                      0.360ns (0.360ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+Timing constraint: Default path analysis
+  Total number of paths / destination ports: 181 / 149
+-------------------------------------------------------------------------
+Delay:               0.426ns (Levels of Logic = 1)
+  Source:            M_DBus<0> (PAD)
+  Destination:       OPB_DBus<0> (PAD)
+
+  Data Path: M_DBus<0> to OPB_DBus<0>
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     LUT2:I0->O            0   0.195   0.000  opb_v20_0/OPB_DBus_I/_n00921 (OPB_DBus<0>)
+    ----------------------------------------
+    Total                      0.426ns (0.426ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+CPU : 12.19 / 12.34 s | Elapsed : 12.00 / 12.00 s
+ 
+--> 
+
+Total memory usage is 194388 kilobytes
+
+Number of errors   :    0 (   0 filtered)
+Number of warnings :   37 (   0 filtered)
+Number of infos    :    1 (   0 filtered)
+

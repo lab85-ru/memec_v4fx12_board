@@ -1,0 +1,29 @@
+xst -intstyle ise -ifn __projnav/ultracontroller_demo.xst -ofn ultracontroller_demo.syr
+ngdbuild -intstyle ise -dd "d:\devel\memec_fx12lc\frequencycounter\projnav/_ngo" -nt timestamp -uc ../data/system.ucf  -sd "..\implementation" -bm ../implementation/system_bd.bmm -p xc4vfx12-ff668-10 ultracontroller_demo.ngc ultracontroller_demo.ngd
+map -intstyle ise -p xc4vfx12-ff668-10 -cm area -pr b -k 4 -c 100 -o ultracontroller_demo_map.ncd ultracontroller_demo.ngd ultracontroller_demo.pcf
+par -w -intstyle ise -ol std -t 1 ultracontroller_demo_map.ncd ultracontroller_demo.ncd ultracontroller_demo.pcf
+trce -intstyle ise -e 3 -l 3 -s 10 -xml ultracontroller_demo ultracontroller_demo.ncd -o ultracontroller_demo.twr ultracontroller_demo.pcf
+bitgen -intstyle ise -f ultracontroller_demo.ut ultracontroller_demo.ncd
+bitgen -intstyle ise -f ultracontroller_demo.ut ultracontroller_demo.ncd
+bitgen -intstyle ise -f ultracontroller_demo.ut ultracontroller_demo.ncd
+bitgen -intstyle ise -f ultracontroller_demo.ut ultracontroller_demo.ncd
+ngdbuild -intstyle ise -dd "d:\devel\memec_fx12lc\frequencycounter\projnav/_ngo" -nt timestamp -uc ../data/system.ucf  -sd "..\implementation" -bm ../implementation/system_bd.bmm -p xc4vfx12-ff668-10 ultracontroller_demo.ngc ultracontroller_demo.ngd
+map -intstyle ise -p xc4vfx12-ff668-10 -cm area -pr b -k 4 -c 100 -o ultracontroller_demo_map.ncd ultracontroller_demo.ngd ultracontroller_demo.pcf
+par -w -intstyle ise -ol std -t 1 ultracontroller_demo_map.ncd ultracontroller_demo.ncd ultracontroller_demo.pcf
+trce -intstyle ise -e 3 -l 3 -s 10 -xml ultracontroller_demo ultracontroller_demo.ncd -o ultracontroller_demo.twr ultracontroller_demo.pcf
+bitgen -intstyle ise -f ultracontroller_demo.ut ultracontroller_demo.ncd
+bitgen -intstyle ise -f ultracontroller_demo.ut ultracontroller_demo.ncd
+ngdbuild -intstyle ise -dd "d:\devel\memec_fx12lc\frequencycounter\projnav/_ngo" -nt timestamp -uc ../data/system.ucf  -sd "..\implementation"  -p xc4vfx12-ff668-10 ultracontroller_demo.ngc ultracontroller_demo.ngd
+map -intstyle ise -p xc4vfx12-ff668-10 -cm area -pr b -k 4 -c 100 -o ultracontroller_demo_map.ncd ultracontroller_demo.ngd ultracontroller_demo.pcf
+par -w -intstyle ise -ol std -t 1 ultracontroller_demo_map.ncd ultracontroller_demo.ncd ultracontroller_demo.pcf
+trce -intstyle ise -e 3 -l 3 -s 10 -xml ultracontroller_demo ultracontroller_demo.ncd -o ultracontroller_demo.twr ultracontroller_demo.pcf
+bitgen -intstyle ise -f ultracontroller_demo.ut ultracontroller_demo.ncd
+bitgen -intstyle ise -f ultracontroller_demo.ut ultracontroller_demo.ncd
+bitgen -intstyle ise -f ultracontroller_demo.ut ultracontroller_demo.ncd
+bitgen -intstyle ise -f ultracontroller_demo.ut ultracontroller_demo.ncd
+xst -intstyle ise -ifn __projnav/ultracontroller_demo.xst -ofn ultracontroller_demo.syr
+ngdbuild -intstyle ise -dd "d:\devel\memec_fx12lc\frequencycounter\projnav/_ngo" -nt timestamp -uc ../data/system.ucf  -sd "..\implementation" -bm edkBmmFile.bmm -p xc4vfx12-ff668-10 ultracontroller_demo.ngc ultracontroller_demo.ngd
+map -intstyle ise -p xc4vfx12-ff668-10 -cm area -pr b -k 4 -c 100 -o ultracontroller_demo_map.ncd ultracontroller_demo.ngd ultracontroller_demo.pcf
+par -w -intstyle ise -ol std -t 1 ultracontroller_demo_map.ncd ultracontroller_demo.ncd ultracontroller_demo.pcf
+trce -intstyle ise -e 3 -l 3 -s 10 -xml ultracontroller_demo ultracontroller_demo.ncd -o ultracontroller_demo.twr ultracontroller_demo.pcf
+bitgen -intstyle ise -f ultracontroller_demo.ut ultracontroller_demo.ncd

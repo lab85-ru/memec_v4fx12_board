@@ -1,0 +1,3 @@
+set ADucfFile {../data/system.ucf}
+set ADbmmFile {}
+set ADcdcFile {}

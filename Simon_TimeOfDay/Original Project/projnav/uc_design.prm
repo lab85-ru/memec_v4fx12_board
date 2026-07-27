@@ -1,0 +1,17 @@
+PROMGEN: Xilinx Prom Generator G.25a
+Copyright (c) 1995-2003 Xilinx, Inc.  All rights reserved.
+
+promgen -w -p mcs -c FF -o C:\Data\EDK61_Designs\P4LC_Ref_Designs\UC_20030827_4i_4d_1ppc_vhdl_P4_FG456\projnav//uc_design -u 0 C:\Data\EDK61_Designs\P4LC_Ref_Designs\UC_20030827_4i_4d_1ppc_vhdl_P4_FG456\projnav\ultracontroller_demo_cclktemp.bit -x xcf04s 
+
+PROM C:\Data\EDK61_Designs\P4LC_Ref_Designs\UC_20030827_4i_4d_1ppc_vhdl_P4_FG456\projnav//uc_design.prm map: Mon Dec 08 20:40:02 2003
+
+Calculating PROM checksum with fill value ff
+
+Format        Mcs86 (32-bit)
+Size          512K
+PROM start    0000:0000
+PROM end      0007:ffff
+PROM checksum 024d04a6
+
+        Addr1        Addr2 File(s)
+    0000:0000    0005:bc03 C:/Data/EDK61_Designs/P4LC_Ref_Designs/UC_20030827_4i_4d_1ppc_vhdl_P4_FG456/projnav/ultracontroller_demo_cclktemp.bit

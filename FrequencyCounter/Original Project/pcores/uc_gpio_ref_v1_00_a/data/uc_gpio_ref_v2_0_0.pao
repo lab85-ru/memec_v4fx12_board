@@ -1,0 +1,15 @@
+################################################################################
+##
+## Copyright (c) 1995-2003 Xilinx, Inc.  All rights reserved.
+##
+## Xilinx, Inc.
+##
+## uc_gpio_ref_v2_0_0.pao
+##
+## Peripheral Analyze Order
+##
+################################################################################
+
+lib uc_gpio_ref_v1_00_a blkram_gpio
+
+

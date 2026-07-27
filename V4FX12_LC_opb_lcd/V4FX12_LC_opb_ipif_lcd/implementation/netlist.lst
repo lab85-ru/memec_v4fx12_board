@@ -1,0 +1,11 @@
+D:\Devel\MEMEC_FX12LC\V4FX12_LC_opb_lcd\V4FX12_LC_opb_ipif_lcd\implementation\system.ngc 1117825501
+D:/Devel/MEMEC_FX12LC/V4FX12_LC_opb_lcd/V4FX12_LC_opb_ipif_lcd/implementation/mylcd_wrapper.ngc 1117825484
+D:/Devel/MEMEC_FX12LC/V4FX12_LC_opb_lcd/V4FX12_LC_opb_ipif_lcd/implementation/bram_wrapper.ngc 1117825484
+D:/Devel/MEMEC_FX12LC/V4FX12_LC_opb_lcd/V4FX12_LC_opb_ipif_lcd/implementation/myplbbram_cntlr_wrapper.ngc 1117825484
+D:/Devel/MEMEC_FX12LC/V4FX12_LC_opb_lcd/V4FX12_LC_opb_ipif_lcd/implementation/myplb2opb_wrapper.ngc 1117825484
+D:/Devel/MEMEC_FX12LC/V4FX12_LC_opb_lcd/V4FX12_LC_opb_ipif_lcd/implementation/myopb_wrapper.ngc 1117825484
+D:/Devel/MEMEC_FX12LC/V4FX12_LC_opb_lcd/V4FX12_LC_opb_ipif_lcd/implementation/myplb_wrapper.ngc 1117825484
+D:/Devel/MEMEC_FX12LC/V4FX12_LC_opb_lcd/V4FX12_LC_opb_ipif_lcd/implementation/reset_block_wrapper.ngc 1117825484
+D:/Devel/MEMEC_FX12LC/V4FX12_LC_opb_lcd/V4FX12_LC_opb_ipif_lcd/implementation/jtagppc_0_wrapper.ngc 1117825484
+D:/Devel/MEMEC_FX12LC/V4FX12_LC_opb_lcd/V4FX12_LC_opb_ipif_lcd/implementation/ppc405_i_wrapper.ngc 1117825484
+OK

@@ -1,0 +1,398 @@
+# -------------------------------------------------------------
+#   Copyright(C) 2003 by Xilinx, Inc. All rights reserved.   --
+#                                                            --
+#   This copyright notice must be retained as part           --
+#   of this text at all times.                               --
+# -------------------------------------------------------------
+
+ATTRIBUTE VENDOR = Memec Design
+ATTRIBUTE SPEC_URL = www.memec.com/xilinxkits
+ATTRIBUTE CONTACT_INFO_URL = www.memec.com/referencedesigncenter
+
+ATTRIBUTE NAME = Virtex-II Pro P4-ff672 Development Board
+
+ATTRIBUTE REVISION = 3
+
+ATTRIBUTE DESC = Memec Design Virtex-II Pro ff672 Development Board Rev 3
+
+ATTRIBUTE LONG_DESC = 'This board utilizes XILINX Virtex-II Pro FPGA xc2vp4ff672-6. The board includes one 8MB SDRAM, one RS232, four LED, eight DIP-switches and four push buttons.'
+
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_CLOCK_V1
+   ATTRIBUTE INSTANCE =clk_100
+   PARAMETER CLK_FREQ =100000000, IO_IS=clk_freq, RANGE=(100000000) # 100 Mhz
+
+   PORT CLK.CAN.HS = CONN_CLK.CAN.HS , IO_IS=ext_clk
+END
+
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_CLOCK_V1
+   ATTRIBUTE INSTANCE =clk_socket
+   PARAMETER CLK_FREQ =100000000, IO_IS=clk_freq       # This is a socket
+
+   PORT CLK.SOCKET = CONN_CLK.SOCKET , IO_IS=ext_clk
+END
+
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_RESET_V1
+   ATTRIBUTE INSTANCE =rst_0
+   PARAMETER RST_POLARITY =0, IO_IS=polarity, VALUE_NOTE=Active LOW
+
+   PORT PUSH.RESET =  CONN_PUSH.RESET, IO_IS=ext_rst
+END
+
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_CPUDEBUG_V1
+   ATTRIBUTE INSTANCE =cpudbg_0
+
+   PORT CPU.TDO =  CONN_CPU.TDO, IO_IS=cpu_tdo
+   PORT CPU.TDI =  CONN_CPU.TDI, IO_IS=cpu_tdi
+   PORT CPU.TCK =  CONN_CPU.TCK, IO_IS=cpu_tck
+   PORT CPU.TMS =  CONN_CPU.TMS, IO_IS=cpu_tms
+   PORT CPU.HALT =  CONN_CPU.HALT, IO_IS=cpu_halt
+   PORT CPU.TRST =  CONN_CPU.TRST, IO_IS=cpu_trst
+END
+
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_TRACE_V1
+   ATTRIBUTE INSTANCE =trace_0
+
+   PORT TRACE.TS3 = CONN_TRACE.TS3, IO_IS = trace_status[0]
+   PORT TRACE.TS4 = CONN_TRACE.TS4, IO_IS = trace_status[1]
+   PORT TRACE.TS5 = CONN_TRACE.TS5, IO_IS = trace_status[2]
+   PORT TRACE.TS6 = CONN_TRACE.TS6, IO_IS = trace_status[3]
+   PORT TRACE.TS1O = CONN_TRACE.TS1O, IO_IS = exec_status_odd[0]
+   PORT TRACE.TS2O = CONN_TRACE.TS2O, IO_IS = exec_status_odd[1]
+   PORT TRACE.TS1E = CONN_TRACE.TS1E, IO_IS = exec_status_even[0]
+   PORT TRACE.TS2E = CONN_TRACE.TS2E, IO_IS = exec_status_even[1]
+   PORT TRACE.CLK = CONN_TRACE.CLK, IO_IS=trace_clk
+END
+
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_UART_V1
+   ATTRIBUTE INSTANCE=RS232
+   PORT RXD = CONN_RXD, IO_IS=serial_in
+   PORT TXD = CONN_TXD, IO_IS=serial_out, INITIALVAL = GND
+   PORT CTS = CONN_CTS, IO_IS=clear_to_send
+   PORT RTS = CONN_RTS, IO_IS=req_to_send, INITIALVAL = GND
+END       
+
+
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_GPIO_V1
+   ATTRIBUTE INSTANCE = LEDs_4Bit
+   PARAMETER num_bits =4, IO_IS=num_bits
+   PARAMETER is_dual=0, IO_IS=is_dual
+   PARAMETER all_inputs =0, IO_IS=all_inputs   # All outputs
+   PARAMETER bidir_data=0, IO_IS=is_bidir     # Non-bidir data pins
+          
+   PORT LED1 = CONN_LED1, IO_IS = gpio_data_out[0], INITIALVAL = VCC
+   PORT LED2 = CONN_LED2, IO_IS = gpio_data_out[1], INITIALVAL = VCC
+   PORT LED3 = CONN_LED3, IO_IS = gpio_data_out[2], INITIALVAL = VCC
+   PORT LED4 = CONN_LED4, IO_IS = gpio_data_out[3], INITIALVAL = VCC
+END       
+          
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_GPIO_V1
+   ATTRIBUTE INSTANCE = Push_Buttons_3Bit
+   PARAMETER num_bits =3, IO_IS=num_bits
+   PARAMETER is_dual=0, IO_IS=is_dual
+   PARAMETER bidir_data=0, IO_IS=is_bidir     # Non-bidir data pins
+   PARAMETER all_inputs =1, IO_IS=all_inputs   # All inputs
+   
+   PORT PUSH1 = CONN_PUSH1, IO_IS = gpio_data_in[0]
+   PORT PUSH2 = CONN_PUSH2, IO_IS = gpio_data_in[1]
+   PORT PUSH3 = CONN_PUSH3, IO_IS = gpio_data_in[2]
+END       
+          
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_GPIO_V1
+   ATTRIBUTE INSTANCE = DIP_Switches_8Bit
+   PARAMETER num_bits =8, IO_IS=num_bits
+   PARAMETER is_dual=0, IO_IS=is_dual
+   PARAMETER bidir_data=0, IO_IS=is_bidir     # Non-bidir data pins
+   PARAMETER all_inputs=1, IO_IS=all_inputs   # All inputs
+   
+   PORT DIP8 = CONN_DIP8, IO_IS = gpio_data_in[0]
+   PORT DIP7 = CONN_DIP7, IO_IS = gpio_data_in[1]
+   PORT DIP6 = CONN_DIP6, IO_IS = gpio_data_in[2]
+   PORT DIP5 = CONN_DIP5, IO_IS = gpio_data_in[3]
+   PORT DIP4 = CONN_DIP4, IO_IS = gpio_data_in[4]
+   PORT DIP3 = CONN_DIP3, IO_IS = gpio_data_in[5]
+   PORT DIP2 = CONN_DIP2, IO_IS = gpio_data_in[6]
+   PORT DIP1 = CONN_DIP1, IO_IS = gpio_data_in[7]
+END       
+
+# Infineon Mobile SDRAM – HYB25L128160AC-8
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_SDRAM_V1
+   ATTRIBUTE INSTANCE = SDRAM_8Mx32
+   ATTRIBUTE ALERT = 'SDRAM requires careful clock design to minimize the skew between the clocks for the FPGA and the SDRAM. Please refer to data sheet for details.'
+   # PARAMETER C_SDRAM_TMRD      =15000,      IO_IS=C_SDRAM_TMRD 
+  PARAMETER C_INCLUDE_BURST_CACHELN_SUPPORT = 1, IO_IS=C_INCLUDE_BURST_CACHELN_SUPPORT
+   
+   PARAMETER C_SDRAM_TCCD      =1,          IO_IS=C_SDRAM_TCCD
+   PARAMETER C_SDRAM_TRAS      =48000,      IO_IS=C_SDRAM_TRAS
+   PARAMETER C_SDRAM_TRC       =70000,      IO_IS=C_SDRAM_TRC
+   PARAMETER C_SDRAM_TRFC      =75000,      IO_IS=C_SDRAM_TRFC
+   PARAMETER C_SDRAM_TRCD      =19000,      IO_IS=C_SDRAM_TRCD
+   PARAMETER C_SDRAM_TRRD      =16000,      IO_IS=C_SDRAM_TRRD
+   PARAMETER C_SDRAM_TRP       =19000,      IO_IS=C_SDRAM_TRP
+   PARAMETER C_SDRAM_TREF      =64,         IO_IS=C_SDRAM_TREF
+   PARAMETER C_SDRAM_CAS_LAT   =2,          IO_IS=C_SDRAM_CAS_LAT
+   PARAMETER C_SDRAM_COL_AWIDTH=9,          IO_IS=C_SDRAM_COL_AWIDTH
+   PARAMETER C_SDRAM_BANK_AWIDTH=2,        IO_IS=C_SDRAM_BANK_AWIDTH
+   PARAMETER C_BASEADDR        =0X0,        IO_IS=C_BASEADDR
+   PARAMETER C_HIGHADDR        =0X1FFFFFF,  IO_IS=C_HIGHADDR
+   PARAMETER C_SDRAM_AWIDTH    =12,         IO_IS=C_SDRAM_AWIDTH
+   PARAMETER C_SDRAM_DWIDTH    =32,         IO_IS=C_SDRAM_DWIDTH
+  
+   PORT DQ0 = CONN_DQ0,   IO_IS = sdram_data[31]
+   PORT DQ1 = CONN_DQ1,   IO_IS = sdram_data[30]
+   PORT DQ2 = CONN_DQ2,   IO_IS = sdram_data[29]
+   PORT DQ3 = CONN_DQ3,   IO_IS = sdram_data[28]
+   PORT DQ4 = CONN_DQ4,   IO_IS = sdram_data[27]
+   PORT DQ5 = CONN_DQ5,   IO_IS = sdram_data[26]
+   PORT DQ6 = CONN_DQ6,   IO_IS = sdram_data[25]
+   PORT DQ7 = CONN_DQ7,   IO_IS = sdram_data[24]
+   PORT DQ8 = CONN_DQ8,   IO_IS = sdram_data[23]
+   PORT DQ9 = CONN_DQ9,   IO_IS = sdram_data[22]
+   PORT DQ10 = CONN_DQ10, IO_IS = sdram_data[21]
+   PORT DQ11 = CONN_DQ11, IO_IS = sdram_data[20]
+   PORT DQ12 = CONN_DQ12, IO_IS = sdram_data[19]
+   PORT DQ13 = CONN_DQ13, IO_IS = sdram_data[18]
+   PORT DQ14 = CONN_DQ14, IO_IS = sdram_data[17]
+   PORT DQ15 = CONN_DQ15, IO_IS = sdram_data[16]
+   PORT DQ16 = CONN_DQ16, IO_IS = sdram_data[15]
+   PORT DQ17 = CONN_DQ17, IO_IS = sdram_data[14]
+   PORT DQ18 = CONN_DQ18, IO_IS = sdram_data[13]
+   PORT DQ19 = CONN_DQ19, IO_IS = sdram_data[12]
+   PORT DQ20 = CONN_DQ20, IO_IS = sdram_data[11]
+   PORT DQ21 = CONN_DQ21, IO_IS = sdram_data[10]
+   PORT DQ22 = CONN_DQ22, IO_IS = sdram_data[9]
+   PORT DQ23 = CONN_DQ23, IO_IS = sdram_data[8]
+   PORT DQ24 = CONN_DQ24, IO_IS = sdram_data[7]
+   PORT DQ25 = CONN_DQ25, IO_IS = sdram_data[6]
+   PORT DQ26 = CONN_DQ26, IO_IS = sdram_data[5]
+   PORT DQ27 = CONN_DQ27, IO_IS = sdram_data[4]
+   PORT DQ28 = CONN_DQ28, IO_IS = sdram_data[3]
+   PORT DQ29 = CONN_DQ29, IO_IS = sdram_data[2]
+   PORT DQ30 = CONN_DQ30, IO_IS = sdram_data[1]
+   PORT DQ31 = CONN_DQ31, IO_IS = sdram_data[0]
+   PORT A0 = CONN_A0,  IO_IS = sdram_addr[11]
+   PORT A1 = CONN_A1,  IO_IS = sdram_addr[10]
+   PORT A2 = CONN_A2,  IO_IS = sdram_addr[9]
+   PORT A3 = CONN_A3,  IO_IS = sdram_addr[8]
+   PORT A4 = CONN_A4,  IO_IS = sdram_addr[7]
+   PORT A5 = CONN_A5,  IO_IS = sdram_addr[6]
+   PORT A6 = CONN_A6,  IO_IS = sdram_addr[5]
+   PORT A7 = CONN_A7,  IO_IS = sdram_addr[4]
+   PORT A8 = CONN_A8,  IO_IS = sdram_addr[3]
+   PORT A9 = CONN_A9,  IO_IS = sdram_addr[2]
+   PORT A10 = CONN_A10, IO_IS = sdram_addr[1]
+   PORT A11 = CONN_A11, IO_IS = sdram_addr[0]
+   PORT LDQMA = CONN_LDQMA,  IO_IS = sdram_write_mask[3]
+   PORT UDQMA = CONN_UDQMA,  IO_IS = sdram_write_mask[2]
+   PORT LDQMB = CONN_LDQMB,  IO_IS = sdram_write_mask[1]
+   PORT UDQMB = CONN_UDQMB,  IO_IS = sdram_write_mask[0]
+   PORT WEn = CONN_WEn,  IO_IS=sdram_write_en
+   PORT CKe = CONN_CKe, IO_IS=sdram_clk_en
+   PORT CSn = CONN_CSn, IO_IS=sdram_chip_sel
+   PORT CASn = CONN_CASn, IO_IS=sdram_col_addr_str
+   PORT RASn = CONN_RASn, IO_IS=sdram_row_addr_str
+   PORT CLK = CONN_CLK, IO_IS=sdram_clk
+   PORT BA0 = CONN_BA1, IO_IS = sdram_bank_sel[1]
+   PORT BA1 = CONN_BA0, IO_IS = sdram_bank_sel[0]
+END
+
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_SYSACE_V1
+    ATTRIBUTE INSTANCE = SysACE_CompactFlash
+    ATTRIBUTE EXCLUSIVE = SRAM_FLASH_SYSACE
+    PORT CLK	= sysace_clk,	   IO_IS=clk_in
+    PORT MPA00	= sysace_mpa_0_,  IO_IS = address[0]   
+    PORT MPA01	= sysace_mpa_1_,  IO_IS = address[1]   
+    PORT MPA02	= sysace_mpa_2_,  IO_IS = address[2]   
+    PORT MPA03	= sysace_mpa_3_,  IO_IS = address[3]   
+    PORT MPA04	= sysace_mpa_4_,  IO_IS = address[4]   
+    PORT MPA05	= sysace_mpa_5_,  IO_IS = address[5]   
+    PORT MPA06	= sysace_mpa_6_,  IO_IS = address[6]   
+    PORT MPD00	= sysace_mpd_0_,  IO_IS = data[0]      
+    PORT MPD01	= sysace_mpd_1_,  IO_IS = data[1]      
+    PORT MPD02	= sysace_mpd_2_,  IO_IS = data[2]      
+    PORT MPD03	= sysace_mpd_3_,  IO_IS = data[3]      
+    PORT MPD04	= sysace_mpd_4_,  IO_IS = data[4]      
+    PORT MPD05	= sysace_mpd_5_,  IO_IS = data[5]      
+    PORT MPD06	= sysace_mpd_6_,  IO_IS = data[6]      
+    PORT MPD07	= sysace_mpd_7_,  IO_IS = data[7]      
+    PORT MPD08	= sysace_mpd_8_,  IO_IS = data[8]   
+    PORT MPD09	= sysace_mpd_9_,  IO_IS = data[9]   
+    PORT MPD10	= sysace_mpd_10_, IO_IS = data[10]  
+    PORT MPD11	= sysace_mpd_11_, IO_IS = data[11]  
+    PORT MPD12	= sysace_mpd_12_, IO_IS = data[12]  
+    PORT MPD13	= sysace_mpd_13_, IO_IS = data[13]  
+    PORT MPD14	= sysace_mpd_14_, IO_IS = data[14]  
+    PORT MPD15	= sysace_mpd_15_, IO_IS = data[15]  
+    PORT MPCE	= sysace_mpce,    IO_IS=chip_enable  
+    PORT MPOE	= sysace_mpoe,    IO_IS=output_enable
+    PORT MPWE	= sysace_mpwe,    IO_IS=write_enable 
+    PORT MPIRQ	= sysace_mpirq,   IO_IS=intr_out     
+    
+END
+
+BEGIN FPGA  
+  ATTRIBUTE INSTANCE = fpga_0
+  ATTRIBUTE FAMILY = virtex2p
+  ATTRIBUTE DEVICE =  XC2VP4
+  ATTRIBUTE PACKAGE =  FF672
+  ATTRIBUTE SPEED_GRADE =  -6
+  ATTRIBUTE JTAG_POSITION = 2
+          
+  ### CLOCK ###
+  PORT CLK.CAN.HS = CONN_CLK.CAN.HS , UCF_NET_STRING=("LOC=D13")
+          
+  ### CLOCK ###
+  PORT CLK.SOCKET = CONN_CLK.SOCKET , UCF_NET_STRING=("LOC=E13")
+          
+  ### RESET ###
+  PORT rst_0_PUSH.RESET = CONN_PUSH.RESET, UCF_NET_STRING=("LOC=W12", "PULLUP")
+
+  ### CPU DEBUG ###          
+  PORT TDO =  CONN_CPU.TDO, UCF_NET_STRING=("LOC=AA12")
+  PORT TDI =  CONN_CPU.TDI, UCF_NET_STRING=("LOC=AA13")
+  PORT TCK =  CONN_CPU.TCK, UCF_NET_STRING=("LOC=Y13")
+  PORT TMS =  CONN_CPU.TMS, UCF_NET_STRING=("LOC=W13")
+  PORT HALT =  CONN_CPU.HALT, UCF_NET_STRING=("LOC=AC12", "PULLUP")
+  PORT TRST =  CONN_CPU.TRST, UCF_NET_STRING=("LOC=AD12", "PULLUP")
+
+  ### TRACE ###
+  PORT TS3 = CONN_TRACE.TS3, UCF_NET_STRING=("LOC=AB4")
+  PORT TS4 = CONN_TRACE.TS4, UCF_NET_STRING=("LOC=AF2")
+  PORT TS5 = CONN_TRACE.TS5, UCF_NET_STRING=("LOC=AD4")
+  PORT TS6 = CONN_TRACE.TS6, UCF_NET_STRING=("LOC=AC3")
+  PORT TS1O = CONN_TRACE.TS1O, UCF_NET_STRING=("LOC=V5")
+  PORT TS2O = CONN_TRACE.TS2O, UCF_NET_STRING=("LOC=T5")
+  PORT TS1E = CONN_TRACE.TS1E, UCF_NET_STRING=("LOC=U5")
+  PORT TS2E = CONN_TRACE.TS2E, UCF_NET_STRING=("LOC=R5")
+  PORT TCLK = CONN_TRACE.CLK, UCF_NET_STRING=("LOC=U4")
+          
+  ### UART ###
+  PORT RXD = CONN_RXD, UCF_NET_STRING=("LOC=AB12")
+  PORT TXD = CONN_TXD, UCF_NET_STRING=("LOC=AC6")
+  PORT CTS = CONN_CTS, UCF_NET_STRING=("LOC=AC8")
+  PORT RTS = CONN_RTS, UCF_NET_STRING=("LOC=AC7")
+
+   ### LED ###
+   PORT LED1 = CONN_LED1, UCF_NET_STRING=("LOC=D6")
+   PORT LED2 = CONN_LED2, UCF_NET_STRING=("LOC=C6")
+   PORT LED3 = CONN_LED3, UCF_NET_STRING=("LOC=B8")
+   PORT LED4 = CONN_LED4, UCF_NET_STRING=("LOC=B3")
+  
+   ### PUSH_BUTTON ###
+   PORT PUSH1 = CONN_PUSH1, UCF_NET_STRING=("LOC=E7", "PULLUP")
+   PORT PUSH2 = CONN_PUSH2, UCF_NET_STRING=("LOC=A8", "PULLUP")
+   PORT PUSH3 = CONN_PUSH3, UCF_NET_STRING=("LOC=A3", "PULLUP")
+   
+   ### DIP_Switches ###
+   PORT DIP8 = CONN_DIP8, UCF_NET_STRING=("LOC=AF8", "PULLUP")
+   PORT DIP7 = CONN_DIP7, UCF_NET_STRING=("LOC=AE8", "PULLUP")
+   PORT DIP6 = CONN_DIP6, UCF_NET_STRING=("LOC=AB9", "PULLUP")
+   PORT DIP5 = CONN_DIP5, UCF_NET_STRING=("LOC=AB8", "PULLUP")
+   PORT DIP4 = CONN_DIP4, UCF_NET_STRING=("LOC=AA9", "PULLUP")
+   PORT DIP3 = CONN_DIP3, UCF_NET_STRING=("LOC=Y9", "PULLUP")
+   PORT DIP2 = CONN_DIP2, UCF_NET_STRING=("LOC=AA8", "PULLUP")
+   PORT DIP1 = CONN_DIP1, UCF_NET_STRING=("LOC=AD8", "PULLUP")
+   
+   ### SDRAM  - Little-Endian ###
+   PORT SDRAM_DQ31 = CONN_DQ31, UCF_NET_STRING=("LOC=U1")
+   PORT SDRAM_DQ30 = CONN_DQ30, UCF_NET_STRING=("LOC=T2")
+   PORT SDRAM_DQ29 = CONN_DQ29, UCF_NET_STRING=("LOC=V1")
+   PORT SDRAM_DQ28 = CONN_DQ28, UCF_NET_STRING=("LOC=T1")
+   PORT SDRAM_DQ27 = CONN_DQ27, UCF_NET_STRING=("LOC=V2")
+   PORT SDRAM_DQ26 = CONN_DQ26, UCF_NET_STRING=("LOC=R2")
+   PORT SDRAM_DQ25 = CONN_DQ25, UCF_NET_STRING=("LOC=W1")
+   PORT SDRAM_DQ24 = CONN_DQ24, UCF_NET_STRING=("LOC=R1")
+   PORT SDRAM_DQ23 = CONN_DQ23, UCF_NET_STRING=("LOC=AE1")
+   PORT SDRAM_DQ22 = CONN_DQ22, UCF_NET_STRING=("LOC=AD1")
+   PORT SDRAM_DQ21 = CONN_DQ21, UCF_NET_STRING=("LOC=AD2")
+   PORT SDRAM_DQ20 = CONN_DQ20, UCF_NET_STRING=("LOC=AC1")
+   PORT SDRAM_DQ19 = CONN_DQ19, UCF_NET_STRING=("LOC=AC2")
+   PORT SDRAM_DQ18 = CONN_DQ18, UCF_NET_STRING=("LOC=Y1")
+   PORT SDRAM_DQ17 = CONN_DQ17, UCF_NET_STRING=("LOC=AA1")
+   PORT SDRAM_DQ16 = CONN_DQ16, UCF_NET_STRING=("LOC=W2")
+   PORT SDRAM_DQ15 = CONN_DQ15, UCF_NET_STRING=("LOC=D1")
+   PORT SDRAM_DQ14 = CONN_DQ14, UCF_NET_STRING=("LOC=D2")
+   PORT SDRAM_DQ13 = CONN_DQ13, UCF_NET_STRING=("LOC=E2")
+   PORT SDRAM_DQ12 = CONN_DQ12, UCF_NET_STRING=("LOC=C1")
+   PORT SDRAM_DQ11 = CONN_DQ11, UCF_NET_STRING=("LOC=E1")
+   PORT SDRAM_DQ10 = CONN_DQ10, UCF_NET_STRING=("LOC=E3")
+   PORT SDRAM_DQ9 = CONN_DQ9, UCF_NET_STRING=("LOC=F1")
+   PORT SDRAM_DQ8 = CONN_DQ8, UCF_NET_STRING=("LOC=E4")
+   PORT SDRAM_DQ7 = CONN_DQ7, UCF_NET_STRING=("LOC=L1")
+   PORT SDRAM_DQ6 = CONN_DQ6, UCF_NET_STRING=("LOC=K1")
+   PORT SDRAM_DQ5 = CONN_DQ5, UCF_NET_STRING=("LOC=L2")
+   PORT SDRAM_DQ4 = CONN_DQ4, UCF_NET_STRING=("LOC=J2")
+   PORT SDRAM_DQ3 = CONN_DQ3, UCF_NET_STRING=("LOC=J1")
+   PORT SDRAM_DQ2 = CONN_DQ2, UCF_NET_STRING=("LOC=H2")
+   PORT SDRAM_DQ1 = CONN_DQ1, UCF_NET_STRING=("LOC=H1")
+   PORT SDRAM_DQ0 = CONN_DQ0, UCF_NET_STRING=("LOC=G1")
+   PORT SDRAM_A11 = CONN_A11,  UCF_NET_STRING=("LOC=H4")
+   PORT SDRAM_A10= CONN_A10,  UCF_NET_STRING=("LOC=U3")
+   PORT SDRAM_A9 = CONN_A9,  UCF_NET_STRING=("LOC=L3")
+   PORT SDRAM_A8 = CONN_A8,  UCF_NET_STRING=("LOC=J3")
+   PORT SDRAM_A7 = CONN_A7,  UCF_NET_STRING=("LOC=J4")
+   PORT SDRAM_A6 = CONN_A6,  UCF_NET_STRING=("LOC=N4")
+   PORT SDRAM_A5 = CONN_A5,  UCF_NET_STRING=("LOC=K4")
+   PORT SDRAM_A4 = CONN_A4,  UCF_NET_STRING=("LOC=K3")
+   PORT SDRAM_A3 = CONN_A3,  UCF_NET_STRING=("LOC=T3")
+   PORT SDRAM_A2 = CONN_A2,  UCF_NET_STRING=("LOC=T4")
+   PORT SDRAM_A1 = CONN_A1, UCF_NET_STRING=("LOC=V3")
+   PORT SDRAM_A0 = CONN_A0, UCF_NET_STRING=("LOC=R4")
+   PORT SDRAM_LDQMA = CONN_LDQMA, UCF_NET_STRING=("LOC=Y4")
+   PORT SDRAM_UDQMA = CONN_UDQMA, UCF_NET_STRING=("LOC=G3")
+   PORT SDRAM_LDQMB = CONN_LDQMB, UCF_NET_STRING=("LOC=AB3")
+   PORT SDRAM_UDQMB = CONN_UDQMB, UCF_NET_STRING=("LOC=Y5")
+   PORT SDRAM_WEn = CONN_WEn,  UCF_NET_STRING=("LOC=W4")
+   PORT SDRAM_CKe = CONN_CKe,  UCF_NET_STRING=("LOC=L4")
+   PORT SDRAM_CSn = CONN_CSn,  UCF_NET_STRING=("LOC=V4")
+   PORT SDRAM_CASn = CONN_CASn,  UCF_NET_STRING=("LOC=M4")
+   PORT SDRAM_RASn = CONN_RASn, UCF_NET_STRING=("LOC=Y3")
+   PORT SDRAM_CLK = CONN_CLK, UCF_NET_STRING=("LOC=G4")
+   PORT SDRAM_BA0 = CONN_BA1, UCF_NET_STRING=("LOC=M3")
+   PORT SDRAM_BA1 = CONN_BA0, UCF_NET_STRING=("LOC=W3")
+
+   # System ACE Connection to V2P7
+   PORT SYSACE_CLK    = sysace_clk,	UCF_NET_STRING=("LOC=E13")
+   PORT SYSACE_MPA00  = sysace_mpa_0_,  UCF_NET_STRING=("LOC=R19")  # INSIGHT_MPA 0
+   PORT SYSACE_MPA01  = sysace_mpa_1_,  UCF_NET_STRING=("LOC=AC24")  # INSIGHT_MPA 1
+   PORT SYSACE_MPA02  = sysace_mpa_2_,  UCF_NET_STRING=("LOC=AD23")  # INSIGHT_MPA 2
+   PORT SYSACE_MPA03  = sysace_mpa_3_,  UCF_NET_STRING=("LOC=T20")  # INSIGHT_MPA 3
+   PORT SYSACE_MPA04  = sysace_mpa_4_,  UCF_NET_STRING=("LOC=AB23")  # INSIGHT_MPA 4
+   PORT SYSACE_MPA05  = sysace_mpa_5_,  UCF_NET_STRING=("LOC=AE24")  # INSIGHT_MPA 5
+   PORT SYSACE_MPA06  = sysace_mpa_6_,  UCF_NET_STRING=("LOC=AF24")  # INSIGHT_MPA 6
+ 
+   PORT SYSACE_MPD00  = sysace_mpd_0_,  UCF_NET_STRING=("LOC=W25")  # INSIGHT_MPD 0
+   PORT SYSACE_MPD01  = sysace_mpd_1_,  UCF_NET_STRING=("LOC=U22")  # INSIGHT_MPD 1
+   PORT SYSACE_MPD02  = sysace_mpd_2_,  UCF_NET_STRING=("LOC=T22")  # INSIGHT_MPD 2
+   PORT SYSACE_MPD03  = sysace_mpd_3_,  UCF_NET_STRING=("LOC=AA26")  # INSIGHT_MPD 3
+   PORT SYSACE_MPD04  = sysace_mpd_4_,  UCF_NET_STRING=("LOC=AD26")  # INSIGHT_MPD 4
+   PORT SYSACE_MPD05  = sysace_mpd_5_,  UCF_NET_STRING=("LOC=W22")  # INSIGHT_MPD 5
+   PORT SYSACE_MPD06  = sysace_mpd_6_,  UCF_NET_STRING=("LOC=AD25")  # INSIGHT_MPD 6
+   PORT SYSACE_MPD07  = sysace_mpd_7_,  UCF_NET_STRING=("LOC=Y22")  # INSIGHT_MPD 7
+   PORT SYSACE_MPD08  = sysace_mpd_8_,  UCF_NET_STRING=("LOC=Y26")  # INSIGHT_MPD 8
+   PORT SYSACE_MPD09  = sysace_mpd_9_,  UCF_NET_STRING=("LOC=W26")  # INSIGHT_MPD 9
+   PORT SYSACE_MPD10  = sysace_mpd_10_, UCF_NET_STRING=("LOC=AC25")  # INSIGHT_MPD 10
+   PORT SYSACE_MPD11  = sysace_mpd_11_, UCF_NET_STRING=("LOC=AC26")  # INSIGHT_MPD 11
+   PORT SYSACE_MPD12  = sysace_mpd_12_, UCF_NET_STRING=("LOC=V22")  # INSIGHT_MPD 12
+   PORT SYSACE_MPD13  = sysace_mpd_13_, UCF_NET_STRING=("LOC=AE26")  # INSIGHT_MPD 13
+   PORT SYSACE_MPD14  = sysace_mpd_14_, UCF_NET_STRING=("LOC=R24")  # INSIGHT_MPD 14
+   PORT SYSACE_MPD15  = sysace_mpd_15_, UCF_NET_STRING=("LOC=AF25")  # INSIGHT_MPD 15
+ 
+   PORT SYSACE_MPCE   = sysace_mpce,    UCF_NET_STRING=("LOC=F26")
+   PORT SYSACE_MPOE   = sysace_mpoe,    UCF_NET_STRING=("LOC=P24")
+   PORT SYSACE_MPWE   = sysace_mpwe,    UCF_NET_STRING=("LOC=Y23")
+   PORT SYSACE_MPIRQ  = sysace_mpirq,   UCF_NET_STRING=("LOC=E25")
+
+END       
+          
+

@@ -1,0 +1,381 @@
+Release 7.1i - xst H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+--> 
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Compilation
+  3) HDL Analysis
+  4) HDL Synthesis
+  5) Advanced HDL Synthesis
+     5.1) HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Final Report
+     7.1) Device utilization summary
+     7.2) TIMING REPORT
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input Format                       : MIXED
+Input File Name                    : "proc_sys_reset_0_wrapper_xst.prj"
+
+---- Target Parameters
+Target Device                      : xc4vfx12ff668-10
+Output File Name                   : "../implementation/proc_sys_reset_0_wrapper/proc_sys_reset_0_wrapper.ngc"
+
+---- Source Options
+Top Module Name                    : proc_sys_reset_0_wrapper
+
+---- Target Options
+Add IO Buffers                     : NO
+
+---- General Options
+Optimization Effort                : 2
+Optimization Goal                  : speed
+RTL Output                         : YES
+Hierarchy Separator                : /
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_sys_reset_v1_00_a/hdl/vhdl/upcnt_n.vhd" in Library proc_sys_reset_v1_00_a.
+Entity <upcnt_n> compiled.
+Entity <upcnt_n> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_sys_reset_v1_00_a/hdl/vhdl/lpf.vhd" in Library proc_sys_reset_v1_00_a.
+Entity <lpf> compiled.
+Entity <lpf> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_sys_reset_v1_00_a/hdl/vhdl/sequence.vhd" in Library proc_sys_reset_v1_00_a.
+Entity <sequence> compiled.
+Entity <sequence> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_sys_reset_v1_00_a/hdl/vhdl/proc_sys_reset.vhd" in Library proc_sys_reset_v1_00_a.
+Entity <proc_sys_reset> compiled.
+Entity <proc_sys_reset> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/workshops/2005/xfest/v4_temac/lab2/synthesis/../hdl/proc_sys_reset_0_wrapper.vhd" in Library work.
+Entity <proc_sys_reset_0_wrapper> compiled.
+Entity <proc_sys_reset_0_wrapper> (Architecture <STRUCTURE>) compiled.
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+Analyzing Entity <proc_sys_reset_0_wrapper> (Architecture <STRUCTURE>).
+    Set user-defined property "X_CORE_INFO =  proc_sys_reset_v1_00_a" for unit <proc_sys_reset_0_wrapper>.
+Instantiating component <proc_sys_reset> from Library <proc_sys_reset_v1_00_a>.
+Entity <proc_sys_reset_0_wrapper> analyzed. Unit <proc_sys_reset_0_wrapper> generated.
+
+Analyzing generic Entity <proc_sys_reset> (Architecture <imp>).
+	C_EXT_RST_WIDTH = 4
+	C_AUX_RST_WIDTH = 4
+	C_EXT_RESET_HIGH = <u>0
+	C_AUX_RESET_HIGH = <u>1
+	C_NUM_BUS_RST = 1
+	C_NUM_PERP_RST = 1
+Entity <proc_sys_reset> analyzed. Unit <proc_sys_reset> generated.
+
+Analyzing generic Entity <upcnt_n> (Architecture <imp>).
+	C_SIZE = 4
+Entity <upcnt_n> analyzed. Unit <upcnt_n> generated.
+
+Analyzing generic Entity <lpf> (Architecture <imp>).
+	C_EXT_RST_WIDTH = 4
+	C_AUX_RST_WIDTH = 4
+	C_EXT_RESET_HIGH = <u>0
+	C_AUX_RESET_HIGH = <u>1
+WARNING:Xst:766 - "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_sys_reset_v1_00_a/hdl/vhdl/lpf.vhd" line 170: Generating a Black Box for component <SRL16>.
+    Set user-defined property "INIT =  FFFF" for instance <POR_SRL_I> in unit <lpf>.
+Entity <lpf> analyzed. Unit <lpf> generated.
+
+Analyzing Entity <sequence> (Architecture <imp>).
+Entity <sequence> analyzed. Unit <sequence> generated.
+
+Analyzing generic Entity <upcnt_n.0> (Architecture <imp>).
+	C_SIZE = 6
+Entity <upcnt_n.0> analyzed. Unit <upcnt_n.0> generated.
+
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <upcnt_n_0>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_sys_reset_v1_00_a/hdl/vhdl/upcnt_n.vhd".
+    Found 6-bit up counter for signal <q_int>.
+    Summary:
+	inferred   1 Counter(s).
+Unit <upcnt_n_0> synthesized.
+
+
+Synthesizing Unit <sequence>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_sys_reset_v1_00_a/hdl/vhdl/sequence.vhd".
+WARNING:Xst:1780 - Signal <Core> is never used or assigned.
+    Register <bsr_dec<1>> equivalent to <pr_dec<1>> has been removed
+    Found 1-bit register for signal <bsr>.
+    Found 1-bit register for signal <bsr_dec<2>>.
+    Found 1-bit register for signal <bsr_dec<0>>.
+    Found 1-bit register for signal <Chip>.
+    Found 3-bit register for signal <chip_dec>.
+    Found 1-bit register for signal <chip_Reset_Req_d1>.
+    Found 1-bit register for signal <chip_Reset_Req_d2>.
+    Found 1-bit register for signal <chip_Reset_Req_d3>.
+    Found 1-bit register for signal <pr>.
+    Found 3-bit register for signal <pr_dec>.
+    Found 1-bit register for signal <ris_edge>.
+    Found 1-bit register for signal <seq_clr>.
+    Found 1-bit register for signal <seq_cnt_en>.
+    Found 1-bit register for signal <Sys>.
+    Found 3-bit register for signal <sys_dec>.
+    Found 1-bit register for signal <sys_edge>.
+    Found 1-bit register for signal <system_Reset_Req_d1>.
+    Found 1-bit register for signal <system_Reset_Req_d2>.
+    Found 1-bit register for signal <system_Reset_Req_d3>.
+    Summary:
+	inferred  25 D-type flip-flop(s).
+Unit <sequence> synthesized.
+
+
+Synthesizing Unit <lpf>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_sys_reset_v1_00_a/hdl/vhdl/lpf.vhd".
+    Found 1-bit register for signal <asr_d1>.
+    Found 4-bit register for signal <asr_lpf>.
+    Found 1-bit register for signal <exr_d1>.
+    Found 4-bit register for signal <exr_lpf>.
+    Found 1-bit register for signal <lpf_asr>.
+    Found 1-bit register for signal <lpf_exr>.
+    Found 1-bit register for signal <lpf_int>.
+    Summary:
+	inferred  13 D-type flip-flop(s).
+Unit <lpf> synthesized.
+
+
+Synthesizing Unit <upcnt_n>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_sys_reset_v1_00_a/hdl/vhdl/upcnt_n.vhd".
+    Found 4-bit up counter for signal <q_int>.
+    Summary:
+	inferred   1 Counter(s).
+Unit <upcnt_n> synthesized.
+
+
+Synthesizing Unit <proc_sys_reset>.
+    Related source file is "C:/EDK_71/hw/XilinxProcessorIPLib/pcores/proc_sys_reset_v1_00_a/hdl/vhdl/proc_sys_reset.vhd".
+    Found 1-bit register for signal <Rstc405resetchip>.
+    Found 1-bit register for signal <Rstc405resetcore>.
+    Found 1-bit register for signal <Peripheral_Reset<0>>.
+    Found 1-bit register for signal <Bus_Struct_Reset<0>>.
+    Found 1-bit register for signal <Rstc405resetsys>.
+    Found 1-bit register for signal <core_cnt_en>.
+    Found 1-bit register for signal <core_req_edge>.
+    Found 1-bit register for signal <Core_Reset_Req_d1>.
+    Found 1-bit register for signal <Core_Reset_Req_d2>.
+    Found 1-bit register for signal <Core_Reset_Req_d3>.
+    Summary:
+	inferred  10 D-type flip-flop(s).
+Unit <proc_sys_reset> synthesized.
+
+
+Synthesizing Unit <proc_sys_reset_0_wrapper>.
+    Related source file is "C:/workshops/2005/xfest/v4_temac/lab2/synthesis/../hdl/proc_sys_reset_0_wrapper.vhd".
+Unit <proc_sys_reset_0_wrapper> synthesized.
+
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Advanced RAM inference ...
+MAC inference ...
+Advanced multiplier inference ...
+Advanced Registered AddSub inference ...
+DSP optimizations ...
+Dynamic shift register inference ...
+
+=========================================================================
+HDL Synthesis Report
+
+Macro Statistics
+# Counters                         : 2
+ 4-bit up counter                  : 1
+ 6-bit up counter                  : 1
+# Registers                        : 48
+ 1-bit register                    : 48
+
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+Loading device for application Rf_Device from file '4vfx12.nph' in environment c:/Xilinx_71.
+
+Optimizing unit <proc_sys_reset_0_wrapper> ...
+
+Optimizing unit <proc_sys_reset> ...
+
+Optimizing unit <sequence> ...
+
+Optimizing unit <upcnt_n> ...
+
+Optimizing unit <lpf> ...
+
+Mapping all equations...
+Building and optimizing final netlist ...
+
+=========================================================================
+*                            Final Report                               *
+=========================================================================
+Final Results
+RTL Top Level Output File Name     : ../implementation/proc_sys_reset_0_wrapper/proc_sys_reset_0_wrapper.ngr
+Top Level Output File Name         : ../implementation/proc_sys_reset_0_wrapper/proc_sys_reset_0_wrapper.ngc
+Output Format                      : ngc
+Optimization Goal                  : speed
+Keep Hierarchy                     : no
+
+Design Statistics
+# IOs                              : 12
+
+Macro Statistics :
+# Registers                        : 50
+#      1-bit register              : 48
+#      4-bit register              : 2
+
+Cell Usage :
+# BELS                             : 63
+#      GND                         : 1
+#      INV                         : 3
+#      LUT1                        : 1
+#      LUT1_L                      : 4
+#      LUT2                        : 9
+#      LUT3                        : 2
+#      LUT3_L                      : 1
+#      LUT4                        : 19
+#      LUT4_L                      : 9
+#      MUXCY                       : 5
+#      MUXF5                       : 3
+#      VCC                         : 1
+#      XORCY                       : 5
+# FlipFlops/Latches                : 58
+#      FD                          : 55
+#      FDR                         : 1
+#      FDRE                        : 1
+#      FDS                         : 1
+# Shifters                         : 1
+#      SRL16                       : 1
+=========================================================================
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 4vfx12ff668-10 
+
+ Number of Slices:                      37  out of   5472     0%  
+ Number of Slice Flip Flops:            58  out of  10944     0%  
+ Number of 4 input LUTs:                46  out of  10944     0%  
+ Number of bonded IOBs:                 12  out of    320     3%  
+
+
+=========================================================================
+TIMING REPORT
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+-----------------------------------+------------------------+-------+
+Clock Signal                       | Clock buffer(FF name)  | Load  |
+-----------------------------------+------------------------+-------+
+Slowest_sync_clk                   | NONE                   | 59    |
+-----------------------------------+------------------------+-------+
+INFO:Xst:2169 - HDL ADVISOR - Some clock signals were not automatically buffered by XST with BUFG/BUFR resources. Please use the buffer_type constraint in order to insert these buffers to the clock signals to help prevent skew problems.
+
+Timing Summary:
+---------------
+Speed Grade: -10
+
+   Minimum period: 3.214ns (Maximum Frequency: 311.139MHz)
+   Minimum input arrival time before clock: 1.127ns
+   Maximum output required time after clock: 0.360ns
+   Maximum combinational path delay: No path found
+
+Timing Detail:
+--------------
+All values displayed in nanoseconds (ns)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'Slowest_sync_clk'
+  Clock period: 3.214ns (frequency: 311.139MHz)
+  Total number of paths / destination ports: 173 / 56
+-------------------------------------------------------------------------
+Delay:               3.214ns (Levels of Logic = 7)
+  Source:            proc_sys_reset_0/SEQ/SEQ_COUNTER/q_int_0 (FF)
+  Destination:       proc_sys_reset_0/SEQ/SEQ_COUNTER/q_int_4 (FF)
+  Source Clock:      Slowest_sync_clk rising
+  Destination Clock: Slowest_sync_clk rising
+
+  Data Path: proc_sys_reset_0/SEQ/SEQ_COUNTER/q_int_0 to proc_sys_reset_0/SEQ/SEQ_COUNTER/q_int_4
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FD:C->Q               5   0.360   0.559  proc_sys_reset_0/SEQ/SEQ_COUNTER/q_int_0 (proc_sys_reset_0/SEQ/SEQ_COUNTER/q_int_0)
+     INV:I->O              1   0.426   0.000  proc_sys_reset_0/SEQ/sequence_SEQ_COUNTER/q_int__n0000<0>lut_INV_0 (proc_sys_reset_0/SEQ/N3)
+     MUXCY:S->O            1   0.366   0.000  proc_sys_reset_0/SEQ/sequence_SEQ_COUNTER/q_int__n0000<0>cy (proc_sys_reset_0/SEQ/sequence_SEQ_COUNTER/q_int__n0000<0>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  proc_sys_reset_0/SEQ/sequence_SEQ_COUNTER/q_int__n0000<1>cy (proc_sys_reset_0/SEQ/sequence_SEQ_COUNTER/q_int__n0000<1>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  proc_sys_reset_0/SEQ/sequence_SEQ_COUNTER/q_int__n0000<2>cy (proc_sys_reset_0/SEQ/sequence_SEQ_COUNTER/q_int__n0000<2>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  proc_sys_reset_0/SEQ/sequence_SEQ_COUNTER/q_int__n0000<3>cy (proc_sys_reset_0/SEQ/sequence_SEQ_COUNTER/q_int__n0000<3>_cyo)
+     XORCY:CI->O           1   0.360   0.547  proc_sys_reset_0/SEQ/sequence_SEQ_COUNTER/q_int__n0000<4>_xor (proc_sys_reset_0/SEQ/SEQ_COUNTER/q_int__n0000<4>)
+     LUT4_L:I3->LO         1   0.195   0.000  proc_sys_reset_0/SEQ/SEQ_COUNTER/q_int_41 (N29)
+     FD:D                      0.268          proc_sys_reset_0/SEQ/SEQ_COUNTER/q_int_4
+    ----------------------------------------
+    Total                      3.214ns (2.109ns logic, 1.105ns route)
+                                       (65.6% logic, 34.4% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'Slowest_sync_clk'
+  Total number of paths / destination ports: 6 / 6
+-------------------------------------------------------------------------
+Offset:              1.127ns (Levels of Logic = 0)
+  Source:            Ext_Reset_In (PAD)
+  Destination:       proc_sys_reset_0/EXT_LPF/exr_d1 (FF)
+  Destination Clock: Slowest_sync_clk rising
+
+  Data Path: Ext_Reset_In to proc_sys_reset_0/EXT_LPF/exr_d1
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDR:R                     1.127          proc_sys_reset_0/EXT_LPF/exr_d1
+    ----------------------------------------
+    Total                      1.127ns (1.127ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'Slowest_sync_clk'
+  Total number of paths / destination ports: 5 / 5
+-------------------------------------------------------------------------
+Offset:              0.360ns (Levels of Logic = 0)
+  Source:            proc_sys_reset_0/Rstc405resetchip (FF)
+  Destination:       Rstc405resetchip (PAD)
+  Source Clock:      Slowest_sync_clk rising
+
+  Data Path: proc_sys_reset_0/Rstc405resetchip to Rstc405resetchip
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FD:C->Q               0   0.360   0.000  proc_sys_reset_0/Rstc405resetchip (Rstc405resetchip)
+    ----------------------------------------
+    Total                      0.360ns (0.360ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+CPU : 9.94 / 10.11 s | Elapsed : 10.00 / 10.00 s
+ 
+--> 
+
+Total memory usage is 180436 kilobytes
+
+Number of errors   :    0 (   0 filtered)
+Number of warnings :    2 (   0 filtered)
+Number of infos    :    1 (   0 filtered)
+

@@ -1,0 +1,10 @@
+# Output products list for <fast_dest_ram>
+fast_dest_ram.asy
+fast_dest_ram.edn
+fast_dest_ram.sym
+fast_dest_ram.v
+fast_dest_ram.veo
+fast_dest_ram.vhd
+fast_dest_ram.vho
+fast_dest_ram.xco
+fast_dest_ram_flist.txt

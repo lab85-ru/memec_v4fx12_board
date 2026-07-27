@@ -1,0 +1,436 @@
+//! **************************************************************************
+// Written by: Map H.40 on Tue Jun 14 10:12:16 2005
+//! **************************************************************************
+
+SCHEMATIC START;
+COMP "IO2A" LOCATE = SITE "Y19" LEVEL 1;
+COMP "IO2B" LOCATE = SITE "W26" LEVEL 1;
+COMP "IO3A" LOCATE = SITE "AD2" LEVEL 1;
+COMP "IO2C" LOCATE = SITE "AB25" LEVEL 1;
+COMP "IO2D" LOCATE = SITE "AD25" LEVEL 1;
+COMP "IO3B" LOCATE = SITE "AF3" LEVEL 1;
+COMP "IO4A" LOCATE = SITE "AB5" LEVEL 1;
+COMP "IO3C" LOCATE = SITE "AE21" LEVEL 1;
+COMP "IO4B" LOCATE = SITE "AB2" LEVEL 1;
+COMP "IO3D" LOCATE = SITE "AF20" LEVEL 1;
+COMP "IO4C" LOCATE = SITE "AC4" LEVEL 1;
+COMP "IO4D" LOCATE = SITE "AB1" LEVEL 1;
+COMP "TxD4" LOCATE = SITE "AB4" LEVEL 1;
+COMP "TP40" LOCATE = SITE "AC15" LEVEL 1;
+COMP "TP41" LOCATE = SITE "AA15" LEVEL 1;
+COMP "TP42" LOCATE = SITE "AD14" LEVEL 1;
+COMP "TP43" LOCATE = SITE "AC14" LEVEL 1;
+COMP "TP44" LOCATE = SITE "AA14" LEVEL 1;
+COMP "TP37" LOCATE = SITE "AE12" LEVEL 1;
+COMP "TP38" LOCATE = SITE "AF12" LEVEL 1;
+COMP "LEDS<0>" LOCATE = SITE "D13" LEVEL 1;
+COMP "TP39" LOCATE = SITE "AA16" LEVEL 1;
+COMP "LEDS<1>" LOCATE = SITE "D12" LEVEL 1;
+COMP "LEDS<2>" LOCATE = SITE "C11" LEVEL 1;
+COMP "LEDS<3>" LOCATE = SITE "D11" LEVEL 1;
+COMP "TXC4" LOCATE = SITE "Y5" LEVEL 1;
+COMP "CS" LOCATE = SITE "AF19" LEVEL 1;
+COMP "RD" LOCATE = SITE "AF21" LEVEL 1;
+COMP "DataBus<0>" LOCATE = SITE "W25" LEVEL 1;
+COMP "DataBus<1>" LOCATE = SITE "Y25" LEVEL 1;
+COMP "DataBus<2>" LOCATE = SITE "AB26" LEVEL 1;
+COMP "DataBus<3>" LOCATE = SITE "AC26" LEVEL 1;
+COMP "DataBus<4>" LOCATE = SITE "AD26" LEVEL 1;
+COMP "DataBus<5>" LOCATE = SITE "AE24" LEVEL 1;
+COMP "DataBus<6>" LOCATE = SITE "AE23" LEVEL 1;
+COMP "DataBus<7>" LOCATE = SITE "AF22" LEVEL 1;
+COMP "WR" LOCATE = SITE "Y18" LEVEL 1;
+COMP "RxC2" LOCATE = SITE "Y26" LEVEL 1;
+COMP "RxC3" LOCATE = SITE "AC1" LEVEL 1;
+COMP "RxC4" LOCATE = SITE "AB3" LEVEL 1;
+COMP "RxD2" LOCATE = SITE "Y17" LEVEL 1;
+COMP "RxD3" LOCATE = SITE "AD1" LEVEL 1;
+COMP "RxD4" LOCATE = SITE "AC2" LEVEL 1;
+COMP "RxF2" LOCATE = SITE "AA18" LEVEL 1;
+COMP "RxF3" LOCATE = SITE "AE3" LEVEL 1;
+COMP "RxF4" LOCATE = SITE "AC5" LEVEL 1;
+COMP "TxC2" LOCATE = SITE "AF24" LEVEL 1;
+COMP "TxC3" LOCATE = SITE "AE18" LEVEL 1;
+COMP "TxD2" LOCATE = SITE "AA26" LEVEL 1;
+COMP "TxD3" LOCATE = SITE "AF23" LEVEL 1;
+COMP "TxF2" LOCATE = SITE "AC25" LEVEL 1;
+COMP "TxF3" LOCATE = SITE "AE20" LEVEL 1;
+COMP "TxF4" LOCATE = SITE "AA1" LEVEL 1;
+COMP "BUTTON1" LOCATE = SITE "C14" LEVEL 1;
+COMP "SLAVEATTN" LOCATE = SITE "AF18" LEVEL 1;
+COMP "Clk_osc" LOCATE = SITE "B15" LEVEL 1;
+COMP "AddressBus<0>" LOCATE = SITE "Y20" LEVEL 1;
+COMP "AddressBus<1>" LOCATE = SITE "AA17" LEVEL 1;
+PIN DBLCK_DCM_ADV_INST_pins<59> = BEL "DBLCK_DCM_ADV_INST" PINNAME CLKIN;
+PIN DACRAM/BU5_pins<158> = BEL "DACRAM/BU5" PINNAME CLKB;
+PIN DACRAM/BU5_pins<159> = BEL "DACRAM/BU5" PINNAME CLKA;
+PIN DSTRAM/BU11_pins<158> = BEL "DSTRAM/BU11" PINNAME CLKB;
+PIN DSTRAM/BU11_pins<159> = BEL "DSTRAM/BU11" PINNAME CLKA;
+PIN DSTRAM/BU5_pins<158> = BEL "DSTRAM/BU5" PINNAME CLKB;
+PIN DSTRAM/BU5_pins<159> = BEL "DSTRAM/BU5" PINNAME CLKA;
+PIN DSTRAM/BU8_pins<158> = BEL "DSTRAM/BU8" PINNAME CLKB;
+PIN DSTRAM/BU8_pins<159> = BEL "DSTRAM/BU8" PINNAME CLKA;
+PIN SRCRAM/BU11_pins<158> = BEL "SRCRAM/BU11" PINNAME CLKB;
+PIN SRCRAM/BU11_pins<159> = BEL "SRCRAM/BU11" PINNAME CLKA;
+PIN SRCRAM/BU5_pins<158> = BEL "SRCRAM/BU5" PINNAME CLKB;
+PIN SRCRAM/BU5_pins<159> = BEL "SRCRAM/BU5" PINNAME CLKA;
+PIN SRCRAM/BU8_pins<158> = BEL "SRCRAM/BU8" PINNAME CLKB;
+PIN SRCRAM/BU8_pins<159> = BEL "SRCRAM/BU8" PINNAME CLKA;
+TIMEGRP clk_osc = BEL "PshDelayReg_10" BEL "DestFastBit" BEL "PrstWidthReg_5"
+        BEL "sourceClk" BEL "DestRateReg_23" PIN "DBLCK_DCM_ADV_INST_pins<59>"
+        BEL "DestRowAddr_15" BEL "PshDelayReg_11" BEL "PclDelayReg_10" BEL
+        "SourceStart" BEL "PshDelayReg_12" BEL "PclDelayReg_11" BEL
+        "DestRowAddr_0" BEL "PshDelayReg_13" BEL "PclDelayReg_12" BEL
+        "DestRowAddr_1" BEL "PshDelayReg_14" BEL "PclDelayReg_13" BEL
+        "DestStart" BEL "PrstDelayReg_0" BEL "DestRowAddr_2" BEL
+        "PshDelayReg_15" BEL "DestIntegrate" BEL "PclDelayReg_14" BEL
+        "DestFreeze" BEL "PrstDelayReg_1" BEL "DestRowAddr_3" BEL
+        "PclDelayReg_15" BEL "PclWidthReg_5" BEL "PrstDelayReg_2" BEL
+        "DestRowAddr_4" BEL "PrstDelayReg_3" BEL "DestRowAddr_5" BEL
+        "DacLdbSig" BEL "PrstDelayReg_4" BEL "DestRowAddr_6" BEL
+        "PrstDelayReg_5" BEL "DestRowAddr_7" BEL "PrstDelayReg_6" BEL
+        "DestRowAddr_8" BEL "PrstDelayReg_7" BEL "DestRowAddr_9" BEL "DacClk"
+        BEL "PshDelayReg_0" BEL "SrcFreq_5" BEL "PshDelayReg_1" BEL
+        "PshDelayReg_2" BEL "srcClk_reg_5" BEL "TxSrcShftCd" BEL
+        "PshDelayReg_3" BEL "PshWidthReg_5" BEL "DestAvailable" BEL
+        "PshDelayReg_4" BEL "PclDelayReg_0" BEL "TxDacShftCd" BEL
+        "PshDelayReg_5" BEL "PclDelayReg_1" BEL "PshDelayReg_6" BEL
+        "PclDelayReg_2" BEL "PshDelayReg_7" BEL "stateclk_hi" BEL
+        "PclDelayReg_3" BEL "PshDelayReg_8" BEL "PclDelayReg_4" BEL
+        "PshDelayReg_9" BEL "PclDelayReg_5" BEL "PclDelayReg_6" BEL
+        "PclDelayReg_7" BEL "DestRate_5" BEL "PclDelayReg_8" BEL
+        "PclDelayReg_9" BEL "DacFreq_5" BEL "DestRowAddr_10" BEL
+        "dacClk_reg_5" BEL "DestRowAddr_11" BEL "DestFreq_5" BEL
+        "DestRowAddr_12" BEL "DacClk_hi" BEL "DestRowAddr_13" BEL
+        "sourceClk_hi" BEL "DestRowAddr_14" BEL "PrstWidthReg_7" BEL
+        "PrstWidthReg_6" BEL "PrstWidthReg_0" BEL "PrstWidthReg_1" BEL
+        "PrstWidthReg_2" BEL "PrstWidthReg_3" BEL "PrstWidthReg_4" BEL
+        "DestFreq_7" BEL "DestFreq_6" BEL "DestFreq_0" BEL "DestFreq_1" BEL
+        "DestFreq_2" BEL "DestFreq_3" BEL "DestFreq_4" BEL "DacFreq_7" BEL
+        "DacFreq_6" BEL "DacFreq_0" BEL "DacFreq_1" BEL "DacFreq_2" BEL
+        "DacFreq_3" BEL "DacFreq_4" BEL "DestRate_7" BEL "DestRate_6" BEL
+        "DestRate_0" BEL "DestRate_1" BEL "DestRate_2" BEL "DestRate_3" BEL
+        "DestRate_4" BEL "PshWidthReg_7" BEL "PshWidthReg_6" BEL
+        "PshWidthReg_0" BEL "PshWidthReg_1" BEL "PshWidthReg_2" BEL
+        "PshWidthReg_3" BEL "PshWidthReg_4" BEL "SrcFreq_7" BEL "SrcFreq_6"
+        BEL "SrcFreq_0" BEL "SrcFreq_1" BEL "SrcFreq_2" BEL "SrcFreq_3" BEL
+        "SrcFreq_4" BEL "PclWidthReg_7" BEL "PclWidthReg_6" BEL
+        "PclWidthReg_0" BEL "PclWidthReg_1" BEL "PclWidthReg_2" BEL
+        "PclWidthReg_3" BEL "PclWidthReg_4" BEL "DacLdbReg_2" BEL
+        "DacLdbReg_0" BEL "DacLdbReg_1" BEL "stateclk_reg_4" BEL
+        "stateclk_reg_0" BEL "stateclk_reg_1" BEL "stateclk_reg_2" BEL
+        "stateclk_reg_3" BEL "RABBIT_currState_FFd1" BEL "DestRateReg_24" BEL
+        "DestRateReg_25" BEL "DestRateReg_0" BEL "DestRateReg_1" BEL
+        "DestRateReg_2" BEL "DestRateReg_3" BEL "DestRateReg_4" BEL
+        "DestRateReg_5" BEL "DestRateReg_6" BEL "DestRateReg_7" BEL
+        "DestRateReg_8" BEL "DestRateReg_9" BEL "DestRateReg_10" BEL
+        "DestRateReg_11" BEL "DestRateReg_12" BEL "DestRateReg_13" BEL
+        "DestRateReg_14" BEL "DestRateReg_15" BEL "DestRateReg_16" BEL
+        "DestRateReg_17" BEL "DestRateReg_18" BEL "DestRateReg_19" BEL
+        "DestRateReg_20" BEL "DestRateReg_21" BEL "DestRateReg_22" BEL
+        "dacClk_reg_6" BEL "dacClk_reg_7" BEL "dacClk_reg_0" BEL
+        "dacClk_reg_1" BEL "dacClk_reg_2" BEL "dacClk_reg_3" BEL
+        "dacClk_reg_4" BEL "srcClk_reg_6" BEL "srcClk_reg_7" BEL
+        "srcClk_reg_0" BEL "srcClk_reg_1" BEL "srcClk_reg_2" BEL
+        "srcClk_reg_3" BEL "srcClk_reg_4" BEL "RABBIT_DATA_OUT_2" BEL
+        "RABBIT_DATA_OUT_1" BEL "RABBIT_DATA_OUT_0" BEL "RABBIT_SPD1R_6" BEL
+        "RABBIT_DATA_OUT_3" BEL "RABBIT_SPD1R_5" BEL "RABBIT_SPD1R_2" BEL
+        "RABBIT_SPD1R_4" BEL "RABBIT_SPD1R_1" BEL "RABBIT_SPD1R_0" BEL
+        "RABBIT_DATA_OUT_6" BEL "RABBIT_SPD1R_3" BEL "RABBIT_DATA_OUT_5" BEL
+        "RABBIT_DATA_OUT_4" BEL "RABBIT_downCountData_1" BEL "RABBIT_SLAVE_RD"
+        BEL "RABBIT_downCountEnable" BEL "RABBIT_SPD1R_7" BEL
+        "RABBIT_DATA_OUT_7" BEL "RABBIT_downCountLoad" BEL "RABBIT_SLAVE_WR"
+        BEL "RABBIT_downCountData_0" BEL "RABBIT_SLAVE_CS" BEL
+        "RABBIT_SPD0R_RD_7" BEL "RABBIT_SPD0R_RD_0" BEL "RABBIT_SPD0R_RD_1"
+        BEL "RABBIT_SPD0R_RD_2" BEL "RABBIT_SPD0R_RD_3" BEL
+        "RABBIT_SPD0R_RD_4" BEL "RABBIT_SPD0R_RD_5" BEL "RABBIT_SPD0R_RD_6"
+        BEL "RABBIT_SPSR_RD_1" BEL "RABBIT_SPSR_RD_4" BEL "RABBIT_SPSR_RD_6"
+        BEL "RABBIT_downCount_3" BEL "RABBIT_downCount_0" BEL
+        "RABBIT_downCount_1" BEL "RABBIT_downCount_2" BEL
+        "RABBIT_currState_FFd2" BEL "RABBIT_currState_FFd3" BEL
+        "RABBIT_currState_FFd4" BEL "DestFastBit_1" BEL "DEST_RxFrameCount_8"
+        BEL "DEST_RxAddrReg_1" BEL "DEST_RxAddrReg_6" BEL
+        "DEST_RxFrameCount_3" BEL "DEST_RxFrameCount_4" BEL "DEST_RxAddrReg_7"
+        BEL "DEST_RxAddrReg_0" BEL "DEST_RxFrameCount_14" BEL
+        "DEST_RxFrameCount_11" BEL "DEST_RxFrameCount_12" BEL
+        "DEST_RxFrameCount_13" BEL "DEST_RxAddrReg_10" BEL
+        "DEST_RxFrameCount_7" BEL "DEST_RxAddrReg_9" BEL "DEST_RxFrameCount_6"
+        BEL "DEST_RxAddrReg_3" BEL "DEST_RxFrameCount_1" BEL
+        "DEST_RxFrameCount_2" BEL "DEST_RxFrameCount_9" BEL
+        "DEST_RxFrameCount_10" BEL "DEST_RxAddrReg_8" BEL
+        "DEST_RxFrameCount_5" BEL "DEST_RxAddrReg_5" BEL "DEST_RxAddrReg_2"
+        BEL "DEST_RxAddrReg_4" BEL "DEST_currState_FFd11" BEL
+        "DEST_RxShiftReg_23" BEL "DEST_RxShiftReg_22" BEL "DEST_RxShiftReg_21"
+        BEL "DEST_RxShiftReg_20" BEL "DEST_RxShiftReg_19" BEL
+        "DEST_RxShiftReg_18" BEL "DEST_RxShiftReg_17" BEL "DEST_RxShiftReg_16"
+        BEL "DEST_RxShiftReg_15" BEL "DEST_RxShiftReg_14" BEL
+        "DEST_RxShiftReg_13" BEL "DEST_RxShiftReg_12" BEL "DEST_RxShiftReg_11"
+        BEL "DEST_RxShiftReg_10" BEL "DEST_RxShiftReg_9" BEL
+        "DEST_RxShiftReg_8" BEL "DEST_RxShiftReg_7" BEL "DEST_RxShiftReg_6"
+        BEL "DEST_RxShiftReg_5" BEL "DEST_RxShiftReg_4" BEL
+        "DEST_RxShiftReg_3" BEL "DEST_RxShiftReg_2" BEL "DEST_RxShiftReg_1"
+        BEL "DEST_RxShiftReg_0" BEL "DEST_RxShiftCountEn" BEL "DEST_SClkHi"
+        BEL "DEST_RxShiftCountLd" BEL "DEST_SClk0" BEL "DEST_DATA_OUT_23" BEL
+        "DEST_SClkLo" BEL "DEST_RxFrameCount_15" BEL "DEST_RX_CLK" BEL
+        "DEST_FRAME_RX" BEL "DEST_RX_BUSY" BEL "DEST_WE_OUT" BEL
+        "DEST_ExtraClks" BEL "DEST_ROW_SYNC" BEL "DEST_ADDR_OUT_0" BEL
+        "DEST_ADDR_OUT_1" BEL "DEST_ADDR_OUT_2" BEL "DEST_ADDR_OUT_3" BEL
+        "DEST_ADDR_OUT_4" BEL "DEST_ADDR_OUT_5" BEL "DEST_ADDR_OUT_6" BEL
+        "DEST_ADDR_OUT_7" BEL "DEST_ADDR_OUT_8" BEL "DEST_ADDR_OUT_9" BEL
+        "DEST_ADDR_OUT_10" BEL "DEST_DATA_OUT_0" BEL "DEST_DATA_OUT_1" BEL
+        "DEST_DATA_OUT_2" BEL "DEST_DATA_OUT_3" BEL "DEST_DATA_OUT_4" BEL
+        "DEST_DATA_OUT_5" BEL "DEST_DATA_OUT_6" BEL "DEST_DATA_OUT_7" BEL
+        "DEST_DATA_OUT_8" BEL "DEST_DATA_OUT_9" BEL "DEST_DATA_OUT_10" BEL
+        "DEST_DATA_OUT_11" BEL "DEST_DATA_OUT_12" BEL "DEST_DATA_OUT_13" BEL
+        "DEST_DATA_OUT_14" BEL "DEST_DATA_OUT_15" BEL "DEST_DATA_OUT_16" BEL
+        "DEST_DATA_OUT_17" BEL "DEST_DATA_OUT_18" BEL "DEST_DATA_OUT_19" BEL
+        "DEST_DATA_OUT_20" BEL "DEST_DATA_OUT_21" BEL "DEST_DATA_OUT_22" BEL
+        "DEST_RxFrameCount_0" BEL "DEST_RxShiftCount_4" BEL
+        "DEST_RxShiftCount_0" BEL "DEST_RxShiftCount_1" BEL
+        "DEST_RxShiftCount_2" BEL "DEST_RxShiftCount_3" BEL
+        "DEST_currState_FFd10" BEL "DEST_currState_FFd9" BEL
+        "DEST_currState_FFd8" BEL "DEST_currState_FFd7" BEL
+        "DEST_currState_FFd6" BEL "DEST_currState_FFd12" BEL
+        "DEST_currState_FFd1" BEL "DEST_currState_FFd2" BEL
+        "DEST_currState_FFd3" BEL "DEST_currState_FFd4" BEL
+        "DEST_currState_FFd5" BEL "DAC_TxShiftReg_18" BEL "DAC_TxShiftReg_10"
+        BEL "DAC_TxShiftReg_11" BEL "DAC_TxShiftReg_12" BEL
+        "DAC_TxShiftReg_13" BEL "DAC_TxShiftReg_16" BEL "DAC_TxShiftReg_9" BEL
+        "DAC_TxShiftReg_14" BEL "DAC_TxShiftReg_15" BEL "DAC_TxShiftReg_17"
+        BEL "DAC_currState_FFd6" BEL "DAC_TxClkEnable" BEL "DAC_MyDataReg_23"
+        BEL "DAC_TxFrameCount_15" BEL "DAC_TxShiftReg_23" BEL "DAC_RD_OUT" BEL
+        "DAC_TxShiftCountEn" BEL "DAC_TX_BUSY" BEL "DAC_TxShiftCountLd" BEL
+        "DAC_SDATA_TX" BEL "DAC_FRAME_TX" BEL "DAC_TX_CLK" BEL
+        "DAC_TxShiftReg_20" BEL "DAC_MyDataReg_0" BEL "DAC_MyDataReg_1" BEL
+        "DAC_MyDataReg_2" BEL "DAC_MyDataReg_3" BEL "DAC_MyDataReg_4" BEL
+        "DAC_MyDataReg_5" BEL "DAC_MyDataReg_6" BEL "DAC_MyDataReg_7" BEL
+        "DAC_MyDataReg_8" BEL "DAC_MyDataReg_9" BEL "DAC_MyDataReg_10" BEL
+        "DAC_MyDataReg_11" BEL "DAC_MyDataReg_12" BEL "DAC_MyDataReg_13" BEL
+        "DAC_MyDataReg_14" BEL "DAC_MyDataReg_15" BEL "DAC_MyDataReg_16" BEL
+        "DAC_MyDataReg_17" BEL "DAC_MyDataReg_18" BEL "DAC_MyDataReg_19" BEL
+        "DAC_MyDataReg_20" BEL "DAC_MyDataReg_21" BEL "DAC_MyDataReg_22" BEL
+        "DAC_TxShiftReg_19" BEL "DAC_TxCount_0" BEL "DAC_TxCount_1" BEL
+        "DAC_TxCount_2" BEL "DAC_TxCount_3" BEL "DAC_TxShiftReg_22" BEL
+        "DAC_ADDR_OUT_0" BEL "DAC_ADDR_OUT_1" BEL "DAC_ADDR_OUT_2" BEL
+        "DAC_ADDR_OUT_3" BEL "DAC_TxShiftReg_21" BEL "DAC_TxFrameCount_0" BEL
+        "DAC_TxFrameCount_1" BEL "DAC_TxFrameCount_2" BEL "DAC_TxFrameCount_3"
+        BEL "DAC_TxFrameCount_4" BEL "DAC_TxFrameCount_5" BEL
+        "DAC_TxFrameCount_6" BEL "DAC_TxFrameCount_7" BEL "DAC_TxFrameCount_8"
+        BEL "DAC_TxFrameCount_9" BEL "DAC_TxFrameCount_10" BEL
+        "DAC_TxFrameCount_11" BEL "DAC_TxFrameCount_12" BEL
+        "DAC_TxFrameCount_13" BEL "DAC_TxFrameCount_14" BEL "DAC_TxShiftReg_0"
+        BEL "DAC_TxShiftReg_1" BEL "DAC_TxShiftReg_2" BEL "DAC_TxShiftReg_3"
+        BEL "DAC_TxShiftReg_4" BEL "DAC_TxShiftReg_5" BEL "DAC_TxShiftReg_6"
+        BEL "DAC_TxShiftReg_7" BEL "DAC_TxShiftReg_8" BEL "DAC_TxShiftCount_4"
+        BEL "DAC_TxShiftCount_0" BEL "DAC_TxShiftCount_1" BEL
+        "DAC_TxShiftCount_2" BEL "DAC_TxShiftCount_3" BEL "DAC_currState_FFd5"
+        BEL "DAC_currState_FFd4" BEL "DAC_currState_FFd3" BEL
+        "DAC_currState_FFd2" BEL "DAC_currState_FFd1" BEL "DAC_currState_FFd7"
+        BEL "STATE_downCount_6" BEL "STATE_downCount_5" BEL
+        "STATE_downCount_4" BEL "STATE_downCount_3" BEL "STATE_downCount_2"
+        BEL "STATE_downCount_1" BEL "STATE_downCount_0" BEL
+        "STATE_downCount_8" BEL "SRC_TxShiftReg_18" BEL "SRC_TxShiftReg_10"
+        BEL "SRC_TxShiftReg_11" BEL "SRC_TxShiftReg_12" BEL
+        "SRC_TxShiftReg_13" BEL "SRC_TxShiftReg_16" BEL "SRC_TxShiftReg_9" BEL
+        "SRC_TxShiftReg_14" BEL "SRC_TxShiftReg_15" BEL "SRC_TxShiftReg_17"
+        BEL "SRC_currState_FFd6" BEL "SRC_TxClkEnable" BEL "SRC_MyDataReg_23"
+        BEL "SRC_TxFrameCount_15" BEL "SRC_TxShiftReg_23" BEL "SRC_RD_OUT" BEL
+        "SRC_TxShiftCountEn" BEL "SRC_TX_BUSY" BEL "SRC_TxShiftCountLd" BEL
+        "SRC_SDATA_TX" BEL "SRC_FRAME_TX" BEL "SRC_TX_CLK" BEL
+        "SRC_TxShiftReg_20" BEL "SRC_MyDataReg_0" BEL "SRC_MyDataReg_1" BEL
+        "SRC_MyDataReg_2" BEL "SRC_MyDataReg_3" BEL "SRC_MyDataReg_4" BEL
+        "SRC_MyDataReg_5" BEL "SRC_MyDataReg_6" BEL "SRC_MyDataReg_7" BEL
+        "SRC_MyDataReg_8" BEL "SRC_MyDataReg_9" BEL "SRC_MyDataReg_10" BEL
+        "SRC_MyDataReg_11" BEL "SRC_MyDataReg_12" BEL "SRC_MyDataReg_13" BEL
+        "SRC_MyDataReg_14" BEL "SRC_MyDataReg_15" BEL "SRC_MyDataReg_16" BEL
+        "SRC_MyDataReg_17" BEL "SRC_MyDataReg_18" BEL "SRC_MyDataReg_19" BEL
+        "SRC_MyDataReg_20" BEL "SRC_MyDataReg_21" BEL "SRC_MyDataReg_22" BEL
+        "SRC_TxShiftReg_19" BEL "SRC_TxCount_0" BEL "SRC_TxCount_1" BEL
+        "SRC_TxCount_2" BEL "SRC_TxCount_3" BEL "SRC_TxCount_4" BEL
+        "SRC_TxCount_5" BEL "SRC_TxCount_6" BEL "SRC_TxCount_7" BEL
+        "SRC_TxCount_8" BEL "SRC_TxCount_9" BEL "SRC_TxCount_10" BEL
+        "SRC_TxShiftReg_22" BEL "SRC_ADDR_OUT_0" BEL "SRC_ADDR_OUT_1" BEL
+        "SRC_ADDR_OUT_2" BEL "SRC_ADDR_OUT_3" BEL "SRC_ADDR_OUT_4" BEL
+        "SRC_ADDR_OUT_5" BEL "SRC_ADDR_OUT_6" BEL "SRC_ADDR_OUT_7" BEL
+        "SRC_ADDR_OUT_8" BEL "SRC_ADDR_OUT_9" BEL "SRC_ADDR_OUT_10" BEL
+        "SRC_TxShiftReg_21" BEL "SRC_TxFrameCount_0" BEL "SRC_TxFrameCount_1"
+        BEL "SRC_TxFrameCount_2" BEL "SRC_TxFrameCount_3" BEL
+        "SRC_TxFrameCount_4" BEL "SRC_TxFrameCount_5" BEL "SRC_TxFrameCount_6"
+        BEL "SRC_TxFrameCount_7" BEL "SRC_TxFrameCount_8" BEL
+        "SRC_TxFrameCount_9" BEL "SRC_TxFrameCount_10" BEL
+        "SRC_TxFrameCount_11" BEL "SRC_TxFrameCount_12" BEL
+        "SRC_TxFrameCount_13" BEL "SRC_TxFrameCount_14" BEL "SRC_TxShiftReg_0"
+        BEL "SRC_TxShiftReg_1" BEL "SRC_TxShiftReg_2" BEL "SRC_TxShiftReg_3"
+        BEL "SRC_TxShiftReg_4" BEL "SRC_TxShiftReg_5" BEL "SRC_TxShiftReg_6"
+        BEL "SRC_TxShiftReg_7" BEL "SRC_TxShiftReg_8" BEL "SRC_TxShiftCount_4"
+        BEL "SRC_TxShiftCount_0" BEL "SRC_TxShiftCount_1" BEL
+        "SRC_TxShiftCount_2" BEL "SRC_TxShiftCount_3" BEL "SRC_currState_FFd5"
+        BEL "SRC_currState_FFd4" BEL "SRC_currState_FFd3" BEL
+        "SRC_currState_FFd2" BEL "SRC_currState_FFd1" BEL "SRC_currState_FFd7"
+        BEL "STATE_downCount_12" BEL "STATE_destination_21" BEL
+        "STATE_WRIT_RAM_DATA_10" BEL "STATE_destination_15" BEL
+        "STATE_destination_14" BEL "STATE_destination_13" BEL
+        "STATE_destination_12" BEL "STATE_downCount_11" BEL
+        "STATE_destination_11" BEL "STATE_destination_10" BEL
+        "STATE_destination_9" BEL "STATE_destination_19" BEL
+        "STATE_destination_8" BEL "STATE_destination_7" BEL
+        "STATE_destination_6" BEL "STATE_destination_17" BEL
+        "STATE_WRIT_RAM_DATA_12" BEL "STATE_destination_5" BEL
+        "STATE_WRIT_RAM_DATA_14" BEL "STATE_destination_4" BEL
+        "STATE_destination_16" BEL "STATE_destination_2" BEL
+        "STATE_TxCount_13" BEL "STATE_COMMAND_RESP_6" BEL
+        "STATE_destination_0" BEL "STATE_destination_1" BEL
+        "STATE_destination_18" BEL "STATE_destination_20" BEL
+        "STATE_downCount_13" BEL "STATE_destination_3" BEL
+        "STATE_WRIT_RAM_DATA_15" BEL "STATE_WRIT_RAM_DATA_13" BEL
+        "STATE_WRIT_RAM_DATA_11" BEL "STATE_currState_FFd43" BEL
+        "STATE_DESTFLGCLR" BEL "STATE_RxCount_15" BEL "STATE_downCountEnable"
+        BEL "STATE_TXSRC_SHFT_CD" BEL "STATE_source_23" BEL "STATE_TxSrcLoop"
+        BEL "STATE_RX_COUNT_15" BEL "STATE_ADDRESS_1" BEL "STATE_DAC_RAM_WRIT"
+        BEL "STATE_downCountLoad" BEL "STATE_SRCE_RAM_WRIT" BEL
+        "STATE_DacCount_13" BEL "STATE_DEST_RAM_READ" BEL
+        "STATE_TXDAC_SHFT_CD" BEL "STATE_COMMAND_RESP_7" BEL "STATE_doOneRead"
+        BEL "STATE_RD_CMD" BEL "STATE_stateclk_1" BEL "STATE_stateclk_2" BEL
+        "STATE_TxDacLoop" BEL "STATE_stateclk_3" BEL "STATE_SrcCount_13" BEL
+        "STATE_stateclk_4" BEL "STATE_WRIT_RAM_DATA_23" BEL "STATE_WriteFlag"
+        BEL "STATE_sourceFlag_1" BEL "STATE_downCountData_15" BEL
+        "STATE_WR_CMD" BEL "STATE_REG_RAM_WRIT" BEL "STATE_destination_23" BEL
+        "STATE_DATA_OUT_REG_7" BEL "STATE_doOneWrite" BEL "STATE_downCount_7"
+        BEL "STATE_WRIT_RAM_DATA_1" BEL "STATE_WRIT_RAM_DATA_2" BEL
+        "STATE_WRIT_RAM_DATA_3" BEL "STATE_WRIT_RAM_DATA_4" BEL
+        "STATE_WRIT_RAM_DATA_5" BEL "STATE_WRIT_RAM_DATA_7" BEL
+        "STATE_WRIT_RAM_DATA_9" BEL "STATE_WRIT_RAM_DATA_8" BEL
+        "STATE_RxCount_0" BEL "STATE_RxCount_1" BEL "STATE_RxCount_2" BEL
+        "STATE_RxCount_3" BEL "STATE_RxCount_4" BEL "STATE_RxCount_5" BEL
+        "STATE_RxCount_6" BEL "STATE_RxCount_7" BEL "STATE_RxCount_8" BEL
+        "STATE_RxCount_9" BEL "STATE_RxCount_10" BEL "STATE_RxCount_11" BEL
+        "STATE_RxCount_12" BEL "STATE_RxCount_13" BEL "STATE_RxCount_14" BEL
+        "STATE_downCountData_0" BEL "STATE_downCountData_1" BEL
+        "STATE_downCountData_2" BEL "STATE_downCountData_3" BEL
+        "STATE_downCountData_4" BEL "STATE_downCountData_5" BEL
+        "STATE_downCountData_6" BEL "STATE_downCountData_7" BEL
+        "STATE_downCountData_8" BEL "STATE_downCountData_9" BEL
+        "STATE_downCountData_10" BEL "STATE_downCountData_11" BEL
+        "STATE_downCountData_12" BEL "STATE_downCountData_13" BEL
+        "STATE_downCountData_14" BEL "STATE_transferCount_0" BEL
+        "STATE_transferCount_1" BEL "STATE_transferCount_2" BEL
+        "STATE_transferCount_3" BEL "STATE_transferCount_4" BEL
+        "STATE_transferCount_5" BEL "STATE_transferCount_6" BEL
+        "STATE_transferCount_7" BEL "STATE_WRIT_RAM_DATA_22" BEL
+        "STATE_WRIT_RAM_DATA_21" BEL "STATE_WRIT_RAM_DATA_20" BEL
+        "STATE_WRIT_RAM_DATA_19" BEL "STATE_WRIT_RAM_DATA_18" BEL
+        "STATE_WRIT_RAM_DATA_17" BEL "STATE_WRIT_RAM_DATA_16" BEL
+        "STATE_WRIT_RAM_DATA_0" BEL "STATE_source_0" BEL "STATE_source_1" BEL
+        "STATE_source_2" BEL "STATE_source_3" BEL "STATE_source_4" BEL
+        "STATE_source_5" BEL "STATE_source_6" BEL "STATE_source_7" BEL
+        "STATE_source_8" BEL "STATE_source_9" BEL "STATE_source_10" BEL
+        "STATE_source_11" BEL "STATE_source_12" BEL "STATE_source_13" BEL
+        "STATE_source_14" BEL "STATE_source_15" BEL "STATE_source_16" BEL
+        "STATE_source_17" BEL "STATE_source_18" BEL "STATE_source_19" BEL
+        "STATE_source_20" BEL "STATE_source_21" BEL "STATE_source_22" BEL
+        "STATE_WRIT_RAM_ADDR_0" BEL "STATE_WRIT_RAM_ADDR_1" BEL
+        "STATE_WRIT_RAM_ADDR_2" BEL "STATE_WRIT_RAM_ADDR_3" BEL
+        "STATE_WRIT_RAM_ADDR_4" BEL "STATE_WRIT_RAM_ADDR_5" BEL
+        "STATE_WRIT_RAM_ADDR_6" BEL "STATE_WRIT_RAM_ADDR_7" BEL
+        "STATE_WRIT_RAM_ADDR_8" BEL "STATE_WRIT_RAM_ADDR_9" BEL
+        "STATE_WRIT_RAM_ADDR_10" BEL "STATE_downCount_15" BEL
+        "STATE_downCount_14" BEL "STATE_downCount_9" BEL
+        "STATE_DEST_RAM_ADDR_0" BEL "STATE_DEST_RAM_ADDR_1" BEL
+        "STATE_DEST_RAM_ADDR_2" BEL "STATE_DEST_RAM_ADDR_3" BEL
+        "STATE_DEST_RAM_ADDR_4" BEL "STATE_DEST_RAM_ADDR_5" BEL
+        "STATE_DEST_RAM_ADDR_6" BEL "STATE_DEST_RAM_ADDR_7" BEL
+        "STATE_DEST_RAM_ADDR_8" BEL "STATE_DEST_RAM_ADDR_9" BEL
+        "STATE_DEST_RAM_ADDR_10" BEL "STATE_RX_COUNT_0" BEL "STATE_RX_COUNT_1"
+        BEL "STATE_RX_COUNT_2" BEL "STATE_RX_COUNT_3" BEL "STATE_RX_COUNT_4"
+        BEL "STATE_RX_COUNT_5" BEL "STATE_RX_COUNT_6" BEL "STATE_RX_COUNT_7"
+        BEL "STATE_RX_COUNT_8" BEL "STATE_RX_COUNT_9" BEL "STATE_RX_COUNT_10"
+        BEL "STATE_RX_COUNT_11" BEL "STATE_RX_COUNT_12" BEL
+        "STATE_RX_COUNT_13" BEL "STATE_RX_COUNT_14" BEL
+        "STATE_WRIT_RAM_DATA_6" BEL "STATE_sourceFlag_0" BEL
+        "STATE_destination_22" BEL "STATE_ADDRESS_0" BEL
+        "STATE_DATA_OUT_REG_0" BEL "STATE_DATA_OUT_REG_1" BEL
+        "STATE_DATA_OUT_REG_2" BEL "STATE_DATA_OUT_REG_3" BEL
+        "STATE_DATA_OUT_REG_4" BEL "STATE_DATA_OUT_REG_5" BEL
+        "STATE_DATA_OUT_REG_6" BEL "STATE_STATEVAL_0" BEL "STATE_STATEVAL_1"
+        BEL "STATE_STATEVAL_2" BEL "STATE_STATEVAL_3" BEL
+        "STATE_COMMAND_RESP_0" BEL "STATE_COMMAND_RESP_1" BEL
+        "STATE_COMMAND_RESP_2" BEL "STATE_TxCount_15" BEL "STATE_TxCount_14"
+        BEL "STATE_TxCount_0" BEL "STATE_TxCount_1" BEL "STATE_TxCount_2" BEL
+        "STATE_TxCount_3" BEL "STATE_TxCount_4" BEL "STATE_TxCount_5" BEL
+        "STATE_TxCount_6" BEL "STATE_TxCount_7" BEL "STATE_TxCount_8" BEL
+        "STATE_TxCount_9" BEL "STATE_TxCount_10" BEL "STATE_TxCount_11" BEL
+        "STATE_TxCount_12" BEL "STATE_SrcCount_15" BEL "STATE_SrcCount_14" BEL
+        "STATE_SrcCount_0" BEL "STATE_SrcCount_1" BEL "STATE_SrcCount_2" BEL
+        "STATE_SrcCount_3" BEL "STATE_SrcCount_4" BEL "STATE_SrcCount_5" BEL
+        "STATE_SrcCount_6" BEL "STATE_SrcCount_7" BEL "STATE_SrcCount_8" BEL
+        "STATE_SrcCount_9" BEL "STATE_SrcCount_10" BEL "STATE_SrcCount_11" BEL
+        "STATE_SrcCount_12" BEL "STATE_DacCount_15" BEL "STATE_DacCount_14"
+        BEL "STATE_DacCount_0" BEL "STATE_DacCount_1" BEL "STATE_DacCount_2"
+        BEL "STATE_DacCount_3" BEL "STATE_DacCount_4" BEL "STATE_DacCount_5"
+        BEL "STATE_DacCount_6" BEL "STATE_DacCount_7" BEL "STATE_DacCount_8"
+        BEL "STATE_DacCount_9" BEL "STATE_DacCount_10" BEL "STATE_DacCount_11"
+        BEL "STATE_DacCount_12" BEL "STATE_currState_FFd44" BEL
+        "STATE_currState_FFd45" BEL "STATE_currState_FFd46" BEL
+        "STATE_currState_FFd47" BEL "STATE_currState_FFd48" BEL
+        "STATE_currState_FFd49" BEL "STATE_currState_FFd1" BEL
+        "STATE_currState_FFd2" BEL "STATE_currState_FFd3" BEL
+        "STATE_currState_FFd4" BEL "STATE_currState_FFd5" BEL
+        "STATE_currState_FFd6" BEL "STATE_currState_FFd7" BEL
+        "STATE_currState_FFd8" BEL "STATE_currState_FFd9" BEL
+        "STATE_currState_FFd10" BEL "STATE_currState_FFd11" BEL
+        "STATE_currState_FFd12" BEL "STATE_currState_FFd13" BEL
+        "STATE_currState_FFd14" BEL "STATE_currState_FFd15" BEL
+        "STATE_currState_FFd16" BEL "STATE_currState_FFd17" BEL
+        "STATE_currState_FFd18" BEL "STATE_currState_FFd19" BEL
+        "STATE_currState_FFd20" BEL "STATE_currState_FFd21" BEL
+        "STATE_currState_FFd22" BEL "STATE_currState_FFd23" BEL
+        "STATE_currState_FFd24" BEL "STATE_currState_FFd25" BEL
+        "STATE_currState_FFd26" BEL "STATE_currState_FFd27" BEL
+        "STATE_currState_FFd28" BEL "STATE_currState_FFd29" BEL
+        "STATE_currState_FFd30" BEL "STATE_currState_FFd31" BEL
+        "STATE_currState_FFd32" BEL "STATE_currState_FFd33" BEL
+        "STATE_currState_FFd34" BEL "STATE_currState_FFd35" BEL
+        "STATE_currState_FFd36" BEL "STATE_currState_FFd37" BEL
+        "STATE_currState_FFd38" BEL "STATE_currState_FFd39" BEL
+        "STATE_currState_FFd40" BEL "STATE_currState_FFd41" BEL
+        "STATE_currState_FFd42" BEL "STATE_downCount_10" PIN
+        "DACRAM/BU5_pins<158>" PIN "DACRAM/BU5_pins<159>" PIN
+        "DACRAM/BU5_pins<158>" PIN "DACRAM/BU5_pins<159>" PIN
+        "DSTRAM/BU11_pins<158>" PIN "DSTRAM/BU11_pins<159>" PIN
+        "DSTRAM/BU11_pins<158>" PIN "DSTRAM/BU11_pins<159>" PIN
+        "DSTRAM/BU5_pins<158>" PIN "DSTRAM/BU5_pins<159>" PIN
+        "DSTRAM/BU5_pins<158>" PIN "DSTRAM/BU5_pins<159>" PIN
+        "DSTRAM/BU8_pins<158>" PIN "DSTRAM/BU8_pins<159>" PIN
+        "DSTRAM/BU8_pins<158>" PIN "DSTRAM/BU8_pins<159>" PIN
+        "SRCRAM/BU11_pins<158>" PIN "SRCRAM/BU11_pins<159>" PIN
+        "SRCRAM/BU11_pins<158>" PIN "SRCRAM/BU11_pins<159>" PIN
+        "SRCRAM/BU5_pins<158>" PIN "SRCRAM/BU5_pins<159>" PIN
+        "SRCRAM/BU5_pins<158>" PIN "SRCRAM/BU5_pins<159>" PIN
+        "SRCRAM/BU8_pins<158>" PIN "SRCRAM/BU8_pins<159>" PIN
+        "SRCRAM/BU8_pins<158>" PIN "SRCRAM/BU8_pins<159>";
+PIN DEST1_U0/BU5_pins<158> = BEL "DEST1_U0/BU5" PINNAME CLKB;
+TIMEGRP DBLCK_CLK2X_BUF = BEL "DestClk_reg_4" BEL "ASIC_Prst" BEL "ASIC_Pcl"
+        BEL "ASIC_Mrstb" BEL "DestClk" BEL "DestStart_1" BEL "DestStartCmd"
+        BEL "ASIC_Psh" BEL "DestClk_reg_5" BEL "DestClk_hi" BEL "PresetWreg_7"
+        BEL "PresetWreg_6" BEL "PresetWreg_0" BEL "PresetWreg_1" BEL
+        "PresetWreg_2" BEL "PresetWreg_3" BEL "PresetWreg_4" BEL
+        "PresetWreg_5" BEL "DestClk_reg_3" BEL "PshWreg_7" BEL "PshWreg_6" BEL
+        "PshWreg_0" BEL "PshWreg_1" BEL "PshWreg_2" BEL "PshWreg_3" BEL
+        "PshWreg_4" BEL "PshWreg_5" BEL "PclWreg_7" BEL "PclWreg_6" BEL
+        "PclWreg_0" BEL "PclWreg_1" BEL "PclWreg_2" BEL "PclWreg_3" BEL
+        "PclWreg_4" BEL "PclWreg_5" BEL "PresetDreg_7" BEL "PresetDreg_6" BEL
+        "PresetDreg_0" BEL "PresetDreg_1" BEL "PresetDreg_2" BEL
+        "PresetDreg_3" BEL "PresetDreg_4" BEL "PresetDreg_5" BEL "PshDreg_15"
+        BEL "PshDreg_14" BEL "PshDreg_0" BEL "PshDreg_1" BEL "PshDreg_2" BEL
+        "PshDreg_3" BEL "PshDreg_4" BEL "PshDreg_5" BEL "PshDreg_6" BEL
+        "PshDreg_7" BEL "PshDreg_8" BEL "PshDreg_9" BEL "PshDreg_10" BEL
+        "PshDreg_11" BEL "PshDreg_12" BEL "PshDreg_13" BEL "PclDreg_15" BEL
+        "PclDreg_14" BEL "PclDreg_0" BEL "PclDreg_1" BEL "PclDreg_2" BEL
+        "PclDreg_3" BEL "PclDreg_4" BEL "PclDreg_5" BEL "PclDreg_6" BEL
+        "PclDreg_7" BEL "PclDreg_8" BEL "PclDreg_9" BEL "PclDreg_10" BEL
+        "PclDreg_11" BEL "PclDreg_12" BEL "PclDreg_13" BEL "DestClk_reg_2" BEL
+        "DestClk_reg_1" BEL "DestClk_reg_0" BEL "ASIC_Mrstb_1" BEL
+        "DestClk_reg_6" BEL "DestClk_reg_7" PIN "DEST1_U0/BU5_pins<158>";
+TS_clk_osc = PERIOD TIMEGRP "clk_osc" 10 ns HIGH 50%;
+TS_DBLCK_CLK2X_BUF = PERIOD TIMEGRP "DBLCK_CLK2X_BUF" TS_clk_osc / 2 HIGH 50%;
+SCHEMATIC END;

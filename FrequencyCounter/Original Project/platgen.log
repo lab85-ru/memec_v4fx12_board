@@ -1,0 +1,141 @@
+Release 6.2i - platgen EDK_Gm.11
+Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+
+Command Line: platgen -p xc2vp4fg456-6 -lang verilog -toplevel no -ti uc_4i_4d
+-st xst system.mhs 
+
+Parse system.mhs ...
+
+Read MPD definitions ...
+
+Overriding IP level properties ...
+bram_block (ISOCM_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:32 - overriding c_family value virtex2 to virtex2p
+bram_block (DSOCM_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:32 - overriding c_family value virtex2 to virtex2p
+
+Performing IP level DRCs on properties...
+
+Performing IP level DRCs on the complete IP ...
+Address Map for Processor ppc405_1
+
+Check platform configuration ...
+WARNING:MDT - ppc405 (ppc405_1) -
+   C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab2_EDK62\UltraC
+   ontroller_Freq_Ctr\system.mhs:15 - deprecated core!
+WARNING:MDT - dsbram_if_cntlr (dsbram_if_cntlr_1) -
+   C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab2_EDK62\UltraC
+   ontroller_Freq_Ctr\system.mhs:60 - deprecated core!
+WARNING:MDT - isbram_if_cntlr (isbram_if_cntlr_1) -
+   C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab2_EDK62\UltraC
+   ontroller_Freq_Ctr\system.mhs:72 - deprecated core!
+WARNING:MDT - jtagppc_cntlr (jtagppc_cntlr_0) -
+   C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab2_EDK62\UltraC
+   ontroller_Freq_Ctr\system.mhs:128 - deprecated core!
+
+Check port drivers...
+
+Check platform address map ...
+
+Overriding system level properties ...
+bram_block (isocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:28 - overriding c_memsize value 2048 to 8192
+bram_block (isocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:29 - overriding c_port_dwidth value 32 to 64
+bram_block (isocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:31 - overriding c_num_we value 4 to 2
+bram_block (dsocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:28 - overriding c_memsize value 2048 to 8192
+
+Performing System level DRCs on the complete IP...
+
+Performing System level DRCs on properties...
+
+Modify defaults ...
+
+Define platform ...
+
+Creating stub ...
+
+Performing XLPP processing on licensed instances ...
+Completion time: 0.00 seconds
+
+Creating hardware output directories ...
+
+Managing hardware (BBD-specified) netlist files ...
+
+Managing cache ...
+
+Elaborating instances ...
+bram_block (isocm_bram) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab2_EDK62\UltraCont
+roller_Freq_Ctr\system.mhs:85 - elaborating IP
+bram_block (dsocm_bram) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab2_EDK62\UltraCont
+roller_Freq_Ctr\system.mhs:111 - elaborating IP
+
+Writing HDL for elaborated instances ...
+
+Inserting wrapper level ...
+Completion time: 3.00 seconds
+
+Constructing platform-level signal connectivity ...
+Completion time: 2.00 seconds
+
+Writing (top-level) BMM ...
+Writing BMM -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab2_EDK62\UltraCont
+roller_Freq_Ctr\implementation\system.bmm
+
+Writing (top-level and wrappers) HDL ...
+
+Generating synthesis project file ...
+
+Running XST synthesis ...
+INFO:MDT - The following instances are synthesized with XST. The MPD option
+   IMP_NETLIST=TRUE indicates that a NGC file is to be produced using XST
+   synthesis. IMP_NETLIST=FALSE (default) instances are not synthesized. A batch
+   file, synthesis.sh, has been created that allows you to synthesize those
+   instances in your specified synthesis tool of choice.
+ppc405_1_wrapper (ppc405_1) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab2_EDK62\UltraCont
+roller_Freq_Ctr\system.mhs:15 - Running XST synthesis
+dsbram_if_cntlr_1_wrapper (dsbram_if_cntlr_1) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab2_EDK62\UltraCont
+roller_Freq_Ctr\system.mhs:60 - Running XST synthesis
+isbram_if_cntlr_1_wrapper (isbram_if_cntlr_1) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab2_EDK62\UltraCont
+roller_Freq_Ctr\system.mhs:72 - Running XST synthesis
+isocm_bram_wrapper (isocm_bram) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab2_EDK62\UltraCont
+roller_Freq_Ctr\system.mhs:85 - Running XST synthesis
+proc_sys_reset_1_wrapper (proc_sys_reset_1) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab2_EDK62\UltraCont
+roller_Freq_Ctr\system.mhs:92 - Running XST synthesis
+dsocm_bram_wrapper (dsocm_bram) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab2_EDK62\UltraCont
+roller_Freq_Ctr\system.mhs:111 - Running XST synthesis
+uc_gpio_wrapper (uc_gpio) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab2_EDK62\UltraCont
+roller_Freq_Ctr\system.mhs:118 - Running XST synthesis
+jtagppc_cntlr_0_wrapper (jtagppc_cntlr_0) -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab2_EDK62\UltraCont
+roller_Freq_Ctr\system.mhs:128 - Running XST synthesis
+
+Running NGCBUILD ...
+
+Rebuilding cache ...
+
+Writing (stub) BMM ...
+Writing BMM -
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab2_EDK62\UltraCont
+roller_Freq_Ctr\implementation\system_stub.bmm
+
+Writing (stub) HDL ...
+Total run time: 87.00 seconds

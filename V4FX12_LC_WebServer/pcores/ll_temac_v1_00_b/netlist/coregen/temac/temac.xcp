@@ -1,0 +1,8 @@
+# Xilinx CORE Generator 6.3.02i; Cores Update # 4
+SELECT Tri_Mode_Ethernet_MAC Virtex2P Xilinx,_Inc. 1.1
+CSET address_filter = true
+CSET component_name = temac
+CSET has_rgmii = false
+CSET has_gmii = true
+CSET management_interface = true
+GENERATE

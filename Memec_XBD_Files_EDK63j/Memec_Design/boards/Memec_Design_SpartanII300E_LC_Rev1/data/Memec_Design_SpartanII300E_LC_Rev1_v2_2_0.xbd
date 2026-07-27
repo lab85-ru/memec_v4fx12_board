@@ -1,0 +1,302 @@
+# -------------------------------------------------------------
+#   Copyright(C) 2004 by Memec, LLC. All rights reserved.    --
+#                                                            --
+#   This copyright notice must be retained as part           --
+#   of this text at all times.                               --
+# -------------------------------------------------------------
+
+ATTRIBUTE VENDOR = Memec Design
+ATTRIBUTE SPEC_URL = www.memec.com/xilinxkits
+ATTRIBUTE CONTACT_INFO_URL = www.memec.com/referencedesigncenter
+
+ATTRIBUTE NAME = Spartan-II300E LC Development Board
+
+ATTRIBUTE REVISION = 1
+
+ATTRIBUTE DESC = Memec Design Spartan-II300E LC Development Board Rev 1
+
+ATTRIBUTE LONG_DESC =  'The Spartan-IIE LC development board utilizes Xilinx Spartan-IIE XC2S300E-6FG456C device. The board includes 32M bytes of SDRAM, two clock sources, an RS232, a 7-segment LED, 4 bit LEDs, 2 push buttons and 8 bit DIP switches. Push button 2 is used as system reset.'
+
+
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_CLOCK_V1
+   ATTRIBUTE INSTANCE =clk_100
+   PARAMETER CLK_FREQ =100000000, IO_IS=clk_freq, RANGE=(100000000)   # 100 Mhz
+
+   PORT CLK.CAN1 = CONN_CLK.CAN1 , IO_IS=ext_clk
+END
+
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_CLOCK_V1
+   ATTRIBUTE INSTANCE =clk_socket
+   PARAMETER CLK_FREQ =50000000, IO_IS=clk_freq   # socket
+
+   PORT FPGA.CLK = CONN_FPGA.CLK , IO_IS=ext_clk
+END
+
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_RESET_V1
+   ATTRIBUTE INSTANCE =rst_0
+   PARAMETER RST_POLARITY =0, IO_IS=polarity, VALUE_NOTE=Active LOW
+
+   PORT FPGA.RESETn =  CONN_FPGA.RESETn, IO_IS=ext_rst
+END
+
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_UART_V1
+   ATTRIBUTE INSTANCE=RS232
+   PORT RXD = CONN_RXD, IO_IS=serial_in
+   PORT TXD = CONN_TXD, IO_IS=serial_out, INITIALVAL = GND
+END       
+
+          
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_GPIO_V1
+   ATTRIBUTE INSTANCE = LEDs_4Bit
+   PARAMETER num_bits =4, IO_IS=num_bits
+   PARAMETER is_dual=0, IO_IS=is_dual
+   PARAMETER all_inputs =0, IO_IS=all_inputs   # All outputs
+   PARAMETER bidir_data=0, IO_IS=is_bidir     # Non-bidir data pins
+          
+   PORT LED1 = CONN_LED1, IO_IS = gpio_data_out[0], INITIALVAL = VCC
+   PORT LED2 = CONN_LED2, IO_IS = gpio_data_out[1], INITIALVAL = VCC
+   PORT LED3 = CONN_LED3, IO_IS = gpio_data_out[2], INITIALVAL = VCC
+   PORT LED4 = CONN_LED4, IO_IS = gpio_data_out[3], INITIALVAL = VCC
+END       
+
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_GPIO_V1
+   ATTRIBUTE INSTANCE = LED_7Segment
+   PARAMETER num_bits =7, IO_IS=num_bits
+   PARAMETER is_dual=0, IO_IS=is_dual
+   PARAMETER all_inputs =0, IO_IS=all_inputs   # All outputs
+   PARAMETER bidir_data=0, IO_IS=is_bidir     # Non-bidir data pins
+
+   PORT SEG_LED1 = CONN_SEG1, IO_IS = gpio_data_out[0], INITIALVAL = VCC
+   PORT SEG_LED2 = CONN_SEG2, IO_IS = gpio_data_out[1], INITIALVAL = VCC
+   PORT SEG_LED3 = CONN_SEG3, IO_IS = gpio_data_out[2], INITIALVAL = VCC
+   PORT SEG_LED4 = CONN_SEG4, IO_IS = gpio_data_out[3], INITIALVAL = VCC
+   PORT SEG_LED5 = CONN_SEG5, IO_IS = gpio_data_out[4], INITIALVAL = VCC
+   PORT SEG_LED6 = CONN_SEG6, IO_IS = gpio_data_out[5], INITIALVAL = VCC
+   PORT SEG_LED7 = CONN_SEG7, IO_IS = gpio_data_out[6], INITIALVAL = VCC
+END       
+          
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_GPIO_V1
+   ATTRIBUTE INSTANCE = Push_Buttons_1Bit
+   PARAMETER num_bits =1, IO_IS=num_bits
+   PARAMETER is_dual=0, IO_IS=is_dual
+   PARAMETER all_inputs =1, IO_IS=all_inputs   # All inputs
+   PARAMETER bidir_data=0, IO_IS=is_bidir     # Non-bidir data pins
+   
+   PORT PUSH1 = CONN_PUSH1, IO_IS = gpio_data_in[0]
+END       
+          
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_GPIO_V1
+   ATTRIBUTE INSTANCE = DIP_Switches_8Bit
+   PARAMETER num_bits =8, IO_IS=num_bits
+   PARAMETER is_dual=0, IO_IS=is_dual
+   PARAMETER all_inputs=1, IO_IS=all_inputs   # All inputs
+   PARAMETER bidir_data=0, IO_IS=is_bidir     # Non-bidir data pins
+   
+   PORT DIP8 = CONN_DIP8, IO_IS = gpio_data_in[0]
+   PORT DIP7 = CONN_DIP7, IO_IS = gpio_data_in[1]
+   PORT DIP6 = CONN_DIP6, IO_IS = gpio_data_in[2]
+   PORT DIP5 = CONN_DIP5, IO_IS = gpio_data_in[3]
+   PORT DIP4 = CONN_DIP4, IO_IS = gpio_data_in[4]
+   PORT DIP3 = CONN_DIP3, IO_IS = gpio_data_in[5]
+   PORT DIP2 = CONN_DIP2, IO_IS = gpio_data_in[6]
+   PORT DIP1 = CONN_DIP1, IO_IS = gpio_data_in[7]
+END       
+
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_SDRAM_V1
+   ATTRIBUTE INSTANCE = SDRAM_8Mx32
+   ATTRIBUTE ALERT = 'SDRAM requires careful clock design to minimize the skew between the clocks for the FPGA and the SDRAM. Please refer to data sheet for details.'
+
+   PARAMETER C_SDRAM_TMRD      =2,      IO_IS=C_SDRAM_TMRD
+   PARAMETER C_SDRAM_TCCD      =1,          IO_IS=C_SDRAM_TCCD
+   PARAMETER C_SDRAM_TRAS      =48000,      IO_IS=C_SDRAM_TRAS
+   PARAMETER C_SDRAM_TRC       =70000,      IO_IS=C_SDRAM_TRC
+   PARAMETER C_SDRAM_TRFC      =75000,      IO_IS=C_SDRAM_TRFC
+   PARAMETER C_SDRAM_TRCD      =19000,      IO_IS=C_SDRAM_TRCD
+   PARAMETER C_SDRAM_TRRD      =16000,      IO_IS=C_SDRAM_TRRD
+   PARAMETER C_SDRAM_TRP       =19000,      IO_IS=C_SDRAM_TRP
+   PARAMETER C_SDRAM_TREF      =64,         IO_IS=C_SDRAM_TREF
+   PARAMETER C_SDRAM_CAS_LAT   =2,          IO_IS=C_SDRAM_CAS_LAT
+   PARAMETER C_SDRAM_COL_AWIDTH=9,          IO_IS=C_SDRAM_COL_AWIDTH
+   PARAMETER C_SDRAM_BANK_AWIDTH=2,        IO_IS=C_SDRAM_BANK_AWIDTH
+   PARAMETER C_BASEADDR        =0x0,        IO_IS=C_BASEADDR
+   PARAMETER C_HIGHADDR        =0x1FFFFFF,  IO_IS=C_HIGHADDR
+   PARAMETER C_SDRAM_AWIDTH    =12,         IO_IS=C_SDRAM_AWIDTH
+   PARAMETER C_SDRAM_DWIDTH    =32,         IO_IS=C_SDRAM_DWIDTH
+  
+   PORT DQ31 = CONN_DQ31, IO_IS = sdram_data[0]
+   PORT DQ30 = CONN_DQ30, IO_IS = sdram_data[1]
+   PORT DQ29 = CONN_DQ29, IO_IS = sdram_data[2]
+   PORT DQ28 = CONN_DQ28, IO_IS = sdram_data[3]
+   PORT DQ27 = CONN_DQ27, IO_IS = sdram_data[4]
+   PORT DQ26 = CONN_DQ26, IO_IS = sdram_data[5]
+   PORT DQ25 = CONN_DQ25, IO_IS = sdram_data[6]
+   PORT DQ24 = CONN_DQ24, IO_IS = sdram_data[7]
+   PORT DQ23 = CONN_DQ23, IO_IS = sdram_data[8]
+   PORT DQ22 = CONN_DQ22, IO_IS = sdram_data[9]
+   PORT DQ21 = CONN_DQ21, IO_IS = sdram_data[10]
+   PORT DQ20 = CONN_DQ20, IO_IS = sdram_data[11]
+   PORT DQ19 = CONN_DQ19, IO_IS = sdram_data[12]
+   PORT DQ18 = CONN_DQ18, IO_IS = sdram_data[13]
+   PORT DQ17 = CONN_DQ17, IO_IS = sdram_data[14]
+   PORT DQ16 = CONN_DQ16, IO_IS = sdram_data[15]
+   PORT DQ15 = CONN_DQ15, IO_IS = sdram_data[16]
+   PORT DQ14 = CONN_DQ14, IO_IS = sdram_data[17]
+   PORT DQ13 = CONN_DQ13, IO_IS = sdram_data[18]
+   PORT DQ12 = CONN_DQ12, IO_IS = sdram_data[19]
+   PORT DQ11 = CONN_DQ11, IO_IS = sdram_data[20]
+   PORT DQ10 = CONN_DQ10, IO_IS = sdram_data[21]
+   PORT DQ9 = CONN_DQ9, IO_IS = sdram_data[22]
+   PORT DQ8 = CONN_DQ8, IO_IS = sdram_data[23]
+   PORT DQ7 = CONN_DQ7, IO_IS = sdram_data[24]
+   PORT DQ6 = CONN_DQ6, IO_IS = sdram_data[25]
+   PORT DQ5 = CONN_DQ5, IO_IS = sdram_data[26]
+   PORT DQ4 = CONN_DQ4, IO_IS = sdram_data[27]
+   PORT DQ3 = CONN_DQ3, IO_IS = sdram_data[28]
+   PORT DQ2 = CONN_DQ2, IO_IS = sdram_data[29]
+   PORT DQ1 = CONN_DQ1, IO_IS = sdram_data[30]
+   PORT DQ0 = CONN_DQ0, IO_IS = sdram_data[31]
+#   PORT A13 = CONN_A13, IO_IS=sdram_addr_bit0, UCF_NET_STRING=("LOC=E4"), INITIALVAL = GND
+#   PORT A12 = CONN_A12, IO_IS=sdram_addr_bit1, UCF_NET_STRING=("LOC=G4"), INITIALVAL = GND
+   PORT A11 = CONN_A11,  IO_IS = sdram_addr[0]
+   PORT A10 = CONN_A10,  IO_IS = sdram_addr[1]
+   PORT A9 = CONN_A9,  IO_IS = sdram_addr[2]
+   PORT A8 = CONN_A8,  IO_IS = sdram_addr[3]
+   PORT A7 = CONN_A7,  IO_IS = sdram_addr[4]
+   PORT A6 = CONN_A6,  IO_IS = sdram_addr[5]
+   PORT A5 = CONN_A5,  IO_IS = sdram_addr[6]
+   PORT A4 = CONN_A4,  IO_IS = sdram_addr[7]
+   PORT A3 = CONN_A3,  IO_IS = sdram_addr[8]
+   PORT A2 = CONN_A2,  IO_IS = sdram_addr[9]
+   PORT A1 = CONN_A1, IO_IS = sdram_addr[10]
+   PORT A0 = CONN_A0, IO_IS = sdram_addr[11]
+   PORT MRAMA.UDQM = CONN_ALDQM,  IO_IS = sdram_write_mask[3]
+   PORT MRAMA.LDQM = CONN_AUDQM,  IO_IS = sdram_write_mask[2]
+   PORT MRAMB.UDQM = CONN_BLDQM,  IO_IS = sdram_write_mask[1]
+   PORT MRAMB.LDQM = CONN_BUDQM,  IO_IS = sdram_write_mask[0]
+   PORT WEn = CONN_WEn,  IO_IS=sdram_write_en
+   PORT CKe = CONN_CKe, IO_IS=sdram_clk_en
+   PORT CSn = CONN_CSn, IO_IS=sdram_chip_sel
+   PORT CASn = CONN_CASn, IO_IS=sdram_col_addr_str
+   PORT RASn = CONN_RASn, IO_IS=sdram_row_addr_str
+   PORT CLK = CONN_CLK, IO_IS=sdram_clk
+   PORT BA0 = CONN_BA0, IO_IS = sdram_bank_sel[1]
+   PORT BA1 = CONN_BA1, IO_IS = sdram_bank_sel[0]
+END
+          
+BEGIN FPGA
+  ATTRIBUTE INSTANCE = fpga_0
+  ATTRIBUTE FAMILY = spartan2e
+  ATTRIBUTE  DEVICE =  XC2S300E
+  ATTRIBUTE PACKAGE =  FG456
+  ATTRIBUTE SPEED_GRADE =  -6
+  ATTRIBUTE JTAG_POSITION = 2
+          
+  ### CLOCK ###
+  PORT CLK_100 = CONN_CLK.CAN1 , UCF_NET_STRING=("LOC=AA12")
+  PORT CLK_socket = CONN_FPGA.CLK , UCF_NET_STRING=("LOC=AB12")
+          
+  ### RESET ###
+  PORT RESET = CONN_FPGA.RESETn, UCF_NET_STRING=("LOC=R2")
+
+   ### UART ###
+  PORT RXD = CONN_RXD, UCF_NET_STRING=("LOC=M3")
+  PORT TXD = CONN_TXD, UCF_NET_STRING=("LOC=M4")
+
+   ### LED ###
+   PORT LED1 = CONN_LED1, UCF_NET_STRING=("LOC=N1")
+   PORT LED2 = CONN_LED2, UCF_NET_STRING=("LOC=N2")
+   PORT LED3 = CONN_LED3, UCF_NET_STRING=("LOC=P1")
+   PORT LED4 = CONN_LED4, UCF_NET_STRING=("LOC=P2")
+
+   ### 7 SEGMENT LED ###
+   PORT DISPLAY_1A = CONN_SEG1, UCF_NET_STRING=("LOC=V3")
+   PORT DISPLAY_1B = CONN_SEG2, UCF_NET_STRING=("LOC=V4")
+   PORT DISPLAY_1C = CONN_SEG3, UCF_NET_STRING=("LOC=W3")
+   PORT DISPLAY_1D = CONN_SEG4, UCF_NET_STRING=("LOC=T4")
+   PORT DISPLAY_1E = CONN_SEG5, UCF_NET_STRING=("LOC=T3")
+   PORT DISPLAY_1F = CONN_SEG6, UCF_NET_STRING=("LOC=U3")
+   PORT DISPLAY_1G = CONN_SEG7, UCF_NET_STRING=("LOC=U4")
+  
+   ### PUSH_BUTTON ###
+   PORT PUSH1 = CONN_PUSH1, UCF_NET_STRING=("LOC=R1", "PULLUP")
+   
+   ### DIP_Switches ###
+   PORT DIP8 = CONN_DIP8, UCF_NET_STRING=("LOC=L1", "PULLUP")
+   PORT DIP7 = CONN_DIP7, UCF_NET_STRING=("LOC=L2", "PULLUP")
+   PORT DIP6 = CONN_DIP6, UCF_NET_STRING=("LOC=K1", "PULLUP")
+   PORT DIP5 = CONN_DIP5, UCF_NET_STRING=("LOC=K2", "PULLUP")
+   PORT DIP4 = CONN_DIP4, UCF_NET_STRING=("LOC=J1", "PULLUP")
+   PORT DIP3 = CONN_DIP3, UCF_NET_STRING=("LOC=J2", "PULLUP")
+   PORT DIP2 = CONN_DIP2, UCF_NET_STRING=("LOC=H1", "PULLUP")
+   PORT DIP1 = CONN_DIP1, UCF_NET_STRING=("LOC=H2", "PULLUP")
+
+   ### SDRAM  - Bid-Endian ###
+   PORT SDRAM_DQ31 = CONN_DQ31, UCF_NET_STRING=("LOC=AB15")
+   PORT SDRAM_DQ30 = CONN_DQ30, UCF_NET_STRING=("LOC=AA14")
+   PORT SDRAM_DQ29 = CONN_DQ29, UCF_NET_STRING=("LOC=AA15")
+   PORT SDRAM_DQ28 = CONN_DQ28, UCF_NET_STRING=("LOC=AB14")
+   PORT SDRAM_DQ27 = CONN_DQ27, UCF_NET_STRING=("LOC=AB16")
+   PORT SDRAM_DQ26 = CONN_DQ26, UCF_NET_STRING=("LOC=AA13")
+   PORT SDRAM_DQ25 = CONN_DQ25, UCF_NET_STRING=("LOC=AA16")
+   PORT SDRAM_DQ24 = CONN_DQ24, UCF_NET_STRING=("LOC=AB13")
+   PORT SDRAM_DQ23 = CONN_DQ23, UCF_NET_STRING=("LOC=AA20")
+   PORT SDRAM_DQ22 = CONN_DQ22, UCF_NET_STRING=("LOC=AA19")
+   PORT SDRAM_DQ21 = CONN_DQ21, UCF_NET_STRING=("LOC=AB20")
+   PORT SDRAM_DQ20 = CONN_DQ20, UCF_NET_STRING=("LOC=AA18")
+   PORT SDRAM_DQ19 = CONN_DQ19, UCF_NET_STRING=("LOC=AB19")
+   PORT SDRAM_DQ18 = CONN_DQ18, UCF_NET_STRING=("LOC=AA17")
+   PORT SDRAM_DQ17 = CONN_DQ17, UCF_NET_STRING=("LOC=AB18")
+   PORT SDRAM_DQ16 = CONN_DQ16, UCF_NET_STRING=("LOC=AB17")
+   PORT SDRAM_DQ15 = CONN_DQ15, UCF_NET_STRING=("LOC=AB4")
+   PORT SDRAM_DQ14 = CONN_DQ14, UCF_NET_STRING=("LOC=AB3")
+   PORT SDRAM_DQ13 = CONN_DQ13, UCF_NET_STRING=("LOC=AA5")
+   PORT SDRAM_DQ12 = CONN_DQ12, UCF_NET_STRING=("LOC=AA3")
+   PORT SDRAM_DQ11 = CONN_DQ11, UCF_NET_STRING=("LOC=AB5")
+   PORT SDRAM_DQ10 = CONN_DQ10, UCF_NET_STRING=("LOC=Y5")
+   PORT SDRAM_DQ9 = CONN_DQ9, UCF_NET_STRING=("LOC=AA6")
+   PORT SDRAM_DQ8 = CONN_DQ8, UCF_NET_STRING=("LOC=W5")
+   PORT SDRAM_DQ7 = CONN_DQ7, UCF_NET_STRING=("LOC=AA10")
+   PORT SDRAM_DQ6 = CONN_DQ6, UCF_NET_STRING=("LOC=AA9")
+   PORT SDRAM_DQ5 = CONN_DQ5, UCF_NET_STRING=("LOC=AB9")
+   PORT SDRAM_DQ4 = CONN_DQ4, UCF_NET_STRING=("LOC=AA8")
+   PORT SDRAM_DQ3 = CONN_DQ3, UCF_NET_STRING=("LOC=AB8")
+   PORT SDRAM_DQ2 = CONN_DQ2, UCF_NET_STRING=("LOC=AA7")
+   PORT SDRAM_DQ1 = CONN_DQ1, UCF_NET_STRING=("LOC=AB7")
+   PORT SDRAM_DQ0 = CONN_DQ0, UCF_NET_STRING=("LOC=AB6")
+   PORT SDRAM_A11 = CONN_A11,  UCF_NET_STRING=("LOC=Y7")
+   PORT SDRAM_A10= CONN_A10,  UCF_NET_STRING=("LOC=W16")
+   PORT SDRAM_A9 = CONN_A9,  UCF_NET_STRING=("LOC=W11")
+   PORT SDRAM_A8 = CONN_A8,  UCF_NET_STRING=("LOC=W9")
+   PORT SDRAM_A7 = CONN_A7,  UCF_NET_STRING=("LOC=Y8")
+   PORT SDRAM_A6 = CONN_A6,  UCF_NET_STRING=("LOC=W12")
+   PORT SDRAM_A5 = CONN_A5,  UCF_NET_STRING=("LOC=Y9")
+   PORT SDRAM_A4 = CONN_A4,  UCF_NET_STRING=("LOC=W10")
+   PORT SDRAM_A3 = CONN_A3,  UCF_NET_STRING=("LOC=W13")
+   PORT SDRAM_A2 = CONN_A2,  UCF_NET_STRING=("LOC=Y17")
+   PORT SDRAM_A1 = CONN_A1, UCF_NET_STRING=("LOC=Y16")
+   PORT SDRAM_A0 = CONN_A0, UCF_NET_STRING=("LOC=Y13")
+   PORT SDRAM_ALDQM = CONN_ALDQM, UCF_NET_STRING=("LOC=W17")
+   PORT SDRAM_AUDQM = CONN_AUDQM, UCF_NET_STRING=("LOC=W7")
+   PORT SDRAM_BLDQM = CONN_BLDQM, UCF_NET_STRING=("LOC=W18")
+   PORT SDRAM_BUDQM = CONN_BUDQM, UCF_NET_STRING=("LOC=Y18")
+   PORT SDRAM_WEn = CONN_WEn,  UCF_NET_STRING=("LOC=W14")
+   PORT SDRAM_CKe = CONN_CKe,  UCF_NET_STRING=("LOC=Y10")
+   PORT SDRAM_CSn = CONN_CSn,  UCF_NET_STRING=("LOC=W15")
+   PORT SDRAM_CASn = CONN_CASn,  UCF_NET_STRING=("LOC=Y11")
+   PORT SDRAM_RASn = CONN_RASn, UCF_NET_STRING=("LOC=Y14")
+   PORT SDRAM_CLK = CONN_CLK, UCF_NET_STRING=("LOC=Y6")
+   PORT SDRAM_BA0 = CONN_BA1, UCF_NET_STRING=("LOC=Y15")
+   PORT SDRAM_BA1 = CONN_BA0, UCF_NET_STRING=("LOC=Y12")
+
+
+END       
+

@@ -1,0 +1,1348 @@
+Release 7.1.02i - xst H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+--> Parameter TMPDIR set to __projnav
+CPU : 0.00 / 1.18 s | Elapsed : 0.00 / 0.00 s
+ 
+--> Parameter xsthdpdir set to ./xst
+CPU : 0.00 / 1.18 s | Elapsed : 0.00 / 0.00 s
+ 
+--> Reading design: asic4.prj
+
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Compilation
+  3) HDL Analysis
+  4) HDL Synthesis
+  5) Advanced HDL Synthesis
+     5.1) HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Final Report
+     7.1) Device utilization summary
+     7.2) TIMING REPORT
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input File Name                    : "asic4.prj"
+Input Format                       : mixed
+Ignore Synthesis Constraint File   : NO
+
+---- Target Parameters
+Output File Name                   : "asic4"
+Output Format                      : NGC
+Target Device                      : xc4vfx12-10-ff668
+
+---- Source Options
+Top Module Name                    : asic4
+Automatic FSM Extraction           : YES
+FSM Encoding Algorithm             : Auto
+FSM Style                          : lut
+RAM Extraction                     : Yes
+RAM Style                          : Auto
+ROM Extraction                     : Yes
+ROM Style                          : Auto
+Mux Extraction                     : YES
+Mux Style                          : Auto
+Decoder Extraction                 : YES
+Priority Encoder Extraction        : YES
+Shift Register Extraction          : YES
+Logical Shifter Extraction         : YES
+XOR Collapsing                     : YES
+Resource Sharing                   : YES
+Automatic Register Balancing       : No
+
+---- Target Options
+Add IO Buffers                     : YES
+Global Maximum Fanout              : 500
+Add Generic Clock Buffer(BUFG)     : 32
+Number of Regional Clock Buffers   : Default
+Register Duplication               : YES
+Equivalent register Removal        : YES
+Slice Packing                      : YES
+Pack IO Registers into IOBs        : auto
+
+---- General Options
+Optimization Goal                  : Speed
+Optimization Effort                : 1
+Keep Hierarchy                     : NO
+Global Optimization                : AllClockNets
+RTL Output                         : Yes
+Write Timing Constraints           : NO
+Hierarchy Separator                : _
+Bus Delimiter                      : <>
+Case Specifier                     : maintain
+Slice Utilization Ratio            : 100
+Slice Utilization Ratio Delta      : 5
+
+---- Other Options
+lso                                : asic4.lso
+Read Cores                         : YES
+cross_clock_analysis               : NO
+verilog2001                        : YES
+safe_implementation                : No
+use_dsp48                          : auto
+Optimize Instantiated Primitives   : NO
+use_clock_enable                   : Auto
+use_sync_set                       : Auto
+use_sync_reset                     : Auto
+enable_auto_floorplanning          : No
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+WARNING:HDLParsers:3498 - No primary, secondary unit in the file "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/fast_dest_ram.vhd. Ignore this file from project file "asic4_vhdl.prj".
+WARNING:HDLParsers:3498 - No primary, secondary unit in the file "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/dac_bram.vhd. Ignore this file from project file "asic4_vhdl.prj".
+WARNING:HDLParsers:3498 - No primary, secondary unit in the file "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/dual_ram.vhd. Ignore this file from project file "asic4_vhdl.prj".
+Compiling vhdl file "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/clockdoubler.vhd" in Library work.
+Architecture behavioral of Entity clockdoubler is up to date.
+Compiling vhdl file "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/tx_port.vhd" in Library work.
+Architecture rtl of Entity tx_port is up to date.
+Compiling vhdl file "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/rx_port_1824.vhd" in Library work.
+Architecture rtl of Entity rx_port_1824 is up to date.
+Compiling vhdl file "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/fast_1824.vhd" in Library work.
+Architecture rtl of Entity fast_1824 is up to date.
+Compiling vhdl file "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/rabbit_slave.vhd" in Library work.
+Architecture behavioral of Entity rabbit_slave_port is up to date.
+Compiling vhdl file "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/sharc_state.vhd" in Library work.
+Architecture rtl of Entity sharc_state is up to date.
+Compiling vhdl file "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/asic_port.vhd" in Library work.
+Architecture rtl of Entity asic_port is up to date.
+Compiling vhdl file "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/asic4.vhd" in Library work.
+Architecture rtl of Entity asic4 is up to date.
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+Analyzing Entity <asic4> (Architecture <rtl>).
+WARNING:Xst:819 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/asic4.vhd" line 512: The following signals are missing in the process sensitivity list:
+   DestFreq.
+WARNING:Xst:753 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/asic4.vhd" line 574: Unconnected output port 'CLK0_OUT' of component 'ClockDoubler'.
+WARNING:Xst:753 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/asic4.vhd" line 574: Unconnected output port 'LOCKED_OUT' of component 'ClockDoubler'.
+WARNING:Xst:753 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/asic4.vhd" line 606: Unconnected output port 'douta' of component 'DUAL_RAM'.
+WARNING:Xst:766 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/asic4.vhd" line 606: Generating a Black Box for component <DUAL_RAM>.
+WARNING:Xst:766 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/asic4.vhd" line 648: Generating a Black Box for component <DAC_BRAM>.
+WARNING:Xst:753 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/asic4.vhd" line 750: Unconnected output port 'douta' of component 'DUAL_RAM'.
+WARNING:Xst:766 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/asic4.vhd" line 750: Generating a Black Box for component <DUAL_RAM>.
+WARNING:Xst:819 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/asic4.vhd" line 766: The following signals are missing in the process sensitivity list:
+   FastRAMdata<17>, FastRAMdata<16>, FastRAMdata<15>, FastRAMdata<14>, FastRAMdata<13>, FastRAMdata<12>, FastRAMdata<11>, FastRAMdata<10>, FastRAMdata<9>, FastRAMdata<8>, FastRAMdata<7>, FastRAMdata<6>, FastRAMdata<5>, FastRAMdata<4>, FastRAMdata<3>, FastRAMdata<2>, FastRAMdata<1>, FastRAMdata<0>, ASIC_ReadFast, DestRAMdata, ASIC_ReadSlow.
+WARNING:Xst:819 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/asic4.vhd" line 815: The following signals are missing in the process sensitivity list:
+   Clk_2osc.
+WARNING:Xst:819 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/asic4.vhd" line 811: The following signals are missing in the process sensitivity list:
+   PrstDelayReg<7>, PrstDelayReg<6>, PrstDelayReg<5>, PrstDelayReg<4>, PrstDelayReg<3>, PrstDelayReg<2>, PrstDelayReg<1>, PrstDelayReg<0>, PrstWidthReg.
+WARNING:Xst:819 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/asic4.vhd" line 844: The following signals are missing in the process sensitivity list:
+   Clk_2osc.
+WARNING:Xst:819 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/asic4.vhd" line 840: The following signals are missing in the process sensitivity list:
+   PshDelayReg, PshWidthReg.
+WARNING:Xst:819 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/asic4.vhd" line 873: The following signals are missing in the process sensitivity list:
+   Clk_2osc.
+WARNING:Xst:819 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/asic4.vhd" line 869: The following signals are missing in the process sensitivity list:
+   PclDelayReg, PclWidthReg.
+WARNING:Xst:753 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/asic4.vhd" line 976: Unconnected output port 'TxD' of component 'ASIC_PORT'.
+Entity <asic4> analyzed. Unit <asic4> generated.
+
+Analyzing Entity <ClockDoubler> (Architecture <behavioral>).
+WARNING:Xst:766 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/clockdoubler.vhd" line 97: Generating a Black Box for component <BUFG>.
+WARNING:Xst:766 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/clockdoubler.vhd" line 101: Generating a Black Box for component <BUFG>.
+WARNING:Xst:753 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/clockdoubler.vhd" line 105: Unconnected output port 'CLK90' of component 'DCM_ADV'.
+WARNING:Xst:753 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/clockdoubler.vhd" line 105: Unconnected output port 'CLK180' of component 'DCM_ADV'.
+WARNING:Xst:753 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/clockdoubler.vhd" line 105: Unconnected output port 'CLK270' of component 'DCM_ADV'.
+WARNING:Xst:753 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/clockdoubler.vhd" line 105: Unconnected output port 'CLKDV' of component 'DCM_ADV'.
+WARNING:Xst:753 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/clockdoubler.vhd" line 105: Unconnected output port 'CLK2X180' of component 'DCM_ADV'.
+WARNING:Xst:753 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/clockdoubler.vhd" line 105: Unconnected output port 'CLKFX' of component 'DCM_ADV'.
+WARNING:Xst:753 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/clockdoubler.vhd" line 105: Unconnected output port 'CLKFX180' of component 'DCM_ADV'.
+WARNING:Xst:753 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/clockdoubler.vhd" line 105: Unconnected output port 'DRDY' of component 'DCM_ADV'.
+WARNING:Xst:753 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/clockdoubler.vhd" line 105: Unconnected output port 'DO' of component 'DCM_ADV'.
+WARNING:Xst:753 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/clockdoubler.vhd" line 105: Unconnected output port 'PSDONE' of component 'DCM_ADV'.
+WARNING:Xst:766 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/clockdoubler.vhd" line 105: Generating a Black Box for component <DCM_ADV>.
+Entity <ClockDoubler> analyzed. Unit <ClockDoubler> generated.
+
+Analyzing Entity <TX_PORT> (Architecture <rtl>).
+Entity <TX_PORT> analyzed. Unit <TX_PORT> generated.
+
+Analyzing Entity <RX_PORT_1824> (Architecture <rtl>).
+WARNING:Xst:819 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/rx_port_1824.vhd" line 101: The following signals are missing in the process sensitivity list:
+   SClkLo.
+Entity <RX_PORT_1824> analyzed. Unit <RX_PORT_1824> generated.
+
+Analyzing Entity <FAST_1824> (Architecture <rtl>).
+WARNING:Xst:766 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/fast_1824.vhd" line 374: Generating a Black Box for component <fast_dest_ram>.
+WARNING:Xst:819 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/fast_1824.vhd" line 388: The following signals are missing in the process sensitivity list:
+   RxFrameCount<3>, RxFrameCount<2>, RxFrameCount<1>, RxFrameCount<0>, RxRegOut<15>, RxRegOut<13>, RxRegOut<11>, RxRegOut<9>, RxRegOut<7>, RxRegOut<5>, RxRegOut<3>, RxRegOut<1>, SDATA_RX, DecClock, RxRegOut.
+Entity <FAST_1824> analyzed. Unit <FAST_1824> generated.
+
+Analyzing Entity <rabbit_slave_port> (Architecture <behavioral>).
+Entity <rabbit_slave_port> analyzed. Unit <rabbit_slave_port> generated.
+
+Analyzing Entity <SHARC_STATE> (Architecture <rtl>).
+WARNING:Xst:819 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/sharc_state.vhd" line 214: The following signals are missing in the process sensitivity list:
+   DEST_RAM_BUSY.
+INFO:Xst:1304 - Contents of register <STATUS_WR_REG> in unit <SHARC_STATE> never changes during circuit operation. The register is replaced by logic.
+Entity <SHARC_STATE> analyzed. Unit <SHARC_STATE> generated.
+
+Analyzing Entity <ASIC_PORT> (Architecture <rtl>).
+WARNING:Xst:819 - "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/asic_port.vhd" line 59: The following signals are missing in the process sensitivity list:
+   SClkLo, TxFrameCount<15>, TxFrameCount<14>, TxFrameCount<13>, TxFrameCount<12>, TxFrameCount<11>, TxFrameCount<10>, TxFrameCount<9>, TxFrameCount<8>, TxFrameCount<7>, TxFrameCount<6>, TxFrameCount<5>, TxFrameCount<4>, TxFrameCount<3>, TxFrameCount<2>, TxFrameCount<1>, TxFrameCount<0>.
+Entity <ASIC_PORT> analyzed. Unit <ASIC_PORT> generated.
+
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <ASIC_PORT>.
+    Related source file is "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/asic_port.vhd".
+WARNING:Xst:646 - Signal <TXDone> is assigned but never used.
+    Found finite state machine <FSM_0> for signal <currState>.
+    -----------------------------------------------------------------------
+    | States             | 10                                             |
+    | Transitions        | 18                                             |
+    | Inputs             | 5                                              |
+    | Outputs            | 5                                              |
+    | Clock              | CLK (rising_edge)                              |
+    | Reset              | RESET (positive)                               |
+    | Reset type         | asynchronous                                   |
+    | Reset State        | idle                                           |
+    | Power Up State     | idle                                           |
+    | Encoding           | automatic                                      |
+    | Implementation     | LUT                                            |
+    -----------------------------------------------------------------------
+    Found 1-bit register for signal <TxD>.
+    Found 16-bit subtractor for signal <$n0023> created at line 157.
+    Found 1-bit register for signal <SClk0>.
+    Found 1-bit register for signal <SClkHi>.
+    Found 1-bit register for signal <SClkLo>.
+    Found 16-bit register for signal <TxFrameCount>.
+    Found 5-bit down counter for signal <TxShiftCount>.
+    Found 1-bit register for signal <TxShiftCountEn>.
+    Found 1-bit register for signal <TxShiftCountLd>.
+    Found 18-bit register for signal <TxShiftReg>.
+    Summary:
+	inferred   1 Finite State Machine(s).
+	inferred   1 Counter(s).
+	inferred  40 D-type flip-flop(s).
+	inferred   1 Adder/Subtractor(s).
+Unit <ASIC_PORT> synthesized.
+
+
+Synthesizing Unit <SHARC_STATE>.
+    Related source file is "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/sharc_state.vhd".
+WARNING:Xst:647 - Input <CMD_ACK> is never used.
+WARNING:Xst:647 - Input <STATECLK> is never used.
+WARNING:Xst:647 - Input <STATUS_RD_REG<7>> is never used.
+WARNING:Xst:647 - Input <STATUS_RD_REG<5>> is never used.
+WARNING:Xst:647 - Input <STATUS_RD_REG<3:2>> is never used.
+WARNING:Xst:647 - Input <STATUS_RD_REG<0>> is never used.
+WARNING:Xst:646 - Signal <transferCount<15:8>> is assigned but never used.
+WARNING:Xst:646 - Signal <SlaveIrq> is assigned but never used.
+WARNING:Xst:1780 - Signal <clkdiv_reg> is never used or assigned.
+    Found finite state machine <FSM_1> for signal <currState>.
+    -----------------------------------------------------------------------
+    | States             | 49                                             |
+    | Transitions        | 84                                             |
+    | Inputs             | 19                                             |
+    | Outputs            | 49                                             |
+    | Clock              | CLK (rising_edge)                              |
+    | Clock enable       | STATECLK_HI (positive)                         |
+    | Reset              | RESET (positive)                               |
+    | Reset type         | asynchronous                                   |
+    | Reset State        | idle                                           |
+    | Power Up State     | init                                           |
+    | Encoding           | automatic                                      |
+    | Implementation     | LUT                                            |
+    -----------------------------------------------------------------------
+    Found 1-bit register for signal <DESTFLGCLR>.
+    Found 1-bit register for signal <TXSRC_SHFT_CD>.
+    Found 16-bit register for signal <RX_COUNT>.
+    Found 2-bit register for signal <ADDRESS>.
+    Found 1-bit register for signal <DAC_RAM_WRIT>.
+    Found 1-bit register for signal <SRCE_RAM_WRIT>.
+    Found 1-bit register for signal <DEST_RAM_READ>.
+    Found 16-bit register for signal <DEST_RAM_ADDR>.
+    Found 1-bit register for signal <TXDAC_SHFT_CD>.
+    Found 8-bit register for signal <COMMAND_RESP>.
+    Found 1-bit register for signal <RD_CMD>.
+    Found 24-bit register for signal <WRIT_RAM_DATA>.
+    Found 16-bit register for signal <WRIT_RAM_ADDR>.
+    Found 8-bit register for signal <STATEVAL>.
+    Found 1-bit register for signal <WR_CMD>.
+    Found 1-bit register for signal <CONNECTED>.
+    Found 1-bit register for signal <REG_RAM_WRIT>.
+    Found 8-bit register for signal <DATA_OUT_REG>.
+    Found 1-bit register for signal <DEST_RAM_LOCK>.
+    Found 16-bit 4-to-1 multiplexer for signal <$n0069>.
+    Found 1-bit 4-to-1 multiplexer for signal <$n0083>.
+    Found 16-bit subtractor for signal <$n0103> created at line 916.
+    Found 16-bit adder for signal <$n0105> created at line 726.
+    Found 16-bit adder for signal <$n0106> created at line 844.
+    Found 16-bit register for signal <DacCount>.
+    Found 24-bit register for signal <destination>.
+    Found 1-bit register for signal <doOneRead>.
+    Found 1-bit register for signal <doOneWrite>.
+    Found 16-bit down counter for signal <downCount>.
+    Found 16-bit register for signal <downCountData>.
+    Found 1-bit register for signal <downCountEnable>.
+    Found 1-bit register for signal <downCountLoad>.
+    Found 16-bit register for signal <RegCount>.
+    Found 16-bit register for signal <RxCount>.
+    Found 24-bit register for signal <source>.
+    Found 2-bit register for signal <sourceFlag>.
+    Found 16-bit register for signal <SrcCount>.
+    Found 1-bit register for signal <stateclk_1>.
+    Found 1-bit register for signal <stateclk_2>.
+    Found 1-bit register for signal <stateclk_3>.
+    Found 1-bit register for signal <stateclk_4>.
+    Found 16-bit register for signal <transferCount>.
+    Found 16-bit register for signal <TxCount>.
+    Found 1-bit register for signal <TxDacLoop>.
+    Found 1-bit register for signal <TxSrcLoop>.
+    Found 1-bit register for signal <WriteFlag>.
+    Summary:
+	inferred   1 Finite State Machine(s).
+	inferred   1 Counter(s).
+	inferred 218 D-type flip-flop(s).
+	inferred   3 Adder/Subtractor(s).
+	inferred  17 Multiplexer(s).
+Unit <SHARC_STATE> synthesized.
+
+
+Synthesizing Unit <rabbit_slave_port>.
+    Related source file is "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/rabbit_slave.vhd".
+    Found finite state machine <FSM_2> for signal <currState>.
+    -----------------------------------------------------------------------
+    | States             | 10                                             |
+    | Transitions        | 14                                             |
+    | Inputs             | 3                                              |
+    | Outputs            | 10                                             |
+    | Clock              | CLK (rising_edge)                              |
+    | Reset              | RESET (positive)                               |
+    | Reset type         | asynchronous                                   |
+    | Reset State        | idle                                           |
+    | Power Up State     | idle                                           |
+    | Encoding           | automatic                                      |
+    | Implementation     | LUT                                            |
+    -----------------------------------------------------------------------
+    Found 1-bit register for signal <SLAVE_RD>.
+    Found 8-bit register for signal <SPD1R>.
+    Found 8-bit register for signal <DATA_OUT>.
+    Found 1-bit register for signal <CMD_ACK>.
+    Found 1-bit register for signal <SLAVE_WR>.
+    Found 8-bit register for signal <SPSR_RD>.
+    Found 1-bit register for signal <SLAVE_CS>.
+    Found 8-bit register for signal <SPD0R_RD>.
+    Found 8-bit 4-to-1 multiplexer for signal <$n0018> created at line 256.
+    Found 4-bit down counter for signal <downCount>.
+    Found 4-bit register for signal <downCountData>.
+    Found 1-bit register for signal <downCountEnable>.
+    Found 1-bit register for signal <downCountLoad>.
+    Summary:
+	inferred   1 Finite State Machine(s).
+	inferred   1 Counter(s).
+	inferred  42 D-type flip-flop(s).
+	inferred   8 Multiplexer(s).
+Unit <rabbit_slave_port> synthesized.
+
+
+Synthesizing Unit <FAST_1824>.
+    Related source file is "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/fast_1824.vhd".
+WARNING:Xst:1305 - Output <DATA_OUT<23:18>> is never assigned. Tied to value 000000.
+WARNING:Xst:647 - Input <ADDR_IN<15:9>> is never used.
+WARNING:Xst:646 - Signal <StateVal> is assigned but never used.
+WARNING:Xst:646 - Signal <DecClkGate> is assigned but never used.
+    Found finite state machine <FSM_3> for signal <currState>.
+    -----------------------------------------------------------------------
+    | States             | 12                                             |
+    | Transitions        | 15                                             |
+    | Inputs             | 3                                              |
+    | Outputs            | 10                                             |
+    | Clock              | SCLK (rising_edge)                             |
+    | Reset              | RESET (positive)                               |
+    | Reset type         | asynchronous                                   |
+    | Reset State        | idle                                           |
+    | Power Up State     | idle                                           |
+    | Encoding           | automatic                                      |
+    | Implementation     | LUT                                            |
+    -----------------------------------------------------------------------
+    Found 1-bit register for signal <FRAME_RX>.
+    Found 1-bit register for signal <ROW_SYNC>.
+    Found 1-bit 4-to-1 multiplexer for signal <$n0040>.
+    Found 16-bit subtractor for signal <$n0043> created at line 263.
+    Found 6-bit comparator greater for signal <$n0056> created at line 317.
+    Found 6-bit comparator greater for signal <$n0057> created at line 338.
+    Found 6-bit comparator greater for signal <$n0059> created at line 389.
+    Found 6-bit comparator greater for signal <$n0060> created at line 389.
+    Found 1-bit register for signal <ExtraClks>.
+    Found 9-bit up counter for signal <RxAddrReg>.
+    Found 1-bit register for signal <RxClkGate>.
+    Found 1-bit register for signal <RxDesBusy>.
+    Found 16-bit register for signal <RxFrameCount>.
+    Found 18-bit 4-to-1 multiplexer for signal <RxRegIn>.
+    Found 5-bit down counter for signal <RxShiftCount>.
+    Found 1-bit register for signal <RxShiftCountEn>.
+    Found 1-bit register for signal <RxShiftCountLd>.
+    Summary:
+	inferred   1 Finite State Machine(s).
+	inferred   2 Counter(s).
+	inferred  23 D-type flip-flop(s).
+	inferred   1 Adder/Subtractor(s).
+	inferred   4 Comparator(s).
+	inferred  19 Multiplexer(s).
+Unit <FAST_1824> synthesized.
+
+
+Synthesizing Unit <RX_PORT_1824>.
+    Related source file is "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/rx_port_1824.vhd".
+WARNING:Xst:1780 - Signal <RxClkEnable> is never used or assigned.
+WARNING:Xst:646 - Signal <SClkLo2> is assigned but never used.
+WARNING:Xst:646 - Signal <StateVal> is assigned but never used.
+    Found finite state machine <FSM_4> for signal <currState>.
+    -----------------------------------------------------------------------
+    | States             | 12                                             |
+    | Transitions        | 22                                             |
+    | Inputs             | 5                                              |
+    | Outputs            | 13                                             |
+    | Clock              | CLK (rising_edge)                              |
+    | Reset              | RESET (positive)                               |
+    | Reset type         | asynchronous                                   |
+    | Reset State        | idle                                           |
+    | Power Up State     | idle                                           |
+    | Encoding           | automatic                                      |
+    | Implementation     | LUT                                            |
+    -----------------------------------------------------------------------
+    Found 24-bit register for signal <DATA_OUT>.
+    Found 1-bit register for signal <RX_CLK>.
+    Found 1-bit register for signal <RX_BUSY>.
+    Found 1-bit register for signal <FRAME_RX>.
+    Found 1-bit register for signal <WE_OUT>.
+    Found 16-bit register for signal <ADDR_OUT>.
+    Found 1-bit register for signal <ROW_SYNC>.
+    Found 1-bit 4-to-1 multiplexer for signal <$n0038>.
+    Found 1-bit 4-to-1 multiplexer for signal <$n0045>.
+    Found 16-bit adder for signal <$n0048> created at line 239.
+    Found 16-bit subtractor for signal <$n0049> created at line 238.
+    Found 6-bit comparator less for signal <$n0058> created at line 347.
+    Found 6-bit comparator lessequal for signal <$n0059> created at line 315.
+    Found 6-bit comparator lessequal for signal <$n0060> created at line 331.
+    Found 16-bit comparator greater for signal <$n0064> created at line 336.
+    Found 1-bit register for signal <ExtraClks>.
+    Found 16-bit register for signal <RxAddrReg>.
+    Found 16-bit register for signal <RxFrameCount>.
+    Found 5-bit down counter for signal <RxShiftCount>.
+    Found 1-bit register for signal <RxShiftCountEn>.
+    Found 1-bit register for signal <RxShiftCountLd>.
+    Found 24-bit register for signal <RxShiftReg>.
+    Found 1-bit register for signal <SClk0>.
+    Found 1-bit register for signal <SClkHi>.
+    Found 1-bit register for signal <SClkLo>.
+    Summary:
+	inferred   1 Finite State Machine(s).
+	inferred   1 Counter(s).
+	inferred 107 D-type flip-flop(s).
+	inferred   2 Adder/Subtractor(s).
+	inferred   4 Comparator(s).
+	inferred   2 Multiplexer(s).
+Unit <RX_PORT_1824> synthesized.
+
+
+Synthesizing Unit <TX_PORT>.
+    Related source file is "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/tx_port.vhd".
+    Found finite state machine <FSM_5> for signal <currState>.
+    -----------------------------------------------------------------------
+    | States             | 7                                              |
+    | Transitions        | 12                                             |
+    | Inputs             | 4                                              |
+    | Outputs            | 7                                              |
+    | Clock              | CLK (rising_edge)                              |
+    | Reset              | RESET (positive)                               |
+    | Reset type         | asynchronous                                   |
+    | Reset State        | idle                                           |
+    | Power Up State     | idle                                           |
+    | Encoding           | automatic                                      |
+    | Implementation     | LUT                                            |
+    -----------------------------------------------------------------------
+    Found 1-bit register for signal <RD_OUT>.
+    Found 1-bit register for signal <TX_BUSY>.
+    Found 1-bit register for signal <SDATA_TX>.
+    Found 1-bit register for signal <FRAME_TX>.
+    Found 1-bit register for signal <TX_CLK>.
+    Found 16-bit register for signal <ADDR_OUT>.
+    Found 16-bit subtractor for signal <$n0032> created at line 166.
+    Found 16-bit adder for signal <$n0033> created at line 167.
+    Found 24-bit register for signal <MyDataReg>.
+    Found 1-bit register for signal <TxClkEnable>.
+    Found 16-bit register for signal <TxCount>.
+    Found 16-bit register for signal <TxFrameCount>.
+    Found 5-bit down counter for signal <TxShiftCount>.
+    Found 1-bit register for signal <TxShiftCountEn>.
+    Found 1-bit register for signal <TxShiftCountLd>.
+    Found 24-bit register for signal <TxShiftReg>.
+    Summary:
+	inferred   1 Finite State Machine(s).
+	inferred   1 Counter(s).
+	inferred 104 D-type flip-flop(s).
+	inferred   2 Adder/Subtractor(s).
+Unit <TX_PORT> synthesized.
+
+
+Synthesizing Unit <ClockDoubler>.
+    Related source file is "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/clockdoubler.vhd".
+Unit <ClockDoubler> synthesized.
+
+
+Synthesizing Unit <asic4>.
+    Related source file is "D:/Devel/MEMEC_FX12LC/StandAloneAsic4/asic4.vhd".
+WARNING:Xst:647 - Input <BUTTON2> is never used.
+WARNING:Xst:646 - Signal <StateValue<7:4>> is assigned but never used.
+WARNING:Xst:1780 - Signal <SdataIn> is never used or assigned.
+WARNING:Xst:646 - Signal <RxAddrReg<15:11>> is assigned but never used.
+WARNING:Xst:646 - Signal <testport> is assigned but never used.
+WARNING:Xst:646 - Signal <DestRAMlock> is assigned but never used.
+WARNING:Xst:1780 - Signal <SdataOut> is never used or assigned.
+WARNING:Xst:1780 - Signal <AsicDestReg1> is never used or assigned.
+WARNING:Xst:1780 - Signal <AsicDestReg2> is never used or assigned.
+WARNING:Xst:646 - Signal <isConnected> is assigned but never used.
+WARNING:Xst:646 - Signal <TxSrcAdrReg<15:11>> is assigned but never used.
+WARNING:Xst:646 - Signal <FastDebug> is assigned but never used.
+WARNING:Xst:646 - Signal <WritRAMaddr<15:11>> is assigned but never used.
+WARNING:Xst:1780 - Signal <FrameRX> is never used or assigned.
+WARNING:Xst:646 - Signal <FastRAMdata<23:18>> is assigned but never used.
+WARNING:Xst:646 - Signal <TxDacAdrReg<15:4>> is assigned but never used.
+WARNING:Xst:1780 - Signal <DacLdbDel> is never used or assigned.
+WARNING:Xst:646 - Signal <PrstDelayReg<15:8>> is assigned but never used.
+WARNING:Xst:646 - Signal <TxCount> is assigned but never used.
+WARNING:Xst:2110 - Clock of register <DestClk> seems to be also used in the data or control logic of that element.
+    Found 1-bit register for signal <TxD4>.
+    Found 8-bit tristate buffer for signal <DataBus>.
+    Found 1-bit 4-to-1 multiplexer for signal <$n0070>.
+    Found 1-bit 4-to-1 multiplexer for signal <$n0083>.
+    Found 1-bit 4-to-1 multiplexer for signal <$n0089>.
+    Found 3-bit comparator less for signal <$n0106> created at line 999.
+    Found 1-bit register for signal <ASIC_Mrstb>.
+    Found 1-bit register for signal <ASIC_Pcl>.
+    Found 1-bit register for signal <ASIC_Prst>.
+    Found 1-bit register for signal <ASIC_Psh>.
+    Found 16-bit up counter for signal <AsicCountReg>.
+    Found 18-bit register for signal <AsicDestReg3>.
+    Found 18-bit register for signal <AsicDestReg4>.
+    Found 2-bit up counter for signal <AsicSwallow>.
+    Found 1-bit register for signal <DacClk>.
+    Found 1-bit register for signal <DacClk_hi>.
+    Found 8-bit down counter for signal <dacClk_reg>.
+    Found 8-bit register for signal <DacFreq>.
+    Found 3-bit up counter for signal <DacLdbReg>.
+    Found 1-bit register for signal <DacLdbSig>.
+    Found 8-bit tristate buffer for signal <DataIn>.
+    Found 1-bit register for signal <DestAvailable>.
+    Found 1-bit register for signal <DestClk>.
+    Found 1-bit register for signal <DestClk_hi>.
+    Found 8-bit down counter for signal <DestClk_reg>.
+    Found 1-bit register for signal <DestFastBit>.
+    Found 1-bit register for signal <DestFreeze>.
+    Found 8-bit register for signal <DestFreq>.
+    Found 1-bit register for signal <DestIntegrate>.
+    Found 8-bit register for signal <DestRate>.
+    Found 26-bit down counter for signal <DestRateReg>.
+    Found 16-bit register for signal <DestRowAddr>.
+    Found 1-bit register for signal <DestStart>.
+    Found 1-bit register for signal <DestStart_1>.
+    Found 1-bit register for signal <DestStartCmd>.
+    Found 16-bit register for signal <PclDelayReg>.
+    Found 16-bit down counter for signal <PclDreg>.
+    Found 8-bit register for signal <PclWidthReg>.
+    Found 8-bit down counter for signal <PclWreg>.
+    Found 8-bit down counter for signal <PresetDreg>.
+    Found 8-bit down counter for signal <PresetWreg>.
+    Found 8-bit register for signal <PrstDelayReg<7:0>>.
+    Found 8-bit register for signal <PrstWidthReg>.
+    Found 16-bit register for signal <PshDelayReg>.
+    Found 16-bit down counter for signal <PshDreg>.
+    Found 8-bit register for signal <PshWidthReg>.
+    Found 8-bit down counter for signal <PshWreg>.
+    Found 1-bit register for signal <sourceClk>.
+    Found 1-bit register for signal <sourceClk_hi>.
+    Found 1-bit register for signal <SourceStart>.
+    Found 8-bit down counter for signal <srcClk_reg>.
+    Found 8-bit register for signal <SrcFreq>.
+    Found 1-bit register for signal <stateclk>.
+    Found 1-bit register for signal <stateclk_hi>.
+    Found 5-bit up counter for signal <stateclk_reg>.
+    Found 1-bit register for signal <TxDacShftCd>.
+    Found 1-bit register for signal <TxSrcShftCd>.
+    Summary:
+	inferred  14 Counter(s).
+	inferred 115 D-type flip-flop(s).
+	inferred   1 Comparator(s).
+	inferred   3 Multiplexer(s).
+	inferred  16 Tristate(s).
+Unit <asic4> synthesized.
+
+WARNING:Xst:524 - All outputs of the instance <ASIC> of the block <ASIC_PORT> are unconnected in block <asic4>.
+   This instance will be removed from the design along with all underlying logic
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Advanced RAM inference ...
+MAC inference ...
+Advanced multiplier inference ...
+Advanced Registered AddSub inference ...
+DSP optimizations ...
+Analyzing FSM <FSM_5> for best encoding.
+Optimizing FSM <FSM_5> on signal <currState[1:7]> with speed1 encoding.
+------------------------------
+ State            | Encoding
+------------------------------
+ idle             | 1000000
+ wait_shift       | 0100000
+ load_shift       | 0010000
+ en_count         | 0001000
+ count_shift      | 0000100
+ shift_data_ready | 0000010
+ shift_done       | 0000001
+------------------------------
+Analyzing FSM <FSM_4> for best encoding.
+Optimizing FSM <FSM_4> on signal <currState[1:12]> with speed1 encoding.
+----------------------------------
+ State            | Encoding
+----------------------------------
+ idle             | 100000000000
+ wait_pulse       | 010000000000
+ pulse_1          | 001000000000
+ pulse_2          | 000100000000
+ wait_high        | 000010000000
+ wait_low         | 000001000000
+ load_count       | 000000100000
+ en_count         | 000000010000
+ count_shift      | 000000001000
+ shift_data_ready | 000000000100
+ last_shift       | 000000000010
+ shift_done       | 000000000001
+----------------------------------
+Analyzing FSM <FSM_3> for best encoding.
+Optimizing FSM <FSM_3> on signal <currState[1:4]> with sequential encoding.
+------------------------------
+ State            | Encoding
+------------------------------
+ idle             | 0000
+ wait_pulse       | 0001
+ pulse_1          | 0010
+ nopulse_1        | 0011
+ pulse_2          | 0100
+ nopulse_2        | 0101
+ load_count       | 0110
+ en_count         | 0111
+ count_shift      | 1000
+ shift_data_ready | 1001
+ last_shift       | 1010
+ shift_done       | 1011
+------------------------------
+Analyzing FSM <FSM_2> for best encoding.
+Optimizing FSM <FSM_2> on signal <currState[1:4]> with sequential encoding.
+------------------------
+ State      | Encoding
+------------------------
+ idle       | 0000
+ preread    | 0001
+ startread  | 0011
+ rdpulse    | 0100
+ readdata   | 0101
+ postread   | 0110
+ prewrite   | 0010
+ startwrite | 0111
+ wrpulse    | 1000
+ postwrite  | 1001
+------------------------
+Analyzing FSM <FSM_1> for best encoding.
+Optimizing FSM <FSM_1> on signal <currState[1:49]> with one-hot encoding.
+-------------------------------------------------------------------
+ State        | Encoding
+-------------------------------------------------------------------
+ init         | 0000000000000000000000000000000000000000000000001
+ idle         | 0000000000000000000000000000000000000000000000010
+ get_cmd      | 0000000000000000000000000000000000000000000000100
+ clear_int    | 0000000000000000000000000000000000000000000001000
+ reg2_rdy     | 0000000000000000000000000000000000000000000010000
+ ack_cmd      | 0000000000000000000000000000000000000000000100000
+ ack_wait     | 0000000000000000000000000000000000000000001000000
+ parse_cmd    | 0000000000000000000000000000000000000000010000000
+ loadreg      | 0000000000000000000000000000100000000000000000000
+ loadreg1     | 0000000000000000000001000000000000000000000000000
+ connect      | 0000000000000000000000000000000000000000100000000
+ deconnect    | 0000000000000000000000000000000000000001000000000
+ unknown_cmd  | 0000000000000000000000000001000000000000000000000
+ new_dest     | 0000000000000000000000000000000000000010000000000
+ new_dest1    | 0000000000000000000000000010000000000000000000000
+ resp_dest    | 0000000000000000000000000100000000000000000000000
+ rddest       | 0000000000000000000000000000000000000100000000000
+ rddest1      | 0000000000000000000010000000000000000000000000000
+ trans_lo     | 0000000000000000000000010000000000000000000000000
+ trans1       | 0000000000000000000100000000000000000000000000000
+ trans_hi     | 0000000000000000001000000000000000000000000000000
+ dest_rdy     | 0000000000000000010000000000000000000000000000000
+ wrdata_1_rdy | 0000000000000001000000000000000000000000000000000
+ wrdata_1     | 0000000000000010000000000000000000000000000000000
+ wrdata_2_rdy | 0000000000001000000000000000000000000000000000000
+ wrdata_2     | 0000000000010000000000000000000000000000000000000
+ wrdata_3_rdy | 0000000000100000000000000000000000000000000000000
+ wrdata_3     | 0000000001000000000000000000000000000000000000000
+ wrdata_done  | 0000000000000100000000000000000000000000000000000
+ wrdac        | 0000000000000000000000000000000000010000000000000
+ wrdac1       | 0000000000000000000000100000000000000000000000000
+ wrsrce       | 0000000000000000000000000000000000001000000000000
+ wrsrce1      | 0000000000000000000000001000000000000000000000000
+ rddata_1_rdy | 0000000000000000100000000000000000000000000000000
+ rddata_1     | 0000000010000000000000000000000000000000000000000
+ rddata_2_rdy | 0000001000000000000000000000000000000000000000000
+ rddata_2     | 0000010000000000000000000000000000000000000000000
+ rddata_3_rdy | 0000100000000000000000000000000000000000000000000
+ rddata_3     | 0001000000000000000000000000000000000000000000000
+ rddata_4     | 0010000000000000000000000000000000000000000000000
+ rddata_done  | 0000000100000000000000000000000000000000000000000
+ wrasrc       | 0000000000000000000000000000000000100000000000000
+ shiftout     | 0100000000000000000000000000000000000000000000000
+ strtsrclup   | 0000000000000000000000000000000001000000000000000
+ wradac       | 0000000000000000000000000000000010000000000000000
+ shiftdac     | 1000000000000000000000000000000000000000000000000
+ strtdaclup   | 0000000000000000000000000000000100000000000000000
+ stpsrclup    | 0000000000000000000000000000001000000000000000000
+ stpdaclup    | 0000000000000000000000000000010000000000000000000
+-------------------------------------------------------------------
+Analyzing FSM <FSM_0> for best encoding.
+Optimizing FSM <FSM_0> on signal <currState[1:10]> with speed1 encoding.
+--------------------------------
+ State            | Encoding
+--------------------------------
+ idle             | 1000000000
+ wait_shift_0h    | 0100000000
+ wait_shift_0l    | 0010000000
+ wait_shift_1h    | 0001000000
+ wait_shift_1l    | 0000100000
+ load_shift       | 0000010000
+ en_count         | 0000001000
+ count_shift      | 0000000100
+ shift_data_ready | 0000000010
+ shift_done       | 0000000001
+--------------------------------
+Dynamic shift register inference ...
+
+=========================================================================
+HDL Synthesis Report
+
+Macro Statistics
+# FSMs                             : 6
+# Adders/Subtractors               : 10
+ 16-bit adder                      : 5
+ 16-bit subtractor                 : 5
+# Counters                         : 21
+ 16-bit down counter               : 3
+ 16-bit up counter                 : 1
+ 2-bit up counter                  : 1
+ 26-bit down counter               : 1
+ 3-bit up counter                  : 1
+ 4-bit down counter                : 1
+ 5-bit down counter                : 4
+ 5-bit up counter                  : 1
+ 8-bit down counter                : 7
+ 9-bit up counter                  : 1
+# Registers                        : 296
+ 1-bit register                    : 249
+ 16-bit register                   : 20
+ 18-bit register                   : 2
+ 2-bit register                    : 2
+ 24-bit register                   : 8
+ 4-bit register                    : 1
+ 8-bit register                    : 14
+# Comparators                      : 9
+ 16-bit comparator greater         : 1
+ 3-bit comparator less             : 1
+ 6-bit comparator greater          : 4
+ 6-bit comparator less             : 1
+ 6-bit comparator lessequal        : 2
+# Multiplexers                     : 10
+ 1-bit 4-to-1 multiplexer          : 7
+ 16-bit 4-to-1 multiplexer         : 1
+ 18-bit 4-to-1 multiplexer         : 1
+ 8-bit 4-to-1 multiplexer          : 1
+# Tristates                        : 2
+ 8-bit tristate buffer             : 2
+
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+Executing edif2ngd -noa "DUAL_RAM.edn" "DUAL_RAM.ngo"
+Release 7.1.02i - edif2ngd H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+INFO:NgdBuild - Release 7.1.02i edif2ngd H.40
+INFO:NgdBuild - Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+Writing module to "DUAL_RAM.ngo"...
+Reading module "DAC_BRAM.ngo" ( "DAC_BRAM.ngo" unchanged since last run )...
+Executing edif2ngd -noa "fast_dest_ram.edn" "fast_dest_ram.ngo"
+Release 7.1.02i - edif2ngd H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+INFO:NgdBuild - Release 7.1.02i edif2ngd H.40
+INFO:NgdBuild - Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+Writing module to "fast_dest_ram.ngo"...
+Loading core <DUAL_RAM> for timing and area information for instance <SRCRAM>.
+Loading core <DAC_BRAM> for timing and area information for instance <DACRAM>.
+Loading core <DUAL_RAM> for timing and area information for instance <DSTRAM>.
+Loading core <fast_dest_ram> for timing and area information for instance <U0>.
+WARNING:Xst:1710 - FF/Latch  <COMMAND_RESP_3> (without init value) has a constant value of 0 in block <SHARC_STATE>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <COMMAND_RESP_4> (without init value) has a constant value of 0 in block <SHARC_STATE>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <COMMAND_RESP_5> (without init value) has a constant value of 0 in block <SHARC_STATE>.
+WARNING:Xst:1291 - FF/Latch <transferCount_15> is unconnected in block <SHARC_STATE>.
+WARNING:Xst:1291 - FF/Latch <transferCount_8> is unconnected in block <SHARC_STATE>.
+WARNING:Xst:1291 - FF/Latch <transferCount_9> is unconnected in block <SHARC_STATE>.
+WARNING:Xst:1291 - FF/Latch <transferCount_10> is unconnected in block <SHARC_STATE>.
+WARNING:Xst:1291 - FF/Latch <transferCount_11> is unconnected in block <SHARC_STATE>.
+WARNING:Xst:1291 - FF/Latch <transferCount_12> is unconnected in block <SHARC_STATE>.
+WARNING:Xst:1291 - FF/Latch <transferCount_13> is unconnected in block <SHARC_STATE>.
+WARNING:Xst:1291 - FF/Latch <transferCount_14> is unconnected in block <SHARC_STATE>.
+WARNING:Xst:1710 - FF/Latch  <downCountData_3> (without init value) has a constant value of 0 in block <rabbit_slave_port>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <downCountData_2> (without init value) has a constant value of 0 in block <rabbit_slave_port>.
+WARNING:Xst:1710 - FF/Latch  <TxShiftReg_0> (without init value) has a constant value of 0 in block <ASIC_PORT>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <TxShiftReg_1> (without init value) has a constant value of 0 in block <ASIC_PORT>.
+WARNING:Xst:1291 - FF/Latch <ADDR_OUT_15> is unconnected in block <SRC>.
+WARNING:Xst:1291 - FF/Latch <ADDR_OUT_11> is unconnected in block <SRC>.
+WARNING:Xst:1291 - FF/Latch <ADDR_OUT_12> is unconnected in block <SRC>.
+WARNING:Xst:1291 - FF/Latch <ADDR_OUT_13> is unconnected in block <SRC>.
+WARNING:Xst:1291 - FF/Latch <ADDR_OUT_14> is unconnected in block <SRC>.
+WARNING:Xst:1291 - FF/Latch <ADDR_OUT_15> is unconnected in block <DAC>.
+WARNING:Xst:1291 - FF/Latch <ADDR_OUT_4> is unconnected in block <DAC>.
+WARNING:Xst:1291 - FF/Latch <ADDR_OUT_5> is unconnected in block <DAC>.
+WARNING:Xst:1291 - FF/Latch <ADDR_OUT_6> is unconnected in block <DAC>.
+WARNING:Xst:1291 - FF/Latch <ADDR_OUT_7> is unconnected in block <DAC>.
+WARNING:Xst:1291 - FF/Latch <ADDR_OUT_8> is unconnected in block <DAC>.
+WARNING:Xst:1291 - FF/Latch <ADDR_OUT_9> is unconnected in block <DAC>.
+WARNING:Xst:1291 - FF/Latch <ADDR_OUT_10> is unconnected in block <DAC>.
+WARNING:Xst:1291 - FF/Latch <ADDR_OUT_11> is unconnected in block <DAC>.
+WARNING:Xst:1291 - FF/Latch <ADDR_OUT_12> is unconnected in block <DAC>.
+WARNING:Xst:1291 - FF/Latch <ADDR_OUT_13> is unconnected in block <DAC>.
+WARNING:Xst:1291 - FF/Latch <ADDR_OUT_14> is unconnected in block <DAC>.
+WARNING:Xst:1291 - FF/Latch <ADDR_OUT_15> is unconnected in block <DEST>.
+WARNING:Xst:1291 - FF/Latch <ADDR_OUT_11> is unconnected in block <DEST>.
+WARNING:Xst:1291 - FF/Latch <ADDR_OUT_12> is unconnected in block <DEST>.
+WARNING:Xst:1291 - FF/Latch <ADDR_OUT_13> is unconnected in block <DEST>.
+WARNING:Xst:1291 - FF/Latch <ADDR_OUT_14> is unconnected in block <DEST>.
+WARNING:Xst:1291 - FF/Latch <CMD_ACK> is unconnected in block <RABBIT>.
+WARNING:Xst:1291 - FF/Latch <SPSR_RD_7> is unconnected in block <RABBIT>.
+WARNING:Xst:1291 - FF/Latch <SPSR_RD_0> is unconnected in block <RABBIT>.
+WARNING:Xst:1291 - FF/Latch <SPSR_RD_2> is unconnected in block <RABBIT>.
+WARNING:Xst:1291 - FF/Latch <SPSR_RD_3> is unconnected in block <RABBIT>.
+WARNING:Xst:1291 - FF/Latch <SPSR_RD_5> is unconnected in block <RABBIT>.
+WARNING:Xst:1291 - FF/Latch <DEST_RAM_ADDR_15> is unconnected in block <STATE>.
+WARNING:Xst:1291 - FF/Latch <WRIT_RAM_ADDR_15> is unconnected in block <STATE>.
+WARNING:Xst:1291 - FF/Latch <STATEVAL_7> is unconnected in block <STATE>.
+WARNING:Xst:1291 - FF/Latch <CONNECTED> is unconnected in block <STATE>.
+WARNING:Xst:1291 - FF/Latch <DEST_RAM_LOCK> is unconnected in block <STATE>.
+WARNING:Xst:1291 - FF/Latch <WRIT_RAM_ADDR_11> is unconnected in block <STATE>.
+WARNING:Xst:1291 - FF/Latch <WRIT_RAM_ADDR_12> is unconnected in block <STATE>.
+WARNING:Xst:1291 - FF/Latch <WRIT_RAM_ADDR_13> is unconnected in block <STATE>.
+WARNING:Xst:1291 - FF/Latch <WRIT_RAM_ADDR_14> is unconnected in block <STATE>.
+WARNING:Xst:1291 - FF/Latch <DEST_RAM_ADDR_11> is unconnected in block <STATE>.
+WARNING:Xst:1291 - FF/Latch <DEST_RAM_ADDR_12> is unconnected in block <STATE>.
+WARNING:Xst:1291 - FF/Latch <DEST_RAM_ADDR_13> is unconnected in block <STATE>.
+WARNING:Xst:1291 - FF/Latch <DEST_RAM_ADDR_14> is unconnected in block <STATE>.
+WARNING:Xst:1291 - FF/Latch <STATEVAL_4> is unconnected in block <STATE>.
+WARNING:Xst:1291 - FF/Latch <STATEVAL_5> is unconnected in block <STATE>.
+WARNING:Xst:1291 - FF/Latch <STATEVAL_6> is unconnected in block <STATE>.
+WARNING:Xst:1291 - FF/Latch <stateclk> is unconnected in block <asic4>.
+WARNING:Xst:2042 - Unit asic4: 8 internal tristates are replaced by logic (pull-up yes): DataIn<0>, DataIn<1>, DataIn<2>, DataIn<3>, DataIn<4>, DataIn<5>, DataIn<6>, DataIn<7>.
+
+Optimizing unit <asic4> ...
+
+Optimizing unit <rabbit_slave_port> ...
+
+Optimizing unit <FAST_1824> ...
+
+Optimizing unit <RX_PORT_1824> ...
+
+Optimizing unit <TX_PORT> ...
+
+Optimizing unit <SHARC_STATE> ...
+
+Optimizing unit <ASIC_PORT> ...
+Loading device for application Rf_Device from file '4vfx12.nph' in environment C:/Xilinx7.
+
+Mapping all equations...
+WARNING:Xst:1291 - FF/Latch <stateclk> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <RABBIT_CMD_ACK> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <RABBIT_SPSR_RD_7> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <RABBIT_SPSR_RD_0> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <RABBIT_SPSR_RD_2> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <RABBIT_SPSR_RD_3> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <RABBIT_SPSR_RD_5> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DEST_RxAddrReg_11> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DEST_RxAddrReg_12> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DEST_RxAddrReg_14> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DEST_RxAddrReg_15> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DEST_ADDR_OUT_15> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DEST_ADDR_OUT_11> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DEST_ADDR_OUT_12> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DEST_ADDR_OUT_13> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DEST_ADDR_OUT_14> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DEST_RxAddrReg_13> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DAC_ADDR_OUT_15> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DAC_TxCount_15> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DAC_TxCount_4> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DAC_TxCount_5> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DAC_TxCount_6> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DAC_TxCount_7> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DAC_TxCount_8> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DAC_TxCount_9> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DAC_TxCount_10> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DAC_TxCount_11> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DAC_TxCount_12> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DAC_TxCount_13> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DAC_TxCount_14> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DAC_ADDR_OUT_4> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DAC_ADDR_OUT_5> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DAC_ADDR_OUT_6> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DAC_ADDR_OUT_7> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DAC_ADDR_OUT_8> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DAC_ADDR_OUT_9> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DAC_ADDR_OUT_10> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DAC_ADDR_OUT_11> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DAC_ADDR_OUT_12> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DAC_ADDR_OUT_13> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <DAC_ADDR_OUT_14> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <SRC_ADDR_OUT_15> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <SRC_TxCount_15> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <SRC_TxCount_11> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <SRC_TxCount_12> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <SRC_TxCount_13> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <SRC_TxCount_14> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <SRC_ADDR_OUT_11> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <SRC_ADDR_OUT_12> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <SRC_ADDR_OUT_13> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <SRC_ADDR_OUT_14> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_RegCount_13> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_DEST_RAM_ADDR_15> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_WRIT_RAM_ADDR_15> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_STATEVAL_7> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_CONNECTED> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_DEST_RAM_LOCK> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_WRIT_RAM_ADDR_11> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_WRIT_RAM_ADDR_12> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_WRIT_RAM_ADDR_13> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_WRIT_RAM_ADDR_14> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_DEST_RAM_ADDR_11> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_DEST_RAM_ADDR_12> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_DEST_RAM_ADDR_13> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_DEST_RAM_ADDR_14> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_STATEVAL_4> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_STATEVAL_5> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_STATEVAL_6> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_RegCount_15> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_RegCount_14> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_RegCount_0> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_RegCount_1> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_RegCount_2> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_RegCount_3> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_RegCount_4> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_RegCount_5> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_RegCount_6> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_RegCount_7> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_RegCount_8> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_RegCount_9> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_RegCount_10> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_RegCount_11> is unconnected in block <asic4>.
+WARNING:Xst:1291 - FF/Latch <STATE_RegCount_12> is unconnected in block <asic4>.
+Building and optimizing final netlist ...
+Found area constraint ratio of 100 (+ 5) on block asic4, actual ratio is 16.
+FlipFlop ASIC_Mrstb has been replicated 1 time(s)
+FlipFlop DestFastBit has been replicated 1 time(s)
+
+=========================================================================
+*                            Final Report                               *
+=========================================================================
+Final Results
+RTL Top Level Output File Name     : asic4.ngr
+Top Level Output File Name         : asic4
+Output Format                      : NGC
+Optimization Goal                  : Speed
+Keep Hierarchy                     : NO
+
+Design Statistics
+# IOs                              : 59
+
+Macro Statistics :
+# Registers                        : 312
+#      1-bit register              : 261
+#      16-bit register             : 16
+#      18-bit register             : 2
+#      2-bit register              : 2
+#      24-bit register             : 8
+#      3-bit register              : 15
+#      4-bit register              : 1
+#      8-bit register              : 7
+# Counters                         : 6
+#      16-bit down counter         : 1
+#      16-bit up counter           : 1
+#      26-bit down counter         : 1
+#      8-bit down counter          : 3
+# Multiplexers                     : 10
+#      1-bit 4-to-1 multiplexer    : 7
+#      16-bit 4-to-1 multiplexer   : 1
+#      18-bit 4-to-1 multiplexer   : 1
+#      8-bit 4-to-1 multiplexer    : 1
+# Tristates                        : 2
+#      8-bit tristate buffer       : 2
+# Adders/Subtractors               : 10
+#      16-bit adder                : 5
+#      16-bit subtractor           : 5
+# Comparators                      : 9
+#      16-bit comparator greater   : 1
+#      3-bit comparator less       : 1
+#      6-bit comparator greater    : 4
+#      6-bit comparator less       : 1
+#      6-bit comparator lessequal  : 2
+
+Cell Usage :
+# BELS                             : 2192
+#      GND                         : 5
+#      INV                         : 157
+#      LUT1                        : 89
+#      LUT1_L                      : 6
+#      LUT2                        : 262
+#      LUT2_L                      : 9
+#      LUT3                        : 313
+#      LUT3_D                      : 2
+#      LUT3_L                      : 110
+#      LUT4                        : 482
+#      LUT4_D                      : 16
+#      LUT4_L                      : 108
+#      MUXCY                       : 292
+#      MUXF5                       : 52
+#      VCC                         : 2
+#      XORCY                       : 287
+# FlipFlops/Latches                : 1012
+#      FD                          : 4
+#      FDC                         : 107
+#      FDCE                        : 342
+#      FDCP                        : 38
+#      FDCPE                       : 59
+#      FDE                         : 351
+#      FDP                         : 6
+#      FDPE                        : 72
+#      FDR                         : 4
+#      FDRE                        : 3
+#      FDRSE                       : 26
+# RAMS                             : 8
+#      RAMB16                      : 8
+# Clock Buffers                    : 5
+#      BUFG                        : 3
+#      BUFGP                       : 2
+# IO Buffers                       : 55
+#      IBUF                        : 3
+#      IOBUF                       : 8
+#      OBUF                        : 44
+# DCMs                             : 1
+#      DCM_ADV                     : 1
+=========================================================================
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 4vfx12ff668-10 
+
+ Number of Slices:                     847  out of   5472    15%  
+ Number of Slice Flip Flops:          1012  out of  10944     9%  
+ Number of 4 input LUTs:              1397  out of  10944    12%  
+ Number of bonded IOBs:                 59  out of    320    18%  
+ Number of FIFO16/RAMB16s:               8  out of     36    22%  
+    Number used as RAMB16s:              8
+ Number of GCLKs:                        5  out of     32    15%  
+ Number of DCM_ADVs:                     1  out of      4    25%  
+
+
+=========================================================================
+TIMING REPORT
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+-------------------------------------+-------------------------+-------+
+Clock Signal                         | Clock buffer(FF name)   | Load  |
+-------------------------------------+-------------------------+-------+
+Clk_osc                              | BUFGP                   | 842   |
+TXC4                                 | BUFGP                   | 55    |
+Clk_osc                              | DBLCK_DCM_ADV_INST:CLK2X| 82    |
+DestClk:Q                            | BUFG                    | 41    |
+DEST1_FAST_PORT<6>(DEST1_RAMClock1:O)| NONE(*)(DEST1_U0/BU5)   | 1     |
+-------------------------------------+-------------------------+-------+
+(*) This 1 clock signal(s) are generated by combinatorial logic,
+and XST is not able to identify which are the primary clock signals.
+Please use the CLOCK_SIGNAL constraint to specify the clock signal(s) generated by combinatorial logic.
+INFO:Xst:2169 - HDL ADVISOR - Some clock signals were not automatically buffered by XST with BUFG/BUFR resources. Please use the buffer_type constraint in order to insert these buffers to the clock signals to help prevent skew problems.
+
+Timing Summary:
+---------------
+Speed Grade: -10
+
+   Minimum period: 8.827ns (Maximum Frequency: 113.284MHz)
+   Minimum input arrival time before clock: 7.564ns
+   Maximum output required time after clock: 5.700ns
+   Maximum combinational path delay: No path found
+
+Timing Detail:
+--------------
+All values displayed in nanoseconds (ns)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'Clk_osc'
+  Clock period: 8.827ns (frequency: 113.284MHz)
+  Total number of paths / destination ports: 24309 / 1735
+-------------------------------------------------------------------------
+Delay:               4.414ns (Levels of Logic = 4)
+  Source:            PshDreg_8 (FF)
+  Destination:       PshWreg_7 (FF)
+  Source Clock:      Clk_osc rising 2.0X
+  Destination Clock: Clk_osc rising 2.0X
+
+  Data Path: PshDreg_8 to PshWreg_7
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDCP:C->Q             3   0.360   0.781  PshDreg_8 (PshDreg_8)
+     LUT4:I0->O            2   0.195   0.730  _n014649 (CHOICE892)
+     LUT4:I1->O            3   0.195   0.563  _n014676 (_n0146)
+     LUT4:I3->O            7   0.195   0.600  _n03091 (_n0309)
+     MUXF5:S->O            1   0.527   0.000  PshWreg_511 (N2683)
+     FDCP:D                    0.268          PshWreg_5
+    ----------------------------------------
+    Total                      4.414ns (1.740ns logic, 2.674ns route)
+                                       (39.4% logic, 60.6% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'TXC4'
+  Clock period: 5.532ns (frequency: 180.783MHz)
+  Total number of paths / destination ports: 3471 / 110
+-------------------------------------------------------------------------
+Delay:               5.532ns (Levels of Logic = 19)
+  Source:            AsicCountReg_4 (FF)
+  Destination:       AsicCountReg_15 (FF)
+  Source Clock:      TXC4 rising
+  Destination Clock: TXC4 rising
+
+  Data Path: AsicCountReg_4 to AsicCountReg_15
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDCPE:C->Q            2   0.360   0.783  AsicCountReg_4 (AsicCountReg_4)
+     LUT4:I0->O            1   0.195   0.765  _n010923 (CHOICE718)
+     LUT4:I0->O           36   0.195   1.422  _n010974 (_n0109)
+     LUT3:I0->O            1   0.195   0.000  AsicCountReg_inst_lut3_01 (AsicCountReg_inst_lut3_0)
+     MUXCY:S->O            1   0.366   0.000  AsicCountReg_inst_cy_1 (AsicCountReg_inst_cy_1)
+     MUXCY:CI->O           1   0.044   0.000  AsicCountReg_inst_cy_2 (AsicCountReg_inst_cy_2)
+     MUXCY:CI->O           1   0.044   0.000  AsicCountReg_inst_cy_3 (AsicCountReg_inst_cy_3)
+     MUXCY:CI->O           1   0.044   0.000  AsicCountReg_inst_cy_4 (AsicCountReg_inst_cy_4)
+     MUXCY:CI->O           1   0.044   0.000  AsicCountReg_inst_cy_5 (AsicCountReg_inst_cy_5)
+     MUXCY:CI->O           1   0.044   0.000  AsicCountReg_inst_cy_6 (AsicCountReg_inst_cy_6)
+     MUXCY:CI->O           1   0.044   0.000  AsicCountReg_inst_cy_7 (AsicCountReg_inst_cy_7)
+     MUXCY:CI->O           1   0.044   0.000  AsicCountReg_inst_cy_8 (AsicCountReg_inst_cy_8)
+     MUXCY:CI->O           1   0.044   0.000  AsicCountReg_inst_cy_9 (AsicCountReg_inst_cy_9)
+     MUXCY:CI->O           1   0.044   0.000  AsicCountReg_inst_cy_10 (AsicCountReg_inst_cy_10)
+     MUXCY:CI->O           1   0.044   0.000  AsicCountReg_inst_cy_11 (AsicCountReg_inst_cy_11)
+     MUXCY:CI->O           1   0.044   0.000  AsicCountReg_inst_cy_12 (AsicCountReg_inst_cy_12)
+     MUXCY:CI->O           1   0.044   0.000  AsicCountReg_inst_cy_13 (AsicCountReg_inst_cy_13)
+     MUXCY:CI->O           1   0.044   0.000  AsicCountReg_inst_cy_14 (AsicCountReg_inst_cy_14)
+     MUXCY:CI->O           0   0.044   0.000  AsicCountReg_inst_cy_15 (AsicCountReg_inst_cy_15)
+     XORCY:CI->O           1   0.360   0.000  AsicCountReg_inst_sum_15 (AsicCountReg_inst_sum_15)
+     FDCPE:D                   0.268          AsicCountReg_15
+    ----------------------------------------
+    Total                      5.532ns (2.562ns logic, 2.970ns route)
+                                       (46.3% logic, 53.7% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'DestClk:Q'
+  Clock period: 6.537ns (frequency: 152.986MHz)
+  Total number of paths / destination ports: 2032 / 58
+-------------------------------------------------------------------------
+Delay:               6.537ns (Levels of Logic = 6)
+  Source:            DEST1_RxFrameCount_14 (FF)
+  Destination:       DEST1_RxFrameCount_3 (FF)
+  Source Clock:      DestClk:Q rising
+  Destination Clock: DestClk:Q rising
+
+  Data Path: DEST1_RxFrameCount_14 to DEST1_RxFrameCount_3
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDE:C->Q              3   0.360   0.781  DEST1_RxFrameCount_14 (DEST1_RxFrameCount_14)
+     LUT4:I0->O            1   0.195   0.712  DEST1__n002131 (CHOICE750)
+     LUT4:I1->O            3   0.195   0.550  DEST1__n002158 (DEST1__n0021)
+     MUXF5:S->O            3   0.527   0.781  DEST1_currState_FFd2-In (DEST1_currState_FFd2-In)
+     LUT4_D:I0->O         33   0.195   1.253  DEST1_currState_Out11 (DEST1__n0023)
+     LUT4_L:I2->LO         1   0.195   0.331  DEST1__n0034<0>_SW0 (N476)
+     LUT3_L:I0->LO         1   0.195   0.000  DEST1__n0034<0> (DEST1__n0034<0>)
+     FDE:D                     0.268          DEST1_RxFrameCount_0
+    ----------------------------------------
+    Total                      6.537ns (2.130ns logic, 4.407ns route)
+                                       (32.6% logic, 67.4% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'DEST1_RAMClock1:O'
+  Clock period: 3.255ns (frequency: 307.220MHz)
+  Total number of paths / destination ports: 35 / 18
+-------------------------------------------------------------------------
+Delay:               3.255ns (Levels of Logic = 2)
+  Source:            DEST1_U0/BU5 (RAM)
+  Destination:       DEST1_U0/BU5 (RAM)
+  Source Clock:      DEST1_RAMClock1:O rising
+  Destination Clock: DEST1_RAMClock1:O rising
+
+  Data Path: DEST1_U0/BU5 to DEST1_U0/BU5
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     RAMB16:CLKA->DOA15    2   2.100   0.730  BU5 (douta<15>)
+     end scope: 'DEST1_U0'
+     LUT4:I1->O            0   0.195   0.000  DEST1_RxRegIn<15>1 (DEST1_RxRegIn<15>)
+     begin scope: 'DEST1_U0'
+     RAMB16:DIA15              0.230          BU5
+    ----------------------------------------
+    Total                      3.255ns (2.525ns logic, 0.730ns route)
+                                       (77.6% logic, 22.4% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'Clk_osc'
+  Total number of paths / destination ports: 420 / 420
+-------------------------------------------------------------------------
+Offset:              7.564ns (Levels of Logic = 2)
+  Source:            BUTTON1 (PAD)
+  Destination:       DestRateReg_23 (FF)
+  Destination Clock: Clk_osc rising
+
+  Data Path: BUTTON1 to DestRateReg_23
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     IBUF:I->O           392   0.965   2.738  BUTTON1_IBUF (BUTTON1_IBUF)
+     INV:I->O            293   0.426   2.308  Reset1_INV_0 (Reset)
+     FDRSE:R                   1.127          DestRateReg_1
+    ----------------------------------------
+    Total                      7.564ns (2.518ns logic, 5.046ns route)
+                                       (33.3% logic, 66.7% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'DestClk:Q'
+  Total number of paths / destination ports: 18 / 17
+-------------------------------------------------------------------------
+Offset:              5.853ns (Levels of Logic = 3)
+  Source:            BUTTON1 (PAD)
+  Destination:       DEST1_ROW_SYNC (FF)
+  Destination Clock: DestClk:Q rising
+
+  Data Path: BUTTON1 to DEST1_ROW_SYNC
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     IBUF:I->O           392   0.965   2.813  BUTTON1_IBUF (BUTTON1_IBUF)
+     LUT3:I2->O            1   0.195   0.547  DEST1__n0039_SW0 (N1155)
+     LUT4:I3->O            1   0.195   0.534  DEST1__n0039 (DEST1__n0039)
+     FDE:CE                    0.605          DEST1_ROW_SYNC
+    ----------------------------------------
+    Total                      5.853ns (1.960ns logic, 3.893ns route)
+                                       (33.5% logic, 66.5% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'DEST1_RAMClock1:O'
+  Total number of paths / destination ports: 1 / 1
+-------------------------------------------------------------------------
+Offset:              1.937ns (Levels of Logic = 3)
+  Source:            RxD4 (PAD)
+  Destination:       DEST1_U0/BU5 (RAM)
+  Destination Clock: DEST1_RAMClock1:O rising
+
+  Data Path: RxD4 to DEST1_U0/BU5
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     IBUF:I->O             1   0.965   0.547  RxD4_IBUF (RxD4_IBUF)
+     LUT4:I3->O            0   0.195   0.000  DEST1_FAST_PORT<4>1 (DEST1_FAST_PORT<4>)
+     begin scope: 'DEST1_U0'
+     RAMB16:DIA0               0.230          BU5
+    ----------------------------------------
+    Total                      1.937ns (1.390ns logic, 0.547ns route)
+                                       (71.8% logic, 28.2% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'Clk_osc'
+  Total number of paths / destination ports: 60 / 44
+-------------------------------------------------------------------------
+Offset:              5.700ns (Levels of Logic = 2)
+  Source:            ASIC_Mrstb (FF)
+  Destination:       IO2B (PAD)
+  Source Clock:      Clk_osc rising 2.0X
+
+  Data Path: ASIC_Mrstb to IO2B
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDCE:C->Q            55   0.360   1.273  ASIC_Mrstb (ASIC_Mrstb)
+     INV:I->O              2   0.426   0.552  IO4B1_INV_0 (IO4B_OBUF)
+     OBUF:I->O                 3.089          IO2B_OBUF (IO2B)
+    ----------------------------------------
+    Total                      5.700ns (3.875ns logic, 1.825ns route)
+                                       (68.0% logic, 32.0% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'DestClk:Q'
+  Total number of paths / destination ports: 4 / 4
+-------------------------------------------------------------------------
+Offset:              4.942ns (Levels of Logic = 2)
+  Source:            DEST1_RxClkGate (FF)
+  Destination:       RxC4 (PAD)
+  Source Clock:      DestClk:Q rising
+
+  Data Path: DEST1_RxClkGate to RxC4
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDCE:C->Q             1   0.360   0.765  DEST1_RxClkGate (DEST1_RxClkGate)
+     LUT2:I0->O            1   0.195   0.534  DEST1_RecClock1 (RxC4_OBUF)
+     OBUF:I->O                 3.089          RxC4_OBUF (RxC4)
+    ----------------------------------------
+    Total                      4.942ns (3.644ns logic, 1.298ns route)
+                                       (73.7% logic, 26.3% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'TXC4'
+  Total number of paths / destination ports: 1 / 1
+-------------------------------------------------------------------------
+Offset:              3.983ns (Levels of Logic = 1)
+  Source:            TxD4 (FF)
+  Destination:       TxD4 (PAD)
+  Source Clock:      TXC4 rising
+
+  Data Path: TxD4 to TxD4
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDCE:C->Q             1   0.360   0.534  TxD4 (TxD4_OBUF)
+     OBUF:I->O                 3.089          TxD4_OBUF (TxD4)
+    ----------------------------------------
+    Total                      3.983ns (3.449ns logic, 0.534ns route)
+                                       (86.6% logic, 13.4% route)
+
+=========================================================================
+CPU : 61.52 / 62.76 s | Elapsed : 62.00 / 62.00 s
+ 
+--> 
+
+Total memory usage is 199496 kilobytes
+
+Number of errors   :    0 (   0 filtered)
+Number of warnings :  219 (   0 filtered)
+Number of infos    :    2 (   0 filtered)
+

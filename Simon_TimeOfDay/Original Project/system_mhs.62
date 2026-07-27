@@ -1,0 +1,142 @@
+
+
+# Parameters
+ PARAMETER VERSION = 2.1.0
+
+
+# Global Ports
+ PORT sys_clk = sys_clk, DIR = IN, SIGIS = CLK
+ PORT sys_rst = sys_rst, DIR = IN
+ PORT gpio_in = gpio_in, DIR = IN, VEC = [0:31]
+ PORT gpio_out = gpio_out, DIR = OUT, VEC = [0:31]
+
+
+# Sub Components
+BEGIN ppc405
+ PARAMETER INSTANCE = ppc405_1
+ PARAMETER HW_VER = 1.00.a
+ BUS_INTERFACE DSOCM = Bus_DSOCM_IF
+ BUS_INTERFACE ISOCM = Bus_ISOCM_IF
+ PORT C405RSTSYSRESETREQ = system_reset_req
+ PORT DBGC405DEBUGHALT = DBGC405DEBUGHALT
+ PORT JTGC405TCK = JTGC405TCK
+ PORT JTGC405TDI = JTGC405TDI
+ PORT JTGC405TMS = JTGC405TMS
+ PORT JTGC405TRSTNEG = JTGC405TRSTNEG
+ PORT RSTC405RESETCHIP = rstc405resetsys
+ PORT RSTC405RESETCORE = rstc405resetsys
+ PORT RSTC405RESETSYS = rstc405resetsys
+ PORT cpmc405clock = sys_clk
+ PORT cpmc405coreclkinactive = net_gnd
+ PORT cpmc405cpuclken = net_vcc
+ PORT cpmc405jtagclken = net_vcc
+ PORT cpmc405timerclken = net_vcc
+ PORT cpmc405timertick = net_vcc
+ PORT dbgc405extbusholdack = net_gnd
+ PORT dbgc405unconddebugevent = net_gnd
+ PORT dcrc405ack = net_gnd
+ PORT dcrc405dbusin = net_gnd
+ PORT dsarcvalue = 0xFE
+ PORT dscntlvalue = 0x81
+ PORT eicc405critinputirq = net_gnd
+ PORT eicc405extinputirq = net_gnd
+ PORT isarcvalue = net_vcc
+ PORT iscntlvalue = 0x81
+ PORT jtgc405bndscantdo = net_gnd
+ PORT mcbcpuclken = net_vcc
+ PORT mcbjtagen = net_vcc
+ PORT mcbtimeren = net_vcc
+ PORT tiec405deterministicmult = net_gnd
+ PORT tiec405disoperandfwd = net_vcc
+ PORT tiec405mmuen = net_gnd
+ PORT tiedsocmdcraddr = 0x07
+ PORT tieisocmdcraddr = 0x06
+ PORT trcc405tracedisable = net_gnd
+ PORT trcc405triggereventin = net_gnd
+ PORT C405JTGTDOEN = C405JTGTDOEN
+ PORT C405JTGTDO = C405JTGTDO
+END
+
+BEGIN dsbram_if_cntlr
+ PARAMETER INSTANCE = dsbram_if_cntlr_1
+ PARAMETER HW_VER = 1.00.a
+ PARAMETER C_DSCNTLVALUE = 0x81
+ PARAMETER C_TIEDSOCMDCRADDR = 0x07
+ PARAMETER C_BASEADDR = 0xFE000000
+ PARAMETER C_HIGHADDR = 0xFE001FFF
+ BUS_INTERFACE PORTA = Bus_DSOCM
+ BUS_INTERFACE DSOCM = Bus_DSOCM_IF
+ PORT DSBRAMCLK = sys_clk
+END
+
+BEGIN isbram_if_cntlr
+ PARAMETER INSTANCE = isbram_if_cntlr_1
+ PARAMETER HW_VER = 1.00.a
+ PARAMETER C_ISCNTLVALUE = 0x81
+ PARAMETER C_TIEISOCMDCRADDR = 0x06
+ PARAMETER C_BASEADDR = 0xFFFFE000
+ PARAMETER C_HIGHADDR = 0xFFFFFFFF
+ BUS_INTERFACE DCR_WRITE_PORT = Bus_ISOCM_WR
+ BUS_INTERFACE INSTRN_READ_PORT = Bus_ISOCM_RD
+ BUS_INTERFACE ISOCM = Bus_ISOCM_IF
+ PORT ISBRAMCLK = sys_clk
+END
+
+BEGIN bram_block
+ PARAMETER INSTANCE = ISOCM_bram
+ PARAMETER HW_VER = 1.00.a
+ BUS_INTERFACE PORTA = Bus_ISOCM_RD
+ BUS_INTERFACE PORTB = Bus_ISOCM_WR
+END
+
+BEGIN proc_sys_reset
+ PARAMETER INSTANCE = proc_sys_reset_1
+ PARAMETER HW_VER = 1.00.a
+ PARAMETER C_AUX_RESET_HIGH = 1
+ PARAMETER C_AUX_RST_WIDTH = 1
+ PARAMETER C_EXT_RESET_HIGH = 1
+ PARAMETER C_EXT_RST_WIDTH = 1
+ PARAMETER C_NUM_BUS_RST = 1
+ PARAMETER C_NUM_PERP_RST = 1
+ PORT Aux_Reset_In = net_gnd
+ PORT Chip_Reset_Req = net_gnd
+ PORT Core_Reset_Req = net_gnd
+ PORT Dcm_locked = net_vcc
+ PORT Ext_Reset_In = sys_rst
+ PORT Rstc405resetsys = rstc405resetsys
+ PORT Slowest_sync_clk = sys_clk
+ PORT System_Reset_Req = system_reset_req
+END
+
+BEGIN bram_block
+ PARAMETER INSTANCE = DSOCM_bram
+ PARAMETER HW_VER = 1.00.a
+ BUS_INTERFACE PORTA = Bus_DSOCM
+ BUS_INTERFACE PORTB = Bus_BRAM_GPIO
+END
+
+BEGIN uc_gpio_ref
+ PARAMETER INSTANCE = uc_gpio
+ PARAMETER HW_VER = 1.00.a
+ BUS_INTERFACE BRAM_PORT = Bus_BRAM_GPIO
+ PORT UC_Clk = sys_clk
+ PORT UC_GPIO_Din_A = gpio_in
+ PORT UC_GPIO_Dout_A = gpio_out
+ PORT UC_Rst = sys_rst
+END
+
+BEGIN jtagppc_cntlr
+ PARAMETER INSTANCE = jtagppc_cntlr_0
+ PARAMETER HW_VER = 1.00.a
+ PORT C405JTGTDO = C405JTGTDO
+ PORT C405JTGTDOEN = C405JTGTDOEN
+ PORT DBGC405DEBUGHALT = DBGC405DEBUGHALT
+ PORT HALTNEG = net_vcc
+ PORT JTGC405TCK = JTGC405TCK
+ PORT JTGC405TDI = JTGC405TDI
+ PORT JTGC405TMS = JTGC405TMS
+ PORT JTGC405TRSTNEG = JTGC405TRSTNEG
+ PORT RSTC405RESETSYS = rstc405resetsys
+ PORT TRSTNEG = net_vcc
+END
+

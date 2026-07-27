@@ -1,0 +1,184 @@
+# -------------------------------------------------------------
+#   Copyright(C) 2004 by Memec, LLC. All rights reserved.    --
+#                                                            --
+#   This copyright notice must be retained as part           --
+#   of this text at all times.                               --
+# -------------------------------------------------------------
+
+ATTRIBUTE VENDOR = Memec Design
+ATTRIBUTE SPEC_URL = www.memec.com/xilinxkits
+ATTRIBUTE CONTACT_INFO_URL = www.memec.com/referencedesigncenter
+
+
+ATTRIBUTE NAME = Spartan-II300E Development Board
+
+ATTRIBUTE REVISION = 1
+
+ATTRIBUTE DESC = Memec Design Spartan-II300E Development Board Rev 1
+
+ATTRIBUTE LONG_DESC =  'The Spartan-IIE development board utilizes Xilinx Spartan-IIE XC2S300E-6FG456C device. The board includes two clock sources, an RS232, two 7-segment LED, a user LED, 2 user push buttons, a reset button, and 8 bit DIP switches.'
+
+
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_CLOCK_V1
+   ATTRIBUTE
+INSTANCE =clk_can1
+   PARAMETER CLK_FREQ =24000000, IO_IS=clk_freq, RANGE=(24000000)   # 24 Mhz
+
+   PORT CLK.CAN1 = CONN_CLK.CAN1 , IO_IS=ext_clk
+END
+
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_CLOCK_V1
+   ATTRIBUTE INSTANCE =clk_can2
+   PARAMETER CLK_FREQ =100000000, IO_IS=clk_freq, RANGE=(100000000)   # 100 Mhz
+
+   PORT CLK.CAN2 = CONN_CLK.CAN2 , IO_IS=ext_clk
+END
+
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_RESET_V1
+   ATTRIBUTE INSTANCE =rst_0
+   PARAMETER RST_POLARITY =0, IO_IS=polarity, VALUE_NOTE=Active LOW
+
+   PORT FPGA.RESETn =  CONN_FPGA.RESETn, IO_IS=ext_rst
+END
+
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_UART_V1
+   ATTRIBUTE INSTANCE=RS232
+   PORT RXD = CONN_RXD, IO_IS=serial_in
+   PORT TXD = CONN_TXD, IO_IS=serial_out, INITIALVAL = GND
+END       
+
+          
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_GPIO_V1
+   ATTRIBUTE INSTANCE = USER_LED
+   PARAMETER num_bits =1, IO_IS=num_bits
+   PARAMETER is_dual=0, IO_IS=is_dual
+   PARAMETER all_inputs =0, IO_IS=all_inputs   # All outputs
+   PARAMETER bidir_data=0, IO_IS=is_bidir     # Non-bidir data pins
+          
+   PORT LED1 = CONN_LED1, IO_IS = gpio_data_out[0], INITIALVAL = VCC
+END       
+
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_GPIO_V1
+   ATTRIBUTE INSTANCE = LED_7SegmentA
+   PARAMETER num_bits =7, IO_IS=num_bits
+   PARAMETER is_dual=0, IO_IS=is_dual
+   PARAMETER all_inputs =0, IO_IS=all_inputs   # All outputs
+   PARAMETER bidir_data=0, IO_IS=is_bidir     # Non-bidir data pins
+
+   PORT SEGA_LED1 = CONN_SEGA1, IO_IS = gpio_data_out[0], INITIALVAL = VCC
+   PORT SEGA_LED2 = CONN_SEGA2, IO_IS = gpio_data_out[1], INITIALVAL = VCC
+   PORT SEGA_LED3 = CONN_SEGA3, IO_IS = gpio_data_out[2], INITIALVAL = VCC
+   PORT SEGA_LED4 = CONN_SEGA4, IO_IS = gpio_data_out[3], INITIALVAL = VCC
+   PORT SEGA_LED5 = CONN_SEGA5, IO_IS = gpio_data_out[4], INITIALVAL = VCC
+   PORT SEGA_LED6 = CONN_SEGA6, IO_IS = gpio_data_out[5], INITIALVAL = VCC
+   PORT SEGA_LED7 = CONN_SEGA7, IO_IS = gpio_data_out[6], INITIALVAL = VCC
+END       
+       
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_GPIO_V1
+   ATTRIBUTE INSTANCE = LED_7SegmentB
+   PARAMETER num_bits =7, IO_IS=num_bits
+   PARAMETER is_dual=0, IO_IS=is_dual
+   PARAMETER all_inputs =0, IO_IS=all_inputs   # All outputs
+   PARAMETER bidir_data=0, IO_IS=is_bidir     # Non-bidir data pins
+
+   PORT SEGB_LED1 = CONN_SEGB1, IO_IS = gpio_data_out[0], INITIALVAL = VCC
+   PORT SEGB_LED2 = CONN_SEGB2, IO_IS = gpio_data_out[1], INITIALVAL = VCC
+   PORT SEGB_LED3 = CONN_SEGB3, IO_IS = gpio_data_out[2], INITIALVAL = VCC
+   PORT SEGB_LED4 = CONN_SEGB4, IO_IS = gpio_data_out[3], INITIALVAL = VCC
+   PORT SEGB_LED5 = CONN_SEGB5, IO_IS = gpio_data_out[4], INITIALVAL = VCC
+   PORT SEGB_LED6 = CONN_SEGB6, IO_IS = gpio_data_out[5], INITIALVAL = VCC
+   PORT SEGB_LED7 = CONN_SEGB7, IO_IS = gpio_data_out[6], INITIALVAL = VCC
+END       
+   
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_GPIO_V1
+   ATTRIBUTE INSTANCE = Push_Buttons_2Bit
+   PARAMETER num_bits =2, IO_IS=num_bits
+   PARAMETER is_dual=0, IO_IS=is_dual
+   PARAMETER all_inputs =1, IO_IS=all_inputs   # All inputs
+   PARAMETER bidir_data=0, IO_IS=is_bidir     # Non-bidir data pins
+   
+   PORT PUSH1 = CONN_PUSH1, IO_IS = gpio_data_in[0]
+   PORT PUSH2 = CONN_PUSH2, IO_IS = gpio_data_in[1]
+END       
+          
+BEGIN IO_INTERFACE
+  ATTRIBUTE IOTYPE = XIL_GPIO_V1
+   ATTRIBUTE INSTANCE = DIP_Switches_8Bit
+   PARAMETER num_bits =8, IO_IS=num_bits
+   PARAMETER is_dual=0, IO_IS=is_dual
+   PARAMETER all_inputs=1, IO_IS=all_inputs   # All inputs
+   PARAMETER bidir_data=0, IO_IS=is_bidir     # Non-bidir data pins
+   
+   PORT DIP8 = CONN_DIP8, IO_IS = gpio_data_in[0]
+   PORT DIP7 = CONN_DIP7, IO_IS = gpio_data_in[1]
+   PORT DIP6 = CONN_DIP6, IO_IS = gpio_data_in[2]
+   PORT DIP5 = CONN_DIP5, IO_IS = gpio_data_in[3]
+   PORT DIP4 = CONN_DIP4, IO_IS = gpio_data_in[4]
+   PORT DIP3 = CONN_DIP3, IO_IS = gpio_data_in[5]
+   PORT DIP2 = CONN_DIP2, IO_IS = gpio_data_in[6]
+   PORT DIP1 = CONN_DIP1, IO_IS = gpio_data_in[7]
+END       
+          
+BEGIN FPGA  
+  ATTRIBUTE INSTANCE = fpga_0
+  ATTRIBUTE FAMILY = spartan2e
+  ATTRIBUTE DEVICE =  XC2S300E
+  ATTRIBUTE PACKAGE =  FG456
+  ATTRIBUTE SPEED_GRADE =  -6
+  ATTRIBUTE JTAG_POSITION = 2
+          
+  ### CLOCK ###
+  PORT CLK_24 = CONN_CLK.CAN1 , UCF_NET_STRING=("LOC=C11")
+  PORT CLK_100 = CONN_CLK.CAN2 , UCF_NET_STRING=("LOC=AB12")
+          
+  ### RESET ###
+  PORT RESET = CONN_FPGA.RESETn, UCF_NET_STRING=("LOC=B6")
+
+   ### UART ###
+  PORT RXD = CONN_RXD, UCF_NET_STRING=("LOC=B7")
+  PORT TXD = CONN_TXD, UCF_NET_STRING=("LOC=A7")
+
+   ### LED ###
+   PORT LED1 = CONN_LED1, UCF_NET_STRING=("LOC=A9")
+
+   ### 7 SEGMENT LED ###
+   PORT DISPLAY_1A = CONN_SEGA1, UCF_NET_STRING=("LOC=D9")
+   PORT DISPLAY_1B = CONN_SEGA2, UCF_NET_STRING=("LOC=C9")
+   PORT DISPLAY_1C = CONN_SEGA3, UCF_NET_STRING=("LOC=F11")
+   PORT DISPLAY_1D = CONN_SEGA4, UCF_NET_STRING=("LOC=F9")
+   PORT DISPLAY_1E = CONN_SEGA5, UCF_NET_STRING=("LOC=F10")
+   PORT DISPLAY_1F = CONN_SEGA6, UCF_NET_STRING=("LOC=D10")
+   PORT DISPLAY_1G = CONN_SEGA7, UCF_NET_STRING=("LOC=C10")
+
+   PORT DISPLAY_1A = CONN_SEGB1, UCF_NET_STRING=("LOC=B9")
+   PORT DISPLAY_1B = CONN_SEGB2, UCF_NET_STRING=("LOC=A8")
+   PORT DISPLAY_1C = CONN_SEGB3, UCF_NET_STRING=("LOC=B8")
+   PORT DISPLAY_1D = CONN_SEGB4, UCF_NET_STRING=("LOC=E7")
+   PORT DISPLAY_1E = CONN_SEGB5, UCF_NET_STRING=("LOC=E8")
+   PORT DISPLAY_1F = CONN_SEGB6, UCF_NET_STRING=("LOC=E10")
+   PORT DISPLAY_1G = CONN_SEGB7, UCF_NET_STRING=("LOC=E9")
+  
+   ### PUSH_BUTTON ###
+   PORT PUSH1 = CONN_PUSH1, UCF_NET_STRING=("LOC=D8", "PULLUP")
+   PORT PUSH2 = CONN_PUSH2, UCF_NET_STRING=("LOC=A6", "PULLUP")
+   
+   ### DIP_Switches ###
+   PORT DIP8 = CONN_DIP8, UCF_NET_STRING=("LOC=D7", "PULLUP")
+   PORT DIP7 = CONN_DIP7, UCF_NET_STRING=("LOC=C6", "PULLUP")
+   PORT DIP6 = CONN_DIP6, UCF_NET_STRING=("LOC=D6", "PULLUP")
+   PORT DIP5 = CONN_DIP5, UCF_NET_STRING=("LOC=C5", "PULLUP")
+   PORT DIP4 = CONN_DIP4, UCF_NET_STRING=("LOC=A5", "PULLUP")
+   PORT DIP3 = CONN_DIP3, UCF_NET_STRING=("LOC=B5", "PULLUP")
+   PORT DIP2 = CONN_DIP2, UCF_NET_STRING=("LOC=A4", "PULLUP")
+   PORT DIP1 = CONN_DIP1, UCF_NET_STRING=("LOC=B4", "PULLUP")
+
+END       
+

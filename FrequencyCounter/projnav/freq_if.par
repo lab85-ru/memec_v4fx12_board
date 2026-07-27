@@ -1,0 +1,144 @@
+Release 7.1.02i par H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+YODA::  Thu Jun 09 10:12:09 2005
+
+par -w -intstyle ise -ol std -t 1 freq_if_map.ncd freq_if.ncd freq_if.pcf 
+
+
+Constraints file: freq_if.pcf.
+Loading device for application Rf_Device from file '4vfx12.nph' in environment
+C:/Xilinx7.
+   "freq_if" is an NCD, version 3.1, device xc4vfx12, package ff668, speed -10
+This design is using the default stepping level (major silicon revision) for
+this device (0). Unless your design is targeted at devices of this stepping
+level, it is recommended that you explicitly specify the stepping level of the
+parts you will be using. This will allow the tools to take advantage of any
+available performance and functional enhancements for this device. The latest
+stepping level for this device is '1'. Additional information on "stepping
+level" is available at support.xilinx.com.
+
+Initializing temperature to 85.000 Celsius. (default - Range: 0.000 to 85.000
+Celsius)
+Initializing voltage to 1.200 Volts. (default - Range: 1.140 to 1.260 Volts)
+
+
+Device speed data version:  "ADVANCED 1.53 2005-03-25".
+
+
+Device Utilization Summary:
+
+   Number of BUFGs                     2 out of 32      6%
+   Number of External IOBs            36 out of 320    11%
+      Number of LOCed IOBs             0 out of 36      0%
+
+   Number of Slices                   60 out of 5472    1%
+      Number of SLICEMs                0 out of 2736    0%
+
+
+
+Overall effort level (-ol):   Standard (set by user)
+Placer effort level (-pl):    Standard (set by user)
+Placer cost table entry (-t): 1
+Router effort level (-rl):    Standard (set by user)
+
+
+Starting Placer
+
+Phase 1.1
+Phase 1.1 (Checksum:9897e7) REAL time: 4 secs 
+
+Phase 2.31
+Phase 2.31 (Checksum:1312cfe) REAL time: 4 secs 
+
+Phase 3.2
+.
+
+
+Phase 3.2 (Checksum:1c9c37d) REAL time: 5 secs 
+
+Phase 4.30
+Phase 4.30 (Checksum:26259fc) REAL time: 5 secs 
+
+Phase 5.3
+Phase 5.3 (Checksum:2faf07b) REAL time: 5 secs 
+
+Phase 6.5
+Phase 6.5 (Checksum:39386fa) REAL time: 5 secs 
+
+Phase 7.8
+.
+Phase 7.8 (Checksum:9b130f) REAL time: 6 secs 
+
+Phase 8.5
+Phase 8.5 (Checksum:4c4b3f8) REAL time: 6 secs 
+
+Phase 9.18
+Phase 9.18 (Checksum:55d4a77) REAL time: 6 secs 
+
+Phase 10.27
+Phase 10.27 (Checksum:5f5e0f6) REAL time: 6 secs 
+
+Phase 11.5
+Phase 11.5 (Checksum:68e7775) REAL time: 6 secs 
+
+Writing design to file freq_if.ncd
+
+
+Total REAL time to Placer completion: 6 secs 
+Total CPU time to Placer completion: 5 secs 
+
+Starting Router
+
+Phase 1: 404 unrouted;       REAL time: 6 secs 
+
+Phase 2: 344 unrouted;       REAL time: 6 secs 
+
+Phase 3: 74 unrouted;       REAL time: 7 secs 
+
+Phase 4: 0 unrouted;       REAL time: 7 secs 
+
+Total REAL time to Router completion: 7 secs 
+Total CPU time to Router completion: 6 secs 
+
+Generating "PAR" statistics.
+
+**************************
+Generating Clock Report
+**************************
+
++---------------------+--------------+------+------+------------+-------------+
+|        Clock Net    |   Resource   |Locked|Fanout|Net Skew(ns)|Max Delay(ns)|
++---------------------+--------------+------+------+------------+-------------+
+|    clk_100MHz_BUFGP |BUFGCTRL_X0Y14| No   |   18 |  0.088     |  3.303      |
++---------------------+--------------+------+------+------------+-------------+
+|        sig_in_BUFGP |BUFGCTRL_X0Y28| No   |   17 |  0.055     |  3.287      |
++---------------------+--------------+------+------+------------+-------------+
+
+INFO:Par:340 - 
+   The Delay report will not be generated when running non-timing driven PAR
+   with effort level Standard or Medium. If a delay report is required please do
+   one of the following:  1) use effort level High, 2) use the following
+   environment variable "XIL_PAR_GENERATE_DLY_REPORT", 3) create Timing
+   constraints for the design.
+Generating Pad Report.
+
+All signals are completely routed.
+
+Total REAL time to PAR completion: 8 secs 
+Total CPU time to PAR completion: 7 secs 
+
+Peak Memory Usage:  144 MB
+
+Placement: Completed - No errors found.
+Routing: Completed - No errors found.
+
+Number of error messages: 0
+Number of warning messages: 0
+Number of info messages: 1
+
+Writing design to file freq_if.ncd
+
+
+
+PAR done!

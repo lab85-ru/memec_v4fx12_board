@@ -1,0 +1,117 @@
+Release 6.2i - libgen Xilinx EDK 6.2
+Copyright (c) 1995-2004 Xilinx, Inc.  All rights reserved.
+
+Command Line: libgen -mhs system.mhs -p virtex2p system.mss 
+
+Output Directory (-od)		:
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\
+Part (-p)			: virtex2p
+
+Software Specification file	: system.mss
+
+Overriding IP level properties ...
+bram_block (ISOCM_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:32 - overriding c_family value virtex2 to virtex2p
+bram_block (DSOCM_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:32 - overriding c_family value virtex2 to virtex2p
+
+Performing IP level DRCs on properties...
+
+Performing IP level DRCs on the complete IP ...
+Address Map for Processor ppc405_1
+
+Check platform configuration ...
+WARNING:MDT - ppc405 (ppc405_1) -
+   C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_
+   4d_1ppc_vhdl\system.mhs:15 - deprecated core!
+WARNING:MDT - dsbram_if_cntlr (dsbram_if_cntlr_1) -
+   C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_
+   4d_1ppc_vhdl\system.mhs:60 - deprecated core!
+WARNING:MDT - isbram_if_cntlr (isbram_if_cntlr_1) -
+   C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_
+   4d_1ppc_vhdl\system.mhs:72 - deprecated core!
+WARNING:MDT - jtagppc_cntlr (jtagppc_cntlr_0) -
+   C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_
+   4d_1ppc_vhdl\system.mhs:128 - deprecated core!
+
+Check port drivers...
+
+Check platform address map ...
+
+Overriding system level properties ...
+bram_block (isocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:28 - overriding c_memsize value 2048 to 8192
+bram_block (isocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:29 - overriding c_port_dwidth value 32 to 64
+bram_block (isocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:31 - overriding c_num_we value 4 to 2
+bram_block (dsocm_bram) -
+C:\EDK_62\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:28 - overriding c_memsize value 2048 to 8192
+
+Performing System level DRCs on the complete IP...
+
+Performing System level DRCs on properties...
+INFO:MDT - List of peripherals addressable from processor instance ppc405_1 : 
+  - dsbram_if_cntlr_1
+WARNING:MDT -
+   C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_
+   4d_1ppc_vhdl\system.mhs:60 - No Driver Found for instance dsbram_if_cntlr_1.
+   To avoid seeing this warning assign approriate driver or driver "generic
+   1.00.a " to instance dsbram_if_cntlr_1
+
+  - isbram_if_cntlr_1
+WARNING:MDT -
+   C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_
+   4d_1ppc_vhdl\system.mhs:72 - No Driver Found for instance isbram_if_cntlr_1.
+   To avoid seeing this warning assign approriate driver or driver "generic
+   1.00.a " to instance isbram_if_cntlr_1
+
+
+Building Directory Structure for ppc405_1
+
+Generating platform libraries and device drivers ...
+
+Running CopyFiles ...
+
+Copying files for os standalone_v1_00_a from
+C:\EDK_62\sw\lib\bsp\standalone_v1_00_a\src\ to
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\ppc405_1\libsrc\standalone_v1_00_a\ ...
+
+Copying files for driver cpu_ppc405_v1_00_a from
+C:\EDK_62\sw\XilinxProcessorIPLib\drivers\cpu_ppc405_v1_00_a\src\ to
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\ppc405_1\libsrc\cpu_ppc405_v1_00_a\ ...
+
+Running DRCs for OSes, Drivers and Libraries ... 
+
+Running generate for OS'es, Drivers and Libraries ... 
+
+Running post_generate for OS'es, Drivers and Libraries ... 
+
+Running make for Drivers and Libraries ... 
+
+Configuring make for target include using:
+
+make -s include "COMPILER=powerpc-eabi-gcc" "ARCHIVER=powerpc-eabi-ar"
+"COMPILER_FLAGS= -O2 -c" "EXTRA_COMPILER_FLAGS=-g" 
+
+Configuring make for target libs using:
+
+make -s libs "COMPILER=powerpc-eabi-gcc" "ARCHIVER=powerpc-eabi-ar"
+"COMPILER_FLAGS= -O2 -c" "EXTRA_COMPILER_FLAGS=-g" 
+
+Libraries generated in
+C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab1_EDK62\UC_4i_4d_
+1ppc_vhdl\ppc405_1\lib\ directory
+
+Running execs_generate for OS'es, Drivers and Libraries ... 
+
+LibGen Done. 

@@ -1,0 +1,26 @@
+// File: D:\Devel\MEMEC_FX12LC\UltraController_Lab1\4vfx12\implementation\system.bmm
+
+ADDRESS_BLOCK isocm_bram RAMB16 [0x00000000:0x00000fff]
+	BUS_BLOCK
+	isocm_bram/isocm_bram/ramb16_0 [63:32] ;
+	isocm_bram/isocm_bram/ramb16_1 [31:0] ;
+	END_BUS_BLOCK;
+END_ADDRESS_BLOCK;
+ADDRESS_BLOCK dsocm_bram RAMB16 [0x21800000:0x21800fff]
+	BUS_BLOCK
+	dsocm_bram/dsocm_bram/ramb16_0 [31:16] ;
+	dsocm_bram/dsocm_bram/ramb16_1 [15:0] ;
+	END_BUS_BLOCK;
+END_ADDRESS_BLOCK;
+ADDRESS_BLOCK plb_bram_if_cntlr_1_bram RAMB16 [0xffffc000:0xffffffff]
+	BUS_BLOCK
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_0 [63:56] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_1 [55:48] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_2 [47:40] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_3 [39:32] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_4 [31:24] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_5 [23:16] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_6 [15:8] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_7 [7:0] ;
+	END_BUS_BLOCK;
+END_ADDRESS_BLOCK;

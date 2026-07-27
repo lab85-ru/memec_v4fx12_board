@@ -1,0 +1,200 @@
+Release 7.1.01i - xst H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+--> 
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Compilation
+  3) HDL Analysis
+  4) HDL Synthesis
+  5) Advanced HDL Synthesis
+     5.1) HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Final Report
+     7.1) Device utilization summary
+     7.2) TIMING REPORT
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input Format                       : MIXED
+Input File Name                    : "system_xst.prj"
+
+---- Target Parameters
+Target Device                      : xc4vfx12ff668-10
+Output File Name                   : "../implementation/system.ngc"
+
+---- Source Options
+Top Module Name                    : system
+
+---- Target Options
+Add IO Buffers                     : NO
+
+---- General Options
+Optimization Effort                : 2
+Optimization Goal                  : speed
+RTL Output                         : YES
+Hierarchy Separator                : /
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+Compiling vhdl file "d:/Devel/MEMEC_FX12LC/V4FX12_LC_opb_lcd/V4FX12_LC_opb_ipif_lcd/synthesis/../hdl/system.vhd" in Library work.
+Entity <system> compiled.
+Entity <system> (Architecture <STRUCTURE>) compiled.
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+Analyzing Entity <system> (Architecture <STRUCTURE>).
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/V4FX12_LC_opb_lcd/V4FX12_LC_opb_ipif_lcd/synthesis/../hdl/system.vhd" line 1328: Generating a Black Box for component <BUFGP>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/V4FX12_LC_opb_lcd/V4FX12_LC_opb_ipif_lcd/synthesis/../hdl/system.vhd" line 1334: Generating a Black Box for component <IBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/V4FX12_LC_opb_lcd/V4FX12_LC_opb_ipif_lcd/synthesis/../hdl/system.vhd" line 1340: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/V4FX12_LC_opb_lcd/V4FX12_LC_opb_ipif_lcd/synthesis/../hdl/system.vhd" line 1346: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/V4FX12_LC_opb_lcd/V4FX12_LC_opb_ipif_lcd/synthesis/../hdl/system.vhd" line 1352: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/V4FX12_LC_opb_lcd/V4FX12_LC_opb_ipif_lcd/synthesis/../hdl/system.vhd" line 1358: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/V4FX12_LC_opb_lcd/V4FX12_LC_opb_ipif_lcd/synthesis/../hdl/system.vhd" line 1364: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/V4FX12_LC_opb_lcd/V4FX12_LC_opb_ipif_lcd/synthesis/../hdl/system.vhd" line 1370: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/V4FX12_LC_opb_lcd/V4FX12_LC_opb_ipif_lcd/synthesis/../hdl/system.vhd" line 1376: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/V4FX12_LC_opb_lcd/V4FX12_LC_opb_ipif_lcd/synthesis/../hdl/system.vhd" line 1382: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/V4FX12_LC_opb_lcd/V4FX12_LC_opb_ipif_lcd/synthesis/../hdl/system.vhd" line 1388: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/V4FX12_LC_opb_lcd/V4FX12_LC_opb_ipif_lcd/synthesis/../hdl/system.vhd" line 1394: Generating a Black Box for component <OBUF>.
+Entity <system> analyzed. Unit <system> generated.
+
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <system>.
+    Related source file is "d:/Devel/MEMEC_FX12LC/V4FX12_LC_opb_lcd/V4FX12_LC_opb_ipif_lcd/synthesis/../hdl/system.vhd".
+Unit <system> synthesized.
+
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Advanced RAM inference ...
+MAC inference ...
+Advanced multiplier inference ...
+Advanced Registered AddSub inference ...
+DSP optimizations ...
+Dynamic shift register inference ...
+
+=========================================================================
+HDL Synthesis Report
+
+Found no macro
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+Loading device for application Rf_Device from file '4vfx12.nph' in environment C:/Xilinx7.
+
+Optimizing unit <system> ...
+
+Mapping all equations...
+Building and optimizing final netlist ...
+
+=========================================================================
+*                            Final Report                               *
+=========================================================================
+Final Results
+RTL Top Level Output File Name     : ../implementation/system.ngr
+Top Level Output File Name         : ../implementation/system.ngc
+Output Format                      : ngc
+Optimization Goal                  : speed
+Keep Hierarchy                     : no
+
+Design Statistics
+# IOs                              : 12
+
+Cell Usage :
+# BELS                             : 2
+#      GND                         : 1
+#      VCC                         : 1
+# Clock Buffers                    : 1
+#      BUFGP                       : 1
+# IO Buffers                       : 11
+#      IBUF                        : 1
+#      OBUF                        : 10
+# Others                           : 9
+#      bram_wrapper                : 1
+#      jtagppc_0_wrapper           : 1
+#      mylcd_wrapper               : 1
+#      myopb_wrapper               : 1
+#      myplb2opb_wrapper           : 1
+#      myplb_wrapper               : 1
+#      myplbbram_cntlr_wrapper     : 1
+#      ppc405_i_wrapper            : 1
+#      reset_block_wrapper         : 1
+=========================================================================
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 4vfx12ff668-10 
+
+ Number of bonded IOBs:                 12  out of    320     3%  
+ Number of GCLKs:                        1  out of     32     3%  
+
+
+=========================================================================
+TIMING REPORT
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+No clock signals found in this design
+
+Timing Summary:
+---------------
+Speed Grade: -10
+
+   Minimum period: No path found
+   Minimum input arrival time before clock: No path found
+   Maximum output required time after clock: No path found
+   Maximum combinational path delay: 3.623ns
+
+Timing Detail:
+--------------
+All values displayed in nanoseconds (ns)
+
+=========================================================================
+Timing constraint: Default path analysis
+  Total number of paths / destination ports: 1258 / 1258
+-------------------------------------------------------------------------
+Delay:               3.623ns (Levels of Logic = 1)
+  Source:            mylcd:lcd_en (PAD)
+  Destination:       lcd_en (PAD)
+
+  Data Path: mylcd:lcd_en to lcd_en
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+    mylcd_wrapper:lcd_en    1   0.000   0.534  mylcd (lcd_en_OBUF)
+     OBUF:I->O                 3.089          obuf_10 (lcd_en)
+    ----------------------------------------
+    Total                      3.623ns (3.089ns logic, 0.534ns route)
+                                       (85.3% logic, 14.7% route)
+
+=========================================================================
+CPU : 15.96 / 16.31 s | Elapsed : 16.00 / 16.00 s
+ 
+--> 
+
+Total memory usage is 183204 kilobytes
+
+Number of errors   :    0 (   0 filtered)
+Number of warnings :   12 (   0 filtered)
+Number of infos    :    0 (   0 filtered)
+

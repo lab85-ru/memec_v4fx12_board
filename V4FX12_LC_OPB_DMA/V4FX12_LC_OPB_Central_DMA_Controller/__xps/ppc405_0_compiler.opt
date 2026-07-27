@@ -1,0 +1,20 @@
+ppc405_0
+PPC405_0_SOURCES = code/system.c code/function.c 
+PPC405_0_HEADERS = code/function.h 
+PPC405_0_CC = powerpc-eabi-gcc
+PPC405_0_CC_SIZE = powerpc-eabi-size
+PPC405_0_CC_OPT = -O2
+PPC405_0_CFLAGS = 
+PPC405_0_CC_SEARCH = # -B
+PPC405_0_LIBPATH = -L./ppc405_0/lib/ # -L
+PPC405_0_INCLUDES = -I./ppc405_0/include/  -Icode/ # -I
+PPC405_0_LFLAGS = # -l
+PPC405_0_CC_PREPROC_FLAG = # -Wp,
+PPC405_0_CC_ASM_FLAG = # -Wa,
+PPC405_0_CC_LINKER_FLAG = # -Wl,
+PPC405_0_LINKER_SCRIPT = 
+PPC405_0_CC_DEBUG_FLAG =  -g 
+PPC405_0_CC_GLOBPTR_FLAG= # -msdata=eabi
+PPC405_0_CC_START_ADDR_FLAG= -Wl,-defsym -Wl,_START_ADDR=0xFFFFC000
+PPC405_0_CC_STACK_SIZE_FLAG=  # -Wl,-defsym -Wl,_STACK_SIZE=
+PPC405_0_CC_HEAP_SIZE_FLAG=  -Wl,-defsym -Wl,_HEAP_SIZE=0

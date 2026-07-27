@@ -1,0 +1,59 @@
+Release 7.1.02i ngdbuild H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+Command Line: ngdbuild -intstyle ise -dd
+d:\devel\memec_fx12lc\standaloneasic4/_ngo -nt timestamp -uc asic4.ucf -p
+xc4vfx12-ff668-10 asic4.ngc asic4.ngd 
+
+Reading NGO file 'D:/Devel/MEMEC_FX12LC/StandAloneAsic4/asic4.ngc' ...
+Executing edif2ngd -noa "dual_ram.edn"
+"d:\devel\memec_fx12lc\standaloneasic4\_ngo\dual_ram.ngo"
+Release 7.1.02i - edif2ngd H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+INFO:NgdBuild - Release 7.1.02i edif2ngd H.40
+INFO:NgdBuild - Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+Writing module to "d:/devel/memec_fx12lc/standaloneasic4/_ngo/dual_ram.ngo"...
+Loading design module
+"d:\devel\memec_fx12lc\standaloneasic4\_ngo\dual_ram.ngo"...
+Reading module "dac_bram.ngo" ( "dac_bram.ngo" unchanged since last run )...
+Loading design module
+"d:\devel\memec_fx12lc\standaloneasic4\_ngo\dac_bram.ngo"...
+Executing edif2ngd -noa "fast_dest_ram.edn"
+"d:\devel\memec_fx12lc\standaloneasic4\_ngo\fast_dest_ram.ngo"
+Release 7.1.02i - edif2ngd H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+INFO:NgdBuild - Release 7.1.02i edif2ngd H.40
+INFO:NgdBuild - Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+Writing module to
+"d:/devel/memec_fx12lc/standaloneasic4/_ngo/fast_dest_ram.ngo"...
+Loading design module
+"d:\devel\memec_fx12lc\standaloneasic4\_ngo\fast_dest_ram.ngo"...
+
+Applying constraints in "asic4.ucf" to the design...
+INFO:NgdBuild:738 - A case sensitive search for the INST, PAD, or NET element
+   referred to by a constraint entry in 'asic4.ucf' that accompanies this design
+   has failed, while a case insensitive search is in progress. The result of the
+   case insensitive search will be used, but messages will accompany each and
+   every use of a case insensitive result. Constraints are case sensitive with
+   respect to user-specified identifiers, which includes names of logic elements
+   in a design.
+INFO:NgdBuild:740 - Line 1 in 'asic4.ucf': Found case insensitive match for NET
+   name 'clk_osc'. NET is 'Clk_osc'.
+
+Checking timing specifications ...
+INFO:XdmHelpers:851 - TNM "clk_osc", used in period specification "TS_clk_osc",
+   was traced into DCM_ADV instance "DBLCK_DCM_ADV_INST". The following new TNM
+   groups and period specifications were generated at the DCM_ADV output(s):
+   CLK2X: TS_DBLCK_CLK2X_BUF=PERIOD DBLCK_CLK2X_BUF TS_clk_osc/2.000000 HIGH
+50.000000%
+Checking expanded design ...
+
+NGDBUILD Design Results Summary:
+  Number of errors:     0
+  Number of warnings:   0
+
+Total memory usage is 80880 kilobytes
+
+Writing NGD file "asic4.ngd" ...
+
+Writing NGDBUILD log file "asic4.bld"...

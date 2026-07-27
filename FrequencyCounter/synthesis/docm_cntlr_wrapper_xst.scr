@@ -1,0 +1,11 @@
+run
+-opt_level 2
+-opt_mode speed
+-ifmt MIXED
+-ifn docm_cntlr_wrapper_xst.prj
+-top docm_cntlr_wrapper
+-p xc4vfx12ff668-10
+-ofn ../implementation/docm_cntlr_wrapper/docm_cntlr_wrapper.ngc
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /

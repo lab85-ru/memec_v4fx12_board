@@ -1,0 +1,8 @@
+Simulation Platform Generator
+Xilinx EDK 3.2.2 EDK_Cm.22
+Copyright (c) 1995-2003 Xilinx, Inc. All rights reserved.
+
+ERROR:MDT - Library not found: C:/EDK/simlibs/unisim_ver
+ERROR:MDT - Library not found: C:/EDK/simlibs/simprim_ver
+ERROR:MDT - Library not found: C:/EDK/simlibs/XilinxCoreLib_ver
+ERROR:MDT - Library not found: C:/EDK/edk_nd_libs

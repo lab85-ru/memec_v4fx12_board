@@ -1,0 +1,11 @@
+run
+-opt_level 2
+-opt_mode speed
+-ifmt MIXED
+-ifn iocm_cntlr_wrapper_xst.prj
+-top iocm_cntlr_wrapper
+-p xc4vfx12ff668-10
+-ofn ../implementation/iocm_cntlr_wrapper/iocm_cntlr_wrapper.ngc
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /

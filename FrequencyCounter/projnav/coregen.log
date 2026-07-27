@@ -1,0 +1,23 @@
+# Xilinx CORE Generator 6.2i
+# User = npoureh
+Initializing default project...
+Loading plug-ins...
+All runtime messages will be recorded in C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab2_EDK62\UltraController_Freq_Ctr\projnav\coregen.log
+# busformat=BusFormatAngleBracketNotRipped
+# designflow=VHDL
+# expandedprojectpath=C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab2_EDK62\UltraController_Freq_Ctr\projnav
+# flowvendor=Foundation_iSE
+# formalverification=None
+# simulationoutputproducts=VHDL
+# xilinxfamily=Virtex2
+# outputoption=DesignFlow
+# overwritefiles=Default
+# simvendor=ModelSim
+# expandedprojectpath=C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab2_EDK62\UltraController_Freq_Ctr\projnav
+SETPROJECT .
+Set current Project to C:\UltraController_Workshop_Original\FAE_CD\UltraController_Lab2_EDK62\UltraController_Freq_Ctr\projnav
+SET BusFormat = BusFormatAngleBracketNotRipped
+SETXIPCPORTHOST 1397
+XIPCPJSENDCORES virtex2p
+ERROR: Errors occurred at line 3. XIPCPJSENDCORES virtex2p
+ERROR: Errors found during execution of command file __projnav\coregen.rsp

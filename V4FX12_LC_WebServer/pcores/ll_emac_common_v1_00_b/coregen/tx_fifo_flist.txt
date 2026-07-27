@@ -1,0 +1,7 @@
+# Output products list for <tx_fifo>
+tx_fifo.edn
+tx_fifo.veo
+tx_fifo.v
+tx_fifo_fifo_generator_v2_0_as_1.ngc
+tx_fifo.xco
+tx_fifo.xcp

@@ -1,0 +1,1 @@
+ -p virtex2p -lang verilog -toplevel no -ti uc_4i_4d -st xst

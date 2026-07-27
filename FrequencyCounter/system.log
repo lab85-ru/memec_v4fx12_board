@@ -1,0 +1,283 @@
+Xilinx Platform Studio (XPS)
+Xilinx EDK 7.1.1 Build EDK_H.11.3
+
+Xilinx EDK 7.1.1 Build EDK_H.11.3
+
+Architecture: virtex4
+Device: xc4vfx12
+Package: ff668
+SpeedGrade: -10
+Setting ProjNav as implementation tool flow.
+Synthesis Tool: xst
+No changes to be saved in MSS file
+Saved project XMP file
+No changes to be saved in MSS file
+No changes to be saved in XMP file
+Project Opened.
+At Local date and time: Mon Jun 13 19:29:42 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/MEMEC_FX12LC/FrequencyCounter/; /usr/bin/make -f system.make download; exit;" Started...
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1.01i - iMPACT H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 03BCh.
+ ECP base address = FFFFFFFFh.
+Cable connection established.
+// *** BATCH CMD : identify
+Identifying chain contents ....Version is 0000
+'1': : Manufacturer's ID =Xilinx xc4vfx12, Version : 0
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+INFO:iMPACT:501 - '1': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Version is 1111
+'2': : Manufacturer's ID =Xilinx xcf08p, Version : 15
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/xcfp/data/xcf08p.bsd...
+INFO:iMPACT:501 - '1': Added Device xcf08p successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+done.
+Validating chain...
+Boundary-scan chain validated successfully.
+Elapsed time =      0 sec.
+// *** BATCH CMD : identifyMPM
+Elapsed time =      0 sec.
+// *** BATCH CMD : setAttribute -position 2 -attr configFileName -value
+"implementation/download.bit"
+'2': Loading file 'implementation/download.bit' ...
+done.
+INFO:iMPACT:501 - '2': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : program -p 2 
+Validating chain...
+Boundary-scan chain validated successfully.
+'2':Programming  device...
+'2': Reading status register contents...
+CRC error                                         :         0
+Decryptor security set                            :         0
+DCM locked                                        :         1
+DCI matched                                       :         1
+End of startup signal from Startup block          :         0
+status of GTS_CFG_B                               :         0
+status of GWE                                     :         0
+status of GHIGH                                   :         0
+value of MODE pin M0                              :         0
+value of MODE pin M1                              :         0
+Value of MODE pin M2                              :         0
+Internal signal indicates when housecleanign is completed:         1
+Value driver in from INIT pad                     :         1
+Internal signal indicates that chip is configured :         0
+Value of DONE pin                                 :         0
+Indicates when ID value written does not match chip ID:         0
+Decryptor error Signal                            :         0
+System Monitor Over-Temperature Alarm             :         0
+WARNING:iMPACT:2218 - Error shows in the status register, release done bit is
+   NOT 1.
+INFO:iMPACT:2219 - Status register values:
+INFO:iMPACT - 0011 0000 0001 1000 0000 0000 0000 0000 
+done.
+INFO:iMPACT:579 - '2': Completed downloading bit file to device.
+INFO:iMPACT:580 - '2':Checking done pin ....done.
+'2': Programming terminated, Done did not go high.
+Elapsed time =     24 sec.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+make: *** [download] Error 1
+Done.
+WARNING:Portability:111 - Message file "MDT.msg" wasn't found.
+At Local date and time: Mon Jun 13 19:31:19 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/MEMEC_FX12LC/FrequencyCounter/; /usr/bin/make -f system.make init_bram; exit;" Started...
+make: Nothing to be done for `init_bram'.
+Done.
+At Local date and time: Mon Jun 13 19:31:26 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/MEMEC_FX12LC/FrequencyCounter/; /usr/bin/make -f system.make download; exit;" Started...
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1.01i - iMPACT H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 03BCh.
+ ECP base address = FFFFFFFFh.
+Cable connection established.
+// *** BATCH CMD : identify
+Identifying chain contents ....Version is 0000
+'1': : Manufacturer's ID =Xilinx xc4vfx12, Version : 0
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+INFO:iMPACT:501 - '1': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Version is 1111
+'2': : Manufacturer's ID =Xilinx xcf08p, Version : 15
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/xcfp/data/xcf08p.bsd...
+INFO:iMPACT:501 - '1': Added Device xcf08p successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+done.
+Validating chain...
+Boundary-scan chain validated successfully.
+Elapsed time =      0 sec.
+// *** BATCH CMD : identifyMPM
+Elapsed time =      0 sec.
+// *** BATCH CMD : setAttribute -position 2 -attr configFileName -value
+"implementation/download.bit"
+'2': Loading file 'implementation/download.bit' ...
+done.
+INFO:iMPACT:501 - '2': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : program -p 2 
+Validating chain...
+Boundary-scan chain validated successfully.
+'2':Programming  device...
+'2': Reading status register contents...
+CRC error                                         :         0
+Decryptor security set                            :         0
+DCM locked                                        :         1
+DCI matched                                       :         1
+End of startup signal from Startup block          :         0
+status of GTS_CFG_B                               :         0
+status of GWE                                     :         0
+status of GHIGH                                   :         0
+value of MODE pin M0                              :         0
+value of MODE pin M1                              :         0
+Value of MODE pin M2                              :         0
+Internal signal indicates when housecleanign is completed:         1
+Value driver in from INIT pad                     :         1
+Internal signal indicates that chip is configured :         0
+Value of DONE pin                                 :         0
+Indicates when ID value written does not match chip ID:         0
+Decryptor error Signal                            :         0
+System Monitor Over-Temperature Alarm             :         0
+WARNING:iMPACT:2218 - Error shows in the status register, release done bit is
+   NOT 1.
+INFO:iMPACT:2219 - Status register values:
+INFO:iMPACT - 0011 0000 0001 1000 0000 0000 0000 0000 
+done.
+INFO:iMPACT:579 - '2': Completed downloading bit file to device.
+INFO:iMPACT:580 - '2':Checking done pin ....done.
+'2': Programming terminated, Done did not go high.
+Elapsed time =     24 sec.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+make: *** [download] Error 1
+Done.
+No changes to be saved in XMP file
+Project Opened.
+At Local date and time: Mon Jun 13 19:46:34 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/MEMEC_FX12LC/FrequencyCounter/; /usr/bin/make -f system.make download; exit;" Started...
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1.01i - iMPACT H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 03BCh.
+ ECP base address = FFFFFFFFh.
+Cable connection established.
+// *** BATCH CMD : identify
+Identifying chain contents ....Version is 0000
+'1': : Manufacturer's ID =Xilinx xc4vfx12, Version : 0
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+INFO:iMPACT:501 - '1': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Version is 1111
+'2': : Manufacturer's ID =Xilinx xcf08p, Version : 15
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/xcfp/data/xcf08p.bsd...
+INFO:iMPACT:501 - '1': Added Device xcf08p successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+done.
+Validating chain...
+Boundary-scan chain validated successfully.
+Elapsed time =      1 sec.
+// *** BATCH CMD : identifyMPM
+Elapsed time =      0 sec.
+// *** BATCH CMD : setAttribute -position 2 -attr configFileName -value
+"implementation/download.bit"
+'2': Loading file 'implementation/download.bit' ...
+done.
+INFO:iMPACT:501 - '2': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : program -p 2 
+Validating chain...
+Boundary-scan chain validated successfully.
+'2':Programming  device...
+'2': Reading status register contents...
+CRC error                                         :         0
+Decryptor security set                            :         0
+DCM locked                                        :         1
+DCI matched                                       :         1
+End of startup signal from Startup block          :         1
+status of GTS_CFG_B                               :         1
+status of GWE                                     :         1
+status of GHIGH                                   :         1
+value of MODE pin M0                              :         0
+value of MODE pin M1                              :         0
+Value of MODE pin M2                              :         0
+Internal signal indicates when housecleanign is completed:         1
+Value driver in from INIT pad                     :         1
+Internal signal indicates that chip is configured :         1
+Value of DONE pin                                 :         1
+Indicates when ID value written does not match chip ID:         0
+Decryptor error Signal                            :         0
+System Monitor Over-Temperature Alarm             :         0
+INFO:iMPACT:2219 - Status register values:
+INFO:iMPACT - 0011 1111 0001 1110 0000 0000 0000 0000 
+done.
+INFO:iMPACT:579 - '2': Completed downloading bit file to device.
+INFO:iMPACT:580 - '2':Checking done pin ....done.
+'2': Programmed successfully.
+Elapsed time =     24 sec.
+// *** BATCH CMD : quit
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Done.
+No changes to be saved in XMP file
+Project Opened.
+No changes to be saved in XMP file
+Project Opened.
+No changes to be saved in XMP file
+Project Opened.
+No changes to be saved in XMP file

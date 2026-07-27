@@ -1,0 +1,16 @@
+EN asic4 NULL D:/Devel/MEMEC_FX12LC/StandAloneAsic4/asic4.vhd sub00/vhpl14 1118769061
+EN rx_port_1824 NULL D:/Devel/MEMEC_FX12LC/StandAloneAsic4/rx_port_1824.vhd sub00/vhpl04 1118769051
+AR fast_1824 rtl D:/Devel/MEMEC_FX12LC/StandAloneAsic4/fast_1824.vhd sub00/vhpl07 1118769054
+EN rabbit_slave_port NULL D:/Devel/MEMEC_FX12LC/StandAloneAsic4/rabbit_slave.vhd sub00/vhpl08 1118769055
+AR asic_port rtl D:/Devel/MEMEC_FX12LC/StandAloneAsic4/asic_port.vhd sub00/vhpl13 1118769060
+EN tx_port NULL D:/Devel/MEMEC_FX12LC/StandAloneAsic4/tx_port.vhd sub00/vhpl02 1118769049
+AR clockdoubler behavioral D:/Devel/MEMEC_FX12LC/StandAloneAsic4/clockdoubler.vhd sub00/vhpl01 1118769048
+EN asic_port NULL D:/Devel/MEMEC_FX12LC/StandAloneAsic4/asic_port.vhd sub00/vhpl12 1118769059
+EN sharc_state NULL D:/Devel/MEMEC_FX12LC/StandAloneAsic4/sharc_state.vhd sub00/vhpl10 1118769057
+EN clockdoubler NULL D:/Devel/MEMEC_FX12LC/StandAloneAsic4/clockdoubler.vhd sub00/vhpl00 1118769047
+AR rabbit_slave_port behavioral D:/Devel/MEMEC_FX12LC/StandAloneAsic4/rabbit_slave.vhd sub00/vhpl09 1118769056
+AR sharc_state rtl D:/Devel/MEMEC_FX12LC/StandAloneAsic4/sharc_state.vhd sub00/vhpl11 1118769058
+AR rx_port_1824 rtl D:/Devel/MEMEC_FX12LC/StandAloneAsic4/rx_port_1824.vhd sub00/vhpl05 1118769052
+AR tx_port rtl D:/Devel/MEMEC_FX12LC/StandAloneAsic4/tx_port.vhd sub00/vhpl03 1118769050
+EN fast_1824 NULL D:/Devel/MEMEC_FX12LC/StandAloneAsic4/fast_1824.vhd sub00/vhpl06 1118769053
+AR asic4 rtl D:/Devel/MEMEC_FX12LC/StandAloneAsic4/asic4.vhd sub00/vhpl15 1118769062

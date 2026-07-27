@@ -1,0 +1,278 @@
+Release 7.1.01i - xst H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+--> 
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Compilation
+  3) HDL Analysis
+  4) HDL Synthesis
+  5) Advanced HDL Synthesis
+     5.1) HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Final Report
+     7.1) Device utilization summary
+     7.2) TIMING REPORT
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input Format                       : MIXED
+Input File Name                    : "isocm_bram_wrapper_xst.prj"
+
+---- Target Parameters
+Target Device                      : xc4vfx12ff668-10
+Output File Name                   : "../implementation/isocm_bram_wrapper/isocm_bram_wrapper.ngc"
+
+---- Source Options
+Top Module Name                    : isocm_bram_wrapper
+
+---- Target Options
+Add IO Buffers                     : NO
+
+---- General Options
+Optimization Effort                : 2
+Optimization Goal                  : speed
+RTL Output                         : YES
+Hierarchy Separator                : /
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+Compiling vhdl file "D:/Devel/MEMEC_FX12LC/FrequencyCounter/hdl/elaborate/isocm_bram_elaborate_v1_00_a/hdl/vhdl/isocm_bram_elaborate.vhd" in Library isocm_bram_elaborate_v1_00_a.
+Entity <isocm_bram_elaborate> compiled.
+Entity <isocm_bram_elaborate> (Architecture <STRUCTURE>) compiled.
+Compiling vhdl file "D:/Devel/MEMEC_FX12LC/FrequencyCounter/synthesis/../hdl/isocm_bram_wrapper.vhd" in Library work.
+Entity <isocm_bram_wrapper> compiled.
+Entity <isocm_bram_wrapper> (Architecture <STRUCTURE>) compiled.
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+Analyzing Entity <isocm_bram_wrapper> (Architecture <STRUCTURE>).
+    Set user-defined property "KEEP_HIERARCHY =  yes" for unit <isocm_bram_wrapper>.
+Instantiating component <isocm_bram_elaborate> from Library <isocm_bram_elaborate_v1_00_a>.
+Entity <isocm_bram_wrapper> analyzed. Unit <isocm_bram_wrapper> generated.
+
+Analyzing generic Entity <isocm_bram_elaborate> (Architecture <structure>).
+	C_MEMSIZE = 4096
+	C_PORT_DWIDTH = 64
+	C_PORT_AWIDTH = 32
+	C_NUM_WE = 2
+	C_FAMILY = "virtex4"
+WARNING:Xst:753 - "D:/Devel/MEMEC_FX12LC/FrequencyCounter/hdl/elaborate/isocm_bram_elaborate_v1_00_a/hdl/vhdl/isocm_bram_elaborate.vhd" line 149: Unconnected output port 'CASCADEOUTA' of component 'RAMB16'.
+WARNING:Xst:753 - "D:/Devel/MEMEC_FX12LC/FrequencyCounter/hdl/elaborate/isocm_bram_elaborate_v1_00_a/hdl/vhdl/isocm_bram_elaborate.vhd" line 149: Unconnected output port 'DOPA' of component 'RAMB16'.
+WARNING:Xst:753 - "D:/Devel/MEMEC_FX12LC/FrequencyCounter/hdl/elaborate/isocm_bram_elaborate_v1_00_a/hdl/vhdl/isocm_bram_elaborate.vhd" line 149: Unconnected output port 'CASCADEOUTB' of component 'RAMB16'.
+WARNING:Xst:753 - "D:/Devel/MEMEC_FX12LC/FrequencyCounter/hdl/elaborate/isocm_bram_elaborate_v1_00_a/hdl/vhdl/isocm_bram_elaborate.vhd" line 149: Unconnected output port 'DOPB' of component 'RAMB16'.
+WARNING:Xst:766 - "D:/Devel/MEMEC_FX12LC/FrequencyCounter/hdl/elaborate/isocm_bram_elaborate_v1_00_a/hdl/vhdl/isocm_bram_elaborate.vhd" line 149: Generating a Black Box for component <RAMB16>.
+WARNING:Xst:753 - "D:/Devel/MEMEC_FX12LC/FrequencyCounter/hdl/elaborate/isocm_bram_elaborate_v1_00_a/hdl/vhdl/isocm_bram_elaborate.vhd" line 187: Unconnected output port 'CASCADEOUTA' of component 'RAMB16'.
+WARNING:Xst:753 - "D:/Devel/MEMEC_FX12LC/FrequencyCounter/hdl/elaborate/isocm_bram_elaborate_v1_00_a/hdl/vhdl/isocm_bram_elaborate.vhd" line 187: Unconnected output port 'DOPA' of component 'RAMB16'.
+WARNING:Xst:753 - "D:/Devel/MEMEC_FX12LC/FrequencyCounter/hdl/elaborate/isocm_bram_elaborate_v1_00_a/hdl/vhdl/isocm_bram_elaborate.vhd" line 187: Unconnected output port 'CASCADEOUTB' of component 'RAMB16'.
+WARNING:Xst:753 - "D:/Devel/MEMEC_FX12LC/FrequencyCounter/hdl/elaborate/isocm_bram_elaborate_v1_00_a/hdl/vhdl/isocm_bram_elaborate.vhd" line 187: Unconnected output port 'DOPB' of component 'RAMB16'.
+WARNING:Xst:766 - "D:/Devel/MEMEC_FX12LC/FrequencyCounter/hdl/elaborate/isocm_bram_elaborate_v1_00_a/hdl/vhdl/isocm_bram_elaborate.vhd" line 187: Generating a Black Box for component <RAMB16>.
+Entity <isocm_bram_elaborate> analyzed. Unit <isocm_bram_elaborate> generated.
+
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <isocm_bram_elaborate>.
+    Related source file is "D:/Devel/MEMEC_FX12LC/FrequencyCounter/hdl/elaborate/isocm_bram_elaborate_v1_00_a/hdl/vhdl/isocm_bram_elaborate.vhd".
+WARNING:Xst:647 - Input <BRAM_Addr_A<0:19>> is never used.
+WARNING:Xst:647 - Input <BRAM_Addr_A<29:31>> is never used.
+WARNING:Xst:647 - Input <BRAM_Addr_B<0:19>> is never used.
+WARNING:Xst:647 - Input <BRAM_Addr_B<29:31>> is never used.
+WARNING:Xst:646 - Signal <pgassign9<0>> is assigned but never used.
+WARNING:Xst:646 - Signal <pgassign10> is assigned but never used.
+Unit <isocm_bram_elaborate> synthesized.
+
+
+Synthesizing Unit <isocm_bram_wrapper>.
+    Related source file is "D:/Devel/MEMEC_FX12LC/FrequencyCounter/synthesis/../hdl/isocm_bram_wrapper.vhd".
+Unit <isocm_bram_wrapper> synthesized.
+
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Advanced RAM inference ...
+MAC inference ...
+Advanced multiplier inference ...
+Advanced Registered AddSub inference ...
+DSP optimizations ...
+Dynamic shift register inference ...
+
+=========================================================================
+HDL Synthesis Report
+
+Found no macro
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+Loading device for application Rf_Device from file '4vfx12.nph' in environment C:/Xilinx7.
+
+Optimizing unit <isocm_bram_wrapper> ...
+
+Optimizing unit <isocm_bram_elaborate> ...
+
+Mapping all equations...
+Building and optimizing final netlist ...
+
+=========================================================================
+*                            Final Report                               *
+=========================================================================
+Final Results
+RTL Top Level Output File Name     : ../implementation/isocm_bram_wrapper/isocm_bram_wrapper.ngr
+Top Level Output File Name         : ../implementation/isocm_bram_wrapper/isocm_bram_wrapper.ngc
+Output Format                      : ngc
+Optimization Goal                  : speed
+Keep Hierarchy                     : no
+
+Design Statistics
+# IOs                              : 330
+
+Cell Usage :
+# BELS                             : 2
+#      GND                         : 1
+#      VCC                         : 1
+# RAMS                             : 2
+#      RAMB16                      : 2
+=========================================================================
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 4vfx12ff668-10 
+
+ Number of bonded IOBs:                330  out of    320   103% (*) 
+ Number of FIFO16/RAMB16s:               2  out of     36     5%  
+    Number used as RAMB16s:              2
+
+WARNING:Xst:1336 -  (*) More than 100% of Device resources are used
+
+
+=========================================================================
+TIMING REPORT
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+-----------------------------------+------------------------+-------+
+Clock Signal                       | Clock buffer(FF name)  | Load  |
+-----------------------------------+------------------------+-------+
+BRAM_Clk_A                         | NONE                   | 2     |
+BRAM_Clk_B                         | NONE                   | 2     |
+-----------------------------------+------------------------+-------+
+INFO:Xst:2169 - HDL ADVISOR - Some clock signals were not automatically buffered by XST with BUFG/BUFR resources. Please use the buffer_type constraint in order to insert these buffers to the clock signals to help prevent skew problems.
+
+Timing Summary:
+---------------
+Speed Grade: -10
+
+   Minimum period: No path found
+   Minimum input arrival time before clock: 0.748ns
+   Maximum output required time after clock: 2.100ns
+   Maximum combinational path delay: No path found
+
+Timing Detail:
+--------------
+All values displayed in nanoseconds (ns)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'BRAM_Clk_A'
+  Total number of paths / destination ports: 94 / 94
+-------------------------------------------------------------------------
+Offset:              0.748ns (Levels of Logic = 1)
+  Source:            BRAM_WEN_A<0> (PAD)
+  Destination:       isocm_bram/ramb16_0 (RAM)
+  Destination Clock: BRAM_Clk_A rising
+
+  Data Path: BRAM_WEN_A<0> to isocm_bram/ramb16_0
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     begin scope: 'isocm_bram'
+     RAMB16:WEA0               0.748          ramb16_0
+    ----------------------------------------
+    Total                      0.748ns (0.748ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'BRAM_Clk_B'
+  Total number of paths / destination ports: 94 / 94
+-------------------------------------------------------------------------
+Offset:              0.748ns (Levels of Logic = 1)
+  Source:            BRAM_WEN_B<0> (PAD)
+  Destination:       isocm_bram/ramb16_0 (RAM)
+  Destination Clock: BRAM_Clk_B rising
+
+  Data Path: BRAM_WEN_B<0> to isocm_bram/ramb16_0
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     begin scope: 'isocm_bram'
+     RAMB16:WEB0               0.748          ramb16_0
+    ----------------------------------------
+    Total                      0.748ns (0.748ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'BRAM_Clk_B'
+  Total number of paths / destination ports: 64 / 64
+-------------------------------------------------------------------------
+Offset:              2.100ns (Levels of Logic = 1)
+  Source:            isocm_bram/ramb16_0 (RAM)
+  Destination:       BRAM_Din_B<0> (PAD)
+  Source Clock:      BRAM_Clk_B rising
+
+  Data Path: isocm_bram/ramb16_0 to BRAM_Din_B<0>
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     RAMB16:CLKB->DOB31    0   2.100   0.000  ramb16_0 (BRAM_Din_B<0>)
+     end scope: 'isocm_bram'
+    ----------------------------------------
+    Total                      2.100ns (2.100ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'BRAM_Clk_A'
+  Total number of paths / destination ports: 64 / 64
+-------------------------------------------------------------------------
+Offset:              2.100ns (Levels of Logic = 1)
+  Source:            isocm_bram/ramb16_0 (RAM)
+  Destination:       BRAM_Din_A<0> (PAD)
+  Source Clock:      BRAM_Clk_A rising
+
+  Data Path: isocm_bram/ramb16_0 to BRAM_Din_A<0>
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     RAMB16:CLKA->DOA31    0   2.100   0.000  ramb16_0 (BRAM_Din_A<0>)
+     end scope: 'isocm_bram'
+    ----------------------------------------
+    Total                      2.100ns (2.100ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+CPU : 11.49 / 11.64 s | Elapsed : 12.00 / 12.00 s
+ 
+--> 
+
+Total memory usage is 181604 kilobytes
+
+Number of errors   :    0 (   0 filtered)
+Number of warnings :   17 (   0 filtered)
+Number of infos    :    1 (   0 filtered)
+

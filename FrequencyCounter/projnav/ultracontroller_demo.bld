@@ -1,0 +1,110 @@
+Release 7.1.02i ngdbuild H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+Command Line: ngdbuild -intstyle ise -dd
+d:\devel\memec_fx12lc\frequencycounter\projnav/_ngo -nt timestamp -uc
+../data/system.ucf -sd ..\implementation -bm edkBmmFile.bmm -p xc4vfx12-ff668-10
+ultracontroller_demo.ngc ultracontroller_demo.ngd 
+
+Reading NGO file
+'D:/Devel/MEMEC_FX12LC/FrequencyCounter/projnav/ultracontroller_demo.ngc' ...
+Loading design module
+"D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/plb2opb_wrapper.ngc"...
+Loading design module
+"D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/rs232_wrapper.ngc"...
+Loading design module
+"D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/plb_wrapper.ngc"...
+Loading design module
+"D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/counter_logic_wrapper.ngc"...
+Loading design module
+"D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/dsocm_bram_wrapper.ngc"...
+Loading design module
+"D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/opb_gpio_0_wrapper.ngc"...
+Loading design module
+"D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/dcm_0_wrapper.ngc"...
+Loading design module
+"D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/docm_wrapper.ngc"...
+Loading design module
+"D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/plb_bram_if_cntlr_1_bram_wrapper
+.ngc"...
+Loading design module
+"D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/plb_bram_if_cntlr_1_wrapper.ngc"
+...
+Loading design module
+"D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/docm_cntlr_wrapper.ngc"...
+Loading design module
+"D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/push_buttons_3bit_wrapper.ngc"..
+.
+Loading design module
+"D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/isocm_bram_wrapper.ngc"...
+Loading design module
+"D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/iocm_cntlr_wrapper.ngc"...
+Loading design module
+"D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/iocm_wrapper.ngc"...
+Loading design module
+"D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/reset_block_wrapper.ngc"...
+Loading design module
+"D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/jtagppc_0_wrapper.ngc"...
+Loading design module
+"D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/ppc405_0_wrapper.ngc"...
+Loading design module
+"D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/leds_4bit_wrapper.ngc"...
+Loading design module
+"D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav/opb_wrapper.ngc"...
+
+Applying constraints in "../data/system.ucf" to the design...
+
+Checking timing specifications ...
+INFO:XdmHelpers:851 - TNM "sys_clk_pin", used in period specification
+   "TS_sys_clk_pin", was traced into DCM_ADV instance
+   "uc_4i_4d/dcm_0/dcm_0/DCM_ADV_INST". The following new TNM groups and period
+   specifications were generated at the DCM_ADV output(s):
+   CLK0: TS_uc_4i_4d_dcm_0_dcm_0_CLK0_BUF=PERIOD uc_4i_4d_dcm_0_dcm_0_CLK0_BUF
+TS_sys_clk_pin*1.000000 HIGH 50.000000%
+
+Processing BMM file ...
+
+Checking expanded design ...
+WARNING:NgdBuild:443 - SFF primitive
+   'uc_4i_4d/plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHME
+   NT/I_ADDRESS_COUNTER/I_SIZE_S_H_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'uc_4i_4d/plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHME
+   NT/I_ADDRESS_COUNTER/I_SIZE_S_H_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'uc_4i_4d/plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHME
+   NT/I_DECODER/I_CS_SIZE_REG2' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'uc_4i_4d/plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHME
+   NT/I_DECODER/I_CS_SIZE_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'uc_4i_4d/plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHME
+   NT/I_DECODER/I_CS_SIZE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'uc_4i_4d/plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHME
+   NT/I_DECODER/I_BKEND_WRCE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'uc_4i_4d/plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHME
+   NT/I_DECODER/I_BKEND_RDCE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'uc_4i_4d/plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHME
+   NT/I_DECODER/I_BKEND_CE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'uc_4i_4d/plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHME
+   NT/I_DECODER/I_ADDR_S_H_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'uc_4i_4d/plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHME
+   NT/I_DECODER/I_ADDR_S_H_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'uc_4i_4d/plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHME
+   NT/I_DECODER/I_ADDR_S_H_REG2' has unconnected output pin
+
+NGDBUILD Design Results Summary:
+  Number of errors:     0
+  Number of warnings:  11
+
+Total memory usage is 92084 kilobytes
+
+Writing NGD file "ultracontroller_demo.ngd" ...
+
+Writing NGDBUILD log file "ultracontroller_demo.bld"...

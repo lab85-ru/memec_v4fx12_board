@@ -1,0 +1,174 @@
+####################################################################
+#  UltraController Constraints File                                #
+####################################################################
+#                                                                  #
+#  File:      uc_4i_4d.ucf                                         #
+#  Author:    APD/SEG                                              #
+#  Date:      2003.08.19                                           #
+#  Version:   0.2                                                  #
+#                                                                  #
+####################################################################
+####################################################################
+# Example: Insight 2VP4FF672 UCF File                              #
+# Note:                                                            #
+#------                                                            #
+# The following constraints MUST be                                #
+# consistent with the selctions made                               #
+# in the ISE Project Navigator "Project                            #
+# Properties" dialog box, specifically:                            #
+#  Device Family, Device Type,                                     #
+#  Package & Speed Grade                                           #
+#                                                                  #
+# Device Family - must be set to "virtex2p" as the UltraController #
+#  as the UltraController can only be used with V2PRO devices.     #
+#                                                                  #
+# Device Type - must be consistent with the OCM BRAM placement     #
+#  constraints located at the bottom of this file.                 #
+#                                                                  #
+# Package - must be consistent with the NET/LOC constraints as     #
+#  governed by your board design                                   #
+#                                                                  #
+# Speed Grade - applies to the UltraController's performance       #
+#  numbers discussed in XAPP672                                    #
+#                                                                  #
+####################################################################
+# Timing constraints
+# 175 MHz clock
+NET "sys_clk" TNM_NET = "sys_clk";
+TIMESPEC "TS_sys_clk" = PERIOD "sys_clk" 5.741 ns HIGH 50 %;		   
+# TIMESPEC "TS_sys_clk" = PERIOD "sys_clk" 10 ns HIGH 50 %;		   
+# Global clock input from OSC
+NET "sys_clk" LOC = "D12";
+#CPU Reset button from SW3
+NET "nsys_rst" LOC = "N2";
+#GPIO_IN
+#NET "gpio_in<0>" LOC = ""; # SW Code MSB	(bit31)
+#NET "gpio_in<1>" LOC = "";
+#NET "gpio_in<2>" LOC = "";
+#NET "gpio_in<3>" LOC = "";
+#NET "gpio_in<4>" LOC = "";
+#NET "gpio_in<5>" LOC = "";
+#NET "gpio_in<6>" LOC = "";
+#NET "gpio_in<7>" LOC = "";
+#NET "gpio_in<10>" LOC = "";
+#NET "gpio_in<11>" LOC = "";
+#NET "gpio_in<12>" LOC = "";
+#NET "gpio_in<13>" LOC = "";
+#NET "gpio_in<14>" LOC = "";
+#NET "gpio_in<15>" LOC = "";
+#NET "gpio_in<16>" LOC = "";
+#NET "gpio_in<17>" LOC = "";
+#NET "gpio_in<18>" LOC = "";
+#NET "gpio_in<19>" LOC = "";
+#NET "gpio_in<20>" LOC = "";
+#NET "gpio_in<21>" LOC = "";
+#NET "gpio_in<22>" LOC = "";
+#NET "gpio_in<23>" LOC = "";
+#NET "gpio_in<24>" LOC = "";
+#NET "gpio_in<25>" LOC = "";
+#NET "gpio_in<26>" LOC = "";
+#NET "gpio_in<27>" LOC = "";
+#NET "gpio_in<28>" LOC = "";
+# Push Buttons 1, 2 & 3
+#NET "gpio_in<29>" LOC = "Y1"; # PB-3
+#NET "gpio_in<30>" LOC = "W2";	# PB-2
+#NET "gpio_in<31>" LOC = "W1";	# PB-1, SW Code LSB (bit0)
+NET "gpio_in<29>" PULLUP;
+NET "gpio_in<30>" PULLUP;
+NET "gpio_in<31>" PULLUP;
+#GPIO_OUT
+#NET "gpio_out<0>"  LOC = "W7"; # SW Code MSB (bit31)
+#NET "gpio_out<1>"  LOC = "Y7";
+#NET "gpio_out<2>"  LOC = "";
+#NET "gpio_out<3>"  LOC = "";
+#NET "gpio_out<4>"  LOC = "";
+#NET "gpio_out<5>"  LOC = "";
+#NET "gpio_out<6>"  LOC = "";
+#NET "gpio_out<7>"  LOC = "";
+#NET "gpio_out<8>"  LOC = "";
+#NET "gpio_out<9>"  LOC = "";
+#NET "gpio_out<10>" LOC = "";
+#NET "gpio_out<11>" LOC = "";
+#NET "gpio_out<12>" LOC = "";
+#NET "gpio_out<13>" LOC = "";
+#NET "gpio_out<14>" LOC = "";
+#NET "gpio_out<15>" LOC = "";
+NET "gpio_out<16>" LOC = "T3";# LED 4 
+NET "gpio_out<17>" LOC = "R4";# LED 3 
+NET "gpio_out<18>" LOC = "R3"; # LED 2 
+NET "gpio_out<19>" LOC = "P4"; # LED 1 
+#NET "gpio_out<20>" LOC = "E3"; # Sound 
+NET "gpio_out<20>" LOC = "P20"; # Sound 
+
+NET "gpio_out<22>" LOC = "V1"; # LCD EN
+NET "gpio_out<23>" LOC = "V2"; # LCD RS
+NET "gpio_out<24>" LOC = "P1"; # LCD D7
+NET "gpio_out<25>" LOC = "P2"; # LCD D6
+NET "gpio_out<26>" LOC = "R1"; # LCD D5
+NET "gpio_out<27>" LOC = "R2"; # LCD D4
+NET "gpio_out<28>" LOC = "T1"; # LCD D3
+NET "gpio_out<29>" LOC = "T2"; # LCD D2
+NET "gpio_out<30>" LOC = "U1"; # LCD D1
+NET "gpio_out<31>" LOC = "U2"; # LCD D0 - SW Code LSB (bit0)
+NET "sig_in" LOC = "R19"; # input tone, GPIO2[29]
+
+####################################################################
+###                                                              ###
+###         Ultra Controller OCM BRAM constraints                ###
+###                                                              ###
+####################################################################
+# The following constraints ensure that the UltraController's BRAMs#
+# are configured for proper operation. If the heirarchy of the     #
+# design changes, the paths below must be modified to match the    #
+# new heirarchy of the design as well as the BMM/ELF file heirarchy#
+####################################################################
+INST "uc_4i_4d/dsocm_bram/*/ram*" WRITE_MODE_A = READ_FIRST ;
+INST "uc_4i_4d/dsocm_bram/*/ram*" WRITE_MODE_B = READ_FIRST ;
+#********#
+# 2VP4   #
+#********#
+########################## 2VP4 UC 4x4 #############################
+############# Area constraints for OCM BRAM 4x4 P4 #################
+####################################################################
+AREA_GROUP "TOP_DOCM" RANGE = RAMB16_X2Y8:RAMB16_X3Y7 ;
+INST "uc_4i_4d/dsocm_bram/*/ramb16*" AREA_GROUP = TOP_DOCM;
+AREA_GROUP "BOT_IOCM" RANGE = RAMB16_X2Y2:RAMB16_X3Y1 ;
+INST "uc_4i_4d/isocm_bram/*/ramb16*" AREA_GROUP = BOT_IOCM;
+########################## END 2VP4 UC 4x4 #########################
+#********#
+# 2VP7   #
+#********#
+########################## 2VP7 UC 4x4 #############################
+############# Area constraints for OCM BRAM 4x4 P7 #################
+####################################################################
+#AREA_GROUP "TOP_DOCM" RANGE = RAMB16_X3Y8:RAMB16_X4Y7 ;
+#INST "uc_4i_4d/dsocm_bram/*/ramb16*" AREA_GROUP = TOP_DOCM;
+#
+#AREA_GROUP "BOT_IOCM" RANGE = RAMB16_X3Y2:RAMB16_X4Y1 ;
+#INST "uc_4i_4d/isocm_bram/*/ramb16*" AREA_GROUP = BOT_IOCM;
+########################## END 2VP7 UC 4x4 ##########################
+#********#
+# 2VP20  #
+#********#
+################### 2VP20 (LEFT PPC) UC 4x4  #######################
+############# Area constraints for OCM BRAM 4x4 P20 ################
+####################################################################
+#AREA_GROUP "TOP_DOCM" RANGE = RAMB16_X1Y10:RAMB16_X2Y9 ;
+#INST "uc_4i_4d/dsocm_bram/*/ramb16*" AREA_GROUP = TOP_DOCM;
+#
+#AREA_GROUP "BOT_IOCM" RANGE = RAMB16_X1Y4:RAMB16_X2Y3 ;
+#INST "uc_4i_4d/isocm_bram/*/ramb16*" AREA_GROUP = BOT_IOCM;
+################### END 2VP20 (LEFT PPC) UC 4x4 ####################
+################### 2VP20 (RIGHT PPC) UC 4x4  ######################
+############# Area constraints for OCM BRAM 4x4 P20 ################
+####################################################################
+#AREA_GROUP "TOP_DOCM" RANGE = RAMB16_X5Y10:RAMB16_X6Y9 ;
+#INST "uc_4i_4d/dsocm_bram/*/ramb16*" AREA_GROUP = TOP_DOCM;
+#
+#AREA_GROUP "BOT_IOCM" RANGE = RAMB16_X5Y4:RAMB16_X6Y3 ;
+#INST "uc_4i_4d/isocm_bram/*/ramb16*" AREA_GROUP = BOT_IOCM;
+################### END 2VP20 (RIGHT PPC) UC 4x4 ###################
+#NET "uc_4i_4d/jtgc405tck" TNM_NET = "uc_4i_4d/jtgc405tck";
+#TIMESPEC "TS_uc_4i_4d_jtgc405tck" = PERIOD "uc_4i_4d/jtgc405tck" 5 ns HIGH 50 %;
+# NET "sig_in" TNM_NET = "sig_in";
+# TIMESPEC "TS_sig_in" = PERIOD "sig_in" 5 ns HIGH 50 %

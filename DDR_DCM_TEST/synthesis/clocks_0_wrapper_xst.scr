@@ -1,0 +1,12 @@
+run
+-opt_mode speed
+-p xc4vfx12ff668-10
+-top clocks_0_wrapper
+-ifmt MIXED
+-ifn clocks_0_wrapper_xst.prj
+-ofn ../implementation/clocks_0_wrapper/clocks_0_wrapper.ngc
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /
+-sd {../implementation/clocks_0_wrapper}
+-vlgincdir {D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\pcores\clocks_v1_00_c\hdl\verilog\ }

@@ -1,0 +1,11 @@
+run
+-opt_level 2
+-opt_mode speed
+-ifmt MIXED
+-ifn ddr_sdram_32mx16_wrapper_xst.prj
+-top ddr_sdram_32mx16_wrapper
+-p xc4vfx12ff668-10
+-ofn ../implementation/ddr_sdram_32mx16_wrapper/ddr_sdram_32mx16_wrapper.ngc
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /

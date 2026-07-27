@@ -1,0 +1,185 @@
+make[1]: Entering directory `/cygdrive/d/Devel/XilinxDemos/FX12LC_sock/ppc405_0/libsrc/lwip_v2_00_a/src'
+
+Building dependancies...
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  \
+-MM lwip/src/core/mem.c lwip/src/core/memp.c lwip/src/core/netif.c lwip/src/core/pbuf.c lwip/src/core/raw.c lwip/src/core/stats.c lwip/src/core/sys.c lwip/src/core/tcp.c lwip/src/core/tcp_in.c lwip/src/core/tcp_out.c lwip/src/core/udp.c lwip/src/core/ipv4/icmp.c lwip/src/core/ipv4/ip.c lwip/src/core/inet.c lwip/src/core/ipv4/ip_addr.c lwip/src/core/ipv4/ip_frag.c lwip/src/netif/etharp.c contrib/ports/v2pro/lib_arch.c contrib/ports/v2pro/perf.c contrib/ports/v2pro/netif/xemacif.c contrib/ports/v2pro/netif/xemacliteif.c contrib/ports/v2pro/netif/xemacif_g.c contrib/ports/v2pro/netif/xemacliteif_g.c contrib/ports/v2pro/sys_arch.c lwip/src/api/api_lib.c lwip/src/api/api_msg.c lwip/src/api/err.c lwip/src/api/sockets.c lwip/src/api/tcpip.c > .depend || rm -f .depend
+make[1]: Leaving directory `/cygdrive/d/Devel/XilinxDemos/FX12LC_sock/ppc405_0/libsrc/lwip_v2_00_a/src'
+make[1]: Entering directory `/cygdrive/d/Devel/XilinxDemos/FX12LC_sock/ppc405_0/libsrc/lwip_v2_00_a/src'
+cp -r ./lwip/src/include/ipv4/lwip ../../../include
+cp -r ./lwip/src/include/lwip ../../../include
+cp -r ./lwip/src/include/netif ../../../include
+cp -r ./contrib/ports/v2pro/include/netif ../../../include
+cp -r ./contrib/ports/v2pro/include/arch ../../../include
+cp -r ./contrib/ports/v2pro/lwipopts.h ../../../include
+cp -r ./contrib/ports/v2pro/xiledk_lwipopts.h ../../../include
+
+Building File: mem.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c lwip/src/core/mem.c
+lwip/src/core/mem.c: In function `mem_init':
+lwip/src/core/mem.c:118: warning: implicit declaration of function `memset'
+lwip/src/core/mem.c: In function `mem_reallocm':
+lwip/src/core/mem.c:184: warning: implicit declaration of function `memcpy'
+
+Building File: memp.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c lwip/src/core/memp.c
+
+Building File: netif.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c lwip/src/core/netif.c
+
+Building File: pbuf.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c lwip/src/core/pbuf.c
+lwip/src/core/pbuf.c: In function `pbuf_take':
+lwip/src/core/pbuf.c:840: warning: implicit declaration of function `memcpy'
+
+Building File: raw.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c lwip/src/core/raw.c
+
+Building File: stats.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c lwip/src/core/stats.c
+
+Building File: sys.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c lwip/src/core/sys.c
+
+Building File: tcp.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c lwip/src/core/tcp.c
+lwip/src/core/tcp.c: In function `tcp_seg_copy':
+lwip/src/core/tcp.c:840: warning: implicit declaration of function `memcpy'
+lwip/src/core/tcp.c: In function `tcp_alloc':
+lwip/src/core/tcp.c:932: warning: implicit declaration of function `memset'
+
+Building File: tcp_in.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c lwip/src/core/tcp_in.c
+
+Building File: tcp_out.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c lwip/src/core/tcp_out.c
+lwip/src/core/tcp_out.c: In function `tcp_enqueue':
+lwip/src/core/tcp_out.c:190: warning: implicit declaration of function `memcpy'
+
+Building File: udp.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c lwip/src/core/udp.c
+lwip/src/core/udp.c: In function `udp_new':
+lwip/src/core/udp.c:751: warning: implicit declaration of function `memset'
+
+Building File: icmp.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c lwip/src/core/ipv4/icmp.c
+lwip/src/core/ipv4/icmp.c: In function `icmp_dest_unreach':
+lwip/src/core/ipv4/icmp.c:143: warning: implicit declaration of function `memcpy'
+
+Building File: ip.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c lwip/src/core/ipv4/ip.c
+
+Building File: inet.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c lwip/src/core/inet.c
+
+Building File: ip_addr.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c lwip/src/core/ipv4/ip_addr.c
+/cygdrive/c/DOCUME~1/DSTEVE~1/LOCALS~1/Temp/ccfenazf.s: Assembler messages:
+/cygdrive/c/DOCUME~1/DSTEVE~1/LOCALS~1/Temp/ccfenazf.s:11: Warning: setting incorrect section attributes for .sdata2
+
+Building File: ip_frag.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c lwip/src/core/ipv4/ip_frag.c
+lwip/src/core/ipv4/ip_frag.c: In function `copy_from_pbuf':
+lwip/src/core/ipv4/ip_frag.c:66: warning: implicit declaration of function `memcpy'
+lwip/src/core/ipv4/ip_frag.c: In function `ip_reass':
+lwip/src/core/ipv4/ip_frag.c:126: warning: implicit declaration of function `memset'
+/cygdrive/c/DOCUME~1/DSTEVE~1/LOCALS~1/Temp/cc2UP5Uf.s: Assembler messages:
+/cygdrive/c/DOCUME~1/DSTEVE~1/LOCALS~1/Temp/cc2UP5Uf.s:117: Warning: setting incorrect section attributes for .sdata2
+
+Building File: etharp.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c lwip/src/netif/etharp.c
+/cygdrive/c/DOCUME~1/DSTEVE~1/LOCALS~1/Temp/ccgexnHv.s: Assembler messages:
+/cygdrive/c/DOCUME~1/DSTEVE~1/LOCALS~1/Temp/ccgexnHv.s:10: Warning: setting incorrect section attributes for .sdata2
+
+Building File: lib_arch.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c contrib/ports/v2pro/lib_arch.c
+
+Building File: perf.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c contrib/ports/v2pro/perf.c
+
+Building File: xemacif.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c contrib/ports/v2pro/netif/xemacif.c
+contrib/ports/v2pro/netif/xemacif.c: In function `xemacif_input':
+contrib/ports/v2pro/netif/xemacif.c:343: warning: implicit declaration of function `xil_printf'
+contrib/ports/v2pro/netif/xemacif.c:322: warning: unused variable `framelenp'
+contrib/ports/v2pro/netif/xemacif.c: In function `tcpip_init_done':
+contrib/ports/v2pro/netif/xemacif.c:560: warning: implicit declaration of function `print'
+contrib/ports/v2pro/netif/xemacif.c: In function `lwip_init':
+contrib/ports/v2pro/netif/xemacif.c:572: warning: passing arg 1 of `sys_thread_new' from incompatible pointer type
+contrib/ports/v2pro/netif/xemacif.c:576: warning: control reaches end of non-void function
+contrib/ports/v2pro/netif/xemacif.c: In function `xemacif_pkt_process_thread':
+contrib/ports/v2pro/netif/xemacif.c:633: warning: assignment discards qualifiers from pointer target type
+contrib/ports/v2pro/netif/xemacif.c:650: warning: passing arg 2 of `etharp_arp_input' from incompatible pointer type
+/cygdrive/c/DOCUME~1/DSTEVE~1/LOCALS~1/Temp/ccI00RNc.s: Assembler messages:
+/cygdrive/c/DOCUME~1/DSTEVE~1/LOCALS~1/Temp/ccI00RNc.s:10: Warning: setting incorrect section attributes for .sdata2
+
+Building File: xemacliteif.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c contrib/ports/v2pro/netif/xemacliteif.c
+
+Building File: xemacif_g.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c contrib/ports/v2pro/netif/xemacif_g.c
+
+Building File: xemacliteif_g.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c contrib/ports/v2pro/netif/xemacliteif_g.c
+
+Building File: sys_arch.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c contrib/ports/v2pro/sys_arch.c
+
+Building File: api_lib.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c lwip/src/api/api_lib.c
+
+Building File: api_msg.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c lwip/src/api/api_msg.c
+lwip/src/api/api_msg.c: In function `do_newconn':
+lwip/src/api/api_msg.c:328: warning: enumeration value `NETCONN_RAW' not handled in switch
+lwip/src/api/api_msg.c: In function `do_disconnect':
+lwip/src/api/api_msg.c:578: warning: enumeration value `NETCONN_RAW' not handled in switch
+lwip/src/api/api_msg.c: In function `do_accept':
+lwip/src/api/api_msg.c:647: warning: enumeration value `NETCONN_RAW' not handled in switch
+lwip/src/api/api_msg.c: In function `do_send':
+lwip/src/api/api_msg.c:672: warning: enumeration value `NETCONN_RAW' not handled in switch
+
+Building File: err.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c lwip/src/api/err.c
+
+Building File: sockets.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c lwip/src/api/sockets.c
+lwip/src/api/sockets.c: In function `lwip_accept':
+lwip/src/api/sockets.c:176: warning: implicit declaration of function `memset'
+lwip/src/api/sockets.c:185: warning: implicit declaration of function `memcpy'
+
+Building File: tcpip.o
+
+powerpc-eabi-gcc -Wall -gdwarf-2 -DIPv4 -msdata=eabi -mcpu=403 -I./lwip/src/include -I./lwip/src/include/ipv4 -I./contrib/ports/v2pro -I./contrib/ports/v2pro/include -I../../../include  -c lwip/src/api/tcpip.c
+
+Building lwIP Library, liblwip4.a
+powerpc-eabi-ar rs liblwip4.a mem.o memp.o netif.o pbuf.o raw.o stats.o sys.o tcp.o tcp_in.o tcp_out.o udp.o icmp.o ip.o inet.o ip_addr.o ip_frag.o etharp.o lib_arch.o perf.o xemacif.o xemacliteif.o xemacif_g.o xemacliteif_g.o sys_arch.o api_lib.o api_msg.o err.o sockets.o tcpip.o
+powerpc-eabi-ar: creating liblwip4.a
+make[1]: Leaving directory `/cygdrive/d/Devel/XilinxDemos/FX12LC_sock/ppc405_0/libsrc/lwip_v2_00_a/src'

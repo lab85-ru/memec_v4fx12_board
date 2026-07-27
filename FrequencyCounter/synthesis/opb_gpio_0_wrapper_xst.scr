@@ -1,0 +1,11 @@
+run
+-opt_level 2
+-opt_mode speed
+-ifmt MIXED
+-ifn opb_gpio_0_wrapper_xst.prj
+-top opb_gpio_0_wrapper
+-p xc4vfx12ff668-10
+-ofn ../implementation/opb_gpio_0_wrapper/opb_gpio_0_wrapper.ngc
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /

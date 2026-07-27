@@ -1,0 +1,246 @@
+Release 7.1.02i - xst H.42
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+--> 
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Compilation
+  3) HDL Analysis
+  4) HDL Synthesis
+  5) Advanced HDL Synthesis
+     5.1) HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Final Report
+     7.1) Device utilization summary
+     7.2) TIMING REPORT
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input Format                       : MIXED
+Input File Name                    : "system_xst.prj"
+
+---- Target Parameters
+Target Device                      : xc4vfx12ff668-10
+Output File Name                   : "../implementation/system.ngc"
+
+---- Source Options
+Top Module Name                    : system
+
+---- Target Options
+Add IO Buffers                     : NO
+
+---- General Options
+Optimization Goal                  : speed
+RTL Output                         : YES
+Hierarchy Separator                : /
+
+=========================================================================
+
+WARNING:Xst:29 - Optimization Effort not specified
+The following parameters have been added:
+Optimization Effort                : 1
+
+=========================================================================
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+Compiling vhdl file "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" in Library work.
+Entity <system> compiled.
+Entity <system> (Architecture <STRUCTURE>) compiled.
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+Analyzing Entity <system> (Architecture <STRUCTURE>).
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1564: Generating a Black Box for component <IBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1570: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1576: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1582: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1588: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1594: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1600: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1606: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1612: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1618: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1624: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1630: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1636: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1642: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1648: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1654: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1660: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1666: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1672: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1678: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1684: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1690: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1696: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1702: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1708: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1714: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1720: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1726: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1732: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1738: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1744: Generating a Black Box for component <OBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1750: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1758: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1766: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1774: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1782: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1790: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1798: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1806: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1814: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1822: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1830: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1838: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1846: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1854: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1862: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1870: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1878: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1886: Generating a Black Box for component <IOBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1894: Generating a Black Box for component <IBUF>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1900: Generating a Black Box for component <IBUFG>.
+WARNING:Xst:766 - "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd" line 1906: Generating a Black Box for component <IBUF>.
+Entity <system> analyzed. Unit <system> generated.
+
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <system>.
+    Related source file is "d:/Devel/MEMEC_FX12LC/DDR_DCM_TEST/synthesis/../hdl/system.vhd".
+Unit <system> synthesized.
+
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Advanced RAM inference ...
+MAC inference ...
+Advanced multiplier inference ...
+Advanced Registered AddSub inference ...
+DSP optimizations ...
+Dynamic shift register inference ...
+
+=========================================================================
+HDL Synthesis Report
+
+Found no macro
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+Loading device for application Rf_Device from file '4vfx12.nph' in environment C:/Xilinx7.
+
+Optimizing unit <system> ...
+
+Mapping all equations...
+Building and optimizing final netlist ...
+
+=========================================================================
+*                            Final Report                               *
+=========================================================================
+Final Results
+RTL Top Level Output File Name     : ../implementation/system.ngr
+Top Level Output File Name         : ../implementation/system.ngc
+Output Format                      : ngc
+Optimization Goal                  : speed
+Keep Hierarchy                     : no
+
+Design Statistics
+# IOs                              : 52
+
+Cell Usage :
+# BELS                             : 2
+#      GND                         : 1
+#      VCC                         : 1
+# IO Buffers                       : 52
+#      IBUF                        : 3
+#      IBUFG                       : 1
+#      IOBUF                       : 18
+#      OBUF                        : 30
+# Others                           : 12
+#      clocks_0_wrapper            : 1
+#      ddr_sdram_32mx16_wrapper    : 1
+#      jtagppc_0_wrapper           : 1
+#      leds_4bit_wrapper           : 1
+#      opb_wrapper                 : 1
+#      plb2opb_wrapper             : 1
+#      plb_bram_if_cntlr_1_bram_wrapper: 1
+#      plb_bram_if_cntlr_1_wrapper : 1
+#      plb_wrapper                 : 1
+#      ppc405_0_wrapper            : 1
+#      reset_block_wrapper         : 1
+#      rs232_wrapper               : 1
+=========================================================================
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 4vfx12ff668-10 
+
+ Number of bonded IOBs:                 52  out of    320    16%  
+
+
+=========================================================================
+TIMING REPORT
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+No clock signals found in this design
+
+Timing Summary:
+---------------
+Speed Grade: -10
+
+   Minimum period: No path found
+   Minimum input arrival time before clock: No path found
+   Maximum output required time after clock: No path found
+   Maximum combinational path delay: 4.491ns
+
+Timing Detail:
+--------------
+All values displayed in nanoseconds (ns)
+
+=========================================================================
+Timing constraint: Default path analysis
+  Total number of paths / destination ports: 1565 / 1547
+-------------------------------------------------------------------------
+Delay:               4.491ns (Levels of Logic = 1)
+  Source:            ddr_sdram_32mx16:DDR_DQ_O<2> (PAD)
+  Destination:       fpga_0_DDR_SDRAM_32Mx16_DDR_DQ_pin<2> (PAD)
+
+  Data Path: ddr_sdram_32mx16:DDR_DQ_O<2> to fpga_0_DDR_SDRAM_32Mx16_DDR_DQ_pin<2>
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+    ddr_sdram_32mx16_wrapper:DDR_DQ_O<2>    1   0.000   0.534  ddr_sdram_32mx16 (fpga_0_DDR_SDRAM_32Mx16_DDR_DQ_O<2>)
+     IOBUF:I->IO               3.957          iobuf_35 (fpga_0_DDR_SDRAM_32Mx16_DDR_DQ_pin<2>)
+    ----------------------------------------
+    Total                      4.491ns (3.957ns logic, 0.534ns route)
+                                       (88.1% logic, 11.9% route)
+
+=========================================================================
+CPU : 17.09 / 17.26 s | Elapsed : 17.00 / 17.00 s
+ 
+--> 
+
+Total memory usage is 183164 kilobytes
+
+Number of errors   :    0 (   0 filtered)
+Number of warnings :   53 (   0 filtered)
+Number of infos    :    0 (   0 filtered)
+

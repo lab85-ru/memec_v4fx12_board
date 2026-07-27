@@ -1,0 +1,337 @@
+m255
+cModel Technology
+dC:\Data\EDK61_Designs\P4_P7_LC_Ref_Designs\P4LC_UltraController_Simon_8K_Memory\projnav
+Edsocm_bram_elaborate
+DP std textio K]Z^fghZ6B=BjnK5NomDT3
+DP vital2000 vital_primitives P<o@__YgakiANKimF[boN3
+DP simprim vpackage Z:S;9DXkIUoK]gU4]RfL73
+DP vital2000 vital_timing S^n>oJ2GS[H5aTKMo9OkE0
+DP simprim vcomponents ib1z1IJ7M2Rd@f1f>81R`1
+DP ieee std_logic_1164 GH1=`jDDBJ=`LM;:Ak`kf2
+w1077303111
+dC:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\projnav
+Fultracontroller_demo_timesim.vhd
+l0
+L1726
+V39dQ4A>XNgB3JO>Y9ASUd1
+OE;C;5.7e;15
+o-87 -explicit
+tExplicit T
+Astructure
+DP ieee vital_timing OBWK>;kUYmkG<OChK2lhV1
+DE simprim x_roc h7QPjGgL<bNb3[Gli3z;a1
+DE simprim x_zero N^U=T=[a8c=0?VcPXJKkl3
+DE simprim x_ramb16_s9_s9 ?0RPCFf?8KDVBn15Vg@f^3
+DE simprim x_inv k]WfT4nk10LehOI:JGmHH0
+DP std textio K]Z^fghZ6B=BjnK5NomDT3
+DP vital2000 vital_primitives P<o@__YgakiANKimF[boN3
+DP simprim vpackage Z:S;9DXkIUoK]gU4]RfL73
+DP vital2000 vital_timing S^n>oJ2GS[H5aTKMo9OkE0
+DP simprim vcomponents ib1z1IJ7M2Rd@f1f>81R`1
+DP ieee std_logic_1164 GH1=`jDDBJ=`LM;:Ak`kf2
+DE work dsocm_bram_elaborate 39dQ4A>XNgB3JO>Y9ASUd1
+l2220
+L1745
+Vf22Rb^Lh_TNc>N_^RM>;71
+OE;C;5.7e;15
+M7 ieee std_logic_1164
+M6 simprim vcomponents
+M5 vital2000 vital_timing
+M4 simprim vpackage
+M3 vital2000 vital_primitives
+M2 std textio
+M1 ieee vital_timing
+o-87 -explicit
+tExplicit T
+Edsocm_bram_wrapper
+DP std textio K]Z^fghZ6B=BjnK5NomDT3
+DP vital2000 vital_primitives P<o@__YgakiANKimF[boN3
+DP simprim vpackage Z:S;9DXkIUoK]gU4]RfL73
+DP vital2000 vital_timing S^n>oJ2GS[H5aTKMo9OkE0
+DP simprim vcomponents ib1z1IJ7M2Rd@f1f>81R`1
+DP ieee std_logic_1164 GH1=`jDDBJ=`LM;:Ak`kf2
+w1077303111
+dC:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\projnav
+Fultracontroller_demo_timesim.vhd
+l0
+L2877
+Vl[c4i?>PO:d0JT>[lOC0n2
+OE;C;5.7e;15
+o-87 -explicit
+tExplicit T
+Astructure
+DP ieee vital_timing OBWK>;kUYmkG<OChK2lhV1
+DE simprim x_roc h7QPjGgL<bNb3[Gli3z;a1
+DE work dsocm_bram_elaborate 39dQ4A>XNgB3JO>Y9ASUd1
+DP std textio K]Z^fghZ6B=BjnK5NomDT3
+DP vital2000 vital_primitives P<o@__YgakiANKimF[boN3
+DP simprim vpackage Z:S;9DXkIUoK]gU4]RfL73
+DP vital2000 vital_timing S^n>oJ2GS[H5aTKMo9OkE0
+DP simprim vcomponents ib1z1IJ7M2Rd@f1f>81R`1
+DP ieee std_logic_1164 GH1=`jDDBJ=`LM;:Ak`kf2
+DE work dsocm_bram_wrapper l[c4i?>PO:d0JT>[lOC0n2
+l2916
+L2896
+VT7837hza>ji4kE6aU821N3
+OE;C;5.7e;15
+M7 ieee std_logic_1164
+M6 simprim vcomponents
+M5 vital2000 vital_timing
+M4 simprim vpackage
+M3 vital2000 vital_primitives
+M2 std textio
+M1 ieee vital_timing
+o-87 -explicit
+tExplicit T
+Eisocm_bram_elaborate
+DP std textio K]Z^fghZ6B=BjnK5NomDT3
+DP vital2000 vital_primitives P<o@__YgakiANKimF[boN3
+DP simprim vpackage Z:S;9DXkIUoK]gU4]RfL73
+DP vital2000 vital_timing S^n>oJ2GS[H5aTKMo9OkE0
+DP simprim vcomponents ib1z1IJ7M2Rd@f1f>81R`1
+DP ieee std_logic_1164 GH1=`jDDBJ=`LM;:Ak`kf2
+w1077303111
+dC:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\projnav
+Fultracontroller_demo_timesim.vhd
+l0
+L22
+VY44gQ5[Ez?A4ALb13>hkR3
+OE;C;5.7e;15
+o-87 -explicit
+tExplicit T
+Astructure
+DP ieee vital_timing OBWK>;kUYmkG<OChK2lhV1
+DE simprim x_roc h7QPjGgL<bNb3[Gli3z;a1
+DE simprim x_zero N^U=T=[a8c=0?VcPXJKkl3
+DE simprim x_ramb16_s18_s18 ;ZaQcX8n;;XIo0GQ[gBVS0
+DE simprim x_inv k]WfT4nk10LehOI:JGmHH0
+DP std textio K]Z^fghZ6B=BjnK5NomDT3
+DP vital2000 vital_primitives P<o@__YgakiANKimF[boN3
+DP simprim vpackage Z:S;9DXkIUoK]gU4]RfL73
+DP vital2000 vital_timing S^n>oJ2GS[H5aTKMo9OkE0
+DP simprim vcomponents ib1z1IJ7M2Rd@f1f>81R`1
+DP ieee std_logic_1164 GH1=`jDDBJ=`LM;:Ak`kf2
+DE work isocm_bram_elaborate Y44gQ5[Ez?A4ALb13>hkR3
+l528
+L41
+Vazl3k3iM6k^zTC:h37G7M0
+OE;C;5.7e;15
+M7 ieee std_logic_1164
+M6 simprim vcomponents
+M5 vital2000 vital_timing
+M4 simprim vpackage
+M3 vital2000 vital_primitives
+M2 std textio
+M1 ieee vital_timing
+o-87 -explicit
+tExplicit T
+Eisocm_bram_wrapper
+DP std textio K]Z^fghZ6B=BjnK5NomDT3
+DP vital2000 vital_primitives P<o@__YgakiANKimF[boN3
+DP simprim vpackage Z:S;9DXkIUoK]gU4]RfL73
+DP vital2000 vital_timing S^n>oJ2GS[H5aTKMo9OkE0
+DP simprim vcomponents ib1z1IJ7M2Rd@f1f>81R`1
+DP ieee std_logic_1164 GH1=`jDDBJ=`LM;:Ak`kf2
+w1077303111
+dC:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\projnav
+Fultracontroller_demo_timesim.vhd
+l0
+L1341
+VFAI;S97]J4C:PMiRNh_nh2
+OE;C;5.7e;15
+o-87 -explicit
+tExplicit T
+Astructure
+DP ieee vital_timing OBWK>;kUYmkG<OChK2lhV1
+DE simprim x_roc h7QPjGgL<bNb3[Gli3z;a1
+DE work isocm_bram_elaborate Y44gQ5[Ez?A4ALb13>hkR3
+DP std textio K]Z^fghZ6B=BjnK5NomDT3
+DP vital2000 vital_primitives P<o@__YgakiANKimF[boN3
+DP simprim vpackage Z:S;9DXkIUoK]gU4]RfL73
+DP vital2000 vital_timing S^n>oJ2GS[H5aTKMo9OkE0
+DP simprim vcomponents ib1z1IJ7M2Rd@f1f>81R`1
+DP ieee std_logic_1164 GH1=`jDDBJ=`LM;:Ak`kf2
+DE work isocm_bram_wrapper FAI;S97]J4C:PMiRNh_nh2
+l1380
+L1360
+VT04K0oAcVI0A[eAg@PXVC3
+OE;C;5.7e;15
+M7 ieee std_logic_1164
+M6 simprim vcomponents
+M5 vital2000 vital_timing
+M4 simprim vpackage
+M3 vital2000 vital_primitives
+M2 std textio
+M1 ieee vital_timing
+o-87 -explicit
+tExplicit T
+Esystem
+DP std textio K]Z^fghZ6B=BjnK5NomDT3
+DP vital2000 vital_primitives P<o@__YgakiANKimF[boN3
+DP simprim vpackage Z:S;9DXkIUoK]gU4]RfL73
+DP vital2000 vital_timing S^n>oJ2GS[H5aTKMo9OkE0
+DP simprim vcomponents ib1z1IJ7M2Rd@f1f>81R`1
+DP ieee std_logic_1164 GH1=`jDDBJ=`LM;:Ak`kf2
+w1077303111
+dC:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\projnav
+Fultracontroller_demo_timesim.vhd
+l0
+L3138
+VSI6o;nli6d^LBkS=SmHH71
+OE;C;5.7e;15
+o-87 -explicit
+tExplicit T
+Astructure
+DP ieee vital_timing OBWK>;kUYmkG<OChK2lhV1
+DE simprim x_toc NSEMHf;aClEcCG]830PSf0
+DE simprim x_roc h7QPjGgL<bNb3[Gli3z;a1
+DE simprim x_srlc16e Agze?W5BAVD2MNMJNd=g30
+DE simprim x_and2 QSH7F5]gmKjT97[S0?DgL0
+DE simprim x_buf_pp :i_BOPFVW]RYUG>]>RGfh0
+DE simprim x_xor2 W;4I9cIPMoTc2;F>8Y@641
+DE simprim x_mux2 CMcL@9I:aEF[ao=Z>QdC]3
+DE simprim x_one <D0K;n7QZV15LdUciA[nB2
+DE simprim x_zero N^U=T=[a8c=0?VcPXJKkl3
+DE simprim x_sff W9RCkiPEZXEfGZ6@K_fE:2
+DE simprim x_lut4 1PA>fa^ZlY0Bnnoo=6k3l3
+DE simprim x_ppc405 32@=P8o8QGT<7Bgc>@JeB3
+DE simprim x_ff dI=:BJ`hmQRG]bk9HEM@22
+DE simprim x_inv k]WfT4nk10LehOI:JGmHH0
+DE simprim x_tri_pp 73P0NWJc<39P?:oZ[DRaP3
+DE work isocm_bram_wrapper FAI;S97]J4C:PMiRNh_nh2
+DE work dsocm_bram_wrapper l[c4i?>PO:d0JT>[lOC0n2
+DP std textio K]Z^fghZ6B=BjnK5NomDT3
+DP vital2000 vital_primitives P<o@__YgakiANKimF[boN3
+DP simprim vpackage Z:S;9DXkIUoK]gU4]RfL73
+DP vital2000 vital_timing S^n>oJ2GS[H5aTKMo9OkE0
+DP simprim vcomponents ib1z1IJ7M2Rd@f1f>81R`1
+DP ieee std_logic_1164 GH1=`jDDBJ=`LM;:Ak`kf2
+DE work system SI6o;nli6d^LBkS=SmHH71
+l4211
+L3147
+VPVNKj:;FWieYL^?V`d7Cb0
+OE;C;5.7e;15
+M7 ieee std_logic_1164
+M6 simprim vcomponents
+M5 vital2000 vital_timing
+M4 simprim vpackage
+M3 vital2000 vital_primitives
+M2 std textio
+M1 ieee vital_timing
+o-87 -explicit
+tExplicit T
+Ctbx_cfg_ultracontroller_demo_tbx_arch
+DE work ultracontroller_demo Q0UI;Zd^2gLSec6[UPFij0
+DA work testbench tbx_arch Rk6QM;nm8YP:Z=nceKJXk1
+DP std textio K]Z^fghZ6B=BjnK5NomDT3
+DP vital2000 vital_primitives P<o@__YgakiANKimF[boN3
+DP simprim vpackage Z:S;9DXkIUoK]gU4]RfL73
+DP vital2000 vital_timing S^n>oJ2GS[H5aTKMo9OkE0
+DP simprim vcomponents ib1z1IJ7M2Rd@f1f>81R`1
+DP ieee std_logic_1164 GH1=`jDDBJ=`LM;:Ak`kf2
+DE work testbench V<J[g=IRSbFnOG80I=YWW3
+w1077302984
+dC:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\projnav
+Ftb_tf.vhd
+l0
+L0
+Vooh9;QgF;Z4QkVW9o[COR1
+OE;C;5.7e;15
+31
+M6 ieee std_logic_1164
+M5 simprim vcomponents
+M4 vital2000 vital_timing
+M3 simprim vpackage
+M2 vital2000 vital_primitives
+M1 std textio
+atbx_arch
+etestbench
+o-93 -explicit
+tExplicit T
+Etestbench
+DP std textio K]Z^fghZ6B=BjnK5NomDT3
+DP vital2000 vital_primitives P<o@__YgakiANKimF[boN3
+DP simprim vpackage Z:S;9DXkIUoK]gU4]RfL73
+DP vital2000 vital_timing S^n>oJ2GS[H5aTKMo9OkE0
+DP simprim vcomponents ib1z1IJ7M2Rd@f1f>81R`1
+DP ieee std_logic_1164 GH1=`jDDBJ=`LM;:Ak`kf2
+w1077302984
+dC:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\projnav
+Ftb_tf.vhd
+l0
+L10
+VV<J[g=IRSbFnOG80I=YWW3
+OE;C;5.7e;15
+31
+o-93 -explicit
+tExplicit T
+Atbx_arch
+DE work ultracontroller_demo Q0UI;Zd^2gLSec6[UPFij0
+DP std textio K]Z^fghZ6B=BjnK5NomDT3
+DP vital2000 vital_primitives P<o@__YgakiANKimF[boN3
+DP simprim vpackage Z:S;9DXkIUoK]gU4]RfL73
+DP vital2000 vital_timing S^n>oJ2GS[H5aTKMo9OkE0
+DP simprim vcomponents ib1z1IJ7M2Rd@f1f>81R`1
+DP ieee std_logic_1164 GH1=`jDDBJ=`LM;:Ak`kf2
+DE work testbench V<J[g=IRSbFnOG80I=YWW3
+l34
+L13
+VRk6QM;nm8YP:Z=nceKJXk1
+OE;C;5.7e;15
+31
+M6 ieee std_logic_1164
+M5 simprim vcomponents
+M4 vital2000 vital_timing
+M3 simprim vpackage
+M2 vital2000 vital_primitives
+M1 std textio
+o-93 -explicit
+tExplicit T
+Eultracontroller_demo
+DP std textio K]Z^fghZ6B=BjnK5NomDT3
+DP vital2000 vital_primitives P<o@__YgakiANKimF[boN3
+DP simprim vpackage Z:S;9DXkIUoK]gU4]RfL73
+DP vital2000 vital_timing S^n>oJ2GS[H5aTKMo9OkE0
+DP simprim vcomponents ib1z1IJ7M2Rd@f1f>81R`1
+DP ieee std_logic_1164 GH1=`jDDBJ=`LM;:Ak`kf2
+w1077303111
+dC:\UltraController_Workshop\UltraController_Lab1\UC_4i_4d_1ppc_vhdl\projnav
+Fultracontroller_demo_timesim.vhd
+l0
+L9460
+VQ0UI;Zd^2gLSec6[UPFij0
+OE;C;5.7e;15
+o-87 -explicit
+tExplicit T
+Astructure
+DP ieee vital_timing OBWK>;kUYmkG<OChK2lhV1
+DE simprim x_toc NSEMHf;aClEcCG]830PSf0
+DE simprim x_roc h7QPjGgL<bNb3[Gli3z;a1
+DE simprim x_zero N^U=T=[a8c=0?VcPXJKkl3
+DE simprim x_one <D0K;n7QZV15LdUciA[nB2
+DE simprim x_lut4 1PA>fa^ZlY0Bnnoo=6k3l3
+DE simprim x_pu 9TlbdV^QBD8^F]FohM2bQ1
+DE simprim x_buf_pp :i_BOPFVW]RYUG>]>RGfh0
+DE simprim x_inv k]WfT4nk10LehOI:JGmHH0
+DE simprim x_bufgmux nPod5^OohBDYjA?ma:88^3
+DE work system SI6o;nli6d^LBkS=SmHH71
+DP std textio K]Z^fghZ6B=BjnK5NomDT3
+DP vital2000 vital_primitives P<o@__YgakiANKimF[boN3
+DP simprim vpackage Z:S;9DXkIUoK]gU4]RfL73
+DP vital2000 vital_timing S^n>oJ2GS[H5aTKMo9OkE0
+DP simprim vcomponents ib1z1IJ7M2Rd@f1f>81R`1
+DP ieee std_logic_1164 GH1=`jDDBJ=`LM;:Ak`kf2
+DE work ultracontroller_demo Q0UI;Zd^2gLSec6[UPFij0
+l9554
+L9469
+V<D2<XYYN^<Le=2DMjFR^;2
+OE;C;5.7e;15
+M7 ieee std_logic_1164
+M6 simprim vcomponents
+M5 vital2000 vital_timing
+M4 simprim vpackage
+M3 vital2000 vital_primitives
+M2 std textio
+M1 ieee vital_timing
+o-87 -explicit
+tExplicit T

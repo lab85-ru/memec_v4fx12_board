@@ -1,0 +1,23 @@
+xst -intstyle ise -ifn __projnav/asic4.xst -ofn asic4.syr
+ngdbuild -intstyle ise -dd "d:\devel\memec_fx12lc\v4fx12_lc_adsc\projnav/_ngo" -nt timestamp -uc asic4.ucf  -p xc4vfx12-ff668-10 asic4.ngc asic4.ngd
+map -intstyle ise -p xc4vfx12-ff668-10 -cm area -pr b -k 4 -c 100 -o asic4_map.ncd asic4.ngd asic4.pcf
+par -w -intstyle ise -ol std -t 1 asic4_map.ncd asic4.ncd asic4.pcf
+trce -intstyle ise -e 3 -l 3 -s 10 -xml asic4 asic4.ncd -o asic4.twr asic4.pcf
+bitgen -intstyle ise -f asic4.ut asic4.ncd
+bitgen -intstyle ise -f asic4.ut asic4.ncd
+xst -intstyle ise -ifn __projnav/asic4.xst -ofn asic4.syr
+ngdbuild -intstyle ise -dd "d:\devel\memec_fx12lc\standaloneasic4/_ngo" -nt timestamp -uc asic4.ucf  -p xc4vfx12-ff668-10 asic4.ngc asic4.ngd
+map -intstyle ise -p xc4vfx12-ff668-10 -cm area -pr b -k 4 -c 100 -o asic4_map.ncd asic4.ngd asic4.pcf
+par -w -intstyle ise -ol std -t 1 asic4_map.ncd asic4.ncd asic4.pcf
+trce -intstyle ise -e 3 -l 3 -s 10 -xml asic4 asic4.ncd -o asic4.twr asic4.pcf
+bitgen -intstyle ise -f asic4.ut asic4.ncd
+bitgen -intstyle ise -f asic4.ut asic4.ncd
+bitgen -intstyle ise -f asic4.ut asic4.ncd
+xst -intstyle ise -ifn __projnav/asic4.xst -ofn asic4.syr
+ngdbuild -intstyle ise -dd "d:\devel\memec_fx12lc\standaloneasic4/_ngo" -nt timestamp -uc asic4.ucf  -p xc4vfx12-ff668-10 asic4.ngc asic4.ngd
+map -intstyle ise -p xc4vfx12-ff668-10 -cm area -pr b -k 4 -c 100 -o asic4_map.ncd asic4.ngd asic4.pcf
+par -w -intstyle ise -ol std -t 1 asic4_map.ncd asic4.ncd asic4.pcf
+trce -intstyle ise -e 3 -l 3 -s 10 -xml asic4 asic4.ncd -o asic4.twr asic4.pcf
+bitgen -intstyle ise -f asic4.ut asic4.ncd
+bitgen -intstyle ise -f asic4.ut asic4.ncd
+bitgen -intstyle ise -f asic4.ut asic4.ncd

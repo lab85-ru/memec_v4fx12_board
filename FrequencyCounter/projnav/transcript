@@ -1,0 +1,173 @@
+# Reading C:/Modeltech_5.7e/tcl/vsim/pref.tcl 
+# do testbench.tdo 
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim SE vcom 5.7e Compiler 2003.07 Jul  8 2003
+# -- Loading package standard
+# -- Loading package std_logic_1164
+# -- Loading package vital_timing
+# -- Loading package vcomponents
+# -- Loading package vital_primitives
+# -- Loading package textio
+# -- Loading package vpackage
+# -- Compiling entity isocm_bram_elaborate
+# -- Compiling architecture structure of isocm_bram_elaborate
+# -- Loading entity x_inv
+# -- Loading entity x_ramb16_s18_s18
+# -- Loading entity x_zero
+# -- Loading package vital_timing
+# -- Loading entity x_roc
+# -- Loading package vcomponents
+# -- Compiling entity isocm_bram_wrapper
+# -- Compiling architecture structure of isocm_bram_wrapper
+# -- Loading entity isocm_bram_elaborate
+# -- Loading package vcomponents
+# -- Compiling entity dsocm_bram_elaborate
+# -- Compiling architecture structure of dsocm_bram_elaborate
+# -- Loading entity x_ramb16_s9_s9
+# -- Loading package vcomponents
+# -- Compiling entity dsocm_bram_wrapper
+# -- Loading package standard
+# -- Compiling architecture structure of dsocm_bram_wrapper
+# -- Loading package std_logic_1164
+# -- Loading package vital_timing
+# -- Loading package vcomponents
+# -- Loading package vital_primitives
+# -- Loading package textio
+# -- Loading package vpackage
+# -- Loading entity dsocm_bram_wrapper
+# -- Loading entity dsocm_bram_elaborate
+# -- Loading package vital_timing
+# -- Loading entity x_roc
+# -- Loading package vcomponents
+# -- Compiling entity system
+# -- Compiling architecture structure of system
+# -- Loading entity dsocm_bram_wrapper
+# -- Loading entity isocm_bram_wrapper
+# -- Loading entity x_tri_pp
+# -- Loading entity x_inv
+# -- Loading entity x_ff
+# -- Loading entity x_ppc405
+# -- Loading entity x_lut4
+# -- Loading entity x_sff
+# -- Loading entity x_zero
+# -- Loading entity x_one
+# -- Loading entity x_mux2
+# -- Loading entity x_xor2
+# -- Loading entity x_buf_pp
+# -- Loading entity x_and2
+# -- Loading entity x_srlc16e
+# -- Loading entity x_toc
+# -- Loading package vcomponents
+# -- Compiling entity ultracontroller_demo
+# -- Compiling architecture structure of ultracontroller_demo
+# -- Loading entity system
+# -- Loading entity x_bufgmux
+# -- Loading entity x_pu
+# Model Technology ModelSim SE vcom 5.7e Compiler 2003.07 Jul  8 2003
+# -- Loading package standard
+# -- Loading package std_logic_1164
+# -- Loading package vital_timing
+# -- Loading package vcomponents
+# -- Loading package vital_primitives
+# -- Loading package textio
+# -- Loading package vpackage
+# -- Compiling entity testbench
+# -- Compiling architecture tbx_arch of testbench
+# -- Loading entity ultracontroller_demo
+# -- Compiling configuration tbx_cfg_ultracontroller_demo_tbx_arch
+# -- Loading entity testbench
+# -- Loading architecture tbx_arch of testbench
+# vsim -lib work -sdfmax /UUT=ultracontroller_demo_timesim.sdf -t 1ps testbench 
+# Loading C:/Modeltech_5.7e/win32/libswiftpli.dll
+# Loading C:/Modeltech_5.7e/win32/../std.standard
+# Loading C:/Modeltech_5.7e/win32/../ieee.std_logic_1164(body)
+# Loading C:/Modeltech_5.7e/win32/../std.textio(body)
+# Loading C:/Modeltech_5.7e/win32/../vital2000.vital_timing(body)
+# Loading C:/EDK_61/simlibs/simprim/.vcomponents
+# Loading C:/Modeltech_5.7e/win32/../vital2000.vital_primitives(body)
+# Loading C:/EDK_61/simlibs/simprim/.vpackage(body)
+# Loading work.testbench(tbx_arch)
+# Loading C:/Modeltech_5.7e/win32/../ieee.vital_timing(body)
+# Loading work.ultracontroller_demo(structure)
+# Loading work.system(structure)
+# Loading work.dsocm_bram_wrapper(structure)
+# Loading work.dsocm_bram_elaborate(structure)
+# Loading C:/EDK_61/simlibs/simprim/.x_inv(x_inv_v)
+# Loading ultracontroller_demo_timesim.sdf
+# Loading C:/EDK_61/simlibs/simprim/.x_ramb16_s9_s9(x_ramb16_s9_s9_v)
+# Loading C:/EDK_61/simlibs/simprim/.x_zero(x_zero_v)
+# Loading C:/Modeltech_5.7e/win32/../ieee.vital_primitives(body)
+# Loading C:/EDK_61/simlibs/simprim/.x_roc(x_roc_v)
+# Loading work.isocm_bram_wrapper(structure)
+# Loading work.isocm_bram_elaborate(structure)
+# Loading C:/EDK_61/simlibs/simprim/.x_ramb16_s18_s18(x_ramb16_s18_s18_v)
+# Loading C:/EDK_61/simlibs/simprim/.x_tri_pp(x_tri_pp_v)
+# Loading C:/EDK_61/simlibs/simprim/.x_ff(x_ff_v)
+# Loading C:/Modeltech_5.7e/win32/../ieee.numeric_std(body)
+# Loading C:/EDK_61/simlibs/simprim/.x_ppc405(x_ppc405_v)
+# Loading C:/EDK_61/simlibs/simprim/.ppc405_swift_bus(ppc405_swift_bus_v)
+# Loading C:/EDK_61/simlibs/simprim/.ppc405_swift(smartmodel)
+# Loading C:/Modeltech_5.7e/win32/libsm.dll
+# ** Note (SmartModel):
+#    Copyright (c) 1984-2004 Synopsys Inc. ALL RIGHTS RESERVED
+# ** Note (SmartModel):
+#    You can use the Browser tool to configure the SmartModel
+#    Library and access information about SmartModels:
+#       $LMC_HOME/bin/sl_browser
+#    
+#    SmartModel product documentation is available here:
+#       $LMC_HOME/doc/smartmodel/manuals/intro.pdf
+#       http://www.synopsys.com/products/lm/doc/smartmodel.html
+#    
+# Notice: timing checks disabled with +notimingcheck at compile-time
+# ** Note (SmartModel):
+#    Model ppc405_swift: Model Vendor: `Xilinx'.
+#    Time: 0 ps  
+# ** Warning (SmartModel):
+#    Model is being requested to run at a finer resolution than necessary.
+#    Time: 0 ps  Instance:/testbench/uut/uc_4i_4d/ppc405_1_ppc405_1_ppc405_i/ippc405_swift/ppc405_swift_inst
+# Loading C:/EDK_61/simlibs/simprim/.fpga_startup(fpga_startup_v)
+# Loading C:/EDK_61/simlibs/simprim/.x_lut4(x_lut4_v)
+# Loading C:/EDK_61/simlibs/simprim/.x_sff(x_sff_v)
+# Loading C:/EDK_61/simlibs/simprim/.x_one(x_one_v)
+# Loading C:/EDK_61/simlibs/simprim/.x_mux2(x_mux2_v)
+# Loading C:/EDK_61/simlibs/simprim/.x_xor2(x_xor2_v)
+# Loading C:/EDK_61/simlibs/simprim/.x_buf_pp(x_buf_pp_v)
+# Loading C:/EDK_61/simlibs/simprim/.x_and2(x_and2_v)
+# Loading C:/EDK_61/simlibs/simprim/.x_srlc16e(x_srlc16e_v)
+# Loading C:/EDK_61/simlibs/simprim/.x_toc(x_toc_v)
+# Loading C:/EDK_61/simlibs/simprim/.x_bufgmux(x_bufgmux_v)
+# Loading C:/EDK_61/simlibs/simprim/.x_pu(x_pu_v)
+# ** Note: (vsim-3587) SDF Backannotation Successfully Completed.
+#    Time: 0 ps  Iteration: 0  Region: /testbench  File: tb_tf.vhd
+# .wave
+# .structure
+# .signals
+# ** Note (SmartModel):
+#    *=========================================================================*
+#    * ppc405_swift 
+#    *=========================================================================*
+#    Time: 0 ps  Instance:/testbench/uut/uc_4i_4d/ppc405_1_ppc405_1_ppc405_i/ippc405_swift/ppc405_swift_inst
+# ** Note (SmartModel):
+#    *=========================================================================*
+#    * WARNING!  The core model is forcing the internal data caches invalid in *
+#    * in order to save simulation cycles.  This won't work on real hardware!  *
+#    * Your software is responsible for invalidating the caches before caching *
+#    * is turned on.                                                           *
+#    *=========================================================================*
+#    >> Forcing Reset of D-CACHE LRU/DIRTY <<
+#    >> Forcing Reset of I-CACHE LRU/Valid <<
+#    Time: 10 ps  Instance:/testbench/uut/uc_4i_4d/ppc405_1_ppc405_1_ppc405_i/ippc405_swift/ppc405_swift_inst
+# ** Note (SmartModel):
+#    *=========================================================================*
+#    * WARNING!  The core model is forcing the internal data caches invalid in *
+#    * in order to save simulation cycles.  This won't work on real hardware!  *
+#    * Your software is responsible for invalidating the caches before caching *
+#    * is turned on.                                                           *
+#    *=========================================================================*
+#    >> Forcing Reset of D-CACHE LRU/DIRTY <<
+#    >> Forcing Reset of I-CACHE LRU/Valid <<
+#    Time: 577114 ps  Instance:/testbench/uut/uc_4i_4d/ppc405_1_ppc405_1_ppc405_i/ippc405_swift/ppc405_swift_inst
+do wave.do
+run 600us
+quit

@@ -1,0 +1,1876 @@
+Release 7.1.01i - xst H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+--> 
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Compilation
+  3) HDL Analysis
+  4) HDL Synthesis
+  5) Advanced HDL Synthesis
+     5.1) HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Final Report
+     7.1) Device utilization summary
+     7.2) TIMING REPORT
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input Format                       : MIXED
+Input File Name                    : "rs232_uart_wrapper_xst.prj"
+
+---- Target Parameters
+Target Device                      : xc4vfx12ff668-10
+Output File Name                   : "../implementation/rs232_uart_wrapper/rs232_uart_wrapper.ngc"
+
+---- Source Options
+Top Module Name                    : rs232_uart_wrapper
+
+---- Target Options
+Add IO Buffers                     : NO
+
+---- General Options
+Optimization Effort                : 2
+Optimization Goal                  : speed
+RTL Output                         : YES
+Hierarchy Separator                : /
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/inferred_lut4.vhd" in Library proc_common_v1_00_b.
+Entity <inferred_lut4> compiled.
+Entity <inferred_lut4> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/pf_counter_bit.vhd" in Library plb_ipif_v1_00_e.
+Entity <pf_counter_bit> compiled.
+Entity <pf_counter_bit> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/pf_adder_bit.vhd" in Library plb_ipif_v1_00_e.
+Entity <pf_adder_bit> compiled.
+Entity <pf_adder_bit> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/pf_counter.vhd" in Library plb_ipif_v1_00_e.
+Entity <pf_counter> compiled.
+Entity <pf_counter> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/pf_occ_counter.vhd" in Library plb_ipif_v1_00_e.
+Entity <pf_occ_counter> compiled.
+Entity <pf_occ_counter> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" in Library proc_common_v1_00_b.
+Package <proc_common_pkg> compiled.
+Package body <proc_common_pkg> compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/counter_bit.vhd" in Library proc_common_v1_00_b.
+Entity <counter_bit> compiled.
+Entity <counter_bit> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/or_muxcy.vhd" in Library proc_common_v1_00_b.
+Entity <or_muxcy> compiled.
+Entity <or_muxcy> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/pf_occ_counter_top.vhd" in Library plb_ipif_v1_00_e.
+Entity <pf_occ_counter_top> compiled.
+Entity <pf_occ_counter_top> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/pf_counter_top.vhd" in Library plb_ipif_v1_00_e.
+Entity <pf_counter_top> compiled.
+Entity <pf_counter_top> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/pf_adder.vhd" in Library plb_ipif_v1_00_e.
+Entity <pf_adder> compiled.
+Entity <pf_adder> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/pf_dly1_mux.vhd" in Library plb_ipif_v1_00_e.
+Entity <pf_dly1_mux> compiled.
+Entity <pf_dly1_mux> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/flex_addr_cntr.vhd" in Library plb_ipif_v1_00_e.
+Entity <flex_addr_cntr> compiled.
+Entity <flex_addr_cntr> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/family.vhd" in Library proc_common_v1_00_b.
+Package <family> compiled.
+Package body <family> compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/or_gate.vhd" in Library proc_common_v1_00_b.
+Entity <or_gate> compiled.
+Entity <or_gate> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/pselect.vhd" in Library proc_common_v1_00_b.
+Entity <pselect> compiled.
+Entity <pselect> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo2.vhd" in Library proc_common_v1_00_b.
+Entity <srl_fifo2> compiled.
+Entity <srl_fifo2> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" in Library proc_common_v1_00_b.
+Entity <srl_fifo_rbu> compiled.
+Entity <srl_fifo_rbu> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/counter.vhd" in Library proc_common_v1_00_b.
+Entity <Counter> compiled.
+Entity <Counter> (Architecture <imp>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/ipif_common_v1_00_b/hdl/vhdl/ipif_pkg.vhd" in Library ipif_common_v1_00_b.
+Package <ipif_pkg> compiled.
+Package body <ipif_pkg> compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/ipif_control_wr.vhd" in Library plb_ipif_v1_00_e.
+Entity <ipif_control_wr> compiled.
+Entity <ipif_control_wr> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/wrpfifo_dp_cntl.vhd" in Library plb_ipif_v1_00_e.
+Entity <wrpfifo_dp_cntl> compiled.
+Entity <wrpfifo_dp_cntl> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/pf_dpram_select.vhd" in Library plb_ipif_v1_00_e.
+Entity <pf_dpram_select> compiled.
+Entity <pf_dpram_select> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/srl16_fifo.vhd" in Library plb_ipif_v1_00_e.
+Entity <srl16_fifo> compiled.
+Entity <srl16_fifo> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/ipif_control_rd.vhd" in Library plb_ipif_v1_00_e.
+Entity <ipif_control_rd> compiled.
+Entity <ipif_control_rd> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/rdpfifo_dp_cntl.vhd" in Library plb_ipif_v1_00_e.
+Entity <rdpfifo_dp_cntl> compiled.
+Entity <rdpfifo_dp_cntl> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/ipif_common_v1_00_b/hdl/vhdl/ipif_steer.vhd" in Library ipif_common_v1_00_b.
+Entity <IPIF_Steer> compiled.
+Entity <IPIF_Steer> (Architecture <IMP>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_address_decoder.vhd" in Library plb_ipif_v1_00_e.
+Entity <plb_address_decoder> compiled.
+Entity <plb_address_decoder> (Architecture <IMP>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/burst_support.vhd" in Library plb_ipif_v1_00_e.
+Entity <burst_support> compiled.
+Entity <burst_support> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/addr_reg_cntr_brst_flex.vhd" in Library plb_ipif_v1_00_e.
+Entity <addr_reg_cntr_brst_flex> compiled.
+Entity <addr_reg_cntr_brst_flex> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_slave_attachment_indet.vhd" in Library plb_ipif_v1_00_e.
+Entity <plb_slave_attachment_indet> compiled.
+Entity <plb_slave_attachment_indet> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_ipif_reset.vhd" in Library plb_ipif_v1_00_e.
+Entity <plb_ipif_reset> compiled.
+Entity <plb_ipif_reset> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_interrupt_control.vhd" in Library plb_ipif_v1_00_e.
+Entity <plb_interrupt_control> compiled.
+Entity <plb_interrupt_control> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_sesr_sear.vhd" in Library plb_ipif_v1_00_e.
+Entity <plb_sesr_sear> compiled.
+Entity <plb_sesr_sear> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/rdpfifo_top.vhd" in Library plb_ipif_v1_00_e.
+Entity <rdpfifo_top> compiled.
+Entity <rdpfifo_top> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/wrpfifo_top.vhd" in Library plb_ipif_v1_00_e.
+Entity <wrpfifo_top> compiled.
+Entity <wrpfifo_top> (Architecture <implementation>) compiled.
+Compiling vhdl file "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_pkg.vhd" in Library plb_uart16550_v1_00_c.
+Package <xuart_pkg> compiled.
+Package body <xuart_pkg> compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_ipif.vhd" in Library plb_ipif_v1_00_e.
+Entity <plb_ipif> compiled.
+Entity <plb_ipif> (Architecture <implementation>) compiled.
+Compiling vhdl file "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_tx_load_sm.vhd" in Library plb_uart16550_v1_00_c.
+Entity <xuart_tx_load_sm> compiled.
+Entity <xuart_tx_load_sm> (Architecture <implementation>) compiled.
+Compiling vhdl file "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/rx16550.vhd" in Library plb_uart16550_v1_00_c.
+Entity <rx16550> compiled.
+Entity <rx16550> (Architecture <implementation>) compiled.
+Compiling vhdl file "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/tx16550.vhd" in Library plb_uart16550_v1_00_c.
+Entity <tx16550> compiled.
+Entity <tx16550> (Architecture <implementation>) compiled.
+Compiling vhdl file "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/tx_fifo_block.vhd" in Library plb_uart16550_v1_00_c.
+Entity <tx_fifo_block> compiled.
+Entity <tx_fifo_block> (Architecture <implementation>) compiled.
+Compiling vhdl file "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/rx_fifo_block.vhd" in Library plb_uart16550_v1_00_c.
+Entity <rx_fifo_control> compiled.
+Entity <rx_fifo_control> (Architecture <implementation>) compiled.
+Entity <rx_fifo_block> compiled.
+Entity <rx_fifo_block> (Architecture <implementation>) compiled.
+Compiling vhdl file "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_synchronizer.vhd" in Library plb_uart16550_v1_00_c.
+Entity <xuart_synchronizer> compiled.
+Entity <xuart_synchronizer> (Architecture <implementation>) compiled.
+Compiling vhdl file "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_write_machine.vhd" in Library plb_uart16550_v1_00_c.
+Entity <xuart_write_machine> compiled.
+Entity <xuart_write_machine> (Architecture <implementation>) compiled.
+Compiling vhdl file "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_read_machine.vhd" in Library plb_uart16550_v1_00_c.
+Entity <xuart_read_machine> compiled.
+Entity <xuart_read_machine> (Architecture <implementation>) compiled.
+Compiling vhdl file "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/uart16550.vhd" in Library plb_uart16550_v1_00_c.
+Entity <uart16550> compiled.
+Entity <uart16550> (Architecture <implementation>) compiled.
+Compiling vhdl file "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" in Library plb_uart16550_v1_00_c.
+Entity <xuart_ipif> compiled.
+Entity <xuart_ipif> (Architecture <implementation>) compiled.
+Compiling vhdl file "C:/EDK/hw/XilinxProcessorIPLib/pcores/lib_common_v1_00_a/hdl/vhdl/addr_iet_inc_ip_bus.vhd" in Library lib_common_v1_00_a.
+Entity <addr_iet_inc_ip_bus> compiled.
+Entity <addr_iet_inc_ip_bus> (Architecture <implementation>) compiled.
+Compiling vhdl file "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart.vhd" in Library plb_uart16550_v1_00_c.
+Entity <xuart> compiled.
+Entity <xuart> (Architecture <implementation>) compiled.
+Compiling vhdl file "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/plb_uart16550.vhd" in Library plb_uart16550_v1_00_c.
+Entity <plb_uart16550> compiled.
+Entity <plb_uart16550> (Architecture <implementation>) compiled.
+Compiling vhdl file "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/synthesis/../hdl/rs232_uart_wrapper.vhd" in Library work.
+Entity <rs232_uart_wrapper> compiled.
+Entity <rs232_uart_wrapper> (Architecture <STRUCTURE>) compiled.
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+Analyzing Entity <rs232_uart_wrapper> (Architecture <STRUCTURE>).
+    Set user-defined property "X_CORE_INFO =  plb_uart16550_v1_00_c" for unit <rs232_uart_wrapper>.
+Instantiating component <plb_uart16550> from Library <plb_uart16550_v1_00_c>.
+WARNING:Xst:37 - Unknown property "IP_GROUP".
+WARNING:Xst:37 - Unknown property "PAY_CORE".
+WARNING:Xst:37 - Unknown property "SIM_MODELS".
+WARNING:Xst:37 - Unknown property "STYLE".
+WARNING:Xst:37 - Unknown property "HDL".
+WARNING:Xst:37 - Unknown property "IMP_NETLIST".
+WARNING:Xst:37 - Unknown property "IPTYPE".
+    Set property "syn_maxfan = 10000" for signal <PLB_Clk> in unit <plb_uart16550>.
+    Set property "MAX_FANOUT = 10000" for signal <PLB_Clk> in unit <plb_uart16550> (previous value was "10000").
+WARNING:Xst:37 - Unknown property "SIGIS".
+    Set property "syn_maxfan = 10000" for signal <PLB_Rst> in unit <plb_uart16550>.
+    Set property "MAX_FANOUT = 10000" for signal <PLB_Rst> in unit <plb_uart16550> (previous value was "10000").
+WARNING:Xst:37 - Unknown property "SIGIS".
+WARNING:Xst:37 - Unknown property "SIGIS".
+Entity <rs232_uart_wrapper> analyzed. Unit <rs232_uart_wrapper> generated.
+
+Analyzing generic Entity <plb_uart16550> (Architecture <implementation>).
+	C_BASEADDR = <u>10000000001000000000000000000000
+	C_HIGHADDR = <u>10000000001000001111111111111111
+	C_DEV_BLK_ID = 1
+	C_DEV_MIR_ENABLE = 1
+	C_PLB_NUM_MASTERS = 3
+	C_PLB_MID_WIDTH = 2
+	C_PLB_AWIDTH = 32
+	C_PLB_DWIDTH = 64
+	C_FAMILY = "virtex4"
+	C_IS_A_16550 = 1
+	C_HAS_EXTERNAL_XIN = 0
+	C_HAS_EXTERNAL_RCLK = 0
+    Set property "syn_maxfan = 10000" for signal <PLB_Clk> in unit <plb_uart16550>.
+    Set property "MAX_FANOUT = 10000" for signal <PLB_Clk> in unit <plb_uart16550> (previous value was "10000").
+WARNING:Xst:37 - Unknown property "SIGIS".
+    Set property "syn_maxfan = 10000" for signal <PLB_Rst> in unit <plb_uart16550>.
+    Set property "MAX_FANOUT = 10000" for signal <PLB_Rst> in unit <plb_uart16550> (previous value was "10000").
+WARNING:Xst:37 - Unknown property "SIGIS".
+WARNING:Xst:37 - Unknown property "SIGIS".
+Instantiating component <addr_iet_inc_ip_bus> from Library <lib_common_v1_00_a>.
+Entity <plb_uart16550> analyzed. Unit <plb_uart16550> generated.
+
+Analyzing generic Entity <addr_iet_inc_ip_bus> (Architecture <implementation>).
+	C_IP_ADDR_BIT2_CI = <u>1
+	C_IP_ADDR_INC_VALUE = 48
+	C_ADDR_OFFSET = 10000
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/lib_common_v1_00_a/hdl/vhdl/addr_iet_inc_ip_bus.vhd" line 209: Generating a Black Box for component <SRL16E>.
+    Set user-defined property "INIT =  0001" for instance <SRL16_I0> in unit <addr_iet_inc_ip_bus>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/lib_common_v1_00_a/hdl/vhdl/addr_iet_inc_ip_bus.vhd" line 209: Generating a Black Box for component <SRL16E>.
+    Set user-defined property "INIT =  0001" for instance <SRL16_I1> in unit <addr_iet_inc_ip_bus>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/lib_common_v1_00_a/hdl/vhdl/addr_iet_inc_ip_bus.vhd" line 209: Generating a Black Box for component <SRL16E>.
+    Set user-defined property "INIT =  0001" for instance <SRL16_I2> in unit <addr_iet_inc_ip_bus>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/lib_common_v1_00_a/hdl/vhdl/addr_iet_inc_ip_bus.vhd" line 209: Generating a Black Box for component <SRL16E>.
+    Set user-defined property "INIT =  0001" for instance <SRL16_I3> in unit <addr_iet_inc_ip_bus>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/lib_common_v1_00_a/hdl/vhdl/addr_iet_inc_ip_bus.vhd" line 209: Generating a Black Box for component <SRL16E>.
+    Set user-defined property "INIT =  0001" for instance <SRL16_I4> in unit <addr_iet_inc_ip_bus>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/lib_common_v1_00_a/hdl/vhdl/addr_iet_inc_ip_bus.vhd" line 209: Generating a Black Box for component <SRL16E>.
+    Set user-defined property "INIT =  0001" for instance <SRL16_I5> in unit <addr_iet_inc_ip_bus>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/lib_common_v1_00_a/hdl/vhdl/addr_iet_inc_ip_bus.vhd" line 209: Generating a Black Box for component <SRL16E>.
+    Set user-defined property "INIT =  0001" for instance <SRL16_I6> in unit <addr_iet_inc_ip_bus>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/lib_common_v1_00_a/hdl/vhdl/addr_iet_inc_ip_bus.vhd" line 209: Generating a Black Box for component <SRL16E>.
+    Set user-defined property "INIT =  0001" for instance <SRL16_I7> in unit <addr_iet_inc_ip_bus>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/lib_common_v1_00_a/hdl/vhdl/addr_iet_inc_ip_bus.vhd" line 209: Generating a Black Box for component <SRL16E>.
+    Set user-defined property "INIT =  0001" for instance <SRL16_I8> in unit <addr_iet_inc_ip_bus>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/lib_common_v1_00_a/hdl/vhdl/addr_iet_inc_ip_bus.vhd" line 209: Generating a Black Box for component <SRL16E>.
+    Set user-defined property "INIT =  0001" for instance <SRL16_I9> in unit <addr_iet_inc_ip_bus>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/lib_common_v1_00_a/hdl/vhdl/addr_iet_inc_ip_bus.vhd" line 245: Generating a Black Box for component <SRL16E>.
+    Set user-defined property "INIT =  1000" for instance <SRL16_I10> in unit <addr_iet_inc_ip_bus>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/lib_common_v1_00_a/hdl/vhdl/addr_iet_inc_ip_bus.vhd" line 268: Generating a Black Box for component <FDRSE>.
+Entity <addr_iet_inc_ip_bus> analyzed. Unit <addr_iet_inc_ip_bus> generated.
+
+Analyzing generic Entity <xuart> (Architecture <implementation>).
+	C_ARD_ID_ARRAY = (100, 2)
+	C_ARD_ADDR_RANGE_ARRAY = (<u>0000000000000000000000000000000010000000001000000001000000000000, <u>0000000000000000000000000000000010000000001000001111111111111111, <u>0000000000000000000000000000000010000000001000000000000001000000, <u>0000000000000000000000000000000010000000001000000000000001000011)
+	C_ARD_DWIDTH_ARRAY = (64, 64)
+	C_ARD_NUM_CE_ARRAY = (1, 1)
+	C_DEV_BLK_ID = 1
+	C_DEV_MIR_ENABLE = <u>1
+	C_PLB_MID_WIDTH = 2
+	C_PLB_NUM_MASTERS = 3
+	C_PLB_AWIDTH = 32
+	C_PLB_DWIDTH = 64
+	C_FAMILY = "virtex4"
+	C_IS_A_16550 = <u>1
+	C_HAS_EXTERNAL_XIN = <u>0
+	C_HAS_EXTERNAL_RCLK = <u>0
+Entity <xuart> analyzed. Unit <xuart> generated.
+
+Analyzing Entity <xuart_synchronizer> (Architecture <implementation>).
+Entity <xuart_synchronizer> analyzed. Unit <xuart_synchronizer> generated.
+
+Analyzing Entity <xuart_write_machine> (Architecture <implementation>).
+Entity <xuart_write_machine> analyzed. Unit <xuart_write_machine> generated.
+
+Analyzing Entity <xuart_read_machine> (Architecture <implementation>).
+Entity <xuart_read_machine> analyzed. Unit <xuart_read_machine> generated.
+
+Analyzing generic Entity <uart16550> (Architecture <implementation>).
+	C_IS_A_16550 = <u>1
+INFO:Xst:1304 - Contents of register <tx_fifo_data_in> in unit <uart16550> never changes during circuit operation. The register is replaced by logic.
+INFO:Xst:1304 - Contents of register <iir<5>> in unit <uart16550> never changes during circuit operation. The register is replaced by logic.
+INFO:Xst:1304 - Contents of register <iir<4>> in unit <uart16550> never changes during circuit operation. The register is replaced by logic.
+INFO:Xst:1304 - Contents of register <fcr<5>> in unit <uart16550> never changes during circuit operation. The register is replaced by logic.
+INFO:Xst:1304 - Contents of register <fcr<4>> in unit <uart16550> never changes during circuit operation. The register is replaced by logic.
+Entity <uart16550> analyzed. Unit <uart16550> generated.
+
+Analyzing Entity <xuart_tx_load_sm> (Architecture <implementation>).
+Entity <xuart_tx_load_sm> analyzed. Unit <xuart_tx_load_sm> generated.
+
+Analyzing Entity <rx16550> (Architecture <implementation>).
+INFO:Xst:1561 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/rx16550.vhd" line 349: Mux is complete : default of case is discarded
+Entity <rx16550> analyzed. Unit <rx16550> generated.
+
+Analyzing Entity <tx16550> (Architecture <implementation>).
+Entity <tx16550> analyzed. Unit <tx16550> generated.
+
+Analyzing Entity <tx_fifo_block> (Architecture <implementation>).
+Instantiating component <srl_fifo_rbu> from Library <proc_common_v1_00_b>.
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/tx_fifo_block.vhd" line 81: Unconnected output port 'Addr' of component 'srl_fifo_rbu'.
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/tx_fifo_block.vhd" line 81: Unconnected output port 'Underflow' of component 'srl_fifo_rbu'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/tx_fifo_block.vhd" line 81: Unconnected output port 'Overflow' of component 'srl_fifo_rbu'.
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+Entity <tx_fifo_block> analyzed. Unit <tx_fifo_block> generated.
+
+Analyzing generic Entity <srl_fifo_rbu> (Architecture <imp>).
+	C_DWIDTH = 8
+	C_DEPTH = 16
+	C_XON = <u>0
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 279: Generating a Black Box for component <MUXCY_L>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 286: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 292: Generating a Black Box for component <FDS>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 279: Generating a Black Box for component <MUXCY_L>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 286: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 292: Generating a Black Box for component <FDS>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 279: Generating a Black Box for component <MUXCY_L>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 286: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 292: Generating a Black Box for component <FDS>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 279: Generating a Black Box for component <MUXCY_L>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 286: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 292: Generating a Black Box for component <FDS>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 279: Generating a Black Box for component <MUXCY_L>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 286: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 292: Generating a Black Box for component <FDS>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 310: Generating a Black Box for component <SRL16E>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 310: Generating a Black Box for component <SRL16E>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 310: Generating a Black Box for component <SRL16E>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 310: Generating a Black Box for component <SRL16E>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 310: Generating a Black Box for component <SRL16E>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 310: Generating a Black Box for component <SRL16E>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 310: Generating a Black Box for component <SRL16E>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 310: Generating a Black Box for component <SRL16E>.
+Entity <srl_fifo_rbu> analyzed. Unit <srl_fifo_rbu> generated.
+
+Analyzing Entity <rx_fifo_block> (Architecture <implementation>).
+Instantiating component <srl_fifo_rbu> from Library <proc_common_v1_00_b>.
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/rx_fifo_block.vhd" line 223: Unconnected output port 'Underflow' of component 'srl_fifo_rbu'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/rx_fifo_block.vhd" line 223: Unconnected output port 'Overflow' of component 'srl_fifo_rbu'.
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+Entity <rx_fifo_block> analyzed. Unit <rx_fifo_block> generated.
+
+Analyzing Entity <rx_fifo_control> (Architecture <implementation>).
+INFO:Xst:1561 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/rx_fifo_block.vhd" line 71: Mux is complete : default of case is discarded
+Entity <rx_fifo_control> analyzed. Unit <rx_fifo_control> generated.
+
+Analyzing generic Entity <srl_fifo_rbu.0> (Architecture <imp>).
+	C_DWIDTH = 11
+	C_DEPTH = 16
+	C_XON = <u>0
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 279: Generating a Black Box for component <MUXCY_L>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 286: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 292: Generating a Black Box for component <FDS>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 279: Generating a Black Box for component <MUXCY_L>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 286: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 292: Generating a Black Box for component <FDS>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 279: Generating a Black Box for component <MUXCY_L>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 286: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 292: Generating a Black Box for component <FDS>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 279: Generating a Black Box for component <MUXCY_L>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 286: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 292: Generating a Black Box for component <FDS>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 279: Generating a Black Box for component <MUXCY_L>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 286: Generating a Black Box for component <XORCY>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 292: Generating a Black Box for component <FDS>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 310: Generating a Black Box for component <SRL16E>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 310: Generating a Black Box for component <SRL16E>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 310: Generating a Black Box for component <SRL16E>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 310: Generating a Black Box for component <SRL16E>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 310: Generating a Black Box for component <SRL16E>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 310: Generating a Black Box for component <SRL16E>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 310: Generating a Black Box for component <SRL16E>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 310: Generating a Black Box for component <SRL16E>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 310: Generating a Black Box for component <SRL16E>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 310: Generating a Black Box for component <SRL16E>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd" line 310: Generating a Black Box for component <SRL16E>.
+Entity <srl_fifo_rbu.0> analyzed. Unit <srl_fifo_rbu.0> generated.
+
+Analyzing generic Entity <xuart_ipif> (Architecture <implementation>).
+	C_ARD_ID_ARRAY = (100, 2)
+	C_ARD_ADDR_RANGE_ARRAY = (<u>0000000000000000000000000000000010000000001000000001000000000000, <u>0000000000000000000000000000000010000000001000001111111111111111, <u>0000000000000000000000000000000010000000001000000000000001000000, <u>0000000000000000000000000000000010000000001000000000000001000011)
+	C_ARD_DWIDTH_ARRAY = (64, 64)
+	C_ARD_NUM_CE_ARRAY = (1, 1)
+	C_IP_INTR_MODE_ARRAY = (1)
+	C_DEV_BLK_ID = 1
+	C_DEV_MIR_ENABLE = <u>1
+	C_PLB_MID_WIDTH = 2
+	C_PLB_NUM_MASTERS = 3
+	C_PLB_AWIDTH = 32
+	C_PLB_DWIDTH = 64
+	C_FAMILY = "virtex4"
+Instantiating component <plb_ipif> from Library <plb_ipif_v1_00_e>.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'M_request' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'M_priority' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'M_buslock' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'M_RNW' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'M_BE' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'M_MSize' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'M_size' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'M_TYPE' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'M_compress' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'M_guarded' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'M_ordered' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'M_lockErr' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'M_abort' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'M_ABus' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'M_wrDBus' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'M_wrBurst' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'M_rdBurst' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'Bus2IP_RNW' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'Bus2IP_BE' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'Bus2IP_Burst' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'Bus2IP_IBurst' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'Bus2IP_RNW_early' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'Bus2IP_PselHit' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'Bus2IP_CE' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'Bus2IP_RdCE' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'Bus2IP_WrCE' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'Bus2IP_MstWrAck' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'Bus2IP_MstRdAck' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'Bus2IP_MstRetry' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'Bus2IP_MstError' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'Bus2IP_MstTimeOut' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'Bus2IP_MstLastAck' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'RFIFO2IP_WrAck' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'RFIFO2IP_AlmostFull' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'RFIFO2IP_Full' of component 'plb_ipif'.
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'RFIFO2IP_Vacancy' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'WFIFO2IP_Data' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'WFIFO2IP_RdAck' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'WFIFO2IP_AlmostEmpty' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'WFIFO2IP_Empty' of component 'plb_ipif'.
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'WFIFO2IP_Occupancy' of component 'plb_ipif'.
+WARNING:Xst:753 - "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd" line 338: Unconnected output port 'Bus2IP_DMA_Ack' of component 'plb_ipif'.
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+Entity <xuart_ipif> analyzed. Unit <xuart_ipif> generated.
+
+Analyzing generic Entity <plb_ipif> (Architecture <implementation>).
+	C_ARD_ID_ARRAY = (100, 2)
+	C_ARD_ADDR_RANGE_ARRAY = (<u>0000000000000000000000000000000010000000001000000001000000000000, <u>0000000000000000000000000000000010000000001000001111111111111111, <u>0000000000000000000000000000000010000000001000000000000001000000, <u>0000000000000000000000000000000010000000001000000000000001000011)
+	C_ARD_DWIDTH_ARRAY = (64, 64)
+	C_ARD_NUM_CE_ARRAY = (1, 1)
+	C_DEV_BLK_ID = 1
+	C_DEV_MIR_ENABLE = <u>1
+	C_DEV_BURST_ENABLE = <u>0
+	C_DEV_FAST_DATA_XFER = <u>0
+	C_DEV_MAX_BURST_SIZE = 64
+	C_DEV_BURST_PAGE_SIZE = 1024
+	C_DEV_DPHASE_TIMEOUT = 0
+	C_INCLUDE_DEV_ISC = <u>0
+	C_INCLUDE_DEV_PENCODER = <u>0
+	C_IP_INTR_MODE_ARRAY = (1)
+	C_IP_MASTER_PRESENT = <u>0
+	C_WRFIFO_DEPTH = 4
+	C_WRFIFO_INCLUDE_PACKET_MODE = <u>0
+	C_WRFIFO_INCLUDE_VACANCY = <u>0
+	C_RDFIFO_DEPTH = 4
+	C_RDFIFO_INCLUDE_PACKET_MODE = <u>0
+	C_RDFIFO_INCLUDE_VACANCY = <u>0
+	C_PLB_MID_WIDTH = 2
+	C_PLB_NUM_MASTERS = 3
+	C_PLB_AWIDTH = 32
+	C_PLB_DWIDTH = 64
+	C_PLB_CLK_PERIOD_PS = 10000
+	C_IPIF_AWIDTH = 32
+	C_IPIF_DWIDTH = 64
+	C_FAMILY = "virtex4"
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+Instantiating component <or_gate> from Library <proc_common_v1_00_b>.
+Instantiating component <or_gate> from Library <proc_common_v1_00_b>.
+WARNING:Xst:753 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_ipif.vhd" line 1962: Unconnected output port 'Sl_SSize' of component 'plb_slave_attachment_indet'.
+WARNING:Xst:753 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_ipif.vhd" line 1962: Unconnected output port 'Bus2IP_BE' of component 'plb_slave_attachment_indet'.
+Instantiating component <ipif_steer> from Library <ipif_common_v1_00_b>.
+Entity <plb_ipif> analyzed. Unit <plb_ipif> generated.
+
+Analyzing generic Entity <or_gate> (Architecture <imp>).
+	C_OR_WIDTH = 2
+	C_BUS_WIDTH = 8
+	C_USE_LUT_OR = <u>1
+Entity <or_gate> analyzed. Unit <or_gate> generated.
+
+Analyzing generic Entity <or_gate.1> (Architecture <imp>).
+	C_OR_WIDTH = 2
+	C_BUS_WIDTH = 64
+	C_USE_LUT_OR = <u>1
+Entity <or_gate.1> analyzed. Unit <or_gate.1> generated.
+
+Analyzing generic Entity <plb_slave_attachment_indet> (Architecture <implementation>).
+	C_STEER_ADDR_SIZE = 10
+	C_ARD_ADDR_RANGE_ARRAY = (<u>0000000000000000000000000000000010000000001000000001000000000000, <u>0000000000000000000000000000000010000000001000001111111111111111, <u>0000000000000000000000000000000010000000001000000000000001000000, <u>0000000000000000000000000000000010000000001000000000000001000011)
+	C_ARD_DWIDTH_ARRAY = (64, 64)
+	C_ARD_NUM_CE_ARRAY = (1, 1)
+	C_PLB_NUM_MASTERS = 3
+	C_PLB_MID_WIDTH = 2
+	C_PLB_ABUS_WIDTH = 32
+	C_PLB_DBUS_WIDTH = 64
+	C_IPIF_ABUS_WIDTH = 32
+	C_IPIF_DBUS_WIDTH = 64
+	C_SL_ATT_ADDR_SEL_WIDTH = 2
+	C_SUPPORT_BURST = <u>0
+	C_FAST_DATA_XFER = <u>0
+	C_BURST_PAGE_SIZE = 1024
+	C_MA2SA_NUM_WIDTH = 4
+	C_SLN_BUFFER_DEPTH = 8
+	C_DPHASE_TIMEOUT = 0
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+Entity <plb_slave_attachment_indet> analyzed. Unit <plb_slave_attachment_indet> generated.
+
+Analyzing generic Entity <plb_address_decoder> (Architecture <imp>).
+	C_BUS_AWIDTH = 32
+	C_ARD_ADDR_RANGE_ARRAY = (<u>0000000000000000000000000000000010000000001000000001000000000000, <u>0000000000000000000000000000000010000000001000001111111111111111, <u>0000000000000000000000000000000010000000001000000000000001000000, <u>0000000000000000000000000000000010000000001000000000000001000011)
+	C_ARD_DWIDTH_ARRAY = (64, 64)
+	C_ARD_NUM_CE_ARRAY = (1, 1)
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_address_decoder.vhd" line 488: Generating a Black Box for component <FDRE>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_address_decoder.vhd" line 488: Generating a Black Box for component <FDRE>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_address_decoder.vhd" line 488: Generating a Black Box for component <FDRE>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_address_decoder.vhd" line 502: Generating a Black Box for component <FDRE>.
+Instantiating component <pselect> from Library <proc_common_v1_00_b>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_address_decoder.vhd" line 540: Generating a Black Box for component <FDRE>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_address_decoder.vhd" line 552: Generating a Black Box for component <FDRE>.
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+Instantiating component <pselect> from Library <proc_common_v1_00_b>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_address_decoder.vhd" line 540: Generating a Black Box for component <FDRE>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_address_decoder.vhd" line 552: Generating a Black Box for component <FDRE>.
+WARNING:Xst:1748 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/proc_common_pkg.vhd" line 243: VHDL Assertion Statement with non constant condition is ignored.
+Instantiating component <or_gate> from Library <proc_common_v1_00_b>.
+Instantiating component <or_gate> from Library <proc_common_v1_00_b>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_address_decoder.vhd" line 724: Generating a Black Box for component <FDRE>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_address_decoder.vhd" line 736: Generating a Black Box for component <FDRE>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_address_decoder.vhd" line 748: Generating a Black Box for component <FDRE>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_address_decoder.vhd" line 724: Generating a Black Box for component <FDRE>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_address_decoder.vhd" line 736: Generating a Black Box for component <FDRE>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_address_decoder.vhd" line 748: Generating a Black Box for component <FDRE>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_address_decoder.vhd" line 766: Generating a Black Box for component <FDRE>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_address_decoder.vhd" line 778: Generating a Black Box for component <FDRE>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_address_decoder.vhd" line 787: Generating a Black Box for component <FDRE>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_address_decoder.vhd" line 796: Generating a Black Box for component <FDRE>.
+Entity <plb_address_decoder> analyzed. Unit <plb_address_decoder> generated.
+
+Analyzing generic Entity <pselect> (Architecture <imp>).
+	C_AB = 16
+	C_AW = 32
+	C_BAR = <u>10000000001000000001000000000000
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/pselect.vhd" line 195: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/pselect.vhd" line 195: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/pselect.vhd" line 195: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/pselect.vhd" line 195: Generating a Black Box for component <MUXCY>.
+Entity <pselect> analyzed. Unit <pselect> generated.
+
+Analyzing generic Entity <pselect.2> (Architecture <imp>).
+	C_AB = 30
+	C_AW = 32
+	C_BAR = <u>10000000001000000000000001000000
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/pselect.vhd" line 195: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/pselect.vhd" line 195: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/pselect.vhd" line 195: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/pselect.vhd" line 195: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/pselect.vhd" line 195: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/pselect.vhd" line 195: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/pselect.vhd" line 195: Generating a Black Box for component <MUXCY>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/pselect.vhd" line 195: Generating a Black Box for component <MUXCY>.
+Entity <pselect.2> analyzed. Unit <pselect.2> generated.
+
+Analyzing generic Entity <or_gate.3> (Architecture <imp>).
+	C_OR_WIDTH = 2
+	C_BUS_WIDTH = 3
+	C_USE_LUT_OR = <u>1
+Entity <or_gate.3> analyzed. Unit <or_gate.3> generated.
+
+Analyzing generic Entity <or_gate.4> (Architecture <imp>).
+	C_OR_WIDTH = 2
+	C_BUS_WIDTH = 1
+	C_USE_LUT_OR = <u>1
+Entity <or_gate.4> analyzed. Unit <or_gate.4> generated.
+
+Analyzing generic Entity <ipif_steer> (Architecture <imp>).
+	C_DWIDTH = 64
+	C_SMALLEST = 64
+	C_AWIDTH = 32
+Entity <ipif_steer> analyzed. Unit <ipif_steer> generated.
+
+Analyzing generic Entity <plb_ipif_reset> (Architecture <implementation>).
+	C_IPIF_MIR_ENABLE = <u>1
+	C_IPIF_TYPE = 8
+	C_IPIF_BLK_ID = 1
+	C_IPIF_REVISION = 4
+	C_IPIF_MINOR_VERSION = 0
+	C_IPIF_MAJOR_VERSION = 1
+	C_DBUS_WIDTH = 64
+	C_RESET_WIDTH = 4
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_ipif_reset.vhd" line 388: Generating a Black Box for component <FDRSE>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_ipif_reset.vhd" line 388: Generating a Black Box for component <FDRSE>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_ipif_reset.vhd" line 388: Generating a Black Box for component <FDRSE>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_ipif_reset.vhd" line 388: Generating a Black Box for component <FDRSE>.
+WARNING:Xst:766 - "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_ipif_reset.vhd" line 411: Generating a Black Box for component <FDRSE>.
+Entity <plb_ipif_reset> analyzed. Unit <plb_ipif_reset> generated.
+
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+INFO:Xst:1304 - Contents of register <rdN_d> in unit <uart16550> never changes during circuit operation. The register is replaced by logic.
+INFO:Xst:1304 - Contents of register <wrN_d> in unit <uart16550> never changes during circuit operation. The register is replaced by logic.
+
+Synthesizing Unit <or_gate_2>.
+    Related source file is "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/or_gate.vhd".
+WARNING:Xst:1780 - Signal <test> is never used or assigned.
+Unit <or_gate_2> synthesized.
+
+
+Synthesizing Unit <or_gate_1>.
+    Related source file is "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/or_gate.vhd".
+WARNING:Xst:1780 - Signal <test> is never used or assigned.
+Unit <or_gate_1> synthesized.
+
+
+Synthesizing Unit <pselect_0>.
+    Related source file is "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/pselect.vhd".
+WARNING:Xst:647 - Input <A<30:31>> is never used.
+WARNING:Xst:1780 - Signal <lut_out<8>> is never used or assigned.
+Unit <pselect_0> synthesized.
+
+
+Synthesizing Unit <pselect>.
+    Related source file is "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/pselect.vhd".
+WARNING:Xst:647 - Input <A<16:31>> is never used.
+WARNING:Xst:1780 - Signal <lut_out<4>> is never used or assigned.
+Unit <pselect> synthesized.
+
+
+Synthesizing Unit <plb_address_decoder>.
+    Related source file is "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_address_decoder.vhd".
+WARNING:Xst:646 - Signal <Addr_Out_S_H> is assigned but never used.
+Unit <plb_address_decoder> synthesized.
+
+
+Synthesizing Unit <plb_ipif_reset>.
+    Related source file is "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_ipif_reset.vhd".
+WARNING:Xst:647 - Input <Bus2IP_RdReq> is never used.
+WARNING:Xst:647 - Input <Bus_BE<0:2>> is never used.
+WARNING:Xst:647 - Input <Bus_BE<4:7>> is never used.
+WARNING:Xst:647 - Input <Bus_DBus<0:27>> is never used.
+WARNING:Xst:647 - Input <Bus_DBus<32:63>> is never used.
+    Found 1-bit register for signal <error_reply>.
+    Found 1-bit register for signal <Reg_IP_Reset_RdCE>.
+    Found 1-bit register for signal <reset_trig>.
+    Summary:
+	inferred   3 D-type flip-flop(s).
+Unit <plb_ipif_reset> synthesized.
+
+
+Synthesizing Unit <ipif_steer>.
+    Related source file is "C:/EDK/hw/XilinxProcessorIPLib/pcores/ipif_common_v1_00_b/hdl/vhdl/ipif_steer.vhd".
+WARNING:Xst:647 - Input <Addr> is never used.
+WARNING:Xst:647 - Input <Decode_size> is never used.
+Unit <ipif_steer> synthesized.
+
+
+Synthesizing Unit <plb_slave_attachment_indet>.
+    Related source file is "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_slave_attachment_indet.vhd".
+WARNING:Xst:647 - Input <MUX2SA_ToutSup> is never used.
+WARNING:Xst:647 - Input <MA2SA_Num> is never used.
+WARNING:Xst:647 - Input <MUX2SA_BTerm> is never used.
+WARNING:Xst:647 - Input <MA2SA_XferAck> is never used.
+WARNING:Xst:647 - Input <MUX2SA_Retry> is never used.
+WARNING:Xst:647 - Input <MUX2SA_AddrAck> is never used.
+WARNING:Xst:647 - Input <MA2SA_Rd> is never used.
+WARNING:Xst:647 - Input <MA2SA_Select> is never used.
+WARNING:Xst:646 - Signal <plb_ordered_reg> is assigned but never used.
+WARNING:Xst:646 - Signal <plb_compress_reg> is assigned but never used.
+WARNING:Xst:1780 - Signal <sl_wrcomp_ns> is never used or assigned.
+WARNING:Xst:1780 - Signal <sl_wrdack_ns> is never used or assigned.
+WARNING:Xst:646 - Signal <plb_rdburst_reg> is assigned but never used.
+WARNING:Xst:646 - Signal <cacheln_transfer> is assigned but never used.
+WARNING:Xst:1780 - Signal <rd_ce_ld_enable> is never used or assigned.
+WARNING:Xst:646 - Signal <plb_guarded_reg> is assigned but never used.
+WARNING:Xst:1780 - Signal <burst_transfer_reg> is never used or assigned.
+WARNING:Xst:646 - Signal <plb_buslock_reg> is assigned but never used.
+WARNING:Xst:1780 - Signal <indeterminate_burst_reg> is never used or assigned.
+WARNING:Xst:1780 - Signal <bus2ip_rdreq_ns> is never used or assigned.
+WARNING:Xst:1780 - Signal <cacheln_burst_reg> is never used or assigned.
+WARNING:Xst:1780 - Signal <clear_sl_rd_busy_ns> is never used or assigned.
+WARNING:Xst:1780 - Signal <rdwdaddr> is never used or assigned.
+WARNING:Xst:1780 - Signal <Bus2IP_RdBurst_ns> is never used or assigned.
+WARNING:Xst:646 - Signal <indeterminate_burst> is assigned but never used.
+WARNING:Xst:1780 - Signal <line_count_done> is never used or assigned.
+WARNING:Xst:1780 - Signal <sl_rdwdaddr_ns> is never used or assigned.
+WARNING:Xst:1780 - Signal <sl_rdcomp_ns> is never used or assigned.
+WARNING:Xst:1780 - Signal <sl_rddack_ns> is never used or assigned.
+WARNING:Xst:1780 - Signal <rd_dphase_active_ns> is never used or assigned.
+WARNING:Xst:646 - Signal <CS_Early_i> is assigned but never used.
+WARNING:Xst:646 - Signal <plb_reqpri_reg> is assigned but never used.
+WARNING:Xst:1780 - Signal <line_count_almostdone> is never used or assigned.
+WARNING:Xst:646 - Signal <sig_inhib_Addr_cntr_ld> is assigned but never used.
+WARNING:Xst:646 - Signal <single_transfer> is assigned but never used.
+WARNING:Xst:646 - Signal <plb_lockerr_reg> is assigned but never used.
+WARNING:Xst:1780 - Signal <read_data_xfer> is never used or assigned.
+WARNING:Xst:1780 - Signal <addr_cntr_clken_i> is never used or assigned.
+WARNING:Xst:646 - Signal <plb_savalid_reg> is assigned but never used.
+WARNING:Xst:1780 - Signal <sl_wrbterm_ns> is never used or assigned.
+WARNING:Xst:1780 - Signal <clear_rd_ce> is never used or assigned.
+WARNING:Xst:646 - Signal <plb_msize_reg> is assigned but never used.
+WARNING:Xst:646 - Signal <plb_wrburst_reg> is assigned but never used.
+WARNING:Xst:646 - Signal <plb_pendreq_reg> is assigned but never used.
+WARNING:Xst:1780 - Signal <sl_rdbterm_ns> is never used or assigned.
+WARNING:Xst:1780 - Signal <single_transfer_reg> is never used or assigned.
+WARNING:Xst:1780 - Signal <clear_sl_rd_busy> is never used or assigned.
+WARNING:Xst:646 - Signal <plb_wrprim_reg> is assigned but never used.
+WARNING:Xst:646 - Signal <plb_rdprim_reg> is assigned but never used.
+WARNING:Xst:646 - Signal <plb_pendpri_reg> is assigned but never used.
+    Register <sl_addrack_i> equivalent to <set_sl_busy> has been removed
+    Found finite state machine <FSM_0> for signal <addr_cntl_state>.
+    -----------------------------------------------------------------------
+    | States             | 4                                              |
+    | Transitions        | 11                                             |
+    | Inputs             | 5                                              |
+    | Outputs            | 2                                              |
+    | Clock              | Bus_Clk (rising_edge)                          |
+    | Reset              | Bus_Reset (positive)                           |
+    | Reset type         | synchronous                                    |
+    | Reset State        | validate_req                                   |
+    | Power Up State     | validate_req                                   |
+    | Encoding           | automatic                                      |
+    | Implementation     | automatic                                      |
+    -----------------------------------------------------------------------
+    Found finite state machine <FSM_1> for signal <data_cntl_state>.
+    -----------------------------------------------------------------------
+    | States             | 3                                              |
+    | Transitions        | 8                                              |
+    | Inputs             | 4                                              |
+    | Outputs            | 3                                              |
+    | Clock              | Bus_Clk (rising_edge)                          |
+    | Reset              | Bus_Reset (positive)                           |
+    | Reset type         | synchronous                                    |
+    | Reset State        | 00                                             |
+    | Power Up State     | 00                                             |
+    | Encoding           | automatic                                      |
+    | Implementation     | automatic                                      |
+    -----------------------------------------------------------------------
+    Found 1-bit 8-to-1 multiplexer for signal <$n0116>.
+    Found 1-bit 8-to-1 multiplexer for signal <$n0117>.
+    Found 1-bit 8-to-1 multiplexer for signal <$n0119>.
+    Found 1-bit 4-to-1 multiplexer for signal <$n0127> created at line 1314.
+    Found 1-bit register for signal <addr_cycle_flush>.
+    Found 32-bit register for signal <bus2ip_addr_i>.
+    Found 8-bit register for signal <bus2ip_be_i>.
+    Found 2-bit register for signal <Bus2IP_masterID_i>.
+    Found 1-bit register for signal <bus2ip_rdreq_i>.
+    Found 1-bit register for signal <bus2ip_rnw_i>.
+    Found 4-bit register for signal <bus2ip_size_i>.
+    Found 3-bit register for signal <bus2ip_type_i>.
+    Found 1-bit register for signal <bus2ip_wrreq_i>.
+    Found 1-bit register for signal <clear_sl_busy>.
+    Found 1-bit 4-to-1 multiplexer for signal <decode_ld_rw_ce>.
+    Found 2-bit register for signal <master_id>.
+    Found 1-bit register for signal <plb_abort_reg>.
+    Found 32-bit register for signal <plb_abus_reg>.
+    Found 8-bit register for signal <plb_be_reg>.
+    Found 2-bit register for signal <plb_masterid_reg>.
+    Found 1-bit register for signal <plb_pavalid_reg>.
+    Found 1-bit register for signal <plb_rnw_reg>.
+    Found 4-bit register for signal <plb_size_reg>.
+    Found 3-bit register for signal <plb_type_reg>.
+    Found 64-bit register for signal <plb_wrdbus_reg>.
+    Found 1-bit register for signal <set_sl_busy>.
+    Found 1-bit register for signal <sl_busy>.
+    Found 3-bit register for signal <sl_mbusy_i>.
+    Found 3-bit register for signal <sl_merr_i>.
+    Found 1-bit register for signal <sl_rdcomp_i>.
+    Found 1-bit 4-to-1 multiplexer for signal <sl_rdcomp_ns0>.
+    Found 1-bit register for signal <sl_rddack_i>.
+    Found 1-bit 4-to-1 multiplexer for signal <sl_rddack_ns0>.
+    Found 64-bit register for signal <sl_rddbus_i>.
+    Found 1-bit register for signal <sl_rearbitrate_i>.
+    Found 1-bit register for signal <sl_wait_i>.
+    Found 1-bit register for signal <sl_wrcomp_i>.
+    Found 1-bit 4-to-1 multiplexer for signal <sl_wrcomp_ns0>.
+    Found 1-bit register for signal <sl_wrdack_i>.
+    Found 1-bit 4-to-1 multiplexer for signal <sl_wrdack_ns0>.
+    Summary:
+	inferred   2 Finite State Machine(s).
+	inferred 250 D-type flip-flop(s).
+	inferred   9 Multiplexer(s).
+Unit <plb_slave_attachment_indet> synthesized.
+
+
+Synthesizing Unit <or_gate_0>.
+    Related source file is "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/or_gate.vhd".
+WARNING:Xst:1780 - Signal <test> is never used or assigned.
+Unit <or_gate_0> synthesized.
+
+
+Synthesizing Unit <or_gate>.
+    Related source file is "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/or_gate.vhd".
+WARNING:Xst:1780 - Signal <test> is never used or assigned.
+Unit <or_gate> synthesized.
+
+
+Synthesizing Unit <plb_ipif>.
+    Related source file is "C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_ipif_v1_00_e/hdl/vhdl/plb_ipif.vhd".
+WARNING:Xst:647 - Input <IP2DMA_RxLength_Empty> is never used.
+WARNING:Xst:647 - Input <IP2Bus_DMA_Req> is never used.
+WARNING:Xst:647 - Input <IP2RFIFO_WrRelease> is never used.
+WARNING:Xst:647 - Input <PLB_MWrBTerm> is never used.
+WARNING:Xst:647 - Input <PLB_MWrDAck> is never used.
+WARNING:Xst:647 - Input <IP2Bus_MstWrReq> is never used.
+WARNING:Xst:647 - Input <IP2Bus_MstBusLock> is never used.
+WARNING:Xst:647 - Input <IP2RFIFO_WrRestore> is never used.
+WARNING:Xst:647 - Input <IP2RFIFO_WrMark> is never used.
+WARNING:Xst:647 - Input <IP2WFIFO_RdMark> is never used.
+WARNING:Xst:647 - Input <IP2Bus_Clk> is never used.
+WARNING:Xst:647 - Input <IP2DMA_RxStatus_Empty> is never used.
+WARNING:Xst:647 - Input <PLB_MRdWdAddr> is never used.
+WARNING:Xst:647 - Input <IP2Bus_PostedWrInh> is never used.
+WARNING:Xst:647 - Input <IP2IP_Addr> is never used.
+WARNING:Xst:647 - Input <PLB_MBusy> is never used.
+WARNING:Xst:647 - Input <PLB_MRdDBus> is never used.
+WARNING:Xst:647 - Input <IP2Bus_MstBurst> is never used.
+WARNING:Xst:647 - Input <PLB_MSSize> is never used.
+WARNING:Xst:647 - Input <IP2DMA_TxLength_Full> is never used.
+WARNING:Xst:647 - Input <PLB_MAddrAck> is never used.
+WARNING:Xst:647 - Input <IP2Bus_MstBE> is never used.
+WARNING:Xst:647 - Input <PLB_MRdBTerm> is never used.
+WARNING:Xst:647 - Input <IP2RFIFO_Data> is never used.
+WARNING:Xst:647 - Input <IP2RFIFO_WrReq> is never used.
+WARNING:Xst:647 - Input <IP2DMA_TxStatus_Empty> is never used.
+WARNING:Xst:647 - Input <IP2WFIFO_RdRelease> is never used.
+WARNING:Xst:647 - Input <PLB_MRearbitrate> is never used.
+WARNING:Xst:647 - Input <PLB_MRdDAck> is never used.
+WARNING:Xst:647 - Input <PLB_MErr> is never used.
+WARNING:Xst:647 - Input <IP2Bus_Addr> is never used.
+WARNING:Xst:647 - Input <IP2WFIFO_RdReq> is never used.
+WARNING:Xst:647 - Input <IP2WFIFO_RdRestore> is never used.
+WARNING:Xst:647 - Input <IP2Bus_MstRdReq> is never used.
+WARNING:Xst:646 - Signal <WFIFO2DMA_Vacancy> is assigned but never used.
+WARNING:Xst:646 - Signal <DMA_MstWrReq> is assigned but never used.
+WARNING:Xst:646 - Signal <SA2MA_WrAck> is assigned but never used.
+WARNING:Xst:1780 - Signal <DMA_SG_WrAck> is never used or assigned.
+WARNING:Xst:646 - Signal <SA2MA_RdRdy> is assigned but never used.
+WARNING:Xst:646 - Signal <DMA_MstBE> is assigned but never used.
+WARNING:Xst:646 - Signal <Bus2IP_size_i> is assigned but never used.
+WARNING:Xst:646 - Signal <WFIFO2DMA_Full> is assigned but never used.
+WARNING:Xst:646 - Signal <Bus2IP_masterID_i> is assigned but never used.
+WARNING:Xst:1780 - Signal <Intr2Bus_WrAck> is never used or assigned.
+WARNING:Xst:646 - Signal <DMA2Intr_Intr> is assigned but never used.
+WARNING:Xst:646 - Signal <IPIF_Reg_Interrupts> is assigned but never used.
+WARNING:Xst:646 - Signal <DMA_MstBurst> is assigned but never used.
+WARNING:Xst:646 - Signal <SA2MA_ErrAck> is assigned but never used.
+WARNING:Xst:1780 - Signal <DMA_SG_Error> is never used or assigned.
+WARNING:Xst:646 - Signal <IP2Bus_AddrSel_i> is assigned but never used.
+WARNING:Xst:1780 - Signal <IRPT2Bus_Data> is never used or assigned.
+WARNING:Xst:646 - Signal <SA2MA_Retry> is assigned but never used.
+WARNING:Xst:1780 - Signal <DMA_SG_ToutSup> is never used or assigned.
+WARNING:Xst:1780 - Signal <DMA_SG_Retry> is never used or assigned.
+WARNING:Xst:646 - Signal <RFIFO2DMA_Empty> is assigned but never used.
+WARNING:Xst:1780 - Signal <Intr2Bus_Error> is never used or assigned.
+WARNING:Xst:646 - Signal <DMA_MstBusLock> is assigned but never used.
+WARNING:Xst:1780 - Signal <Intr2Bus_Retry> is never used or assigned.
+WARNING:Xst:1780 - Signal <DMA2Bus_Data> is never used or assigned.
+WARNING:Xst:646 - Signal <Bus2IP_SSize_i> is assigned but never used.
+WARNING:Xst:646 - Signal <RFIFO2DMA_AlmostEmpty> is assigned but never used.
+WARNING:Xst:646 - Signal <Bus2IP_type_i> is assigned but never used.
+WARNING:Xst:646 - Signal <DMA2IP_Addr> is assigned but never used.
+WARNING:Xst:646 - Signal <Bus_MnGrant> is assigned but never used.
+WARNING:Xst:646 - Signal <RFIFO2DMA_Occupancy> is assigned but never used.
+WARNING:Xst:646 - Signal <DMA2Bus_Addr> is assigned but never used.
+WARNING:Xst:646 - Signal <DMA_MstRdReq> is assigned but never used.
+WARNING:Xst:646 - Signal <Bus2IP_Freeze_i> is assigned but never used.
+WARNING:Xst:1780 - Signal <Bus2IP_BE_sa> is never used or assigned.
+WARNING:Xst:1780 - Signal <WFIFO2DMA_AlmostFull> is never used or assigned.
+WARNING:Xst:1780 - Signal <Intr2Bus_ToutSup> is never used or assigned.
+WARNING:Xst:1780 - Signal <DMA_SG_RdAck> is never used or assigned.
+WARNING:Xst:646 - Signal <IPIF_Lvl_Interrupts> is assigned but never used.
+WARNING:Xst:1780 - Signal <Intr2Bus_RdAck> is never used or assigned.
+Unit <plb_ipif> synthesized.
+
+
+Synthesizing Unit <srl_fifo_rbu_0>.
+    Related source file is "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd".
+WARNING:Xst:646 - Signal <addr_cy<5>> is assigned but never used.
+    Found 1-bit register for signal <FIFO_Full>.
+    Found 5-bit comparator greatequal for signal <$n0012> created at line 362.
+    Found 5-bit xor2 for signal <hsum_A>.
+    Found 1-bit register for signal <overflow_i>.
+    Found 1-bit register for signal <underflow_i>.
+    Summary:
+	inferred   3 D-type flip-flop(s).
+	inferred   1 Comparator(s).
+Unit <srl_fifo_rbu_0> synthesized.
+
+
+Synthesizing Unit <rx_fifo_control>.
+    Related source file is "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/rx_fifo_block.vhd".
+WARNING:Xst:647 - Input <fcr<5:0>> is never used.
+WARNING:Xst:647 - Input <rx_fifo_data_in<7:0>> is never used.
+    Found 1-bit register for signal <rx_fifo_trigger>.
+    Found 1-bit register for signal <rx_error_in_fifo>.
+    Found 4-bit comparator greatequal for signal <$n0007> created at line 77.
+    Found 10-bit up counter for signal <character_counter>.
+    Found 4-bit 4-to-1 multiplexer for signal <fifo_trigger_level>.
+    Summary:
+	inferred   1 Counter(s).
+	inferred   2 D-type flip-flop(s).
+	inferred   1 Comparator(s).
+	inferred   4 Multiplexer(s).
+Unit <rx_fifo_control> synthesized.
+
+
+Synthesizing Unit <srl_fifo_rbu>.
+    Related source file is "C:/EDK/hw/XilinxProcessorIPLib/pcores/proc_common_v1_00_b/hdl/vhdl/srl_fifo_rbu.vhd".
+WARNING:Xst:646 - Signal <addr_cy<5>> is assigned but never used.
+    Found 1-bit register for signal <FIFO_Full>.
+    Found 5-bit comparator greatequal for signal <$n0012> created at line 362.
+    Found 5-bit xor2 for signal <hsum_A>.
+    Found 1-bit register for signal <overflow_i>.
+    Found 1-bit register for signal <underflow_i>.
+    Summary:
+	inferred   3 D-type flip-flop(s).
+	inferred   1 Comparator(s).
+Unit <srl_fifo_rbu> synthesized.
+
+
+Synthesizing Unit <rx_fifo_block>.
+    Related source file is "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/rx_fifo_block.vhd".
+Unit <rx_fifo_block> synthesized.
+
+
+Synthesizing Unit <tx_fifo_block>.
+    Related source file is "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/tx_fifo_block.vhd".
+Unit <tx_fifo_block> synthesized.
+
+
+Synthesizing Unit <tx16550>.
+    Related source file is "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/tx16550.vhd".
+WARNING:Xst:647 - Input <lcr<7>> is never used.
+    Found finite state machine <FSM_2> for signal <transmit_state>.
+    -----------------------------------------------------------------------
+    | States             | 13                                             |
+    | Transitions        | 24                                             |
+    | Inputs             | 6                                              |
+    | Outputs            | 12                                             |
+    | Clock              | sysclock (rising_edge)                         |
+    | Clock enable       | $n0018 (positive)                              |
+    | Reset              | mr (positive)                                  |
+    | Reset type         | synchronous                                    |
+    | Reset State        | idle                                           |
+    | Power Up State     | idle                                           |
+    | Encoding           | automatic                                      |
+    | Implementation     | automatic                                      |
+    -----------------------------------------------------------------------
+    Found 1-bit register for signal <tsr_loaded>.
+    Found 1-bit register for signal <tx_empty>.
+    Found 1-bit register for signal <tx_fifo_rd_en>.
+    Found 1-bit register for signal <sout>.
+    Found 1-bit xor2 for signal <$n0051> created at line 222.
+    Found 1-bit register for signal <clk1x>.
+    Found 1-bit register for signal <clk2x>.
+    Found 4-bit up accumulator for signal <clkdiv>.
+    Found 1-bit register for signal <transmitting_n>.
+    Found 8-bit register for signal <tsr>.
+    Found 1-bit register for signal <tx_parity>.
+    Summary:
+	inferred   1 Finite State Machine(s).
+	inferred   1 Accumulator(s).
+	inferred  16 D-type flip-flop(s).
+Unit <tx16550> synthesized.
+
+
+Synthesizing Unit <rx16550>.
+    Related source file is "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/rx16550.vhd".
+WARNING:Xst:647 - Input <lcr<7:5>> is never used.
+WARNING:Xst:647 - Input <lsr<7:2>> is never used.
+WARNING:Xst:647 - Input <lsr<0>> is never used.
+    Register <data_ready> equivalent to <character_received> has been removed
+    Found finite state machine <FSM_3> for signal <receive_state>.
+    -----------------------------------------------------------------------
+    | States             | 13                                             |
+    | Transitions        | 35                                             |
+    | Inputs             | 6                                              |
+    | Outputs            | 13                                             |
+    | Clock              | sysclock (rising_edge)                         |
+    | Clock enable       | $n0029 (positive)                              |
+    | Reset              | $n0028 (positive)                              |
+    | Reset type         | synchronous                                    |
+    | Reset State        | idle                                           |
+    | Power Up State     | idle                                           |
+    | Encoding           | automatic                                      |
+    | Implementation     | automatic                                      |
+    -----------------------------------------------------------------------
+    Found 1-bit register for signal <overrun_error>.
+    Found 8-bit register for signal <rbr>.
+    Found 1-bit register for signal <character_received>.
+    Found 13-bit 4-to-1 multiplexer for signal <$n0018> created at line 485.
+    Found 8-bit shifter logical right for signal <$n0058> created at line 341.
+    Found 1-bit xor2 for signal <$n0081> created at line 433.
+    Found 1-bit register for signal <break_interrupt_error_d>.
+    Found 1-bit register for signal <break_interrupt_flag>.
+    Found 1-bit register for signal <break_interrupt_i>.
+    Found 1-bit register for signal <character_received_d>.
+    Found 1-bit register for signal <character_received_flag>.
+    Found 1-bit register for signal <character_received_rclk>.
+    Found 1-bit register for signal <clk1x>.
+    Found 1-bit register for signal <clk1x_d>.
+    Found 1-bit register for signal <clk2x>.
+    Found 1-bit register for signal <clk_div_en>.
+    Found 4-bit up counter for signal <clkdiv>.
+    Found 1-bit register for signal <framing_error_d>.
+    Found 1-bit register for signal <framing_error_flag>.
+    Found 1-bit register for signal <framing_error_i>.
+    Found 1-bit register for signal <got_start_bit_d>.
+    Found 1-bit register for signal <have_bi_in_fifo_n_i>.
+    Found 1-bit register for signal <load_rbr_d>.
+    Found 1-bit register for signal <parity_error_d>.
+    Found 1-bit register for signal <parity_error_i>.
+    Found 1-bit register for signal <parity_error_latch>.
+    Found 8-bit register for signal <rbr_d>.
+    Found 1-bit register for signal <resynch_clkdiv_d>.
+    Found 8-bit register for signal <rsr>.
+    Found 1-bit register for signal <sin_d1>.
+    Found 1-bit register for signal <sin_d2>.
+    Found 1-bit register for signal <sin_d3>.
+    Found 1-bit register for signal <sin_d4>.
+    Found 1-bit register for signal <sin_d5>.
+    Found 1-bit register for signal <sin_d6>.
+    Summary:
+	inferred   1 Finite State Machine(s).
+	inferred   1 Counter(s).
+	inferred  52 D-type flip-flop(s).
+	inferred  13 Multiplexer(s).
+	inferred   1 Combinational logic shifter(s).
+Unit <rx16550> synthesized.
+
+
+Synthesizing Unit <xuart_tx_load_sm>.
+    Related source file is "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_tx_load_sm.vhd".
+    Found finite state machine <FSM_4> for signal <current_state>.
+    -----------------------------------------------------------------------
+    | States             | 4                                              |
+    | Transitions        | 9                                              |
+    | Inputs             | 2                                              |
+    | Outputs            | 4                                              |
+    | Clock              | sysclock (rising_edge)                         |
+    | Clock enable       | mr (negative)                                  |
+    | Reset              | mr (positive)                                  |
+    | Reset type         | synchronous                                    |
+    | Reset State        | empty_empty                                    |
+    | Power Up State     | empty_empty                                    |
+    | Encoding           | automatic                                      |
+    | Implementation     | automatic                                      |
+    -----------------------------------------------------------------------
+    Found 1-bit register for signal <thre>.
+    Found 1-bit register for signal <tsre>.
+    Found 8-bit register for signal <tsr_int>.
+    Summary:
+	inferred   1 Finite State Machine(s).
+	inferred  10 D-type flip-flop(s).
+Unit <xuart_tx_load_sm> synthesized.
+
+
+Synthesizing Unit <xuart_ipif>.
+    Related source file is "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_ipif.vhd".
+WARNING:Xst:653 - Signal <all_zeros_64> is used but never assigned. Tied to value 0000000000000000000000000000000000000000000000000000000000000000.
+Unit <xuart_ipif> synthesized.
+
+
+Synthesizing Unit <uart16550>.
+    Related source file is "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/uart16550.vhd".
+WARNING:Xst:646 - Signal <tx_fifo_data_in> is assigned but never used.
+    Register <iir<7>> equivalent to <iir<6>> has been removed
+    Found 1-bit register for signal <ddis>.
+    Found 8-bit register for signal <dout>.
+    Found 1-bit register for signal <intr>.
+    Found 1-bit xor2 for signal <$n0209> created at line 1190.
+    Found 1-bit xor2 for signal <$n0217> created at line 1267.
+    Found 1-bit xor2 for signal <$n0230> created at line 948.
+    Found 1-bit xor2 for signal <$n0231> created at line 958.
+    Found 1-bit xor2 for signal <$n0232> created at line 968.
+    Found 1-bit xor2 for signal <$n0233> created at line 978.
+    Found 3-bit register for signal <address>.
+    Found 1-bit register for signal <baud_counter_loaded>.
+    Found 16-bit down counter for signal <baudCounter>.
+    Found 1-bit register for signal <baudoutN_int>.
+    Found 1-bit register for signal <chipSelect>.
+    Found 1-bit register for signal <ctsN_d>.
+    Found 8-bit register for signal <d_d>.
+    Found 1-bit register for signal <dcdN_d>.
+    Found 1-bit register for signal <divisor_latch_loaded>.
+    Found 1-bit register for signal <dlab>.
+    Found 8-bit register for signal <dll>.
+    Found 8-bit register for signal <dlm>.
+    Found 1-bit register for signal <dsrN_d>.
+    Found 2-bit register for signal <fcr<7:6>>.
+    Found 4-bit register for signal <fcr<3:0>>.
+    Found 1-bit register for signal <fcr_0_prev>.
+    Found 1-bit 4-to-1 multiplexer for signal <fcr_w_sel>.
+    Found 8-bit register for signal <ier>.
+    Found 1-bit register for signal <ier1_d>.
+    Found 1-bit register for signal <iir<6>>.
+    Found 4-bit register for signal <iir<3:0>>.
+    Found 8-bit register for signal <lcr>.
+    Found 1-bit register for signal <load_baudlower>.
+    Found 1-bit register for signal <load_baudupper>.
+    Found 8-bit register for signal <lsr>.
+    Found 1-bit register for signal <lsr5_d>.
+    Found 8-bit register for signal <mcr>.
+    Found 1-bit register for signal <mcr4_d>.
+    Found 4-bit register for signal <modem_prev_val>.
+    Found 8-bit register for signal <msr>.
+    Found 1-bit register for signal <rd_d>.
+    Found 1-bit register for signal <riN_d>.
+    Found 4-bit updown counter for signal <rx_error_in_fifo_cnt>.
+    Found 1-bit register for signal <rx_error_in_fifo_cnt_dn>.
+    Found 1-bit register for signal <rx_error_in_fifo_cnt_up>.
+    Found 1-bit register for signal <rx_fifo_rd_en_d>.
+    Found 1-bit register for signal <rx_fifo_rst>.
+    Found 1-bit register for signal <rxrdyN_int>.
+    Found 8-bit register for signal <scr>.
+    Found 8-bit register for signal <thr>.
+    Found 1-bit register for signal <thre_iir_set>.
+    Found 1-bit register for signal <tx_fifo_rst>.
+    Found 1-bit register for signal <tx_fifo_wr_en_d>.
+    Found 1-bit register for signal <txrdyN_int>.
+    Found 1-bit register for signal <wr_d>.
+    Found 1-bit register for signal <writing_thr>.
+    Summary:
+	inferred   2 Counter(s).
+	inferred 135 D-type flip-flop(s).
+	inferred   1 Multiplexer(s).
+Unit <uart16550> synthesized.
+
+
+Synthesizing Unit <xuart_read_machine>.
+    Related source file is "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_read_machine.vhd".
+    Found 1-bit register for signal <rdReq_d1>.
+    Found 1-bit register for signal <rdReq_d2>.
+    Found 1-bit register for signal <rdReq_d3>.
+    Summary:
+	inferred   3 D-type flip-flop(s).
+Unit <xuart_read_machine> synthesized.
+
+
+Synthesizing Unit <xuart_write_machine>.
+    Related source file is "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_write_machine.vhd".
+    Found 1-bit register for signal <wrReq_d1>.
+    Found 1-bit register for signal <wrReq_d2>.
+    Found 1-bit register for signal <wrReq_d3>.
+    Summary:
+	inferred   3 D-type flip-flop(s).
+Unit <xuart_write_machine> synthesized.
+
+
+Synthesizing Unit <xuart_synchronizer>.
+    Related source file is "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart_synchronizer.vhd".
+    Found 1-bit register for signal <OPB2IP_Rst_d>.
+    Found 3-bit register for signal <OPB2IP_Addr_d>.
+    Summary:
+	inferred   4 D-type flip-flop(s).
+Unit <xuart_synchronizer> synthesized.
+
+
+Synthesizing Unit <xuart>.
+    Related source file is "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/xuart.vhd".
+WARNING:Xst:647 - Input <rclk> is never used.
+WARNING:Xst:647 - Input <xin> is never used.
+WARNING:Xst:646 - Signal <BUS2IP_Data<0:23>> is assigned but never used.
+WARNING:Xst:646 - Signal <BUS2IP_Data<32:55>> is assigned but never used.
+WARNING:Xst:646 - Signal <BUS2IP_Addr<0:26>> is assigned but never used.
+WARNING:Xst:646 - Signal <BUS2IP_Addr<30:31>> is assigned but never used.
+WARNING:Xst:646 - Signal <BUS2IP_CS<1>> is assigned but never used.
+Unit <xuart> synthesized.
+
+
+Synthesizing Unit <addr_iet_inc_ip_bus>.
+    Related source file is "C:/EDK/hw/XilinxProcessorIPLib/pcores/lib_common_v1_00_a/hdl/vhdl/addr_iet_inc_ip_bus.vhd".
+WARNING:Xst:646 - Signal <Clk_En<11>> is assigned but never used.
+WARNING:Xst:1780 - Signal <Clk_En_1<0>> is never used or assigned.
+    Found 9-bit register for signal <Clk_En<2:10>>.
+    Summary:
+	inferred   9 D-type flip-flop(s).
+Unit <addr_iet_inc_ip_bus> synthesized.
+
+
+Synthesizing Unit <plb_uart16550>.
+    Related source file is "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/hdl/xlpp/plb_uart16550_v1_00_c/hdl/vhdl/plb_uart16550.vhd".
+Unit <plb_uart16550> synthesized.
+
+
+Synthesizing Unit <rs232_uart_wrapper>.
+    Related source file is "D:/Devel/XilinxDemos/FX12LC_PPC_LwIP_v2_Sockets_Intr/ML403_PPC_LwIP_v2_Sockets_Intr/synthesis/../hdl/rs232_uart_wrapper.vhd".
+Unit <rs232_uart_wrapper> synthesized.
+
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Advanced RAM inference ...
+MAC inference ...
+Advanced multiplier inference ...
+Advanced Registered AddSub inference ...
+DSP optimizations ...
+Analyzing FSM <FSM_4> for best encoding.
+Optimizing FSM <FSM_4> on signal <current_state[1:2]> with gray encoding.
+-------------------------
+ State       | Encoding
+-------------------------
+ empty_empty | 00
+ empty_full  | 01
+ full_empty  | 11
+ full_full   | 10
+-------------------------
+Analyzing FSM <FSM_3> for best encoding.
+Optimizing FSM <FSM_3> on signal <receive_state[1:13]> with one-hot encoding.
+-----------------------------
+ State      | Encoding
+-----------------------------
+ idle       | 0000000000001
+ start_bit  | 0000000000010
+ data_bit1  | 0000000000100
+ data_bit2  | 0000000001000
+ data_bit3  | 0000000010000
+ data_bit4  | 0000000100000
+ data_bit5  | 0000001000000
+ data_bit6  | 0000010000000
+ data_bit7  | 0010000000000
+ data_bit8  | 0100000000000
+ parity_bit | 0000100000000
+ stop_bit1  | 0001000000000
+ stop_bit2  | 1000000000000
+-----------------------------
+Analyzing FSM <FSM_2> for best encoding.
+Optimizing FSM <FSM_2> on signal <transmit_state[1:13]> with speed1 encoding.
+-----------------------------
+ State      | Encoding
+-----------------------------
+ idle       | 0000000001000
+ start_bit  | 1000000000000
+ data_bit1  | 0100000000000
+ data_bit2  | 0010000000000
+ data_bit3  | 0001000000000
+ data_bit4  | 0000100000000
+ data_bit5  | 0000010000000
+ data_bit6  | 0000001000000
+ data_bit7  | 0000000000100
+ data_bit8  | 0000000000010
+ parity_bit | 0000000100000
+ stop_bit1  | 0000000010000
+ stop_bit2  | 0000000001001
+-----------------------------
+Analyzing FSM <FSM_1> for best encoding.
+Optimizing FSM <FSM_1> on signal <data_cntl_state[1:2]> with gray encoding.
+-------------------
+ State | Encoding
+-------------------
+ 00    | 00
+ 01    | 01
+ 10    | 11
+-------------------
+Analyzing FSM <FSM_0> for best encoding.
+Optimizing FSM <FSM_0> on signal <addr_cntl_state[1:2]> with gray encoding.
+--------------------------
+ State        | Encoding
+--------------------------
+ validate_req | 00
+ rearbitrate  | 01
+ gen_wait     | 11
+ gen_addrack  | 10
+--------------------------
+Dynamic shift register inference ...
+
+=========================================================================
+HDL Synthesis Report
+
+Macro Statistics
+# FSMs                             : 5
+# Counters                         : 4
+ 10-bit up counter                 : 1
+ 16-bit down counter               : 1
+ 4-bit up counter                  : 1
+ 4-bit updown counter              : 1
+# Accumulators                     : 1
+ 4-bit up accumulator              : 1
+# Registers                        : 212
+ 1-bit register                    : 183
+ 2-bit register                    : 3
+ 3-bit register                    : 4
+ 32-bit register                   : 2
+ 4-bit register                    : 3
+ 64-bit register                   : 2
+ 8-bit register                    : 15
+# Comparators                      : 3
+ 4-bit comparator greatequal       : 1
+ 5-bit comparator greatequal       : 2
+# Multiplexers                     : 11
+ 1-bit 4-to-1 multiplexer          : 7
+ 1-bit 8-to-1 multiplexer          : 3
+ 4-bit 4-to-1 multiplexer          : 1
+# Logic shifters                   : 1
+ 8-bit shifter logical right       : 1
+# Xors                             : 18
+ 1-bit xor2                        : 18
+
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+Register <master_id_1> equivalent to <Bus2IP_masterID_i_0> has been removed
+Register <master_id_0> equivalent to <Bus2IP_masterID_i_1> has been removed
+WARNING:Xst:1710 - FF/Latch  <ier_7> (without init value) has a constant value of 0 in block <uart16550>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <mcr_7> (without init value) has a constant value of 0 in block <uart16550>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <ier_4> (without init value) has a constant value of 0 in block <uart16550>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <ier_5> (without init value) has a constant value of 0 in block <uart16550>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <ier_6> (without init value) has a constant value of 0 in block <uart16550>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <mcr_5> (without init value) has a constant value of 0 in block <uart16550>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <mcr_6> (without init value) has a constant value of 0 in block <uart16550>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_0> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_size_i_3> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_be_reg_0> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_0> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_rnw_i> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_be_i_0> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_type_i_0> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_size_i_0> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_size_i_1> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_size_i_2> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_55> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_54> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_53> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_52> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_51> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_50> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_49> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_48> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_47> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_46> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_45> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_44> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_43> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_42> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_41> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_40> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_39> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_38> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_37> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_36> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_35> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_34> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_33> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_32> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_23> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_22> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_21> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_20> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_19> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_18> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_17> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_16> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_15> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_14> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_13> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_12> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_11> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_10> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_9> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_8> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_7> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_6> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_5> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_4> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_3> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_2> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_wrdbus_reg_1> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_be_reg_7> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_be_reg_6> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_be_reg_5> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_be_reg_4> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_be_reg_2> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <plb_be_reg_1> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_31> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_30> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_26> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_25> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_24> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_23> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_22> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_21> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_20> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_19> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_18> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_17> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_16> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_15> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_14> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_13> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_12> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_11> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_10> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_9> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_8> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_7> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_6> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_5> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_4> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_3> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_2> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_addr_i_1> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_be_i_7> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_be_i_6> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_be_i_5> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_be_i_4> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_be_i_2> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_be_i_1> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_type_i_2> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <bus2ip_type_i_1> is unconnected in block <I_SLAVE_ATTACHMENT>.
+WARNING:Xst:1291 - FF/Latch <overflow_i> is unconnected in block <srl_fifo_rbu_1>.
+WARNING:Xst:1291 - FF/Latch <underflow_i> is unconnected in block <srl_fifo_rbu_1>.
+WARNING:Xst:1291 - FF/Latch <overflow_i> is unconnected in block <srl_fifo_rbu_1>.
+WARNING:Xst:1291 - FF/Latch <underflow_i> is unconnected in block <srl_fifo_rbu_1>.
+Loading device for application Rf_Device from file '4vfx12.nph' in environment C:/Xilinx7.
+Register <sl_wrdack_i> equivalent to <sl_wrcomp_i> has been removed
+Register <sl_rddack_i> equivalent to <sl_rdcomp_i> has been removed
+
+Optimizing unit <rs232_uart_wrapper> ...
+
+Optimizing unit <rx16550> ...
+
+Optimizing unit <tx16550> ...
+
+Optimizing unit <or_gate_0> ...
+
+Optimizing unit <plb_address_decoder> ...
+
+Optimizing unit <rx_fifo_control> ...
+
+Optimizing unit <srl_fifo_rbu> ...
+
+Optimizing unit <plb_slave_attachment_indet> ...
+
+Optimizing unit <uart16550> ...
+
+Optimizing unit <xuart> ...
+
+Optimizing unit <srl_fifo_rbu_0> ...
+
+Optimizing unit <addr_iet_inc_ip_bus> ...
+
+Optimizing unit <pselect_0> ...
+
+Optimizing unit <pselect> ...
+
+Optimizing unit <plb_ipif_reset> ...
+
+Optimizing unit <xuart_tx_load_sm> ...
+
+Mapping all equations...
+WARNING:Xst:1710 - FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_34> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_33> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_32> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_22> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_21> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_20> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_19> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_18> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_17> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_16> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_15> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_14> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_12> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_11> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_10> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_9> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_8> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_7> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_6> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_5> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_4> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_2> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_1> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_0> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rearbitrate_i> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_55> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_54> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_53> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_52> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_51> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_50> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_49> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_48> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_47> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_46> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_45> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_44> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_43> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_42> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_41> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_40> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_39> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_38> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_37> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_36> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch  <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_35> (without init value) has a constant value of 0 in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_0> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_size_i_3> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_be_reg_0> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_0> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_rnw_i> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_be_i_0> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_type_i_0> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_size_i_0> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_size_i_1> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_size_i_2> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_55> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_54> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_53> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_52> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_51> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_50> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_49> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_48> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_47> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_46> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_45> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_44> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_43> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_42> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_41> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_40> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_39> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_38> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_37> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_36> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_35> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_34> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_33> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_32> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_23> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_22> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_21> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_20> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_19> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_18> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_17> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_16> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_15> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_14> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_13> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_12> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_11> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_10> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_9> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_8> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_7> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_6> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_5> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_4> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_3> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_2> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_wrdbus_reg_1> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_be_reg_7> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_be_reg_6> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_be_reg_5> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_be_reg_4> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_be_reg_2> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/plb_be_reg_1> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_31> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_30> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_26> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_25> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_24> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_23> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_22> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_21> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_20> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_19> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_18> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_17> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_16> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_15> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_14> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_13> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_12> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_11> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_10> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_9> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_8> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_7> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_6> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_5> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_4> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_3> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_2> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_addr_i_1> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_be_i_7> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_be_i_6> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_be_i_5> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_be_i_4> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_be_i_2> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_be_i_1> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_type_i_2> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/bus2ip_type_i_1> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/uart16550_1/tx_fifo_block_1/srl_fifo_rbu_1/overflow_i> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/uart16550_1/tx_fifo_block_1/srl_fifo_rbu_1/underflow_i> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/uart16550_1/rx_fifo_block_1/srl_fifo_rbu_1/overflow_i> is unconnected in block <rs232_uart_wrapper>.
+WARNING:Xst:1291 - FF/Latch <rs232_uart/xuart_1/uart16550_1/rx_fifo_block_1/srl_fifo_rbu_1/underflow_i> is unconnected in block <rs232_uart_wrapper>.
+Building and optimizing final netlist ...
+Register <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/addr_cntl_state_FFd1> equivalent to <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_wait_i> has been removed
+Register <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_31> equivalent to <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_63> has been removed
+Register <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_30> equivalent to <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_62> has been removed
+Register <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_29> equivalent to <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_61> has been removed
+Register <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_27> equivalent to <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_59> has been removed
+Register <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_26> equivalent to <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_58> has been removed
+Register <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_25> equivalent to <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_57> has been removed
+Register <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_24> equivalent to <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_56> has been removed
+Register <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_3> equivalent to <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_23> has been removed
+Register <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_13> equivalent to <rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/sl_rddbus_i_23> has been removed
+FlipFlop rs232_uart/xuart_1/uart16550_1/address_0 has been replicated 5 time(s)
+FlipFlop rs232_uart/xuart_1/uart16550_1/address_1 has been replicated 7 time(s)
+FlipFlop rs232_uart/xuart_1/uart16550_1/address_2 has been replicated 7 time(s)
+FlipFlop rs232_uart/xuart_1/uart16550_1/chipSelect has been replicated 2 time(s)
+FlipFlop rs232_uart/xuart_1/uart16550_1/divisor_latch_loaded has been replicated 1 time(s)
+FlipFlop rs232_uart/xuart_1/uart16550_1/dlab has been replicated 6 time(s)
+FlipFlop rs232_uart/xuart_1/uart16550_1/fcr_0 has been replicated 4 time(s)
+FlipFlop rs232_uart/xuart_1/uart16550_1/lcr_0 has been replicated 1 time(s)
+FlipFlop rs232_uart/xuart_1/uart16550_1/lcr_1 has been replicated 1 time(s)
+FlipFlop rs232_uart/xuart_1/xuart_synchronizer_1/OPB2IP_Rst_d has been replicated 4 time(s)
+
+=========================================================================
+*                            Final Report                               *
+=========================================================================
+Final Results
+RTL Top Level Output File Name     : ../implementation/rs232_uart_wrapper/rs232_uart_wrapper.ngr
+Top Level Output File Name         : ../implementation/rs232_uart_wrapper/rs232_uart_wrapper.ngc
+Output Format                      : ngc
+Optimization Goal                  : speed
+Keep Hierarchy                     : no
+
+Design Statistics
+# IOs                              : 239
+
+Macro Statistics :
+# Registers                        : 183
+#      1-bit register              : 151
+#      2-bit register              : 3
+#      3-bit register              : 4
+#      32-bit register             : 2
+#      4-bit register              : 6
+#      64-bit register             : 2
+#      8-bit register              : 15
+# Counters                         : 1
+#      16-bit down counter         : 1
+# Accumulators                     : 1
+#      4-bit up accumulator        : 1
+# Multiplexers                     : 11
+#      1-bit 4-to-1 multiplexer    : 7
+#      1-bit 8-to-1 multiplexer    : 3
+#      4-bit 4-to-1 multiplexer    : 1
+# Logic shifters                   : 1
+#      8-bit shifter logical right : 1
+# Comparators                      : 3
+#      4-bit comparator greatequal : 1
+#      5-bit comparator greatequal : 2
+# Xors                             : 9
+#      1-bit xor3                  : 9
+
+Cell Usage :
+# BELS                             : 787
+#      GND                         : 1
+#      INV                         : 8
+#      LUT1                        : 3
+#      LUT1_L                      : 8
+#      LUT2                        : 59
+#      LUT2_D                      : 5
+#      LUT2_L                      : 68
+#      LUT3                        : 77
+#      LUT3_D                      : 9
+#      LUT3_L                      : 71
+#      LUT4                        : 134
+#      LUT4_D                      : 21
+#      LUT4_L                      : 202
+#      MUXCY                       : 40
+#      MUXCY_L                     : 10
+#      MUXF5                       : 32
+#      VCC                         : 1
+#      XORCY                       : 38
+# FlipFlops/Latches                : 465
+#      FD                          : 144
+#      FDE                         : 4
+#      FDR                         : 121
+#      FDRE                        : 120
+#      FDRSE                       : 26
+#      FDS                         : 30
+#      FDSE                        : 20
+# Shifters                         : 30
+#      SRL16E                      : 30
+=========================================================================
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 4vfx12ff668-10 
+
+ Number of Slices:                     406  out of   5472     7%  
+ Number of Slice Flip Flops:           465  out of  10944     4%  
+ Number of 4 input LUTs:               687  out of  10944     6%  
+ Number of bonded IOBs:                239  out of    320    74%  
+
+
+=========================================================================
+TIMING REPORT
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+-----------------------------------+------------------------+-------+
+Clock Signal                       | Clock buffer(FF name)  | Load  |
+-----------------------------------+------------------------+-------+
+PLB_Clk                            | NONE                   | 495   |
+-----------------------------------+------------------------+-------+
+INFO:Xst:2169 - HDL ADVISOR - Some clock signals were not automatically buffered by XST with BUFG/BUFR resources. Please use the buffer_type constraint in order to insert these buffers to the clock signals to help prevent skew problems.
+
+Timing Summary:
+---------------
+Speed Grade: -10
+
+   Minimum period: 4.845ns (Maximum Frequency: 206.396MHz)
+   Minimum input arrival time before clock: 3.030ns
+   Maximum output required time after clock: 1.835ns
+   Maximum combinational path delay: No path found
+
+Timing Detail:
+--------------
+All values displayed in nanoseconds (ns)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'PLB_Clk'
+  Clock period: 4.845ns (frequency: 206.396MHz)
+  Total number of paths / destination ports: 7574 / 999
+-------------------------------------------------------------------------
+Delay:               4.845ns (Levels of Logic = 18)
+  Source:            rs232_uart/xuart_1/uart16550_1/baudCounter_8 (FF)
+  Destination:       rs232_uart/xuart_1/uart16550_1/baudCounter_15 (FF)
+  Source Clock:      PLB_Clk rising
+  Destination Clock: PLB_Clk rising
+
+  Data Path: rs232_uart/xuart_1/uart16550_1/baudCounter_8 to rs232_uart/xuart_1/uart16550_1/baudCounter_15
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDRSE:C->Q            2   0.360   0.783  rs232_uart/xuart_1/uart16550_1/baudCounter_8 (rs232_uart/xuart_1/uart16550_1/baudCounter_8)
+     LUT4_D:I0->O          2   0.195   0.730  rs232_uart/xuart_1/uart16550_1/_n010748 (CHOICE874)
+     LUT4:I1->O           16   0.195   0.815  rs232_uart/xuart_1/uart16550_1/_n010775 (rs232_uart/xuart_1/uart16550_1/_n0107)
+     LUT4_L:I3->LO         1   0.195   0.000  rs232_uart/xuart_1/uart16550_1/baudCounter_inst_lut3_51 (rs232_uart/xuart_1/uart16550_1/baudCounter_inst_lut3_5)
+     MUXCY:S->O            1   0.366   0.000  rs232_uart/xuart_1/uart16550_1/baudCounter_inst_cy_5 (rs232_uart/xuart_1/uart16550_1/baudCounter_inst_cy_5)
+     MUXCY:CI->O           1   0.044   0.000  rs232_uart/xuart_1/uart16550_1/baudCounter_inst_cy_6 (rs232_uart/xuart_1/uart16550_1/baudCounter_inst_cy_6)
+     MUXCY:CI->O           1   0.044   0.000  rs232_uart/xuart_1/uart16550_1/baudCounter_inst_cy_7 (rs232_uart/xuart_1/uart16550_1/baudCounter_inst_cy_7)
+     MUXCY:CI->O           1   0.044   0.000  rs232_uart/xuart_1/uart16550_1/baudCounter_inst_cy_8 (rs232_uart/xuart_1/uart16550_1/baudCounter_inst_cy_8)
+     MUXCY:CI->O           1   0.044   0.000  rs232_uart/xuart_1/uart16550_1/baudCounter_inst_cy_9 (rs232_uart/xuart_1/uart16550_1/baudCounter_inst_cy_9)
+     MUXCY:CI->O           1   0.044   0.000  rs232_uart/xuart_1/uart16550_1/baudCounter_inst_cy_10 (rs232_uart/xuart_1/uart16550_1/baudCounter_inst_cy_10)
+     MUXCY:CI->O           1   0.044   0.000  rs232_uart/xuart_1/uart16550_1/baudCounter_inst_cy_11 (rs232_uart/xuart_1/uart16550_1/baudCounter_inst_cy_11)
+     MUXCY:CI->O           1   0.044   0.000  rs232_uart/xuart_1/uart16550_1/baudCounter_inst_cy_12 (rs232_uart/xuart_1/uart16550_1/baudCounter_inst_cy_12)
+     MUXCY:CI->O           1   0.044   0.000  rs232_uart/xuart_1/uart16550_1/baudCounter_inst_cy_13 (rs232_uart/xuart_1/uart16550_1/baudCounter_inst_cy_13)
+     MUXCY:CI->O           1   0.044   0.000  rs232_uart/xuart_1/uart16550_1/baudCounter_inst_cy_14 (rs232_uart/xuart_1/uart16550_1/baudCounter_inst_cy_14)
+     MUXCY:CI->O           1   0.044   0.000  rs232_uart/xuart_1/uart16550_1/baudCounter_inst_cy_15 (rs232_uart/xuart_1/uart16550_1/baudCounter_inst_cy_15)
+     MUXCY:CI->O           1   0.044   0.000  rs232_uart/xuart_1/uart16550_1/baudCounter_inst_cy_16 (rs232_uart/xuart_1/uart16550_1/baudCounter_inst_cy_16)
+     MUXCY:CI->O           1   0.044   0.000  rs232_uart/xuart_1/uart16550_1/baudCounter_inst_cy_17 (rs232_uart/xuart_1/uart16550_1/baudCounter_inst_cy_17)
+     MUXCY:CI->O           0   0.044   0.000  rs232_uart/xuart_1/uart16550_1/baudCounter_inst_cy_18 (rs232_uart/xuart_1/uart16550_1/baudCounter_inst_cy_18)
+     XORCY:CI->O           1   0.360   0.000  rs232_uart/xuart_1/uart16550_1/baudCounter_inst_sum_19 (rs232_uart/xuart_1/uart16550_1/baudCounter_inst_sum_19)
+     FDRSE:D                   0.268          rs232_uart/xuart_1/uart16550_1/baudCounter_15
+    ----------------------------------------
+    Total                      4.845ns (2.517ns logic, 2.328ns route)
+                                       (52.0% logic, 48.0% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'PLB_Clk'
+  Total number of paths / destination ports: 253 / 233
+-------------------------------------------------------------------------
+Offset:              3.030ns (Levels of Logic = 2)
+  Source:            PLB_Rst (PAD)
+  Destination:       rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_DECODER/I_BKEND_WRCE_REG1 (FF)
+  Destination Clock: PLB_Clk rising
+
+  Data Path: PLB_Rst to rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_DECODER/I_BKEND_WRCE_REG1
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     LUT2_D:I0->O          2   0.195   0.730  rs232_uart/IP_ADDR0_EN_I/Addr_i_inc_out1_1 (rs232_uart/IP_ADDR0_EN_I/Addr_i_inc_out1)
+     LUT4:I1->O            2   0.195   0.552  rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_DECODER/wrce_clr1 (rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_DECODER/wrce_clr)
+     FDRE:R                    1.127          rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_DECODER/I_BKEND_WRCE_REG0
+    ----------------------------------------
+    Total                      3.030ns (1.748ns logic, 1.282ns route)
+                                       (57.7% logic, 42.3% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'PLB_Clk'
+  Total number of paths / destination ports: 47 / 41
+-------------------------------------------------------------------------
+Offset:              1.835ns (Levels of Logic = 1)
+  Source:            rs232_uart/xuart_1/uart16550_1/mcr_4 (FF)
+  Destination:       out1N (PAD)
+  Source Clock:      PLB_Clk rising
+
+  Data Path: rs232_uart/xuart_1/uart16550_1/mcr_4 to out1N
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDRE:C->Q            24   0.360   1.280  rs232_uart/xuart_1/uart16550_1/mcr_4 (rs232_uart/xuart_1/uart16550_1/mcr_4)
+     LUT2:I0->O            0   0.195   0.000  rs232_uart/xuart_1/uart16550_1/out1N1 (out1N)
+    ----------------------------------------
+    Total                      1.835ns (0.555ns logic, 1.280ns route)
+                                       (30.2% logic, 69.8% route)
+
+=========================================================================
+CPU : 36.54 / 36.72 s | Elapsed : 36.00 / 36.00 s
+ 
+--> 
+
+Total memory usage is 203620 kilobytes
+
+Number of errors   :    0 (   0 filtered)
+Number of warnings :  608 (   0 filtered)
+Number of infos    :   10 (   0 filtered)
+

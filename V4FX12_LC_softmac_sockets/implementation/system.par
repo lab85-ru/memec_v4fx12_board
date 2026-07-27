@@ -1,0 +1,349 @@
+Release 7.1.01i par H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+YODA::  Sun May 29 22:47:10 2005
+
+par -w -ol high system_map.ncd system.ncd system.pcf 
+
+
+Constraints file: system.pcf.
+Loading device for application Rf_Device from file '4vfx12.nph' in environment
+C:/Xilinx7.
+   "system" is an NCD, version 3.1, device xc4vfx12, package ff668, speed -10
+This design is using the default stepping level (major silicon revision) for
+this device (0). Unless your design is targeted at devices of this stepping
+level, it is recommended that you explicitly specify the stepping level of the
+parts you will be using. This will allow the tools to take advantage of any
+available performance and functional enhancements for this device. The latest
+stepping level for this device is '1'. Additional information on "stepping
+level" is available at support.xilinx.com.
+
+Initializing temperature to 85.000 Celsius. (default - Range: 0.000 to 85.000
+Celsius)
+Initializing voltage to 1.200 Volts. (default - Range: 1.140 to 1.260 Volts)
+
+WARNING:Timing:2666 - Constraint ignored: PATH "TS_RST2_path" TIG;
+
+Device speed data version:  "ADVANCED 1.53 2005-03-25".
+
+
+Device Utilization Summary:
+
+   Number of BUFGs                     7 out of 32     21%
+   Number of DCM_ADVs                  3 out of 4      75%
+   Number of ILOGICs                  28 out of 320     8%
+   Number of External IOBs            70 out of 320    21%
+      Number of LOCed IOBs            70 out of 70    100%
+
+   Number of JTAGPPCs                  1 out of 1     100%
+   Number of OLOGICs                  49 out of 320    15%
+   Number of PPC405_ADVs               1 out of 1     100%
+   Number of RAMB16s                  36 out of 36    100%
+   Number of Slices                 5470 out of 5472   99%
+      Number of SLICEMs              363 out of 2736   13%
+
+
+
+Overall effort level (-ol):   High (set by user)
+Placer effort level (-pl):    High (set by user)
+Placer cost table entry (-t): 1
+Router effort level (-rl):    High (set by user)
+
+Starting initial Timing Analysis.  REAL time: 28 secs 
+Finished initial Timing Analysis.  REAL time: 29 secs 
+
+
+Starting Placer
+
+Phase 1.1
+Phase 1.1 (Checksum:9a74e7) REAL time: 31 secs 
+
+Phase 2.31
+Phase 2.31 (Checksum:1312cfe) REAL time: 31 secs 
+
+Phase 3.2
+.....
+.....
+ERROR:Place:635 - A clock IOB / DCM component pair have been found that are not
+   placed at an optimal clock IOB / DCM site pair.  The clock IOB component
+   <sys_clk_pin> is placed at site <IOB_X1Y111>. And the corresponding DCM
+   component <dcm_1/dcm_1/DCM_ADV_INST> is placed at site <DCM_ADV_X0Y0>. The
+   clock IO/DCM site can use fast path between IOB and DCM if the IOB & DCM are
+   placed/locked in the same half of the device (TOP or BOTTOM). If this sub
+   optimal condition is acceptable for this design you may set the environment
+   variable XIL_PLACE_ALLOW_LOCAL_BUFG_ROUTING to demote this message to a
+   WARNING and allow your design to continue.
+
+
+Phase 3.2 (Checksum:bb63ad) REAL time: 1 mins 8 secs 
+
+Phase 4.30
+Phase 4.30 (Checksum:26259fc) REAL time: 1 mins 8 secs 
+
+Phase 5.3
+Phase 5.3 (Checksum:2faf07b) REAL time: 1 mins 8 secs 
+
+Phase 6.5
+Phase 6.5 (Checksum:39386fa) REAL time: 1 mins 9 secs 
+
+Phase 7.8
+....................................................................................................................................
+Phase 7.8 (Checksum:d21f97) REAL time: 1 mins 37 secs 
+
+Phase 8.9
+Phase 8.9 (Checksum:4c4b3f8) REAL time: 1 mins 38 secs 
+
+Phase 9.9
+Phase 9.9 (Checksum:55d4a77) REAL time: 1 mins 38 secs 
+
+Phase 10.9
+Phase 10.9 (Checksum:5f5e0f6) REAL time: 1 mins 38 secs 
+
+Phase 11.5
+Phase 11.5 (Checksum:68e7775) REAL time: 1 mins 39 secs 
+
+Phase 12.18
+Phase 12.18 (Checksum:7270df4) REAL time: 2 mins 37 secs 
+
+Phase 13.27
+Phase 13.27 (Checksum:7bfa473) REAL time: 2 mins 43 secs 
+
+Phase 14.5
+Phase 14.5 (Checksum:8583af2) REAL time: 2 mins 44 secs 
+
+Writing design to file system.ncd
+
+
+Total REAL time to Placer completion: 2 mins 56 secs 
+Total CPU time to Placer completion: 2 mins 54 secs 
+
+Starting Router
+
+Phase 1: 44106 unrouted;       REAL time: 2 mins 58 secs 
+
+Phase 2: 38579 unrouted;       REAL time: 3 mins 6 secs 
+
+Phase 3: 16250 unrouted;       REAL time: 3 mins 19 secs 
+
+Phase 4: 16250 unrouted; (172564)      REAL time: 3 mins 20 secs 
+
+Phase 5: 16515 unrouted; (7215)      REAL time: 3 mins 52 secs 
+
+Phase 6: 16529 unrouted; (5385)      REAL time: 3 mins 56 secs 
+
+Phase 7: 16529 unrouted; (5385)      REAL time: 6 mins 46 secs 
+
+Phase 8: 16529 unrouted; (5385)      REAL time: 6 mins 47 secs 
+
+Phase 9: 0 unrouted; (6825)      REAL time: 7 mins 32 secs 
+
+Phase 10: 0 unrouted; (6825)      REAL time: 7 mins 44 secs 
+
+Phase 11: 0 unrouted; (4104)      REAL time: 11 mins 28 secs 
+
+Phase 12: 0 unrouted; (3019)      REAL time: 14 mins 28 secs 
+
+Phase 13: 0 unrouted; (3019)      REAL time: 14 mins 58 secs 
+
+Phase 14: 0 unrouted; (3019)      REAL time: 15 mins 
+
+Phase 15: 0 unrouted; (3015)      REAL time: 15 mins 32 secs 
+
+Phase 16: 0 unrouted; (3015)      REAL time: 17 mins 21 secs 
+
+Phase 17: 0 unrouted; (3015)      REAL time: 19 mins 33 secs 
+
+Phase 18: 0 unrouted; (3015)      REAL time: 21 mins 42 secs 
+
+Phase 19: 0 unrouted; (2832)      REAL time: 23 mins 46 secs 
+
+Phase 20: 0 unrouted; (2750)      REAL time: 24 mins 11 secs 
+
+Phase 21: 0 unrouted; (2666)      REAL time: 24 mins 36 secs 
+
+Phase 22: 0 unrouted; (2534)      REAL time: 25 mins 
+
+Phase 23: 0 unrouted; (2091)      REAL time: 25 mins 48 secs 
+
+Phase 24: 0 unrouted; (2071)      REAL time: 26 mins 41 secs 
+
+Phase 25: 0 unrouted; (2071)      REAL time: 27 mins 33 secs 
+
+Phase 26: 0 unrouted; (1944)      REAL time: 29 mins 4 secs 
+
+Phase 27: 0 unrouted; (1944)      REAL time: 29 mins 25 secs 
+
+Phase 28: 0 unrouted; (1944)      REAL time: 29 mins 52 secs 
+
+Phase 29: 0 unrouted; (1924)      REAL time: 30 mins 15 secs 
+
+Phase 30: 0 unrouted; (1924)      REAL time: 31 mins 38 secs 
+
+Phase 31: 0 unrouted; (1924)      REAL time: 32 mins 3 secs 
+
+Total REAL time to Router completion: 32 mins 52 secs 
+Total CPU time to Router completion: 32 mins 39 secs 
+
+Generating "PAR" statistics.
+
+**************************
+Generating Clock Report
+**************************
+WARNING:Guide:155 - 
+   The following Clock signals have USELOWSKEWLINES constraint
+   specified. The router was not able to completely route using
+   the LOW SKEW resources. Check the timing report to verify the
+   delay and skew for this net.
+Net Name: fpga_0_Ethernet_MAC_PHY_tx_clk
+Net Name: fpga_0_Ethernet_MAC_PHY_rx_clk
+
++---------------------+--------------+------+------+------------+-------------+
+|        Clock Net    |   Resource   |Locked|Fanout|Net Skew(ns)|Max Delay(ns)|
++---------------------+--------------+------+------+------------+-------------+
+|plb_bram_if_cntlr_1_ |              |      |      |            |             |
+|       port_BRAM_Clk |BUFGCTRL_X0Y24| No   | 3501 |  0.278     |  3.451      |
++---------------------+--------------+------+------+------------+-------------+
+|        ddr_clk_90_s |BUFGCTRL_X0Y21| No   |   60 |  0.249     |  3.424      |
++---------------------+--------------+------+------+------------+-------------+
+|         sys_clk_n_s |BUFGCTRL_X0Y10| No   |   26 |  0.102     |  3.282      |
++---------------------+--------------+------+------+------------+-------------+
+|            clk_90_s | BUFGCTRL_X0Y7| No   |    4 |  0.012     |  3.434      |
++---------------------+--------------+------+------+------------+-------------+
+|          proc_clk_s |BUFGCTRL_X0Y17| No   |    1 |  0.000     |  3.218      |
++---------------------+--------------+------+------+------------+-------------+
+|fpga_0_Ethernet_MAC_ |              |      |      |            |             |
+|          PHY_tx_clk |         Local|      |   34 |  0.855     |  2.467      |
++---------------------+--------------+------+------+------------+-------------+
+|fpga_0_Ethernet_MAC_ |              |      |      |            |             |
+|          PHY_rx_clk |         Local|      |   19 |  0.791     |  2.126      |
++---------------------+--------------+------+------+------------+-------------+
+|jtagppc_0_0_JTGC405T |              |      |      |            |             |
+|                  CK |         Local|      |    1 |  0.000     |  1.513      |
++---------------------+--------------+------+------+------------+-------------+
+|ethernet_mac/etherne |              |      |      |            |             |
+|t_mac/XEMAC_I/INST_I |              |      |      |            |             |
+|PIF/I_MASTER_ATTACH/ |              |      |      |            |             |
+|      finish_rdBurst |         Local|      |    5 |  1.972     |  2.697      |
++---------------------+--------------+------+------+------------+-------------+
+
+
+   The Delay Summary Report
+
+
+The NUMBER OF SIGNALS NOT COMPLETELY ROUTED for this design is: 0
+
+   The AVERAGE CONNECTION DELAY for this design is:        1.287
+   The MAXIMUM PIN DELAY IS:                               5.930
+   The AVERAGE CONNECTION DELAY on the 10 WORST NETS is:   5.174
+
+   Listing Pin Delays by value: (nsec)
+
+    d < 1.00   < d < 2.00  < d < 3.00  < d < 4.00  < d < 6.00  d >= 6.00
+   ---------   ---------   ---------   ---------   ---------   ---------
+       20787       13647        2902        4385         204           0
+
+Timing Score: 1566
+
+INFO:Par:62 - Your design did not meet timing.  The following are some
+   suggestions to assist you to meet timing in your design.
+   
+
+   Review the timing report using Timing Analyzer (In ISE select "Post-Place
+   & Route Static Timing Report").  Go to the failing constraint(s) and select
+   the "Timing Improvement Wizard" link for suggestions to correct each problem.
+
+   Rerun Map with "-timing" (ISE process "Perform Timing -Driven Packing and
+Placement"
+
+   Run Multi-Pass Place and Route in PAR using at least 5 "PAR Iterations"
+   (ISE process "Multi Pass Place & Route").
+
+   Visit the Xilinx technical support web at http://support.xilinx.com and go
+   to either "Troubleshoot->Tech Tips->Timing & Constraints" or
+   " TechXclusives->Timing Closure" for tips and suggestions for meeting timing
+   in your design.
+
+Asterisk (*) preceding a constraint indicates it was not met.
+   This may be due to a setup or hold violation.
+
+--------------------------------------------------------------------------------
+  Constraint                                | Requested  | Actual     | Logic 
+                                            |            |            | Levels
+--------------------------------------------------------------------------------
+  NET "fpga_0_Ethernet_MAC_PHY_rx_clk" MAXS | 1.000ns    | 0.992ns    | N/A  
+  KEW = 1 ns                                |            |            |      
+--------------------------------------------------------------------------------
+  NET "fpga_0_Ethernet_MAC_PHY_rx_clk" PERI | 40.000ns   | 12.525ns   | 2    
+  OD = 40 ns HIGH 14 ns                     |            |            |      
+--------------------------------------------------------------------------------
+* NET "fpga_0_Ethernet_MAC_PHY_tx_clk" MAXS | 1.000ns    | 1.097ns    | N/A  
+  KEW = 1 ns                                |            |            |      
+--------------------------------------------------------------------------------
+  NET "fpga_0_Ethernet_MAC_PHY_tx_clk" PERI | 40.000ns   | 5.610ns    | 1    
+  OD = 40 ns HIGH 14 ns                     |            |            |      
+--------------------------------------------------------------------------------
+  TSTXOUT_Ethernet_MAC = MAXDELAY FROM TIME | 10.000ns   | 3.530ns    | 1    
+  GRP "TXCLK_GRP_Ethernet_MAC" TO         T |            |            |      
+  IMEGRP "PADS" 10 ns                       |            |            |      
+--------------------------------------------------------------------------------
+  TSRXIN_Ethernet_MAC = MAXDELAY FROM TIMEG | 6.000ns    | 3.006ns    | 1    
+  RP "PADS" TO TIMEGRP         "RXCLK_GRP_E |            |            |      
+  thernet_MAC" 6 ns                         |            |            |      
+--------------------------------------------------------------------------------
+  TSCLK2CLK90_DDR_SDRAM_32Mx16 = MAXDELAY F | 3.083ns    | 2.572ns    | 3    
+  ROM TIMEGRP         "OPB_Clk_DDR_SDRAM_32 |            |            |      
+  Mx16" TO TIMEGRP "Clk90_in_DDR_SDRAM_32Mx |            |            |      
+  16"         3.08325 ns                    |            |            |      
+--------------------------------------------------------------------------------
+  TSSYSCLK = PERIOD TIMEGRP "sys_clk" 9.9 n | N/A        | N/A        | N/A  
+  s HIGH 50%                                |            |            |      
+--------------------------------------------------------------------------------
+  PATH "TS_RST1_path" TIG                   | N/A        | 4.616ns    | 0    
+--------------------------------------------------------------------------------
+  PATH "TS_RST2_path" TIG                   | N/A        | N/A        | N/A  
+--------------------------------------------------------------------------------
+  PATH "TS_RST3_path" TIG                   | N/A        | 3.533ns    | 0    
+--------------------------------------------------------------------------------
+  TS_dcm_0_dcm_0_CLK0_BUF = PERIOD TIMEGRP  | 9.900ns    | 9.887ns    | 5    
+  "dcm_0_dcm_0_CLK0_BUF" TSSYSCLK HIGH      |            |            |      
+      50%                                   |            |            |      
+--------------------------------------------------------------------------------
+  TS_dcm_0_dcm_0_CLKFX_BUF = PERIOD TIMEGRP | 3.300ns    | 3.229ns    | 1    
+   "dcm_0_dcm_0_CLKFX_BUF" TSSYSCLK / 3     |            |            |      
+       HIGH 50%                             |            |            |      
+--------------------------------------------------------------------------------
+* TS_dcm_1_dcm_1_CLK90_BUF = PERIOD TIMEGRP | 9.900ns    | 11.312ns   | 1    
+   "dcm_1_dcm_1_CLK90_BUF" TSSYSCLK         |            |            |      
+   PHASE 2.475 ns HIGH 50%                  |            |            |      
+--------------------------------------------------------------------------------
+* TS_dcm_1_dcm_1_CLK180_BUF = PERIOD TIMEGR | 9.900ns    | 10.588ns   | 4    
+  P "dcm_1_dcm_1_CLK180_BUF" TSSYSCLK       |            |            |      
+     PHASE 4.95 ns HIGH 50%                 |            |            |      
+--------------------------------------------------------------------------------
+
+
+3 constraints not met.
+INFO:Timing:2761 - N/A entries in the Constraints list may indicate that the
+   constraint does not cover any paths or that it has no requested value.
+Generating Pad Report.
+
+All signals are completely routed.
+
+Total REAL time to PAR completion: 33 mins 22 secs 
+Total CPU time to PAR completion: 32 mins 47 secs 
+
+Peak Memory Usage:  363 MB
+
+Placement: Completed - No errors found.
+Routing: Completed - No errors found.
+Timing: Completed - 6 errors found.
+
+Number of error messages: 1
+Number of warning messages: 2
+Number of info messages: 1
+
+Writing design to file system.ncd
+
+
+
+PAR done!

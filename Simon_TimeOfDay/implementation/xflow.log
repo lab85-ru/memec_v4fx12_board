@@ -1,0 +1,476 @@
+Release 7.1.01i Xflow H.38
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+xflow.exe -wd implementation -p xc4vfx12ff668-10 -implement fast_runtime.opt
+system.ngc  
+
+Using Flow File:
+D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/fpga.flw 
+Using Option File(s): 
+ D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/fast_runtime.o
+pt 
+
+Creating Script File ... 
+
+#----------------------------------------------#
+# Starting program ngdbuild
+# ngdbuild -p xc4vfx12ff668-10 -nt timestamp -bm system.bmm
+D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/system.ngc -uc
+system.ucf system.ngd 
+#----------------------------------------------#
+Release 7.1.01i - ngdbuild H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+Command Line: ngdbuild -p xc4vfx12ff668-10 -nt timestamp -bm system.bmm -uc
+system.ucf
+D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/system.ngc
+system.ngd 
+
+Reading NGO file
+'D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/system.ngc'
+...
+Loading design module
+"D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/opb_gpio_0_wra
+pper.ngc"...
+Loading design module
+"D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/dcm_0_wrapper.
+ngc"...
+Loading design module
+"D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/leds_4bit_wrap
+per.ngc"...
+Loading design module
+"D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/rs232_wrapper.
+ngc"...
+Loading design module
+"D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/plb2opb_wrappe
+r.ngc"...
+Loading design module
+"D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/opb_wrapper.ng
+c"...
+Loading design module
+"D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/plb_wrapper.ng
+c"...
+Loading design module
+"D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/dsocm_bram_wra
+pper.ngc"...
+Loading design module
+"D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/docm_cntlr_wra
+pper.ngc"...
+Loading design module
+"D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/docm_wrapper.n
+gc"...
+Loading design module
+"D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/ppc405_0_wrapp
+er.ngc"...
+Loading design module
+"D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/jtagppc_0_wrap
+per.ngc"...
+Loading design module
+"D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/reset_block_wr
+apper.ngc"...
+Loading design module
+"D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/iocm_wrapper.n
+gc"...
+Loading design module
+"D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/iocm_cntlr_wra
+pper.ngc"...
+Loading design module
+"D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/isocm_bram_wra
+pper.ngc"...
+Loading design module
+"D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/plb_bram_if_cn
+tlr_1_bram_wrapper.ngc"...
+Loading design module
+"D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/plb_bram_if_cn
+tlr_1_wrapper.ngc"...
+Loading design module
+"D:/Devel/MEMEC_FX12LC/UltraController_Lab1/4vfx12/implementation/push_buttons_3
+bit_wrapper.ngc"...
+
+Applying constraints in "system.ucf" to the design...
+
+Checking timing specifications ...
+INFO:XdmHelpers:851 - TNM "sys_clk_pin", used in period specification
+   "TS_sys_clk_pin", was traced into DCM_ADV instance
+   "dcm_0/dcm_0/DCM_ADV_INST". The following new TNM groups and period
+   specifications were generated at the DCM_ADV output(s):
+   CLK0: TS_dcm_0_dcm_0_CLK0_BUF=PERIOD dcm_0_dcm_0_CLK0_BUF
+TS_sys_clk_pin*1.000000 HIGH 50.000000%
+
+Processing BMM file ...
+
+Checking expanded design ...
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDR
+   ESS_COUNTER/I_SIZE_S_H_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDR
+   ESS_COUNTER/I_SIZE_S_H_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_CS_SIZE_REG2' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_CS_SIZE_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_CS_SIZE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_BKEND_WRCE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_BKEND_RDCE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_BKEND_CE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_ADDR_S_H_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_ADDR_S_H_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_ADDR_S_H_REG2' has unconnected output pin
+
+NGDBUILD Design Results Summary:
+  Number of errors:     0
+  Number of warnings:  11
+
+Writing NGD file "system.ngd" ...
+
+Writing NGDBUILD log file "system.bld"...
+
+NGDBUILD done.
+
+
+
+#----------------------------------------------#
+# Starting program map
+# map -o system_map.ncd -pr b system.ngd system.pcf 
+#----------------------------------------------#
+Release 7.1.01i - Map H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+Using target part "4vfx12ff668-10".
+Mapping design into LUTs...
+Writing file system_map.ngm...
+Running directed packing...
+Running delay-based LUT packing...
+Running related packing...
+Writing design file "system_map.ncd"...
+
+Design Summary:
+Number of errors:      0
+Number of warnings:    6
+Logic Utilization:
+  Number of Slice Flip Flops:       1,145 out of  10,944   10%
+  Number of 4 input LUTs:           1,265 out of  10,944   11%
+Logic Distribution:
+  Number of occupied Slices:                        1,157 out of   5,472   21%
+    Number of Slices containing only related logic:   1,157 out of   1,157  100%
+    Number of Slices containing unrelated logic:          0 out of   1,157    0%
+      *See NOTES below for an explanation of the effects of unrelated logic
+Total Number 4 input LUTs:          1,547 out of  10,944   14%
+  Number used as logic:              1,265
+  Number used as a route-thru:          24
+  Number used for Dual Port RAMs:      206
+    (Two LUTs used per Dual Port RAM)
+  Number used as Shift registers:       52
+  Number of bonded IOBs:               22 out of     320    6%
+  Number of BUFG/BUFGCTRLs:             1 out of      32    3%
+    Number used as BUFGs:                1
+    Number used as BUFGCTRLs:            0
+  Number of FIFO16/RAMB16s:            12 out of      36   33%
+    Number used as FIFO16s:              0
+    Number used as RAMB16s:             12
+  Number of DCM_ADVs:                   1 out of       4   25%
+  Number of PPC405_ADVs:                1 out of       1  100%
+  Number of JTAGPPCs:                   1 out of       1  100%
+
+Total equivalent gate count for design:  34,056
+Additional JTAG gate count for IOBs:  1,056
+Peak Memory Usage:  191 MB
+
+NOTES:
+
+   Related logic is defined as being logic that shares connectivity - e.g. two
+   LUTs are "related" if they share common inputs.  When assembling slices,
+   Map gives priority to combine logic that is related.  Doing so results in
+   the best timing performance.
+
+   Unrelated logic shares no connectivity.  Map will only begin packing
+   unrelated logic into a slice once 99% of the slices are occupied through
+   related logic packing.
+
+   Note that once logic distribution reaches the 99% level through related
+   logic packing, this does not mean the device is completely utilized.
+   Unrelated logic packing will then begin, continuing until all usable LUTs
+   and FFs are occupied.  Depending on your timing budget, increased levels of
+   unrelated logic packing may adversely affect the overall timing performance
+   of your design.
+
+Mapping completed.
+See MAP report file "system_map.mrp" for details.
+
+
+
+#----------------------------------------------#
+# Starting program par
+# par -w -ol high system_map.ncd system.ncd system.pcf 
+#----------------------------------------------#
+Release 7.1.01i - par H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+
+
+Constraints file: system.pcf.
+Loading device for application Rf_Device from file '4vfx12.nph' in environment
+C:/Xilinx7.
+   "system" is an NCD, version 3.1, device xc4vfx12, package ff668, speed -10
+This design is using the default stepping level (major silicon revision) for
+this device (0). Unless your design is targeted at devices of this stepping
+level, it is recommended that you explicitly specify the stepping level of the
+parts you will be using. This will allow the tools to take advantage of any
+available performance and functional enhancements for this device. The latest
+stepping level for this device is '1'. Additional information on "stepping
+level" is available at support.xilinx.com.
+
+Initializing temperature to 85.000 Celsius. (default - Range: 0.000 to 85.000
+Celsius)
+Initializing voltage to 1.200 Volts. (default - Range: 1.140 to 1.260 Volts)
+
+
+Device speed data version:  "ADVANCED 1.53 2005-03-25".
+
+
+Device Utilization Summary:
+
+   Number of BUFGs                     1 out of 32      3%
+   Number of DCM_ADVs                  1 out of 4      25%
+   Number of ILOGICs                   4 out of 320     1%
+   Number of External IOBs            22 out of 320     6%
+      Number of LOCed IOBs            22 out of 22    100%
+
+   Number of JTAGPPCs                  1 out of 1     100%
+   Number of OLOGICs                  15 out of 320     4%
+   Number of PPC405_ADVs               1 out of 1     100%
+   Number of RAMB16s                  12 out of 36     33%
+   Number of Slices                 1157 out of 5472   21%
+      Number of SLICEMs              132 out of 2736    4%
+
+
+
+Overall effort level (-ol):   High (set by user)
+Placer effort level (-pl):    High (set by user)
+Placer cost table entry (-t): 1
+Router effort level (-rl):    High (set by user)
+
+Starting initial Timing Analysis.  REAL time: 10 secs 
+Finished initial Timing Analysis.  REAL time: 10 secs 
+
+
+Starting Placer
+
+Phase 1.1
+Phase 1.1 (Checksum:98e299) REAL time: 12 secs 
+
+Phase 2.31
+Phase 2.31 (Checksum:1312cfe) REAL time: 12 secs 
+
+Phase 3.2
+.....
+.
+
+
+Phase 3.2 (Checksum:1c9c37d) REAL time: 32 secs 
+
+Phase 4.30
+Phase 4.30 (Checksum:26259fc) REAL time: 32 secs 
+
+Phase 5.3
+Phase 5.3 (Checksum:2faf07b) REAL time: 32 secs 
+
+Phase 6.5
+Phase 6.5 (Checksum:39386fa) REAL time: 32 secs 
+
+Phase 7.8
+.........................................
+...............
+Phase 7.8 (Checksum:113c707) REAL time: 37 secs 
+
+Phase 8.9
+Phase 8.9 (Checksum:4c4b3f8) REAL time: 37 secs 
+
+Phase 9.9
+Phase 9.9 (Checksum:55d4a77) REAL time: 37 secs 
+
+Phase 10.9
+Phase 10.9 (Checksum:5f5e0f6) REAL time: 37 secs 
+
+Phase 11.5
+Phase 11.5 (Checksum:68e7775) REAL time: 37 secs 
+
+Phase 12.18
+Phase 12.18 (Checksum:7270df4) REAL time: 45 secs 
+
+Phase 13.27
+Phase 13.27 (Checksum:7bfa473) REAL time: 47 secs 
+
+Phase 14.5
+Phase 14.5 (Checksum:8583af2) REAL time: 47 secs 
+
+Writing design to file system.ncd
+
+
+Total REAL time to Placer completion: 56 secs 
+Total CPU time to Placer completion: 54 secs 
+
+Starting Router
+
+Phase 1: 9139 unrouted;       REAL time: 57 secs 
+
+Phase 2: 7292 unrouted;       REAL time: 1 mins 2 secs 
+
+Phase 3: 2515 unrouted;       REAL time: 1 mins 7 secs 
+
+Phase 4: 2515 unrouted; (173314)      REAL time: 1 mins 7 secs 
+
+Phase 5: 2546 unrouted; (137)      REAL time: 1 mins 26 secs 
+
+Phase 6: 2546 unrouted; (137)      REAL time: 1 mins 26 secs 
+
+Phase 7: 2542 unrouted; (0)      REAL time: 1 mins 33 secs 
+
+Phase 8: 2542 unrouted; (0)      REAL time: 1 mins 34 secs 
+
+Phase 9: 2542 unrouted; (0)      REAL time: 1 mins 34 secs 
+
+Phase 10: 0 unrouted; (0)      REAL time: 1 mins 41 secs 
+
+Phase 11: 0 unrouted; (0)      REAL time: 1 mins 50 secs 
+
+Phase 12: 0 unrouted; (0)      REAL time: 2 mins 2 secs 
+
+Total REAL time to Router completion: 2 mins 3 secs 
+Total CPU time to Router completion: 2 mins 
+
+Generating "PAR" statistics.
+
+**************************
+Generating Clock Report
+**************************
+
++---------------------+--------------+------+------+------------+-------------+
+|        Clock Net    |   Resource   |Locked|Fanout|Net Skew(ns)|Max Delay(ns)|
++---------------------+--------------+------+------+------------+-------------+
+|dsocm_porta_BRAM_Clk |              |      |      |            |             |
+|                     |BUFGCTRL_X0Y31| No   |  892 |  0.279     |  3.423      |
++---------------------+--------------+------+------+------------+-------------+
+|jtagppc_0_0_JTGC405T |              |      |      |            |             |
+|                  CK |         Local|      |    1 |  0.000     |  1.786      |
++---------------------+--------------+------+------+------------+-------------+
+
+Timing Score: 0
+
+Asterisk (*) preceding a constraint indicates it was not met.
+   This may be due to a setup or hold violation.
+
+--------------------------------------------------------------------------------
+  Constraint                                | Requested  | Actual     | Logic 
+                                            |            |            | Levels
+--------------------------------------------------------------------------------
+  TS_sys_clk_pin = PERIOD TIMEGRP "sys_clk_ | N/A        | N/A        | N/A  
+  pin" 10 ns HIGH 50%                       |            |            |      
+--------------------------------------------------------------------------------
+  TS_dcm_0_dcm_0_CLK0_BUF = PERIOD TIMEGRP  | 10.000ns   | 9.914ns    | 9    
+  "dcm_0_dcm_0_CLK0_BUF" TS_sys_clk_pin     |            |            |      
+       HIGH 50%                             |            |            |      
+--------------------------------------------------------------------------------
+
+
+All constraints were met.
+INFO:Timing:2761 - N/A entries in the Constraints list may indicate that the
+   constraint does not cover any paths or that it has no requested value.
+Generating Pad Report.
+
+All signals are completely routed.
+
+Total REAL time to PAR completion: 2 mins 5 secs 
+Total CPU time to PAR completion: 2 mins 2 secs 
+
+Peak Memory Usage:  203 MB
+
+Placement: Completed - No errors found.
+Routing: Completed - No errors found.
+Timing: Completed - No errors found.
+
+Number of error messages: 0
+Number of warning messages: 0
+Number of info messages: 0
+
+Writing design to file system.ncd
+
+
+
+PAR done!
+
+
+
+#----------------------------------------------#
+# Starting program post_par_trce
+# trce -e 3 -xml system.twx system.ncd system.pcf 
+#----------------------------------------------#
+Release 7.1.01i - Trace H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+
+Loading device for application Rf_Device from file '4vfx12.nph' in environment
+C:/Xilinx7.
+   "system" is an NCD, version 3.1, device xc4vfx12, package ff668, speed -10
+This design is using the default stepping level (major silicon revision) for
+this device (0). Unless your design is targeted at devices of this stepping
+level, it is recommended that you explicitly specify the stepping level of the
+parts you will be using. This will allow the tools to take advantage of any
+available performance and functional enhancements for this device. The latest
+stepping level for this device is '1'. Additional information on "stepping
+level" is available at support.xilinx.com.
+--------------------------------------------------------------------------------
+Release 7.1.01i Trace H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+trce -e 3 -xml system.twx system.ncd system.pcf
+
+
+Design file:              system.ncd
+Physical constraint file: system.pcf
+Device,speed:             xc4vfx12,-10 (ADVANCED 1.53 2005-03-25, STEPPING level
+0)
+Report level:             error report
+--------------------------------------------------------------------------------
+
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths
+   option. All paths that are not constrained will be reported in the
+   unconstrained paths section(s) of the report.
+
+
+Timing summary:
+---------------
+
+Timing errors: 0  Score: 0
+
+Constraints cover 90460 paths, 0 nets, and 7916 connections
+
+Design statistics:
+   Minimum period:   9.914ns (Maximum frequency: 100.867MHz)
+
+
+Analysis completed Fri Jun 03 16:27:27 2005
+--------------------------------------------------------------------------------
+
+Generating Report ...
+
+Number of warnings: 0
+Number of info messages: 1
+Total time: 10 secs 
+
+

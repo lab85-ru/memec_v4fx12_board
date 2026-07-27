@@ -1,0 +1,108 @@
+/*-----------------------------------------------------------------------------
+//-----------------------------------------------------------------------------
+//
+// $xilinx_legal_disclaimer
+//
+//---------------------------------------------------------------------------*/
+
+_STACK_SIZE = DEFINED(_STACK_SIZE) ? _STACK_SIZE : 4k;
+_HEAP_SIZE = DEFINED(_HEAP_SIZE) ? _HEAP_SIZE : 4k;
+
+MEMORY
+{
+  icache : ORIGIN = 0xFFFF0000, LENGTH = 16k - 8
+  trap   : ORIGIN = 0xFFFF3ff8, LENGTH = 4
+  boot   : ORIGIN = 0xFFFF3ffc, LENGTH = 4
+  dcache : ORIGIN = 0xFFFF8000, LENGTH = 16k
+}
+
+ENTRY(_boot)
+STARTUP(boot.o)
+GROUP(libxil.a libc.a)
+
+SECTIONS
+{
+  .text :
+  {
+    *(.boot0)
+    *(.text*)
+  } > icache
+
+  .data :
+  {
+    *(.data)
+    *(.got2)
+    *(.rodata)
+    *(.fixup)
+    *(.data.*)
+    *(.gnu.linkonce.d*)
+    *(.rodata.*)
+    *(.gnu.linkonce.r*)
+    *(.eh_frame)
+  } > dcache
+
+/* - Removed the undeclared ddr memory area
+  .vectors :
+  {
+    . = ALIGN(64k);
+    *(.vectors)
+  } > ddr
+*/
+
+  /* small data area (read/write): keep together! */
+  .sdata :
+  {
+    *(.sdata)
+  } > dcache
+
+  .sbss :
+  {
+    . = ALIGN(4);
+    *(.sbss)
+    . = ALIGN(4);
+  } > dcache
+  __sbss_start = ADDR(.sbss);
+  __sbss_end   = ADDR(.sbss) + SIZEOF(.sbss);
+
+
+  /* small data area 2 (read only) */
+  .sdata2 :
+  {
+    *(.sdata2)
+  } > dcache
+
+  .bss     :
+  {
+    . = ALIGN(4);
+    *(.bss)
+    *(COMMON)
+    . = ALIGN(4);
+
+    __bss_end_DO_NOT_ZERO_HEAP_AND_STACK = .;
+
+    /* add stack and align to 16 byte boundary */
+    . = . + _STACK_SIZE;
+    . = ALIGN(16);
+    __stack = .;
+  } > dcache
+  __bss_start = ADDR(.bss);
+  __bss_end_ZERO_HEAP_AND_STACK = ADDR(.bss) + SIZEOF(.bss);
+  __bss_end   = __bss_end_DO_NOT_ZERO_HEAP_AND_STACK;
+
+  .trap    :
+  {
+    *(.trap)
+  } > trap
+
+  /* .boot must be at the end and it must be mapped to the last
+     address in the instruction cache. Writing to the last address
+     triggers the tools (GDB, svf2elf) to commit the previous write
+     accesses.
+  */
+  
+  .boot    : 
+  {
+    *(.boot)
+  } > boot
+}
+

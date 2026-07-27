@@ -1,0 +1,10 @@
+OpenProject(D:\Devel\MEMEC_FX12LC\FrequencyCounter\projnav\ppc_lite.ise)
+SetPreference(PathType, Absolute)
+AddSource(D:\Devel\MEMEC_FX12LC\FrequencyCounter\hdl\system.vhd, VHDL Design File)
+SetProperty( Macro Search Path, D:\Devel\MEMEC_FX12LC\FrequencyCounter\implementation, D:\Devel\MEMEC_FX12LC\FrequencyCounter\hdl\system.vhd, Implement Design)
+## test
+SetPreference(UserLevel, Advance)
+SetProperty( Hierarchy Separator, /, D:\Devel\MEMEC_FX12LC\FrequencyCounter\hdl\system.vhd, Synthesize - XST)
+SetProperty(Cores Search Directories, D:\Devel\MEMEC_FX12LC\FrequencyCounter\implementation\, D:\Devel\MEMEC_FX12LC\FrequencyCounter\hdl\system.vhd, Synthesize - XST)
+AddSource(D:\Devel\MEMEC_FX12LC\FrequencyCounter\implementation\system.bmm, system)
+CloseProject()

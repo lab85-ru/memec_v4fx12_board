@@ -1,0 +1,11 @@
+run
+-opt_level 2
+-opt_mode speed
+-ifmt mixed
+-ifn D:\Data\ppc_espw_opb_mem_controller_custom_ip\pcores\opb_lcd_controller_v1_00_a\devl\synthesis\opb_lcd_controller_xst.prj
+-top opb_lcd_controller
+-p virtex2p
+-ofn D:\Data\ppc_espw_opb_mem_controller_custom_ip\pcores\opb_lcd_controller_v1_00_a\devl\synthesis\opb_lcd_controller_xst.ngc
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /

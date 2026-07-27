@@ -1,0 +1,18 @@
+-------------------------------------------------------------------------------
+DATE = Wed Oct 13 12:17:38.415 2004
+PID = 2040
+dx_getservbyname: getservbyname failed
+                  service="unieng", protocol="tcp"
+-------------------------------------------------------------------------------
+DATE = Wed Oct 13 12:17:38.431 2004
+PID = 2040
+dx_getservbyname: using default port 5730
+-------------------------------------------------------------------------------
+DATE = Thu Oct 14 09:36:31.935 2004
+PID = 3196
+dx_getservbyname: getservbyname failed
+                  service="unieng", protocol="tcp"
+-------------------------------------------------------------------------------
+DATE = Thu Oct 14 09:36:31.935 2004
+PID = 3196
+dx_getservbyname: using default port 5730

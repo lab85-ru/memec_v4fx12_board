@@ -1,0 +1,21 @@
+ppc405_0
+TRECKPERF_SOURCES = sw/treckperf/main.c sw/treckperf/perf.c sw/treckperf/plbadp.c sw/treckperf/ll_temac_driver.c 
+TRECKPERF_HEADERS = sw/treckperf/perf.h sw/treckperf/plbadp.h sw/treckperf/ll_temac_driver.h sw/treckperf/xgpemac_l.h 
+TRECKPERF_CC = powerpc-eabi-gcc
+TRECKPERF_CC_SIZE = powerpc-eabi-size
+TRECKPERF_CC_OPT = -O3
+TRECKPERF_CFLAGS = 
+TRECKPERF_CC_SEARCH = # -B
+TRECKPERF_LIBPATH = -L./ppc405_0/lib/ # -L
+TRECKPERF_INCLUDES = -I./ppc405_0/include/  -Isw/treckperf/ # -I
+TRECKPERF_LFLAGS = # -l
+TRECKPERF_CC_PREPROC_FLAG = # -Wp,
+TRECKPERF_CC_ASM_FLAG = # -Wa,
+TRECKPERF_CC_LINKER_FLAG =   -Wl,-ltreck 
+TRECKPERF_LINKER_SCRIPT = sw/treckperf/ddr_linker_script
+TRECKPERF_CC_DEBUG_FLAG =  -g 
+TRECKPERF_CC_PROFILE_FLAG = # -pg
+TRECKPERF_CC_GLOBPTR_FLAG= # -msdata=eabi
+TRECKPERF_CC_START_ADDR_FLAG=  # -Wl,-defsym -Wl,_START_ADDR=
+TRECKPERF_CC_STACK_SIZE_FLAG=  # -Wl,-defsym -Wl,_STACK_SIZE=
+TRECKPERF_CC_HEAP_SIZE_FLAG=  # -Wl,-defsym -Wl,_HEAP_SIZE=

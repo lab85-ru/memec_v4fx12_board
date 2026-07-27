@@ -1,0 +1,11 @@
+run
+-opt_level 2
+-opt_mode speed
+-ifmt MIXED
+-ifn mylcd_wrapper_xst.prj
+-top mylcd_wrapper
+-p xc4vfx12ff668-10
+-ofn ../implementation/mylcd_wrapper/mylcd_wrapper.ngc
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /

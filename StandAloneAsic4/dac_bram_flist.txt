@@ -1,0 +1,10 @@
+# Output products list for <dac_bram>
+dac_bram.asy
+dac_bram.edn
+dac_bram.sym
+dac_bram.v
+dac_bram.veo
+dac_bram.vhd
+dac_bram.vho
+dac_bram.xco
+dac_bram_flist.txt

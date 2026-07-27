@@ -1,0 +1,71 @@
+#Please do not modify this file by hand
+XmpVersion: 7.1
+IntStyle: ise
+MHS File: uc2.mhs
+MSS File: temac_ultracontroller_module.mss
+NPL File: projnav/uc2.ise
+Architecture: virtex4
+Device: xc4vfx12
+Package: ff668
+SpeedGrade: -10
+UseProjNav: 1
+AddToNPL: 0
+PNImportBitFile: projnav/uc2.bit
+PNImportBmmFile: implementation/uc2_stub_bd.bmm
+UserCmd1: 
+UserCmd1Type: 0
+UserCmd2: 
+UserCmd2Type: 0
+TopInst: uc2
+SynProj: xst
+ReloadPbde: 0
+MainMhsEditor: 0
+InsertNoPads: 1
+HdlLang: Verilog
+Simulator: mti
+SimModel: BEHAVIORAL
+SimXLib: 
+SimEdkLib: 
+MixLangSim: 1
+UcfFile: data/uc2.ucf
+Processor: ppc405_0
+BootLoop: 0
+XmdStub: 0
+SwProj: WebServer
+Processor: ppc405_0
+Executable: ppc405_0/code/executable.elf
+Source: sw/standalone/src/uip-0.9/apps/httpd/fs.c
+Source: sw/standalone/src/uip-0.9/apps/httpd/httpd.c
+Source: sw/standalone/src/uip-0.9/uip/uip.c
+Source: sw/standalone/src/uip-0.9/uip/uip_arp.c
+Source: sw/standalone/src/uip-0.9/unix/main.c
+Source: sw/standalone/src/uip-0.9/unix/uip_arch.c
+Source: sw/standalone/src/ethernet/emac.c
+Source: sw/standalone/src/common/crt0.S
+Source: sw/standalone/src/common/gpio.c
+Source: sw/standalone/src/common/lcd_ml403.c
+Source: sw/standalone/src/common/xexception_l.c
+Source: sw/standalone/src/common/xvectors.S
+Source: sw/standalone/src/uip-0.9/apps/httpd/cgi.c
+Header: sw/standalone/src/uip-0.9/apps/httpd/cgi.h
+Header: sw/standalone/src/uip-0.9/apps/httpd/fs.h
+Header: sw/standalone/src/uip-0.9/apps/httpd/fsdata.h
+Header: sw/standalone/src/uip-0.9/apps/httpd/httpd.h
+Header: sw/standalone/src/uip-0.9/uip/uip.h
+Header: sw/standalone/src/uip-0.9/uip/uip_arch.h
+Header: sw/standalone/src/uip-0.9/uip/uip_arp.h
+Header: sw/standalone/src/uip-0.9/unix/uipopt.h
+Header: sw/standalone/src/ethernet/xgpemac_l.h
+DefaultInit: EXECUTABLE
+InitBram: 0
+Active: 1
+CompilerOptLevel: 4
+GlobPtrOpt: 0
+DebugSym: 1
+AsmOpt: 
+LinkOpt: 
+ProgStart: 
+StackSize: 2k
+HeapSize: 2k
+LinkerScript: sw/standalone/linker_scripts/uc2_linker_script
+ProgCCFlags: -D BIG_ENDIAN

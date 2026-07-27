@@ -1,0 +1,307 @@
+PBD VERSION 1
+SCHEMATIC VERSION 6
+BEGIN SCHEMATIC
+    BEGIN ATTR DeviceFamilyName
+        DELETE all:0
+        EDITNAME all:0
+        EDITTRAIT all:0
+    END ATTR
+    ATTR MhsPort_sys_clk "sys_clk:sys_clk:*:Input:External:Clock:Rising"
+    ATTR MhsPort_sys_rst "sys_rst:sys_rst:*:Input:External:Normal:Rising"
+    ATTR MhsPort_gpio_out "gpio_out:gpio_out:[0;31]:Output:External:Normal:Rising"
+    ATTR MhsPort_gpio_in "gpio_in:gpio_in:[0;31]:Input:External:Normal:Rising"
+    BEGIN NETLIST
+        BEGIN SIGNAL Bus_DSOCM_IF
+            ATTR MpdName "Transparent"
+            ATTR MpdHwVersion "1.00.a"
+        END SIGNAL
+        BEGIN SIGNAL Bus_ISOCM_IF
+            ATTR MpdName "Transparent"
+            ATTR MpdHwVersion "1.00.a"
+        END SIGNAL
+        BEGIN SIGNAL Bus_DSOCM
+            ATTR MpdName "Transparent"
+            ATTR MpdHwVersion "1.00.a"
+        END SIGNAL
+        BEGIN SIGNAL Bus_ISOCM_WR
+            ATTR MpdName "Transparent"
+            ATTR MpdHwVersion "1.00.a"
+        END SIGNAL
+        BEGIN SIGNAL Bus_ISOCM_RD
+            ATTR MpdName "Transparent"
+            ATTR MpdHwVersion "1.00.a"
+        END SIGNAL
+        BEGIN SIGNAL Bus_BRAM_GPIO
+            ATTR MpdName "Transparent"
+            ATTR MpdHwVersion "1.00.a"
+        END SIGNAL
+        BEGIN BLOCKDEF ppc405_1
+            TIMESTAMP 2003 8 27 22 47 59
+            RECTANGLE N 32 0 96 64 
+            LINE N 0 32 32 32 
+            LINE N 128 32 96 32 
+        END BLOCKDEF
+        BEGIN BLOCKDEF dsbram_if_cntlr_1
+            TIMESTAMP 2003 8 27 22 47 59
+            RECTANGLE N 32 0 96 96 
+            LINE N 0 32 32 32 
+            LINE N 0 64 32 64 
+        END BLOCKDEF
+        BEGIN BLOCKDEF isbram_if_cntlr_1
+            TIMESTAMP 2003 8 27 22 47 59
+            RECTANGLE N 32 0 96 128 
+            LINE N 0 32 32 32 
+            LINE N 0 64 32 64 
+            LINE N 0 96 32 96 
+        END BLOCKDEF
+        BEGIN BLOCKDEF ISOCM_bram
+            TIMESTAMP 2003 8 27 22 47 59
+            RECTANGLE N 32 0 96 96 
+            LINE N 0 32 32 32 
+            LINE N 0 64 32 64 
+        END BLOCKDEF
+        BEGIN BLOCKDEF proc_sys_reset_1
+            TIMESTAMP 2003 8 27 22 47 59
+            RECTANGLE N 32 0 96 64 
+        END BLOCKDEF
+        BEGIN BLOCKDEF DSOCM_bram
+            TIMESTAMP 2003 8 27 22 47 59
+            RECTANGLE N 32 0 96 96 
+            LINE N 0 32 32 32 
+            LINE N 0 64 32 64 
+        END BLOCKDEF
+        BEGIN BLOCKDEF uc_gpio
+            TIMESTAMP 2003 8 27 22 47 59
+            RECTANGLE N 32 0 96 64 
+            LINE N 0 32 32 32 
+        END BLOCKDEF
+        BEGIN BLOCKDEF jtagppc_cntlr_0
+            TIMESTAMP 2003 8 27 22 47 59
+            RECTANGLE N 32 0 96 64 
+        END BLOCKDEF
+        BEGIN BLOCK ppc405_1 ppc405_1
+            ATTR MpdName "ppc405"
+            ATTR MpdHwVersion "1.00.a"
+            ATTR MhsPort_cpmc405clock "cpmc405clock:sys_clk:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_C405JTGTDO "C405JTGTDO:C405JTGTDO:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_C405JTGTDOEN "C405JTGTDOEN:C405JTGTDOEN:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_DBGC405DEBUGHALT "DBGC405DEBUGHALT:DBGC405DEBUGHALT:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_JTGC405TCK "JTGC405TCK:JTGC405TCK:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_JTGC405TDI "JTGC405TDI:JTGC405TDI:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_JTGC405TMS "JTGC405TMS:JTGC405TMS:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_JTGC405TRSTNEG "JTGC405TRSTNEG:JTGC405TRSTNEG:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_eicc405extinputirq "eicc405extinputirq:net_gnd:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_tiec405deterministicmult "tiec405deterministicmult:net_gnd:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_trcc405tracedisable "trcc405tracedisable:net_gnd:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_cpmc405coreclkinactive "cpmc405coreclkinactive:net_gnd:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_dsarcvalue "dsarcvalue:0xFE:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_iscntlvalue "iscntlvalue:0x81:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_dbgc405extbusholdack "dbgc405extbusholdack:net_gnd:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_dcrc405ack "dcrc405ack:net_gnd:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_tiec405disoperandfwd "tiec405disoperandfwd:net_vcc:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_mcbcpuclken "mcbcpuclken:net_vcc:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_cpmc405jtagclken "cpmc405jtagclken:net_vcc:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_mcbjtagen "mcbjtagen:net_vcc:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_mcbtimeren "mcbtimeren:net_vcc:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_dscntlvalue "dscntlvalue:0x81:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_tiedsocmdcraddr "tiedsocmdcraddr:0x07:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_cpmc405timerclken "cpmc405timerclken:net_vcc:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_tieisocmdcraddr "tieisocmdcraddr:0x06:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_RSTC405RESETSYS "RSTC405RESETSYS:rstc405resetsys:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_RSTC405RESETCORE "RSTC405RESETCORE:rstc405resetsys:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_RSTC405RESETCHIP "RSTC405RESETCHIP:rstc405resetsys:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_isarcvalue "isarcvalue:net_vcc:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_C405RSTSYSRESETREQ "C405RSTSYSRESETREQ:system_reset_req:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_cpmc405timertick "cpmc405timertick:net_vcc:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_cpmc405cpuclken "cpmc405cpuclken:net_vcc:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_jtgc405bndscantdo "jtgc405bndscantdo:net_gnd:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_dcrc405dbusin "dcrc405dbusin:net_gnd:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_trcc405triggereventin "trcc405triggereventin:net_gnd:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_dbgc405unconddebugevent "dbgc405unconddebugevent:net_gnd:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_tiec405mmuen "tiec405mmuen:net_gnd:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_eicc405critinputirq "eicc405critinputirq:net_gnd:*:Input:Internal:Normal:Rising"
+            ATTR MpdSymbolInstructions "W64:H64:L=DSOCM:T:R=ISOCM:B"
+            PIN DSOCM Bus_DSOCM_IF
+            PIN ISOCM Bus_ISOCM_IF
+        END BLOCK
+        BEGIN BLOCK dsbram_if_cntlr_1 dsbram_if_cntlr_1
+            ATTR MpdName "dsbram_if_cntlr"
+            ATTR MpdHwVersion "1.00.a"
+            ATTR C_DSCNTLVALUE "0x81"
+            ATTR C_TIEDSOCMDCRADDR "0x07"
+            ATTR C_BASEADDR "0xFE000000"
+            ATTR C_HIGHADDR "0xFE001FFF"
+            ATTR MhsPort_DSBRAMCLK "DSBRAMCLK:sys_clk:*:Input:Internal:Normal:Rising"
+            ATTR MpdSymbolInstructions "W64:H64:L=PORTA,DSOCM:T:R:B"
+            PIN PORTA Bus_DSOCM
+            PIN DSOCM Bus_DSOCM_IF
+        END BLOCK
+        BEGIN BLOCK isbram_if_cntlr_1 isbram_if_cntlr_1
+            ATTR MpdName "isbram_if_cntlr"
+            ATTR MpdHwVersion "1.00.a"
+            ATTR C_ISCNTLVALUE "0x81"
+            ATTR C_TIEISOCMDCRADDR "0x06"
+            ATTR C_BASEADDR "0xFFFFE000"
+            ATTR C_HIGHADDR "0xFFFFFFFF"
+            ATTR MhsPort_ISBRAMCLK "ISBRAMCLK:sys_clk:*:Input:Internal:Normal:Rising"
+            ATTR MpdSymbolInstructions "W64:H64:L=DCR_WRITE_PORT,INSTRN_READ_PORT,ISOCM:T:R:B"
+            PIN DCR_WRITE_PORT Bus_ISOCM_WR
+            PIN INSTRN_READ_PORT Bus_ISOCM_RD
+            PIN ISOCM Bus_ISOCM_IF
+        END BLOCK
+        BEGIN BLOCK ISOCM_bram ISOCM_bram
+            ATTR MpdName "bram_block"
+            ATTR MpdHwVersion "1.00.a"
+            ATTR MpdSymbolInstructions "W64:H64:L=PORTA,PORTB:T:R:B"
+            PIN PORTA Bus_ISOCM_RD
+            PIN PORTB Bus_ISOCM_WR
+        END BLOCK
+        BEGIN BLOCK proc_sys_reset_1 proc_sys_reset_1
+            ATTR MpdName "proc_sys_reset"
+            ATTR MpdHwVersion "1.00.a"
+            ATTR C_AUX_RESET_HIGH "1"
+            ATTR C_AUX_RST_WIDTH "1"
+            ATTR C_EXT_RESET_HIGH "1"
+            ATTR C_EXT_RST_WIDTH "1"
+            ATTR C_NUM_BUS_RST "1"
+            ATTR C_NUM_PERP_RST "1"
+            ATTR MhsPort_Slowest_sync_clk "Slowest_sync_clk:sys_clk:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_Ext_Reset_In "Ext_Reset_In:sys_rst:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_Rstc405resetcore "Rstc405resetcore:*:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_Rstc405resetchip "Rstc405resetchip:*:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_Aux_Reset_In "Aux_Reset_In:net_gnd:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_Core_Reset_Req "Core_Reset_Req:net_gnd:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_Chip_Reset_Req "Chip_Reset_Req:net_gnd:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_Dcm_locked "Dcm_locked:net_vcc:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_Rstc405resetsys "Rstc405resetsys:rstc405resetsys:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_System_Reset_Req "System_Reset_Req:system_reset_req:*:Input:Internal:Normal:Rising"
+            ATTR MpdSymbolInstructions "W64:H64:L:T:R:B"
+        END BLOCK
+        BEGIN BLOCK DSOCM_bram DSOCM_bram
+            ATTR MpdName "bram_block"
+            ATTR MpdHwVersion "1.00.a"
+            ATTR MpdSymbolInstructions "W64:H64:L=PORTA,PORTB:T:R:B"
+            PIN PORTA Bus_DSOCM
+            PIN PORTB Bus_BRAM_GPIO
+        END BLOCK
+        BEGIN BLOCK uc_gpio uc_gpio
+            ATTR MpdName "uc_gpio_ref"
+            ATTR MpdHwVersion "1.00.a"
+            ATTR MhsPort_UC_GPIO_Dout_A "UC_GPIO_Dout_A:gpio_out:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_UC_Clk "UC_Clk:sys_clk:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_UC_Rst "UC_Rst:sys_rst:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_UC_GPIO_Din_A "UC_GPIO_Din_A:gpio_in:*:Input:Internal:Normal:Rising"
+            ATTR MpdSymbolInstructions "W64:H64:L=BRAM_PORT:T:R:B"
+            PIN BRAM_PORT Bus_BRAM_GPIO
+        END BLOCK
+        BEGIN BLOCK jtagppc_cntlr_0 jtagppc_cntlr_0
+            ATTR MpdName "jtagppc_cntlr"
+            ATTR MpdHwVersion "1.00.a"
+            ATTR MhsPort_C405JTGTDO "C405JTGTDO:C405JTGTDO:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_C405JTGTDOEN "C405JTGTDOEN:C405JTGTDOEN:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_DBGC405DEBUGHALT "DBGC405DEBUGHALT:DBGC405DEBUGHALT:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_HALTNEG "HALTNEG:net_vcc:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_JTGC405TCK "JTGC405TCK:JTGC405TCK:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_JTGC405TDI "JTGC405TDI:JTGC405TDI:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_JTGC405TMS "JTGC405TMS:JTGC405TMS:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_JTGC405TRSTNEG "JTGC405TRSTNEG:JTGC405TRSTNEG:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_RSTC405RESETSYS "RSTC405RESETSYS:rstc405resetsys:*:Input:Internal:Normal:Rising"
+            ATTR MhsPort_TRSTNEG "TRSTNEG:net_vcc:*:Input:Internal:Normal:Rising"
+            ATTR MpdSymbolInstructions "W64:H64:L:T:R:B"
+        END BLOCK
+    END NETLIST
+    BEGIN SHEET 1 1280 688
+        BEGIN BRANCH Bus_DSOCM_IF
+            WIRE 96 64 96 176
+            WIRE 96 176 128 176
+            WIRE 96 176 96 304
+            WIRE 96 304 512 304
+            WIRE 96 304 96 656
+            WIRE 96 656 96 656
+            BEGIN DISPLAY 96 60 ATTR Name
+                ALIGNMENT HARD-BCENTER
+            END DISPLAY
+            BEGIN DISPLAY 96 652 ATTR Name
+                ALIGNMENT HARD-TCENTER
+            END DISPLAY
+        END BRANCH
+        BEGIN BRANCH Bus_ISOCM_IF
+            WIRE 256 176 288 176
+            WIRE 288 176 288 464
+            WIRE 288 464 896 464
+            WIRE 288 464 288 656
+            WIRE 288 656 288 656
+            WIRE 288 64 288 176
+            BEGIN DISPLAY 288 60 ATTR Name
+                ALIGNMENT HARD-BCENTER
+            END DISPLAY
+            BEGIN DISPLAY 288 652 ATTR Name
+                ALIGNMENT HARD-TCENTER
+            END DISPLAY
+        END BRANCH
+        BEGIN BRANCH Bus_DSOCM
+            WIRE 480 64 480 272
+            WIRE 480 272 512 272
+            WIRE 480 272 480 560
+            WIRE 480 560 1088 560
+            WIRE 480 560 480 656
+            WIRE 480 656 480 656
+            BEGIN DISPLAY 480 60 ATTR Name
+                ALIGNMENT HARD-BCENTER
+            END DISPLAY
+            BEGIN DISPLAY 480 652 ATTR Name
+                ALIGNMENT HARD-TCENTER
+            END DISPLAY
+        END BRANCH
+        BEGIN BRANCH Bus_ISOCM_WR
+            WIRE 672 64 672 304
+            WIRE 672 304 672 400
+            WIRE 672 400 896 400
+            WIRE 672 400 672 656
+            WIRE 672 656 672 656
+            WIRE 672 304 896 304
+            BEGIN DISPLAY 672 60 ATTR Name
+                ALIGNMENT HARD-BCENTER
+            END DISPLAY
+            BEGIN DISPLAY 672 652 ATTR Name
+                ALIGNMENT HARD-TCENTER
+            END DISPLAY
+        END BRANCH
+        BEGIN BRANCH Bus_ISOCM_RD
+            WIRE 864 64 864 272
+            WIRE 864 272 864 432
+            WIRE 864 432 896 432
+            WIRE 864 432 864 656
+            WIRE 864 656 864 656
+            WIRE 864 272 896 272
+            BEGIN DISPLAY 864 60 ATTR Name
+                ALIGNMENT HARD-BCENTER
+            END DISPLAY
+            BEGIN DISPLAY 864 652 ATTR Name
+                ALIGNMENT HARD-TCENTER
+            END DISPLAY
+        END BRANCH
+        BEGIN BRANCH Bus_BRAM_GPIO
+            WIRE 1056 64 1056 272
+            WIRE 1056 272 1056 592
+            WIRE 1056 592 1088 592
+            WIRE 1056 592 1056 656
+            WIRE 1056 656 1056 656
+            WIRE 1056 272 1088 272
+            BEGIN DISPLAY 1056 60 ATTR Name
+                ALIGNMENT HARD-BCENTER
+            END DISPLAY
+            BEGIN DISPLAY 1056 652 ATTR Name
+                ALIGNMENT HARD-TCENTER
+            END DISPLAY
+        END BRANCH
+        INSTANCE ppc405_1 128 144 R0
+        INSTANCE dsbram_if_cntlr_1 512 240 R0
+        INSTANCE isbram_if_cntlr_1 896 368 R0
+        INSTANCE ISOCM_bram 896 240 R0
+        INSTANCE proc_sys_reset_1 1248 240 R0
+        INSTANCE DSOCM_bram 1088 528 R0
+        INSTANCE uc_gpio 1088 240 R0
+        INSTANCE jtagppc_cntlr_0 1248 368 R0
+    END SHEET
+END SCHEMATIC

@@ -1,0 +1,175 @@
+--------------------------------------------------------------------------------
+Release 7.1.02i Trace H.42
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+trce -e 3 -xml system.twx system.ncd system.pcf
+
+
+Design file:              system.ncd
+Physical constraint file: system.pcf
+Device,speed:             xc4vfx12,-10 (ADVANCED 1.57 2005-08-24, STEPPING level 0)
+Report level:             error report
+
+Environment Variable      Effect 
+--------------------      ------ 
+NONE                      No environment variables were set
+--------------------------------------------------------------------------------
+
+WARNING:Timing:2719 - The clock proc_clk_s has a low pulse width of 1666 ps and
+   a high pulse width of 1666 ps.  This violates the pulse width of component
+   ppc405_0/ppc405_0/PPC405_ADV_i which has a minimum low pulse width of 1667
+   ps and a minimum high pulse width of 1667 ps.
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths
+   option. All paths that are not constrained will be reported in the
+   unconstrained paths section(s) of the report.
+
+================================================================================
+Timing constraint: TSCLK2CLK90_DDR_SDRAM_32Mx16 = MAXDELAY FROM TIMEGRP
+        "OPB_Clk_DDR_SDRAM_32Mx16" TO TIMEGRP
+        
+"Device_Clk90_in_DDR_SDRAM_32Mx16" 2.5 ns;
+
+ 18 items analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+ Maximum delay is   2.488ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: TS_sys_clk_pin = PERIOD TIMEGRP "sys_clk_pin" 10 ns HIGH 50%;
+
+ 3 items analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+ Minimum period is   1.238ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: TS_clocks_0_clocks_0_clk_i = PERIOD TIMEGRP "clocks_0_clocks_0_clk_i"
+        TS_sys_clk_pin HIGH 50%;
+
+ 52983 items analyzed, 3 timing errors detected. (3 setup errors, 0 hold errors)
+ Minimum period is  11.920ns.
+--------------------------------------------------------------------------------
+Slack:                  -0.640ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               ppc405_0/ppc405_0/PPC405_ADV_i (CPU)
+  Destination:          reset_block/reset_block/SEQ/system_Reset_Req_d1 (FF)
+  Requirement:          3.333ns
+  Data Path Delay:      3.733ns (Levels of Logic = 0)
+  Clock Path Skew:      0.000ns
+  Source Clock:         proc_clk_s rising at 6.667ns
+  Destination Clock:    plb_bram_if_cntlr_1_port_BRAM_Clk rising at 10.000ns
+  Clock Uncertainty:    0.240ns
+
+  Data Path: ppc405_0/ppc405_0/PPC405_ADV_i to reset_block/reset_block/SEQ/system_Reset_Req_d1
+    Location                           Delay type         Delay(ns)  Physical Resource
+                                                                     Logical Resource(s)
+    ---------------------------------------------------------------  -------------------
+    PPC405_ADV_X0Y0.C405RSTSYSRESETREQ Tppccko_RSTSYS        2.300   ppc405_0/ppc405_0/PPC405_ADV_i
+                                                                     ppc405_0/ppc405_0/PPC405_ADV_i
+    SLICE_X6Y23.BY                     net (fanout=1)        1.153   C405RSTSYSRESETREQ
+    SLICE_X6Y23.CLK                    Tdick                 0.280   reset_block/reset_block/SEQ/system_Reset_Req_d2
+                                                                     reset_block/reset_block/SEQ/system_Reset_Req_d1
+    ---------------------------------------------------------------  ---------------------------
+    Total                                                    3.733ns (2.580ns logic, 1.153ns route)
+                                                                     (69.1% logic, 30.9% route)
+
+--------------------------------------------------------------------------------
+Slack:                  -0.586ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               ppc405_0/ppc405_0/PPC405_ADV_i (CPU)
+  Destination:          reset_block/reset_block/SEQ/chip_Reset_Req_d1 (FF)
+  Requirement:          3.333ns
+  Data Path Delay:      3.679ns (Levels of Logic = 0)
+  Clock Path Skew:      0.000ns
+  Source Clock:         proc_clk_s rising at 6.667ns
+  Destination Clock:    plb_bram_if_cntlr_1_port_BRAM_Clk rising at 10.000ns
+  Clock Uncertainty:    0.240ns
+
+  Data Path: ppc405_0/ppc405_0/PPC405_ADV_i to reset_block/reset_block/SEQ/chip_Reset_Req_d1
+    Location                            Delay type         Delay(ns)  Physical Resource
+                                                                      Logical Resource(s)
+    ----------------------------------------------------------------  -------------------
+    PPC405_ADV_X0Y0.C405RSTCHIPRESETREQ Tppccko_RSTCHIP       2.300   ppc405_0/ppc405_0/PPC405_ADV_i
+                                                                      ppc405_0/ppc405_0/PPC405_ADV_i
+    SLICE_X6Y22.BY                      net (fanout=1)        1.099   C405RSTCHIPRESETREQ
+    SLICE_X6Y22.CLK                     Tdick                 0.280   reset_block/reset_block/SEQ/chip_Reset_Req_d2
+                                                                      reset_block/reset_block/SEQ/chip_Reset_Req_d1
+    ----------------------------------------------------------------  ---------------------------
+    Total                                                     3.679ns (2.580ns logic, 1.099ns route)
+                                                                      (70.1% logic, 29.9% route)
+
+--------------------------------------------------------------------------------
+Slack:                  -0.460ns (requirement - (data path - clock path skew + uncertainty))
+  Source:               ppc405_0/ppc405_0/PPC405_ADV_i (CPU)
+  Destination:          reset_block/reset_block/Core_Reset_Req_d1 (FF)
+  Requirement:          3.333ns
+  Data Path Delay:      3.553ns (Levels of Logic = 0)
+  Clock Path Skew:      0.000ns
+  Source Clock:         proc_clk_s rising at 6.667ns
+  Destination Clock:    plb_bram_if_cntlr_1_port_BRAM_Clk rising at 10.000ns
+  Clock Uncertainty:    0.240ns
+
+  Data Path: ppc405_0/ppc405_0/PPC405_ADV_i to reset_block/reset_block/Core_Reset_Req_d1
+    Location                            Delay type         Delay(ns)  Physical Resource
+                                                                      Logical Resource(s)
+    ----------------------------------------------------------------  -------------------
+    PPC405_ADV_X0Y0.C405RSTCORERESETREQ Tppccko_RSTCORE       2.300   ppc405_0/ppc405_0/PPC405_ADV_i
+                                                                      ppc405_0/ppc405_0/PPC405_ADV_i
+    SLICE_X6Y24.BY                      net (fanout=1)        0.973   C405RSTCORERESETREQ
+    SLICE_X6Y24.CLK                     Tdick                 0.280   reset_block/reset_block/Core_Reset_Req_d2
+                                                                      reset_block/reset_block/Core_Reset_Req_d1
+    ----------------------------------------------------------------  ---------------------------
+    Total                                                     3.553ns (2.580ns logic, 0.973ns route)
+                                                                      (72.6% logic, 27.4% route)
+
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: TS_clocks_0_clocks_0_clk90_i = PERIOD TIMEGRP "clocks_0_clocks_0_clk90_i"
+        TS_sys_clk_pin PHASE 2.5 ns 
+HIGH 50%;
+
+ 4 items analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+ Minimum period is   5.462ns.
+--------------------------------------------------------------------------------
+
+================================================================================
+Timing constraint: TS_clocks_0_clocks_0_proc_clk_i = PERIOD TIMEGRP
+        "clocks_0_clocks_0_proc_clk_i" TS_sys_clk_pin / 3 HIGH 
+50%;
+
+ 3 items analyzed, 0 timing errors detected. (0 setup errors, 0 hold errors)
+ Minimum period is   2.904ns.
+--------------------------------------------------------------------------------
+
+
+1 constraint not met.
+
+
+Data Sheet report:
+-----------------
+All values displayed in nanoseconds (ns)
+
+Clock to Setup on destination clock sys_clk_pin
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+sys_clk_pin    |    9.793|    3.085|    3.883|    3.085|
+---------------+---------+---------+---------+---------+
+
+
+Timing summary:
+---------------
+
+Timing errors: 3  Score: 1686
+
+Constraints cover 53011 paths, 0 nets, and 9324 connections
+
+Design statistics:
+   Minimum period:  11.920ns (Maximum frequency:  83.893MHz)
+   Maximum path delay from/to any node:   2.488ns
+
+
+Analysis completed Tue Nov 01 08:59:12 2005
+--------------------------------------------------------------------------------
+
+
+
+Peak Memory Usage: 180 MB

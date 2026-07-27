@@ -1,0 +1,1 @@
+ -p virtex4 -lang vhdl -lp D:/Devel/MEMEC_FX12LC/Memec_XBD_Files_EDK63j/ -st xst

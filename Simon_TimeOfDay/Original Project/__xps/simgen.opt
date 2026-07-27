@@ -1,0 +1,1 @@
+ -p virtex4 -lang vhdl -toplevel no -ti uc_4i_4d   -s mti -X C:/EDK/simlibs/ -E C:/EDK/edk_nd_libs

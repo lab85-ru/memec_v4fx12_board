@@ -1,0 +1,17 @@
+WARNING:PhysDesignRules:367 - The signal <XIL_ML_UNUSED_DCM_CLKFX_1> is
+   incomplete. The signal does not drive any load pins in the design.
+WARNING:PhysDesignRules:367 - The signal <XIL_ML_UNUSED_DCM_CLKOUT_1> is
+   incomplete. The signal does not drive any load pins in the design.
+WARNING:PhysDesignRules - Dangling pins on
+   block:<XIL_ML_UNUSED_DCM_1/XIL_ML_UNUSED_DCM_1>:<DCM_ADV_DCM_ADV>.
+   For VARIABLE or DIRECT phase shifting the phase shift pins PSEN PSCLK and
+   PSDONE should be connected to active signals.
+INFO:PhysDesignRules:727 - To achieve optimal frequency synthesis performance
+   with the CLKFX and CLKFX180 outputs of the DCM_ADV comp
+   XIL_ML_UNUSED_DCM_1/XIL_ML_UNUSED_DCM_1, consult the device Interactive Data
+   Sheet.
+INFO:PhysDesignRules:727 - To achieve optimal frequency synthesis performance
+   with the CLKFX and CLKFX180 outputs of the DCM_ADV comp
+   dcm_0/dcm_0/DCM_ADV_INST/dcm_0/dcm_0/DCM_ADV_INST, consult the device
+   Interactive Data Sheet.
+DRC detected 0 errors and 3 warnings.

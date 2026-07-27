@@ -1,0 +1,1 @@
+ -p virtex4 -lang verilog -toplevel no -ti uc2   -s mti

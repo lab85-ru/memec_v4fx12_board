@@ -1,0 +1,703 @@
+Release 7.1.01i ngdbuild H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+Command Line: ngdbuild -p xc4vfx12ff668-10 -nt timestamp -bm system.bmm -uc
+system.ucf D:/Devel/XilinxDemos/FX12LC_sock/implementation/system.ngc system.ngd
+
+Reading NGO file 'D:/Devel/XilinxDemos/FX12LC_sock/implementation/system.ngc'
+...
+Loading design module
+"D:/Devel/XilinxDemos/FX12LC_sock/implementation/ppc405_0_wrapper.ngc"...
+Loading design module
+"D:/Devel/XilinxDemos/FX12LC_sock/implementation/jtagppc_0_wrapper.ngc"...
+Loading design module
+"D:/Devel/XilinxDemos/FX12LC_sock/implementation/reset_block_wrapper.ngc"...
+Loading design module
+"D:/Devel/XilinxDemos/FX12LC_sock/implementation/plb_wrapper.ngc"...
+Loading design module
+"D:/Devel/XilinxDemos/FX12LC_sock/implementation/rs232_uart_wrapper.ngc"...
+Loading design module
+"D:/Devel/XilinxDemos/FX12LC_sock/implementation/opb_wrapper.ngc"...
+Loading design module
+"D:/Devel/XilinxDemos/FX12LC_sock/implementation/plb2opb_wrapper.ngc"...
+Loading design module
+"D:/Devel/XilinxDemos/FX12LC_sock/implementation/leds_4bit_wrapper.ngc"...
+Loading design module
+"D:/Devel/XilinxDemos/FX12LC_sock/implementation/ethernet_mac_wrapper.ngc"...
+Loading design module
+"D:/Devel/XilinxDemos/FX12LC_sock/implementation/plb_bram_if_cntlr_1_wrapper.ngc
+"...
+Loading design module
+"D:/Devel/XilinxDemos/FX12LC_sock/implementation/plb_bram_if_cntlr_1_bram_wrappe
+r.ngc"...
+Loading design module
+"D:/Devel/XilinxDemos/FX12LC_sock/implementation/opb_intc_0_wrapper.ngc"...
+Loading design module
+"D:/Devel/XilinxDemos/FX12LC_sock/implementation/dcm_0_wrapper.ngc"...
+Loading design module
+"D:/Devel/XilinxDemos/FX12LC_sock/implementation/dcm_1_wrapper.ngc"...
+Loading design module
+"D:/Devel/XilinxDemos/FX12LC_sock/implementation/dcm_2_wrapper.ngc"...
+Loading design module
+"D:/Devel/XilinxDemos/FX12LC_sock/implementation/ddr_sdram_32mx16_wrapper.ngc"..
+.
+
+Applying constraints in "system.ucf" to the design...
+INFO:coreutil - License for feature <plb_ethernet_v1> found but the generated
+   design will become dysfunctional after operating for some period of time in
+   the target FPGA. This allows you to evaluate this feature in hardware. You
+   are encouraged to purchase this feature.
+   Contact Xilinx to obtain a full license for this LogiCORE. For more
+   information please refer to www.xilinx.com/ipcenter/ipevaluation/
+
+
+Checking timing specifications ...
+INFO:XdmHelpers:851 - TNM "sys_clk", used in period specification "TSSYSCLK",
+   was traced into DCM_ADV instance "dcm_0/dcm_0/DCM_ADV_INST". The following
+   new TNM groups and period specifications were generated at the DCM_ADV
+   output(s):
+   CLK0: TS_dcm_0_dcm_0_CLK0_BUF=PERIOD dcm_0_dcm_0_CLK0_BUF TSSYSCLK*1.000000
+HIGH 50.000000%
+   CLKFX: TS_dcm_0_dcm_0_CLKFX_BUF=PERIOD dcm_0_dcm_0_CLKFX_BUF
+TSSYSCLK/3.000000 HIGH 50.000000%
+INFO:XdmHelpers:851 - TNM "sys_clk", used in period specification "TSSYSCLK",
+   was traced into DCM_ADV instance "dcm_1/dcm_1/DCM_ADV_INST". The following
+   new TNM groups and period specifications were generated at the DCM_ADV
+   output(s):
+   CLK90: TS_dcm_1_dcm_1_CLK90_BUF=PERIOD dcm_1_dcm_1_CLK90_BUF
+TSSYSCLK*1.000000 PHASE + 2.475000 nS HIGH 50.000000%
+   CLK180: TS_dcm_1_dcm_1_CLK180_BUF=PERIOD dcm_1_dcm_1_CLK180_BUF
+TSSYSCLK*1.000000 PHASE + 4.950000 nS HIGH 50.000000%
+
+Processing BMM file ...
+
+Checking expanded design ...
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232_uart/rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_D
+   ECODER/I_BKEND_CE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232_uart/rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_D
+   ECODER/I_BKEND_CS_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232_uart/rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_D
+   ECODER/I_CS_SIZE_REG2' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232_uart/rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_D
+   ECODER/I_ADDR_S_H_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232_uart/rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_D
+   ECODER/I_ADDR_S_H_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232_uart/rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_D
+   ECODER/I_ADDR_S_H_REG2' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232_uart/rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_D
+   ECODER/I_CS_SIZE_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232_uart/rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_D
+   ECODER/I_CS_SIZE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232_uart/rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_D
+   ECODER/I_BKEND_CE_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232_uart/rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_D
+   ECODER/I_BKEND_WRCE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'rs232_uart/rs232_uart/xuart_1/xuart_ipif_1/plb_ipif_1/I_SLAVE_ATTACHMENT/I_D
+   ECODER/I_BKEND_RDCE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_RDFIFO/I_DP_CONTROLLER/I_VAC_C
+   ALC/Counter_Bit_I0/FDRE_I' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_RDFIFO/I_DP_CONTROLLER/I_VAC_C
+   ALC/Counter_Bit_I9/FDRE_I' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_RDFIFO/I_DP_CONTROLLER/I_VAC_C
+   ALC/Counter_Bit_I8/FDRE_I' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_RDFIFO/I_DP_CONTROLLER/I_VAC_C
+   ALC/Counter_Bit_I7/FDRE_I' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_RDFIFO/I_DP_CONTROLLER/I_VAC_C
+   ALC/Counter_Bit_I6/FDRE_I' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_RDFIFO/I_DP_CONTROLLER/I_VAC_C
+   ALC/Counter_Bit_I5/FDRE_I' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_RDFIFO/I_DP_CONTROLLER/I_VAC_C
+   ALC/Counter_Bit_I4/FDRE_I' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_RDFIFO/I_DP_CONTROLLER/I_VAC_C
+   ALC/Counter_Bit_I3/FDRE_I' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_RDFIFO/I_DP_CONTROLLER/I_VAC_C
+   ALC/Counter_Bit_I2/FDRE_I' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_RDFIFO/I_DP_CONTROLLER/I_VAC_C
+   ALC/Counter_Bit_I1/FDRE_I' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_MASTER_ATTACH/FF_I115' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_MASTER_ATTACH/PENDREQ_FF_I'
+   has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_MASTER_ATTACH/FF_I07' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_MASTER_ATTACH/FF_I116' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_MASTER_ATTACH/IP2INTC_IRPT_FF_
+   I' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_MASTER_ATTACH/ERR_FF_I' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_MASTER_ATTACH/RDBTERM_FF_I'
+   has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_MASTER_ATTACH/FF_I04' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_MASTER_ATTACH/FF_I113' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_MASTER_ATTACH/FF_I213' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_MASTER_ATTACH/FF_I313' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_MASTER_ATTACH/REARB_FF_I' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_MASTER_ATTACH/WRBTERM_FF_I'
+   has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_MASTER_ATTACH/FF_I05' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_MASTER_ATTACH/FF_I114' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_MASTER_ATTACH/FF_I06' has
+   unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_RDFIFO/I_DP_CONTROLLER/I_WRITE
+   _ADDR_CNTR/I_UP_DWN_COUNTER/I_CARRY_OUT' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_RDFIFO/I_DP_CONTROLLER/I_MARKR
+   EG_ADDR_CNTR/I_UP_DWN_COUNTER/I_CARRY_OUT' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_RDFIFO/I_DP_CONTROLLER/I_READ_
+   ADDR_CNTR/I_UP_DWN_COUNTER/I_CARRY_OUT' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_EMAC/inst_transmit/inst_jamTxNibCnt/z
+   _ff' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_SLAVE_ATTACHMENT/I_DTIME_CONTR
+   OLLER/RESPONSE_CNTR_I/I_UP_DWN_COUNTER/I_CARRY_OUT' has unconnected output
+   pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_SLAVE_ATTACHMENT/I_DTIME_CONTR
+   OLLER/RESPONSE_CYCLE_CNTR_I/I_UP_DWN_COUNTER/I_CARRY_OUT' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_SLAVE_ATTACHMENT/I_DTIME_CONTR
+   OLLER/CONTROL_CYCLE_CNTR_I/I_UP_DWN_COUNTER/I_CARRY_OUT' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_EMAC/inst_transmit/INST_COLRETRYCNT/z
+   _ff' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_EMAC/inst_transmit/INST_PADCOUNTER/z_
+   ff' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_EMAC/inst_transmit/INST_COLWINDOWNIBC
+   NT/z_ff' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_WRPFIFO_TOP/I_DP_CONTROLLER/I_
+   VAC_CALC/Counter_Bit_I0/FDRE_I' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_WRPFIFO_TOP/I_DP_CONTROLLER/I_
+   VAC_CALC/Counter_Bit_I9/FDRE_I' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_WRPFIFO_TOP/I_DP_CONTROLLER/I_
+   VAC_CALC/Counter_Bit_I8/FDRE_I' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_WRPFIFO_TOP/I_DP_CONTROLLER/I_
+   VAC_CALC/Counter_Bit_I7/FDRE_I' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_WRPFIFO_TOP/I_DP_CONTROLLER/I_
+   VAC_CALC/Counter_Bit_I6/FDRE_I' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_WRPFIFO_TOP/I_DP_CONTROLLER/I_
+   VAC_CALC/Counter_Bit_I5/FDRE_I' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_WRPFIFO_TOP/I_DP_CONTROLLER/I_
+   VAC_CALC/Counter_Bit_I4/FDRE_I' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_WRPFIFO_TOP/I_DP_CONTROLLER/I_
+   VAC_CALC/Counter_Bit_I3/FDRE_I' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_WRPFIFO_TOP/I_DP_CONTROLLER/I_
+   VAC_CALC/Counter_Bit_I2/FDRE_I' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_WRPFIFO_TOP/I_DP_CONTROLLER/I_
+   VAC_CALC/Counter_Bit_I1/FDRE_I' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_WRPFIFO_TOP/I_DP_CONTROLLER/I_
+   DELAY_MUX/FDRE_I11' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_WRPFIFO_TOP/I_DP_CONTROLLER/I_
+   DELAY_MUX/FDRE_I8' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_WRPFIFO_TOP/I_DP_CONTROLLER/I_
+   DELAY_MUX/FDRE_I10' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_WRPFIFO_TOP/I_DP_CONTROLLER/I_
+   DELAY_MUX/FDRE_I9' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_WRPFIFO_TOP/I_DP_CONTROLLER/I_
+   DELAY_MUX/FDRE_I0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_WRPFIFO_TOP/I_DP_CONTROLLER/I_
+   DELAY_MUX/FDRE_I1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_WRPFIFO_TOP/I_DP_CONTROLLER/I_
+   DELAY_MUX/FDRE_I2' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_WRPFIFO_TOP/I_DP_CONTROLLER/I_
+   DELAY_MUX/FDRE_I3' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_WRPFIFO_TOP/I_DP_CONTROLLER/I_
+   DELAY_MUX/FDRE_I4' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_WRPFIFO_TOP/I_DP_CONTROLLER/I_
+   DELAY_MUX/FDRE_I5' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_WRPFIFO_TOP/I_DP_CONTROLLER/I_
+   DELAY_MUX/FDRE_I6' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_WRPFIFO_TOP/I_DP_CONTROLLER/I_
+   DELAY_MUX/FDRE_I7' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_WRPFIFO_TOP/I_DP_CONTROLLER/I_
+   READ_ADDR_CNTR/I_UP_DWN_COUNTER/I_CARRY_OUT' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_WRPFIFO_TOP/I_DP_CONTROLLER/I_
+   WRITE_ADDR_CNTR/I_UP_DWN_COUNTER/I_CARRY_OUT' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_IPIF/I_WRPFIFO_TOP/I_DP_CONTROLLER/I_
+   MARKREG_ADDR_CNTR/I_UP_DWN_COUNTER/I_CARRY_OUT' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_EMAC/inst_receive/INST_RX_INTRFCE/I_R
+   X_FIFO/BU10' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_EMAC/inst_receive/INST_RX_INTRFCE/I_R
+   X_FIFO/BU15' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_EMAC/inst_receive/INST_RX_INTRFCE/I_R
+   X_FIFO/BU20' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_EMAC/inst_receive/INST_RX_INTRFCE/I_R
+   X_FIFO/BU25' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_EMAC/inst_receive/INST_RX_INTRFCE/I_R
+   X_FIFO/BU30' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_EMAC/inst_receive/INST_RX_INTRFCE/I_R
+   X_FIFO/BU35' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_EMAC/inst_receive/INST_RX_INTRFCE/I_R
+   X_FIFO/BU130' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_EMAC/inst_receive/INST_RX_INTRFCE/I_R
+   X_FIFO/BU237' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_EMAC/inst_receive/INST_RX_INTRFCE/I_W
+   RAP_FIFO/BU10' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_EMAC/inst_receive/INST_RX_INTRFCE/I_W
+   RAP_FIFO/BU15' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_EMAC/inst_receive/INST_RX_INTRFCE/I_W
+   RAP_FIFO/BU20' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_EMAC/inst_receive/INST_RX_INTRFCE/I_W
+   RAP_FIFO/BU25' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_EMAC/inst_receive/INST_RX_INTRFCE/I_W
+   RAP_FIFO/BU30' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_EMAC/inst_receive/INST_RX_INTRFCE/I_W
+   RAP_FIFO/BU35' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_EMAC/inst_receive/INST_RX_INTRFCE/I_W
+   RAP_FIFO/BU130' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_EMAC/inst_receive/INST_RX_INTRFCE/I_W
+   RAP_FIFO/BU237' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_EMAC/inst_transmit/INST_TX_INTRFCE/I_
+   TX_FIFO/BU10' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_EMAC/inst_transmit/INST_TX_INTRFCE/I_
+   TX_FIFO/BU15' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_EMAC/inst_transmit/INST_TX_INTRFCE/I_
+   TX_FIFO/BU20' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_EMAC/inst_transmit/INST_TX_INTRFCE/I_
+   TX_FIFO/BU25' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_EMAC/inst_transmit/INST_TX_INTRFCE/I_
+   TX_FIFO/BU30' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_EMAC/inst_transmit/INST_TX_INTRFCE/I_
+   TX_FIFO/BU35' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_EMAC/inst_transmit/INST_TX_INTRFCE/I_
+   TX_FIFO/BU130' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ethernet_mac/ethernet_mac/XEMAC_I/INST_EMAC/inst_transmit/INST_TX_INTRFCE/I_
+   TX_FIFO/BU237' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDR
+   ESS_COUNTER/I_SIZE_S_H_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_ADDR
+   ESS_COUNTER/I_SIZE_S_H_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_CS_SIZE_REG2' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_CS_SIZE_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_CS_SIZE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_BKEND_WRCE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_BKEND_RDCE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_BKEND_CE_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_ADDR_S_H_REG1' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_ADDR_S_H_REG0' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'plb_bram_if_cntlr_1/plb_bram_if_cntlr_1/I_PLB_IPIF/I_SLAVE_ATTACHMENT/I_DECO
+   DER/I_ADDR_S_H_REG2' has unconnected output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I16' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I17' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I18' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I19' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I20' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I21' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I22' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I23' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I24' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I25' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I26' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I30' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_ABUS_REG_BIT_I31' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I0' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I1' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I2' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I3' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I4' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I5' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I6' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I7' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I8' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I9' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I10' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I11' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I12' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I13' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I14' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I15' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I16' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I17' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I18' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I19' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I20' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I21' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I22' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I23' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I24' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I25' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I26' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I27' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I28' has unconnected
+   output pin
+WARNING:NgdBuild:443 - SFF primitive
+   'opb_intc_0/opb_intc_0/OPB_INTFC_I/OPB_DBUS_REG_BIT_I29' has unconnected
+   output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM0REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM1REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM2REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM3REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM4REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM5REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM6REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM7REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM8REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM9REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM10REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM11REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM12REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM13REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM14REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM15REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM16REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM17REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM18REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM19REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM20REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM21REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM22REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM23REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM24REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM25REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM26REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM27REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM28REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM29REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM30REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/mem/distmem
+   /dist_mem/DPRAM/DPRAM0/DPRAM31REG_SP/REG' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/control/rea
+   d_blk/read_cnt/empty_blk/empty_flag_logic/almst_flag_blk/module_gen/2/carry_g
+   en/skip_one/spacer_fdce' has unconnected output pin
+WARNING:NgdBuild:440 - FF primitive
+   'ddr_sdram_32mx16/ddr_sdram_32mx16/DDR_CTRL_I/RDDATA_PATH_I/ddr_sdram_32mx16_
+   wrapper_V2_ASYNCH_FIFO_I/ddr_sdram_32mx16_wrapper_async_fifo_v4_0/control/wri
+   te_blk/write_cnt/full_blk/full_flag_logic/almst_flag_blk/module_gen/2/carry_g
+   en/skip_one/spacer_fdce' has unconnected output pin
+WARNING:NgdBuild:483 - Attribute "LOC" on "fpga_0_Ethernet_MAC_PHY_rx_er_pin" is
+   on the wrong type of object.  Please see the Constraints Guide for more
+   information on this attribute.
+WARNING:NgdBuild:483 - Attribute "LOC" on "fpga_0_Ethernet_MAC_PHY_col_pin" is
+   on the wrong type of object.  Please see the Constraints Guide for more
+   information on this attribute.
+WARNING:NgdBuild:483 - Attribute "LOC" on "fpga_0_Ethernet_MAC_PHY_dv_pin" is on
+   the wrong type of object.  Please see the Constraints Guide for more
+   information on this attribute.
+WARNING:NgdBuild:483 - Attribute "LOC" on "fpga_0_Ethernet_MAC_PHY_crs_pin" is
+   on the wrong type of object.  Please see the Constraints Guide for more
+   information on this attribute.
+WARNING:NgdBuild:478 - clock net clk_90_n_s with clock driver
+   dcm_1/dcm_1/CLK270_BUFG_INST drives no clock pins
+WARNING:NgdBuild:478 - clock net ddr_clk_90_n_s with clock driver
+   dcm_2/dcm_2/CLK270_BUFG_INST drives no clock pins
+WARNING:NgdBuild:483 - Attribute "LOC" on
+   "fpga_0_Ethernet_MAC_PHY_rx_data_pin<3>" is on the wrong type of object. 
+   Please see the Constraints Guide for more information on this attribute.
+WARNING:NgdBuild:483 - Attribute "LOC" on
+   "fpga_0_Ethernet_MAC_PHY_rx_data_pin<2>" is on the wrong type of object. 
+   Please see the Constraints Guide for more information on this attribute.
+WARNING:NgdBuild:483 - Attribute "LOC" on
+   "fpga_0_Ethernet_MAC_PHY_rx_data_pin<1>" is on the wrong type of object. 
+   Please see the Constraints Guide for more information on this attribute.
+WARNING:NgdBuild:483 - Attribute "LOC" on
+   "fpga_0_Ethernet_MAC_PHY_rx_data_pin<0>" is on the wrong type of object. 
+   Please see the Constraints Guide for more information on this attribute.
+
+NGDBUILD Design Results Summary:
+  Number of errors:     0
+  Number of warnings: 194
+
+Total memory usage is 125588 kilobytes
+
+Writing NGD file "system.ngd" ...
+
+Writing NGDBUILD log file "system.bld"...

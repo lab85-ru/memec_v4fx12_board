@@ -1,0 +1,8 @@
+WARNING:PhysDesignRules:367 - The signal <isocm_bram/isocm_bram/BRAM_Clk_B> is
+   incomplete. The signal does not drive any load pins in the design.
+WARNING:PhysDesignRules:367 - The signal <isocm_bram/isocm_bram/BRAM_Rst_B> is
+   incomplete. The signal does not drive any load pins in the design.
+WARNING:PhysDesignRules:812 - Dangling pin <TDOTSPPC> on
+   block:<jtagppc_0/jtagppc_0/JTAGPPC_i/jtagppc_0/jtagppc_0/JTAGPPC_i>:<JTAGPPC_
+   JTAGPPC>.
+DRC detected 0 errors and 3 warnings.

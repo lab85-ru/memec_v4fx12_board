@@ -1,0 +1,62 @@
+
+bitinit version Xilinx EDK 7.1 Build EDK_H.10.4
+Copyright (c) Xilinx Inc. 2002.
+
+Parsing MHS File system.mhs...
+Sourcing tcl file
+C:/EDK_71/hw/XilinxProcessorIPLib/pcores/ppc405_virtex4_v1_00_a/data/ppc405_virt
+ex4_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK_71/hw/XilinxProcessorIPLib/pcores/jtagppc_cntlr_v2_00_a/data/jtagppc_cntl
+r_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK_71/hw/XilinxProcessorIPLib/pcores/plb_bram_if_cntlr_v1_00_b/data/plb_bram
+_if_cntlr_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK_71/hw/XilinxProcessorIPLib/pcores/plb_v34_v1_01_a/data/plb_v34_v2_1_0.tcl
+...
+
+Overriding IP level properties ...
+jtagppc_cntlr (jtagppc_0) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\jtagppc_cntlr_v2_00_a\data\jtagppc_cntl
+r_v2_1_0.mpd:32 - tool overriding c_device value X2VP4 to 
+plb2opb_bridge (myplb2opb) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_00_b\data\plb2opb_bri
+dge_v2_1_0.mpd:34 - tool overriding c_family value virtex2p to 
+bram_block (bram1) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:38 - tool overriding c_family value virtex2 to 
+bram_block (bram2) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1
+_0.mpd:38 - tool overriding c_family value virtex2 to 
+opb_intc (myintc) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\opb_intc_v1_00_c\data\opb_intc_v2_1_0.m
+pd:32 - tool overriding c_family value virtex2 to 
+opb_timer (mytimer) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\opb_timer_v1_00_b\data\opb_timer_v2_1_0
+.mpd:31 - tool overriding c_family value virtex2 to 
+opb_gpio (mygpio) -
+C:\EDK_71\hw\XilinxProcessorIPLib\pcores\opb_gpio_v3_01_b\data\opb_gpio_v2_1_0.m
+pd:37 - tool overriding c_family value virtex2 to 
+
+Performing IP level DRCs on properties...
+
+Running DRC Tcl procedures for OPTION IPLEVEL_DRC_PROC...
+Address Map for Processor ppc405_i
+  (0xfffe0200-0xfffe02ff) myuart	myplb->myplb2opb->myopb
+  (0xfffe0400-0xfffe04ff) myintc	myplb->myplb2opb->myopb
+  (0xfffe0800-0xfffe08ff) mytimer	myplb->myplb2opb->myopb
+  (0xfffe1000-0xfffe11ff) mygpio	myplb->myplb2opb->myopb
+  (0xffff0000-0xffff3fff) myplbbram_cntlr	myplb
+  (0xffffc000-0xffffffff) myplbbram_cntlr1	myplb
+
+Initializing Memory...
+Checking ELFs associated with PPC405 instance ppc405_i for overlap...
+
+
+Analyzing file ppc405_i/code/executable.elf...
+Running Data2Mem with the following command:
+data2mem -bm implementation/system_bd -bt implementation/system.bit  -bd
+ppc405_i/code/executable.elf tag bram1 bram2  -o b implementation/download.bit 
+Memory Initialization completed successfully.
+

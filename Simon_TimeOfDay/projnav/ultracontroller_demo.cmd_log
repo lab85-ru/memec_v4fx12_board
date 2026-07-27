@@ -1,0 +1,5 @@
+xst -intstyle ise -ifn __projnav/ultracontroller_demo.xst -ofn ultracontroller_demo.syr
+xst -intstyle ise -ifn __projnav/ultracontroller_demo.xst -ofn ultracontroller_demo.syr
+xst -intstyle ise -ifn __projnav/ultracontroller_demo.xst -ofn ultracontroller_demo.syr
+xst -intstyle ise -ifn __projnav/ultracontroller_demo.xst -ofn ultracontroller_demo.syr
+xst -intstyle ise -ifn __projnav/ultracontroller_demo.xst -ofn ultracontroller_demo.syr

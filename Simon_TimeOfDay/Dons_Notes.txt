@@ -1,0 +1,4 @@
+This project has NO custom logic and is implemented entirely in XPS.
+Using the tools menu run top to bottom till download bitfile.
+
+The Simon application was not made to work, but the time-of-day does.

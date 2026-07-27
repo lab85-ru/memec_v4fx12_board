@@ -1,0 +1,1253 @@
+$ Start of Compile
+#Tue Nov  9 17:42:13 2004
+
+Synplicity Verilog Compiler, version Compilers 2.6.0, Build 102R, built Jan 27 2004
+Copyright (C) 1994-2004, Synplicity Inc.  All Rights Reserved
+
+@I::"/tools/packages/synplicity/synplify/7.5.1/i686Linux2.4/lib/xilinx/virtex2p.v"
+@I::"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_csum_fifo.v"
+@W: CS140 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_csum_fifo.v":55:1:55:0|black_box attribute has been renamed to syn_black_box. Change black_box usage to synthesis syn_black_box for upward compatibility.
+@I::"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_fifo.v"
+@W: CS140 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_fifo.v":55:1:55:0|black_box attribute has been renamed to syn_black_box. Change black_box usage to synthesis syn_black_box for upward compatibility.
+@I::"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/ll_dst_if.v"
+@I::"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/csum16.v"
+@I::"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/ll_src_if.v"
+@I::"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/shifter.v"
+@I::"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_csum_control.v"
+@I::"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_csum_gen.v"
+@I::"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_ctrl.v"
+@I::"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_descriptor_capture.v"
+@I::"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_dmac_if.v"
+@I::"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_emac_if.v"
+@I::"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_emac_periph.v"
+Verilog syntax check successful!
+
+Compiler output is up to date.  No re-compile necessary
+
+Selecting top level module TX_EMAC_PERIPH
+Synthesizing module LL_DST_IF
+	C_DWIDTH=32'b00000000000000000000000000100000
+	C_LOG2_BYTES=32'b00000000000000000000000000000010
+	C_REGISTER_DATA=1'b1
+   Generated name = LL_DST_IF_32_2_1
+@W: CL169 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/ll_dst_if.v":99:4:99:9|Pruning Register sof_n_r 
+
+Synthesizing module SHIFTER
+	C_DWIDTH=32'b00000000000000000000000000001000
+   Generated name = SHIFTER_8
+Synthesizing module TX_DESCRIPTOR_CAPTURE
+	C_DWIDTH=32'b00000000000000000000000000100000
+	C_CSUM_START_MASK_WIDTH=32'b00000000000000000000000000000100
+	C_TX_CONTROL_WIDTH=32'b00000000000000000000000000001000
+	C_CSUM_INS_OFFSET_WIDTH=32'b00000000000000000000000000001010
+	C_CSUM_INIT_VALUE_WIDTH=32'b00000000000000000000000000010000
+	C_CSUM_START_OFFSET_WIDTH=32'b00000000000000000000000000001010
+   Generated name = TX_DESCRIPTOR_CAPTURE_32_4_8_10_16_10
+Synthesizing module CSUM16
+Synthesizing module FDRSE
+Synthesizing module TX_CSUM_CONTROL
+@N: CL201 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_csum_control.v":102:0:102:5|Trying to extract state machine for register state
+Extracted state machine for register state
+State machine has 6 reachable states with original encodings of:
+   000001
+   000010
+   000100
+   001000
+   010000
+   100000
+@W: CL159 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_csum_control.v":42:32:42:41|Input CSUM_WRACK is unused
+Synthesizing module TX_CSUM_GEN
+	C_DWIDTH=32'b00000000000000000000000000100000
+	C_REMWIDTH=32'b00000000000000000000000000000100
+	C_LOG2REMWIDTH=32'b00000000000000000000000000000010
+	C_TX_CONTROL_WIDTH=32'b00000000000000000000000000001000
+	C_CSUM_INS_OFFSET_WIDTH=32'b00000000000000000000000000001010
+	C_CSUM_INIT_VALUE_WIDTH=32'b00000000000000000000000000010000
+	C_CSUM_START_OFFSET_WIDTH=32'b00000000000000000000000000001010
+   Generated name = TX_CSUM_GEN_32_4_2_8_10_16_10
+Synthesizing module TX_DMAC_IF
+	C_DWIDTH=32'b00000000000000000000000000100000
+	C_REMWIDTH=32'b00000000000000000000000000000100
+	C_LOG2REMWIDTH=32'b00000000000000000000000000000010
+	C_TX_CONTROL_WIDTH=32'b00000000000000000000000000001000
+	C_CSUM_INS_OFFSET_WIDTH=32'b00000000000000000000000000001010
+	C_CSUM_INIT_VALUE_WIDTH=32'b00000000000000000000000000010000
+	C_CSUM_START_OFFSET_WIDTH=32'b00000000000000000000000000001010
+   Generated name = TX_DMAC_IF_32_4_2_8_10_16_10
+Synthesizing module tx_csum_fifo
+Synthesizing module tx_fifo
+Synthesizing module TX_CTRL
+	C_USE_SOFT_GEMAC=1'b1
+	C_USE_HARD_TEMAC=1'b0
+	C_USE_SOFT_TEMAC=1'b0
+	C_TX_STAT_WIDTH=32'b00000000000000000000000000011101
+	IDLE=6'b000001
+	READ_FIRST_WORD=6'b000010
+	START_TRANSMIT=6'b000100
+	WAIT_FOR_TX_ACK=6'b001000
+	STREAM=6'b010000
+	CLEANUP=6'b100000
+   Generated name = TX_CTRL_1_0_0_29_1_2_4_8_16_32
+@N: CL201 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_ctrl.v":130:0:130:5|Trying to extract state machine for register state
+Extracted state machine for register state
+State machine has 6 reachable states with original encodings of:
+   000001
+   000010
+   000100
+   001000
+   010000
+   100000
+@W: CL159 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_ctrl.v":60:30:60:42|Input TX_RETRANSMIT is unused
+@W: CL159 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_ctrl.v":61:30:61:41|Input TX_COLLISION is unused
+@W: CL159 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_ctrl.v":67:32:67:51|Input TX_STATISTICS_VECTOR is unused
+@W: CL159 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_ctrl.v":68:30:68:48|Input TX_STATISTICS_VALID is unused
+Synthesizing module TX_EMAC_IF
+	C_DWIDTH=32'b00000000000000000000000000100000
+	C_REMWIDTH=32'b00000000000000000000000000000100
+	C_USE_SOFT_GEMAC=1'b1
+	C_USE_HARD_TEMAC=1'b0
+	C_USE_SOFT_TEMAC=1'b0
+	C_TX_STAT_WIDTH=32'b00000000000000000000000000011101
+	C_REG_TX_DATA=1'b0
+   Generated name = TX_EMAC_IF_32_4_1_0_0_29_0
+Synthesizing module TX_EMAC_PERIPH
+@END
+Process took 0h:0m:1s realtime, 0h:0m:1s cputime
+###########################################################[
+Synplicity Xilinx Technology Mapper, version 7.3.5, Build 256R, built Mar 26 2004
+Copyright (C) 1994-2004, Synplicity Inc.  All Rights Reserved
+
+
+Automatic dissolve at startup in view:work.TX_DESCRIPTOR_CAPTURE_32_4_8_10_16_10(verilog) of shifter_i(SHIFTER_8)
+Automatic dissolve at startup in view:work.TX_CSUM_GEN_32_4_2_8_10_16_10(verilog) of csum16_lower_i(CSUM16)
+Automatic dissolve at startup in view:work.TX_CSUM_GEN_32_4_2_8_10_16_10(verilog) of csum16_upper_i(CSUM16)
+Automatic dissolve at startup in view:work.TX_DMAC_IF_32_4_2_8_10_16_10(verilog) of tx_descriptor_capture(TX_DESCRIPTOR_CAPTURE_32_4_8_10_16_10)
+Automatic dissolve at startup in view:work.TX_DMAC_IF_32_4_2_8_10_16_10(verilog) of ll_dst_if_i(LL_DST_IF_32_2_1)
+Automatic dissolve at startup in view:work.TX_EMAC_PERIPH(verilog) of tx_emac_if(TX_EMAC_IF_32_4_1_0_0_29_0)
+Automatic dissolve at startup in view:work.TX_EMAC_PERIPH(verilog) of tx_dmac_if_i(TX_DMAC_IF_32_4_2_8_10_16_10)
+@W: BN116 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_descriptor_capture.v":80:0:80:5|Removing sequential instance tx_dmac_if_i.tx_descriptor_capture.TX_CONTROL[7] of view:UNILIB.FDRE(PRIM) because there are no references to its outputs 
+@W: BN116 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_descriptor_capture.v":80:0:80:5|Removing sequential instance tx_dmac_if_i.tx_descriptor_capture.TX_CONTROL[6] of view:UNILIB.FDRE(PRIM) because there are no references to its outputs 
+@W: BN116 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_descriptor_capture.v":80:0:80:5|Removing sequential instance tx_dmac_if_i.tx_descriptor_capture.TX_CONTROL[5] of view:UNILIB.FDRE(PRIM) because there are no references to its outputs 
+@W: BN116 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_descriptor_capture.v":80:0:80:5|Removing sequential instance tx_dmac_if_i.tx_descriptor_capture.TX_CONTROL[4] of view:UNILIB.FDRE(PRIM) because there are no references to its outputs 
+@W: BN116 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_descriptor_capture.v":80:0:80:5|Removing sequential instance tx_dmac_if_i.tx_descriptor_capture.TX_CONTROL[3] of view:UNILIB.FDRE(PRIM) because there are no references to its outputs 
+@W: BN116 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_descriptor_capture.v":80:0:80:5|Removing sequential instance tx_dmac_if_i.tx_descriptor_capture.TX_CONTROL[2] of view:UNILIB.FDRE(PRIM) because there are no references to its outputs 
+Encoding state machine work.TX_CSUM_CONTROL(verilog)-state[5:0]
+original code -> new code
+   000001 -> 000001
+   000010 -> 000010
+   000100 -> 000100
+   001000 -> 001000
+   010000 -> 010000
+   100000 -> 100000
+Encoding state machine work.TX_CTRL_1_0_0_29_1_2_4_8_16_32(verilog)-state[5:0]
+original code -> new code
+   000001 -> 000001
+   000010 -> 000010
+   000100 -> 000100
+   001000 -> 001000
+   010000 -> 010000
+   100000 -> 100000
+@N:"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_ctrl.v":179:0:179:5|Found counter in view:work.TX_CTRL_1_0_0_29_1_2_4_8_16_32(verilog) inst offset_counter[9:0]
+Auto Dissolve of tx_emac_if.tx_ctrl_i (inst of view:work.TX_CTRL_1_0_0_29_1_2_4_8_16_32(verilog))
+
+Clock Buffers:
+  Inserting Clock buffer for port SYS_CLK,	TNM=SYS_CLK
+  Inserting Clock buffer for port TX_CLK,	TNM=TX_CLK
+
+Pass		 CPU time		Worst Slack		Luts / Registers
+------------------------------------------------------------
+   1		0h:0m:3s		    -1.37ns		 218 /       192
+   2		0h:0m:3s		    -1.37ns		 218 /       192
+   3		0h:0m:3s		    -1.37ns		 218 /       192
+------------------------------------------------------------
+
+Timing driven replication report
+@N: FX235 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_csum_control.v":102:0:102:5|Instance "tx_dmac_if_i.tx_csum_gen.tx_csum_control_i.state_ns_0_a2_0_a2[0]" with 35 loads has been replicated 1 time(s) to improve timing 
+@N: FX235 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/ll_dst_if.v":144:0:144:5|Instance "tx_dmac_if_i.ll_dst_if_i.HEADER_STATE" with 4 loads has been replicated 1 time(s) to improve timing 
+@N: FX235 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_descriptor_capture.v":135:0:135:5|Instance "tx_dmac_if_i.tx_descriptor_capture.start_calc_r" with 21 loads has been replicated 2 time(s) to improve timing 
+Added 3 Registers via timing driven replication
+Added 1 LUTs via timing driven replication
+
+Timing driven replication report
+No replication required.
+
+Timing driven replication report
+@N: FX235 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/ll_dst_if.v":160:0:160:5|Instance "tx_dmac_if_i.ll_dst_if_i.FOOTER_STATE" with 5 loads has been replicated 1 time(s) to improve timing 
+Added 1 Registers via timing driven replication
+Added 0 LUTs via timing driven replication
+
+Timing driven replication report
+No replication required.
+
+Timing driven replication report
+No replication required.
+
+Pass		 CPU time		Worst Slack		Luts / Registers
+------------------------------------------------------------
+   1		0h:0m:5s		    -0.71ns		 228 /       196
+   2		0h:0m:5s		    -0.71ns		 228 /       196
+   3		0h:0m:5s		    -0.71ns		 228 /       196
+Timing driven replication report
+No replication required.
+
+   4		0h:0m:5s		    -0.71ns		 228 /       196
+   5		0h:0m:5s		    -0.71ns		 228 /       196
+   6		0h:0m:5s		    -0.71ns		 228 /       196
+------------------------------------------------------------
+
+Timing driven replication report
+No replication required.
+
+Timing driven replication report
+No replication required.
+
+Pass		 CPU time		Worst Slack		Luts / Registers
+------------------------------------------------------------
+   1		0h:0m:5s		    -0.71ns		 228 /       196
+   2		0h:0m:6s		    -0.71ns		 228 /       196
+   3		0h:0m:6s		    -0.71ns		 228 /       196
+Timing driven replication report
+No replication required.
+
+   4		0h:0m:6s		    -0.71ns		 228 /       196
+   5		0h:0m:6s		    -0.71ns		 228 /       196
+   6		0h:0m:6s		    -0.71ns		 228 /       196
+------------------------------------------------------------
+
+Net buffering Report for view:work.TX_EMAC_PERIPH(verilog):
+No nets needed buffering.
+
+@N: FX164 |The option to pack flops in the IOB has not been specified 
+Writing Analyst data base /home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/synplify/rev_1/tx_emac_periph.srm
+Writing EDIF Netlist and constraint files
+Found clock TX_EMAC_PERIPH|TX_CLK with period 4.29ns 
+Found clock TX_EMAC_PERIPH|SYS_CLK with period 4.29ns 
+@W: MT186 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_emac_periph.v":169:8:169:16|Blackbox <tx_fifo> is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results) 
+@W: MT186 :"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_emac_periph.v":152:13:152:26|Blackbox <tx_csum_fifo> is missing a user supplied timing model. This may have a negative effect on timing analysis and optimizations (Quality of Results) 
+
+
+##### START OF TIMING REPORT #####[
+# Timing Report written on Tue Nov  9 17:42:25 2004
+#
+
+
+Top view:               TX_EMAC_PERIPH
+Requested Frequency:    233.0 MHz
+Wire load mode:         top
+Paths requested:        5
+Constraint File(s):    
+@N: MT195 |This timing report estimates place and route data. Please look at the place and route timing report for final timing..
+
+@N: MT197 |Clock constraints cover only FF-to-FF paths associated with the clock..
+
+
+
+Performance Summary 
+*******************
+
+
+Worst slack in design: -0.666
+
+                           Requested     Estimated     Requested     Estimated                Clock        Clock              
+Starting Clock             Frequency     Frequency     Period        Period        Slack      Type         Group              
+------------------------------------------------------------------------------------------------------------------------------
+TX_EMAC_PERIPH|SYS_CLK     233.0 MHz     201.7 MHz     4.292         4.958         -0.666     inferred     Inferred_clkgroup_0
+TX_EMAC_PERIPH|TX_CLK      233.0 MHz     354.5 MHz     4.292         2.821         1.471      inferred     Inferred_clkgroup_1
+System                     233.0 MHz     570.0 MHz     4.292         1.754         2.538      system       default_clkgroup   
+==============================================================================================================================
+
+
+
+
+
+Clock Relationships
+*******************
+
+Clocks                                          |    rise  to  rise    |    fall  to  fall   |    rise  to  fall   |    fall  to  rise 
+---------------------------------------------------------------------------------------------------------------------------------------
+Starting                Ending                  |  constraint  slack   |  constraint  slack  |  constraint  slack  |  constraint  slack
+---------------------------------------------------------------------------------------------------------------------------------------
+TX_EMAC_PERIPH|TX_CLK   TX_EMAC_PERIPH|TX_CLK   |  4.292       1.471   |  No paths    -      |  No paths    -      |  No paths    -    
+TX_EMAC_PERIPH|SYS_CLK  TX_EMAC_PERIPH|SYS_CLK  |  4.292       -0.666  |  No paths    -      |  No paths    -      |  No paths    -    
+=======================================================================================================================================
+ Note: 'No paths' indicates there are no paths in the design for that pair of clock edges.
+       'Diff grp' indicates that paths exist but the starting clock and ending clock are in different clock groups.
+
+
+
+Interface Information 
+*********************
+
+		No IO constraint found 
+
+
+
+====================================
+Detailed Report for Clock: TX_EMAC_PERIPH|SYS_CLK
+====================================
+
+
+
+Starting Points with Worst Slack
+********************************
+
+                                                           Starting                                                            Arrival           
+Instance                                                   Reference                  Type      Pin     Net                    Time        Slack 
+                                                           Clock                                                                                 
+-------------------------------------------------------------------------------------------------------------------------------------------------
+tx_dmac_if_i.ll_dst_if_i.HEADER_STATE                      TX_EMAC_PERIPH|SYS_CLK     FDRSE     Q       header_state           0.370       -0.666
+tx_dmac_if_i.ll_dst_if_i.src_rdy_n_r                       TX_EMAC_PERIPH|SYS_CLK     FDSE      Q       src_rdy_n_r            0.370       -0.623
+tx_dmac_if_i.ll_dst_if_i.PAYLOAD_STATE                     TX_EMAC_PERIPH|SYS_CLK     FDRSE     Q       payload_state          0.370       -0.576
+tx_dmac_if_i.tx_csum_gen.tx_csum_control_i.start_en_ff     TX_EMAC_PERIPH|SYS_CLK     FDRSE     Q       start_en               0.370       -0.550
+tx_dmac_if_i.tx_csum_gen.tx_csum_control_i.state[1]        TX_EMAC_PERIPH|SYS_CLK     FDRS      Q       state[1]               0.370       -0.550
+tx_dmac_if_i.ll_dst_if_i.FOOTER_STATE                      TX_EMAC_PERIPH|SYS_CLK     FDRSE     Q       footer_state           0.370       -0.490
+tx_dmac_if_i.ll_dst_if_i.HEADER_STATE_fast                 TX_EMAC_PERIPH|SYS_CLK     FDRSE     Q       HEADER_STATE_fast      0.370       -0.490
+tx_dmac_if_i.tx_descriptor_capture.CSUM_START_MASK[0]      TX_EMAC_PERIPH|SYS_CLK     FD        Q       start_csum_mask[0]     0.370       -0.412
+tx_dmac_if_i.ll_dst_if_i.DATA_REM[0]                       TX_EMAC_PERIPH|SYS_CLK     FDE       Q       data_rem[0]            0.370       -0.412
+tx_dmac_if_i.ll_dst_if_i.FOOTER_STATE_fast                 TX_EMAC_PERIPH|SYS_CLK     FDRSE     Q       FOOTER_STATE_fast      0.370       -0.334
+=================================================================================================================================================
+
+
+Ending Points with Worst Slack
+******************************
+
+                                                           Starting                                                                      Required           
+Instance                                                   Reference                  Type     Pin     Net                               Time         Slack 
+                                                           Clock                                                                                            
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.checksum_i[16]     TX_EMAC_PERIPH|SYS_CLK     FDR      D       un3_checksum_i_cry_15_xor_n       4.084        -0.666
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.checksum_i[16]     TX_EMAC_PERIPH|SYS_CLK     FDR      D       un3_checksum_i_cry_15_0_xor_n     4.084        -0.623
+tx_dmac_if_i.tx_csum_gen.CSUM[0]                           TX_EMAC_PERIPH|SYS_CLK     FDRS     S       udp_zero                          3.670        -0.230
+tx_dmac_if_i.tx_csum_gen.CSUM[1]                           TX_EMAC_PERIPH|SYS_CLK     FDRS     S       udp_zero                          3.670        -0.230
+tx_dmac_if_i.tx_csum_gen.CSUM[2]                           TX_EMAC_PERIPH|SYS_CLK     FDRS     S       udp_zero                          3.670        -0.230
+tx_dmac_if_i.tx_csum_gen.CSUM[3]                           TX_EMAC_PERIPH|SYS_CLK     FDRS     S       udp_zero                          3.670        -0.230
+tx_dmac_if_i.tx_csum_gen.CSUM[4]                           TX_EMAC_PERIPH|SYS_CLK     FDRS     S       udp_zero                          3.670        -0.230
+tx_dmac_if_i.tx_csum_gen.CSUM[5]                           TX_EMAC_PERIPH|SYS_CLK     FDRS     S       udp_zero                          3.670        -0.230
+tx_dmac_if_i.tx_csum_gen.CSUM[6]                           TX_EMAC_PERIPH|SYS_CLK     FDRS     S       udp_zero                          3.670        -0.230
+tx_dmac_if_i.tx_csum_gen.CSUM[7]                           TX_EMAC_PERIPH|SYS_CLK     FDRS     S       udp_zero                          3.670        -0.230
+============================================================================================================================================================
+
+
+
+Worst Path Information
+***********************
+
+
+Path information for path number 1: 
+    Requested Period:                        4.292
+    - Setup time:                            0.208
+    = Required time:                         4.084
+
+    - Propagation time:                      4.750
+    = Slack (critical) :                     -0.667
+
+    Number of logic level(s):                16
+    Starting point:                          tx_dmac_if_i.ll_dst_if_i.HEADER_STATE / Q
+    Ending point:                            tx_dmac_if_i.tx_csum_gen.csum16_upper_i.checksum_i[16] / D
+    The start point is clocked by            TX_EMAC_PERIPH|SYS_CLK [rising] on pin C
+    The end   point is clocked by            TX_EMAC_PERIPH|SYS_CLK [rising] on pin C
+
+Instance / Net                                                                    Pin      Pin               Arrival     No. of    
+Name                                                                  Type        Name     Dir     Delay     Time        Fan Out(s)
+-----------------------------------------------------------------------------------------------------------------------------------
+tx_dmac_if_i.ll_dst_if_i.HEADER_STATE                                 FDRSE       Q        Out     0.370     0.370       -         
+header_state                                                          Net         -        -       0.492     -           4         
+g0_i_a4_0                                                             LUT2_L      I1       In      -         0.862       -         
+g0_i_a4_0                                                             LUT2_L      LO       Out     0.264     1.126       -         
+g0_i_a4_0                                                             Net         -        -       0.095     -           1         
+g0_1_0                                                                LUT4        I0       In      -         1.220       -         
+g0_1_0                                                                LUT4        O        Out     0.264     1.484       -         
+data_wren                                                             Net         -        -       0.640     -           20        
+tx_dmac_if_i.tx_csum_gen.un1_DIN_i_m2[5]                              LUT4        I0       In      -         2.124       -         
+tx_dmac_if_i.tx_csum_gen.un1_DIN_i_m2[5]                              LUT4        O        Out     0.264     2.388       -         
+N_159                                                                 Net         -        -       0.095     -           1         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_axb_5          LUT4        I2       In      -         2.483       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_axb_5          LUT4        O        Out     0.264     2.747       -         
+un3_checksum_i_axb_5                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_5          MUXCY_L     S        In      -         2.747       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_5          MUXCY_L     LO       Out     0.407     3.154       -         
+un3_checksum_i_cry_5                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_6          MUXCY_L     CI       In      -         3.154       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_6          MUXCY_L     LO       Out     0.036     3.190       -         
+un3_checksum_i_cry_6                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_7          MUXCY_L     CI       In      -         3.190       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_7          MUXCY_L     LO       Out     0.036     3.227       -         
+un3_checksum_i_cry_7                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_8          MUXCY_L     CI       In      -         3.227       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_8          MUXCY_L     LO       Out     0.036     3.263       -         
+un3_checksum_i_cry_8                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_9          MUXCY_L     CI       In      -         3.263       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_9          MUXCY_L     LO       Out     0.036     3.300       -         
+un3_checksum_i_cry_9                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_10         MUXCY_L     CI       In      -         3.300       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_10         MUXCY_L     LO       Out     0.036     3.336       -         
+un3_checksum_i_cry_10                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_11         MUXCY_L     CI       In      -         3.336       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_11         MUXCY_L     LO       Out     0.036     3.373       -         
+un3_checksum_i_cry_11                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_12         MUXCY_L     CI       In      -         3.373       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_12         MUXCY_L     LO       Out     0.036     3.409       -         
+un3_checksum_i_cry_12                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_13         MUXCY_L     CI       In      -         3.409       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_13         MUXCY_L     LO       Out     0.036     3.446       -         
+un3_checksum_i_cry_13                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_14         MUXCY_L     CI       In      -         3.446       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_14         MUXCY_L     LO       Out     0.036     3.482       -         
+un3_checksum_i_cry_14                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15         MUXCY       CI       In      -         3.482       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15         MUXCY       O        Out     0.036     3.519       -         
+un3_checksum_i_cry_15                                                 Net         -        -       0.270     -           1         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15_xor     XORCY_L     CI       In      -         3.789       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15_xor     XORCY_L     LO       Out     0.692     4.480       -         
+un3_checksum_i_cry_15_xor_n                                           Net         -        -       0.270     -           1         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.checksum_i[16]                FDR         D        In      -         4.750       -         
+===================================================================================================================================
+Total path delay (propagation time + setup) of 4.958 is 3.098(62.5%) logic and 1.861(37.5%) route.
+
+
+Path information for path number 2: 
+    Requested Period:                        4.292
+    - Setup time:                            0.208
+    = Required time:                         4.084
+
+    - Propagation time:                      4.714
+    = Slack (non-critical) :                 -0.630
+
+    Number of logic level(s):                15
+    Starting point:                          tx_dmac_if_i.ll_dst_if_i.HEADER_STATE / Q
+    Ending point:                            tx_dmac_if_i.tx_csum_gen.csum16_upper_i.checksum_i[16] / D
+    The start point is clocked by            TX_EMAC_PERIPH|SYS_CLK [rising] on pin C
+    The end   point is clocked by            TX_EMAC_PERIPH|SYS_CLK [rising] on pin C
+
+Instance / Net                                                                    Pin      Pin               Arrival     No. of    
+Name                                                                  Type        Name     Dir     Delay     Time        Fan Out(s)
+-----------------------------------------------------------------------------------------------------------------------------------
+tx_dmac_if_i.ll_dst_if_i.HEADER_STATE                                 FDRSE       Q        Out     0.370     0.370       -         
+header_state                                                          Net         -        -       0.492     -           4         
+g0_i_a4_0                                                             LUT2_L      I1       In      -         0.862       -         
+g0_i_a4_0                                                             LUT2_L      LO       Out     0.264     1.126       -         
+g0_i_a4_0                                                             Net         -        -       0.095     -           1         
+g0_1_0                                                                LUT4        I0       In      -         1.220       -         
+g0_1_0                                                                LUT4        O        Out     0.264     1.484       -         
+data_wren                                                             Net         -        -       0.640     -           20        
+tx_dmac_if_i.tx_csum_gen.un1_DIN_i_m2[6]                              LUT4        I0       In      -         2.124       -         
+tx_dmac_if_i.tx_csum_gen.un1_DIN_i_m2[6]                              LUT4        O        Out     0.264     2.388       -         
+N_160                                                                 Net         -        -       0.095     -           1         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_axb_6          LUT4        I2       In      -         2.483       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_axb_6          LUT4        O        Out     0.264     2.747       -         
+un3_checksum_i_axb_6                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_6          MUXCY_L     S        In      -         2.747       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_6          MUXCY_L     LO       Out     0.407     3.154       -         
+un3_checksum_i_cry_6                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_7          MUXCY_L     CI       In      -         3.154       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_7          MUXCY_L     LO       Out     0.036     3.190       -         
+un3_checksum_i_cry_7                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_8          MUXCY_L     CI       In      -         3.190       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_8          MUXCY_L     LO       Out     0.036     3.227       -         
+un3_checksum_i_cry_8                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_9          MUXCY_L     CI       In      -         3.227       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_9          MUXCY_L     LO       Out     0.036     3.263       -         
+un3_checksum_i_cry_9                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_10         MUXCY_L     CI       In      -         3.263       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_10         MUXCY_L     LO       Out     0.036     3.300       -         
+un3_checksum_i_cry_10                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_11         MUXCY_L     CI       In      -         3.300       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_11         MUXCY_L     LO       Out     0.036     3.336       -         
+un3_checksum_i_cry_11                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_12         MUXCY_L     CI       In      -         3.336       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_12         MUXCY_L     LO       Out     0.036     3.373       -         
+un3_checksum_i_cry_12                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_13         MUXCY_L     CI       In      -         3.373       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_13         MUXCY_L     LO       Out     0.036     3.409       -         
+un3_checksum_i_cry_13                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_14         MUXCY_L     CI       In      -         3.409       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_14         MUXCY_L     LO       Out     0.036     3.446       -         
+un3_checksum_i_cry_14                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15         MUXCY       CI       In      -         3.446       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15         MUXCY       O        Out     0.036     3.482       -         
+un3_checksum_i_cry_15                                                 Net         -        -       0.270     -           1         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15_xor     XORCY_L     CI       In      -         3.752       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15_xor     XORCY_L     LO       Out     0.692     4.444       -         
+un3_checksum_i_cry_15_xor_n                                           Net         -        -       0.270     -           1         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.checksum_i[16]                FDR         D        In      -         4.714       -         
+===================================================================================================================================
+Total path delay (propagation time + setup) of 4.922 is 3.061(62.2%) logic and 1.861(37.8%) route.
+
+
+Path information for path number 3: 
+    Requested Period:                        4.292
+    - Setup time:                            0.208
+    = Required time:                         4.084
+
+    - Propagation time:                      4.707
+    = Slack (non-critical) :                 -0.623
+
+    Number of logic level(s):                19
+    Starting point:                          tx_dmac_if_i.ll_dst_if_i.src_rdy_n_r / Q
+    Ending point:                            tx_dmac_if_i.tx_csum_gen.csum16_lower_i.checksum_i[16] / D
+    The start point is clocked by            TX_EMAC_PERIPH|SYS_CLK [rising] on pin C
+    The end   point is clocked by            TX_EMAC_PERIPH|SYS_CLK [rising] on pin C
+
+Instance / Net                                                                      Pin      Pin               Arrival     No. of    
+Name                                                                    Type        Name     Dir     Delay     Time        Fan Out(s)
+-------------------------------------------------------------------------------------------------------------------------------------
+tx_dmac_if_i.ll_dst_if_i.src_rdy_n_r                                    FDSE        Q        Out     0.370     0.370       -         
+src_rdy_n_r                                                             Net         -        -       0.578     -           11        
+g1_1                                                                    LUT3        I0       In      -         0.948       -         
+g1_1                                                                    LUT3        O        Out     0.264     1.212       -         
+g1_1                                                                    Net         -        -       0.311     -           2         
+g0                                                                      LUT4        I2       In      -         1.523       -         
+g0                                                                      LUT4        O        Out     0.264     1.787       -         
+tx_dmac_if_i.tx_csum_gen.CSUM1_EN[0]                                    Net         -        -       0.506     -           16        
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_axb_1            LUT3        I0       In      -         2.293       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_axb_1            LUT3        O        Out     0.264     2.557       -         
+un3_checksum_i_axb_1                                                    Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_1_0          MUXCY_L     S        In      -         2.557       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_1_0          MUXCY_L     LO       Out     0.407     2.964       -         
+un3_checksum_i_cry_1                                                    Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_2_0          MUXCY_L     CI       In      -         2.964       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_2_0          MUXCY_L     LO       Out     0.036     3.001       -         
+un3_checksum_i_cry_2                                                    Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_3_0          MUXCY_L     CI       In      -         3.001       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_3_0          MUXCY_L     LO       Out     0.036     3.037       -         
+un3_checksum_i_cry_3                                                    Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_4_0          MUXCY_L     CI       In      -         3.037       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_4_0          MUXCY_L     LO       Out     0.036     3.074       -         
+un3_checksum_i_cry_4                                                    Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_5_0          MUXCY_L     CI       In      -         3.074       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_5_0          MUXCY_L     LO       Out     0.036     3.110       -         
+un3_checksum_i_cry_5                                                    Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_6_0          MUXCY_L     CI       In      -         3.110       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_6_0          MUXCY_L     LO       Out     0.036     3.147       -         
+un3_checksum_i_cry_6                                                    Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_7_0          MUXCY_L     CI       In      -         3.147       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_7_0          MUXCY_L     LO       Out     0.036     3.183       -         
+un3_checksum_i_cry_7                                                    Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_8_0          MUXCY_L     CI       In      -         3.183       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_8_0          MUXCY_L     LO       Out     0.036     3.220       -         
+un3_checksum_i_cry_8                                                    Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_9_0          MUXCY_L     CI       In      -         3.220       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_9_0          MUXCY_L     LO       Out     0.036     3.256       -         
+un3_checksum_i_cry_9                                                    Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_10_0         MUXCY_L     CI       In      -         3.256       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_10_0         MUXCY_L     LO       Out     0.036     3.293       -         
+un3_checksum_i_cry_10                                                   Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_11_0         MUXCY_L     CI       In      -         3.293       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_11_0         MUXCY_L     LO       Out     0.036     3.329       -         
+un3_checksum_i_cry_11                                                   Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_12_0         MUXCY_L     CI       In      -         3.329       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_12_0         MUXCY_L     LO       Out     0.036     3.366       -         
+un3_checksum_i_cry_12                                                   Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_13_0         MUXCY_L     CI       In      -         3.366       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_13_0         MUXCY_L     LO       Out     0.036     3.402       -         
+un3_checksum_i_cry_13                                                   Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_14_0         MUXCY_L     CI       In      -         3.402       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_14_0         MUXCY_L     LO       Out     0.036     3.439       -         
+un3_checksum_i_cry_14                                                   Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_15_0         MUXCY       CI       In      -         3.439       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_15_0         MUXCY       O        Out     0.036     3.475       -         
+un3_checksum_i_cry_15                                                   Net         -        -       0.270     -           1         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_15_0_xor     XORCY_L     CI       In      -         3.745       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_15_0_xor     XORCY_L     LO       Out     0.692     4.437       -         
+un3_checksum_i_cry_15_0_xor_n                                           Net         -        -       0.270     -           1         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.checksum_i[16]                  FDR         D        In      -         4.707       -         
+=====================================================================================================================================
+Total path delay (propagation time + setup) of 4.915 is 2.980(60.6%) logic and 1.935(39.4%) route.
+
+
+Path information for path number 4: 
+    Requested Period:                        4.292
+    - Setup time:                            0.208
+    = Required time:                         4.084
+
+    - Propagation time:                      4.677
+    = Slack (non-critical) :                 -0.593
+
+    Number of logic level(s):                14
+    Starting point:                          tx_dmac_if_i.ll_dst_if_i.HEADER_STATE / Q
+    Ending point:                            tx_dmac_if_i.tx_csum_gen.csum16_upper_i.checksum_i[16] / D
+    The start point is clocked by            TX_EMAC_PERIPH|SYS_CLK [rising] on pin C
+    The end   point is clocked by            TX_EMAC_PERIPH|SYS_CLK [rising] on pin C
+
+Instance / Net                                                                    Pin      Pin               Arrival     No. of    
+Name                                                                  Type        Name     Dir     Delay     Time        Fan Out(s)
+-----------------------------------------------------------------------------------------------------------------------------------
+tx_dmac_if_i.ll_dst_if_i.HEADER_STATE                                 FDRSE       Q        Out     0.370     0.370       -         
+header_state                                                          Net         -        -       0.492     -           4         
+g0_i_a4_0                                                             LUT2_L      I1       In      -         0.862       -         
+g0_i_a4_0                                                             LUT2_L      LO       Out     0.264     1.126       -         
+g0_i_a4_0                                                             Net         -        -       0.095     -           1         
+g0_1_0                                                                LUT4        I0       In      -         1.220       -         
+g0_1_0                                                                LUT4        O        Out     0.264     1.484       -         
+data_wren                                                             Net         -        -       0.640     -           20        
+tx_dmac_if_i.tx_csum_gen.un1_DIN_i_m2[7]                              LUT4        I0       In      -         2.124       -         
+tx_dmac_if_i.tx_csum_gen.un1_DIN_i_m2[7]                              LUT4        O        Out     0.264     2.388       -         
+N_161                                                                 Net         -        -       0.095     -           1         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_axb_7          LUT4        I2       In      -         2.483       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_axb_7          LUT4        O        Out     0.264     2.747       -         
+un3_checksum_i_axb_7                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_7          MUXCY_L     S        In      -         2.747       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_7          MUXCY_L     LO       Out     0.407     3.154       -         
+un3_checksum_i_cry_7                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_8          MUXCY_L     CI       In      -         3.154       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_8          MUXCY_L     LO       Out     0.036     3.190       -         
+un3_checksum_i_cry_8                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_9          MUXCY_L     CI       In      -         3.190       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_9          MUXCY_L     LO       Out     0.036     3.227       -         
+un3_checksum_i_cry_9                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_10         MUXCY_L     CI       In      -         3.227       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_10         MUXCY_L     LO       Out     0.036     3.263       -         
+un3_checksum_i_cry_10                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_11         MUXCY_L     CI       In      -         3.263       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_11         MUXCY_L     LO       Out     0.036     3.300       -         
+un3_checksum_i_cry_11                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_12         MUXCY_L     CI       In      -         3.300       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_12         MUXCY_L     LO       Out     0.036     3.336       -         
+un3_checksum_i_cry_12                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_13         MUXCY_L     CI       In      -         3.336       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_13         MUXCY_L     LO       Out     0.036     3.373       -         
+un3_checksum_i_cry_13                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_14         MUXCY_L     CI       In      -         3.373       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_14         MUXCY_L     LO       Out     0.036     3.409       -         
+un3_checksum_i_cry_14                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15         MUXCY       CI       In      -         3.409       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15         MUXCY       O        Out     0.036     3.446       -         
+un3_checksum_i_cry_15                                                 Net         -        -       0.270     -           1         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15_xor     XORCY_L     CI       In      -         3.716       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15_xor     XORCY_L     LO       Out     0.692     4.407       -         
+un3_checksum_i_cry_15_xor_n                                           Net         -        -       0.270     -           1         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.checksum_i[16]                FDR         D        In      -         4.677       -         
+===================================================================================================================================
+Total path delay (propagation time + setup) of 4.885 is 3.025(61.9%) logic and 1.861(38.1%) route.
+
+
+Path information for path number 5: 
+    Requested Period:                        4.292
+    - Setup time:                            0.208
+    = Required time:                         4.084
+
+    - Propagation time:                      4.670
+    = Slack (non-critical) :                 -0.586
+
+    Number of logic level(s):                18
+    Starting point:                          tx_dmac_if_i.ll_dst_if_i.src_rdy_n_r / Q
+    Ending point:                            tx_dmac_if_i.tx_csum_gen.csum16_lower_i.checksum_i[16] / D
+    The start point is clocked by            TX_EMAC_PERIPH|SYS_CLK [rising] on pin C
+    The end   point is clocked by            TX_EMAC_PERIPH|SYS_CLK [rising] on pin C
+
+Instance / Net                                                                      Pin      Pin               Arrival     No. of    
+Name                                                                    Type        Name     Dir     Delay     Time        Fan Out(s)
+-------------------------------------------------------------------------------------------------------------------------------------
+tx_dmac_if_i.ll_dst_if_i.src_rdy_n_r                                    FDSE        Q        Out     0.370     0.370       -         
+src_rdy_n_r                                                             Net         -        -       0.578     -           11        
+g1_1                                                                    LUT3        I0       In      -         0.948       -         
+g1_1                                                                    LUT3        O        Out     0.264     1.212       -         
+g1_1                                                                    Net         -        -       0.311     -           2         
+g0                                                                      LUT4        I2       In      -         1.523       -         
+g0                                                                      LUT4        O        Out     0.264     1.787       -         
+tx_dmac_if_i.tx_csum_gen.CSUM1_EN[0]                                    Net         -        -       0.506     -           16        
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_axb_2            LUT3        I0       In      -         2.293       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_axb_2            LUT3        O        Out     0.264     2.557       -         
+un3_checksum_i_axb_2                                                    Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_2_0          MUXCY_L     S        In      -         2.557       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_2_0          MUXCY_L     LO       Out     0.407     2.964       -         
+un3_checksum_i_cry_2                                                    Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_3_0          MUXCY_L     CI       In      -         2.964       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_3_0          MUXCY_L     LO       Out     0.036     3.001       -         
+un3_checksum_i_cry_3                                                    Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_4_0          MUXCY_L     CI       In      -         3.001       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_4_0          MUXCY_L     LO       Out     0.036     3.037       -         
+un3_checksum_i_cry_4                                                    Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_5_0          MUXCY_L     CI       In      -         3.037       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_5_0          MUXCY_L     LO       Out     0.036     3.074       -         
+un3_checksum_i_cry_5                                                    Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_6_0          MUXCY_L     CI       In      -         3.074       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_6_0          MUXCY_L     LO       Out     0.036     3.110       -         
+un3_checksum_i_cry_6                                                    Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_7_0          MUXCY_L     CI       In      -         3.110       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_7_0          MUXCY_L     LO       Out     0.036     3.147       -         
+un3_checksum_i_cry_7                                                    Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_8_0          MUXCY_L     CI       In      -         3.147       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_8_0          MUXCY_L     LO       Out     0.036     3.183       -         
+un3_checksum_i_cry_8                                                    Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_9_0          MUXCY_L     CI       In      -         3.183       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_9_0          MUXCY_L     LO       Out     0.036     3.220       -         
+un3_checksum_i_cry_9                                                    Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_10_0         MUXCY_L     CI       In      -         3.220       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_10_0         MUXCY_L     LO       Out     0.036     3.256       -         
+un3_checksum_i_cry_10                                                   Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_11_0         MUXCY_L     CI       In      -         3.256       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_11_0         MUXCY_L     LO       Out     0.036     3.293       -         
+un3_checksum_i_cry_11                                                   Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_12_0         MUXCY_L     CI       In      -         3.293       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_12_0         MUXCY_L     LO       Out     0.036     3.329       -         
+un3_checksum_i_cry_12                                                   Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_13_0         MUXCY_L     CI       In      -         3.329       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_13_0         MUXCY_L     LO       Out     0.036     3.366       -         
+un3_checksum_i_cry_13                                                   Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_14_0         MUXCY_L     CI       In      -         3.366       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_14_0         MUXCY_L     LO       Out     0.036     3.402       -         
+un3_checksum_i_cry_14                                                   Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_15_0         MUXCY       CI       In      -         3.402       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_15_0         MUXCY       O        Out     0.036     3.439       -         
+un3_checksum_i_cry_15                                                   Net         -        -       0.270     -           1         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_15_0_xor     XORCY_L     CI       In      -         3.709       -         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.un3_checksum_i_cry_15_0_xor     XORCY_L     LO       Out     0.692     4.400       -         
+un3_checksum_i_cry_15_0_xor_n                                           Net         -        -       0.270     -           1         
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.checksum_i[16]                  FDR         D        In      -         4.670       -         
+=====================================================================================================================================
+Total path delay (propagation time + setup) of 4.878 is 2.943(60.3%) logic and 1.935(39.7%) route.
+
+
+
+
+====================================
+Detailed Report for Clock: TX_EMAC_PERIPH|TX_CLK
+====================================
+
+
+
+Starting Points with Worst Slack
+********************************
+
+                                           Starting                                                         Arrival          
+Instance                                   Reference                 Type     Pin     Net                   Time        Slack
+                                           Clock                                                                             
+-----------------------------------------------------------------------------------------------------------------------------
+tx_emac_if.tx_ctrl_i.offset_counter[1]     TX_EMAC_PERIPH|TX_CLK     FDRE     Q       offset_counter[1]     0.370       1.471
+tx_emac_if.tx_ctrl_i.offset_counter[2]     TX_EMAC_PERIPH|TX_CLK     FDRE     Q       offset_counter[2]     0.370       1.471
+tx_emac_if.tx_ctrl_i.offset_counter[3]     TX_EMAC_PERIPH|TX_CLK     FDRE     Q       offset_counter[3]     0.370       1.471
+tx_emac_if.tx_ctrl_i.state[4]              TX_EMAC_PERIPH|TX_CLK     FDR      Q       state[4]              0.370       1.542
+tx_emac_if.tx_ctrl_i.state[2]              TX_EMAC_PERIPH|TX_CLK     FDR      Q       state[2]              0.370       1.556
+tx_emac_if.tx_ctrl_i.state[3]              TX_EMAC_PERIPH|TX_CLK     FDR      Q       state[3]              0.370       1.556
+tx_emac_if.tx_ctrl_i.offset_counter[4]     TX_EMAC_PERIPH|TX_CLK     FDRE     Q       offset_counter[4]     0.370       1.657
+tx_emac_if.tx_ctrl_i.offset_counter[5]     TX_EMAC_PERIPH|TX_CLK     FDRE     Q       offset_counter[5]     0.370       1.657
+tx_emac_if.tx_ctrl_i.offset_counter[6]     TX_EMAC_PERIPH|TX_CLK     FDRE     Q       offset_counter[6]     0.370       1.657
+tx_emac_if.tx_ctrl_i.offset_counter[7]     TX_EMAC_PERIPH|TX_CLK     FDRE     Q       offset_counter[7]     0.370       1.657
+=============================================================================================================================
+
+
+Ending Points with Worst Slack
+******************************
+
+                                           Starting                                              Required          
+Instance                                   Reference                 Type     Pin     Net        Time         Slack
+                                           Clock                                                                   
+-------------------------------------------------------------------------------------------------------------------
+tx_emac_if.tx_ctrl_i.offset_counter[0]     TX_EMAC_PERIPH|TX_CLK     FDRE     CE      N_77_i     3.931        1.471
+tx_emac_if.tx_ctrl_i.offset_counter[1]     TX_EMAC_PERIPH|TX_CLK     FDRE     CE      N_77_i     3.931        1.471
+tx_emac_if.tx_ctrl_i.offset_counter[2]     TX_EMAC_PERIPH|TX_CLK     FDRE     CE      N_77_i     3.931        1.471
+tx_emac_if.tx_ctrl_i.offset_counter[3]     TX_EMAC_PERIPH|TX_CLK     FDRE     CE      N_77_i     3.931        1.471
+tx_emac_if.tx_ctrl_i.offset_counter[4]     TX_EMAC_PERIPH|TX_CLK     FDRE     CE      N_77_i     3.931        1.471
+tx_emac_if.tx_ctrl_i.offset_counter[5]     TX_EMAC_PERIPH|TX_CLK     FDRE     CE      N_77_i     3.931        1.471
+tx_emac_if.tx_ctrl_i.offset_counter[6]     TX_EMAC_PERIPH|TX_CLK     FDRE     CE      N_77_i     3.931        1.471
+tx_emac_if.tx_ctrl_i.offset_counter[7]     TX_EMAC_PERIPH|TX_CLK     FDRE     CE      N_77_i     3.931        1.471
+tx_emac_if.tx_ctrl_i.offset_counter[8]     TX_EMAC_PERIPH|TX_CLK     FDRE     CE      N_77_i     3.931        1.471
+tx_emac_if.tx_ctrl_i.offset_counter[9]     TX_EMAC_PERIPH|TX_CLK     FDRE     CE      N_77_i     3.931        1.471
+===================================================================================================================
+
+
+
+Worst Path Information
+***********************
+
+
+Path information for path number 1: 
+    Requested Period:                        4.292
+    - Setup time:                            0.361
+    = Required time:                         3.931
+
+    - Propagation time:                      2.460
+    = Slack (non-critical) :                 1.471
+
+    Number of logic level(s):                3
+    Starting point:                          tx_emac_if.tx_ctrl_i.offset_counter[1] / Q
+    Ending point:                            tx_emac_if.tx_ctrl_i.offset_counter[0] / CE
+    The start point is clocked by            TX_EMAC_PERIPH|TX_CLK [rising] on pin C
+    The end   point is clocked by            TX_EMAC_PERIPH|TX_CLK [rising] on pin C
+
+Instance / Net                                               Pin      Pin               Arrival     No. of    
+Name                                              Type       Name     Dir     Delay     Time        Fan Out(s)
+--------------------------------------------------------------------------------------------------------------
+tx_emac_if.tx_ctrl_i.offset_counter[1]            FDRE       Q        Out     0.370     0.370       -         
+offset_counter[1]                                 Net        -        -       0.492     -           3         
+tx_emac_if.tx_ctrl_i.un6_dec_offset_counter_1     LUT3_L     I0       In      -         0.862       -         
+tx_emac_if.tx_ctrl_i.un6_dec_offset_counter_1     LUT3_L     LO       Out     0.264     1.126       -         
+un6_dec_offset_counter_1                          Net        -        -       0.095     -           1         
+tx_emac_if.tx_ctrl_i.un6_dec_offset_counter_2     LUT4_L     I3       In      -         1.220       -         
+tx_emac_if.tx_ctrl_i.un6_dec_offset_counter_2     LUT4_L     LO       Out     0.264     1.484       -         
+un6_dec_offset_counter_2                          Net        -        -       0.095     -           1         
+tx_emac_if.tx_ctrl_i.N_77_i                       LUT4       I3       In      -         1.579       -         
+tx_emac_if.tx_ctrl_i.N_77_i                       LUT4       O        Out     0.264     1.843       -         
+N_77_i                                            Net        -        -       0.617     -           10        
+tx_emac_if.tx_ctrl_i.offset_counter[0]            FDRE       CE       In      -         2.460       -         
+==============================================================================================================
+Total path delay (propagation time + setup) of 2.821 is 1.523(54.0%) logic and 1.298(46.0%) route.
+
+
+
+
+====================================
+Detailed Report for Clock: System
+====================================
+
+
+
+Starting Points with Worst Slack
+********************************
+
+                   Starting                                                         Arrival           
+Instance           Reference     Type             Pin          Net                  Time        Slack 
+                   Clock                                                                              
+------------------------------------------------------------------------------------------------------
+tx_fifo_i          System        tx_fifo          full         data_rdy_n           0.000       -0.296
+tx_csum_fifo_i     System        tx_csum_fifo     rd_ack       csum_rdack           0.000       2.046 
+tx_fifo_i          System        tx_fifo          dout[34]     tx_fifo_dout[34]     0.000       2.783 
+tx_csum_fifo_i     System        tx_csum_fifo     empty        csum_empty           0.000       3.390 
+tx_fifo_i          System        tx_fifo          rd_ack       data_rdack           0.000       3.390 
+======================================================================================================
+
+
+Ending Points with Worst Slack
+******************************
+
+                                                           Starting                                                         Required           
+Instance                                                   Reference     Type     Pin     Net                               Time         Slack 
+                                                           Clock                                                                               
+-----------------------------------------------------------------------------------------------------------------------------------------------
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.checksum_i[16]     System        FDR      D       un3_checksum_i_cry_15_xor_n       4.084        -0.296
+tx_dmac_if_i.tx_csum_gen.csum16_lower_i.checksum_i[16]     System        FDR      D       un3_checksum_i_cry_15_0_xor_n     4.084        0.033 
+tx_dmac_if_i.tx_csum_gen.CSUM[0]                           System        FDRS     S       udp_zero                          3.670        0.365 
+tx_dmac_if_i.tx_csum_gen.CSUM[1]                           System        FDRS     S       udp_zero                          3.670        0.365 
+tx_dmac_if_i.tx_csum_gen.CSUM[2]                           System        FDRS     S       udp_zero                          3.670        0.365 
+tx_dmac_if_i.tx_csum_gen.CSUM[3]                           System        FDRS     S       udp_zero                          3.670        0.365 
+tx_dmac_if_i.tx_csum_gen.CSUM[4]                           System        FDRS     S       udp_zero                          3.670        0.365 
+tx_dmac_if_i.tx_csum_gen.CSUM[5]                           System        FDRS     S       udp_zero                          3.670        0.365 
+tx_dmac_if_i.tx_csum_gen.CSUM[6]                           System        FDRS     S       udp_zero                          3.670        0.365 
+tx_dmac_if_i.tx_csum_gen.CSUM[7]                           System        FDRS     S       udp_zero                          3.670        0.365 
+===============================================================================================================================================
+
+
+
+Worst Path Information
+***********************
+
+
+Path information for path number 1: 
+    Requested Period:                        4.292
+    - Setup time:                            0.208
+    = Required time:                         4.084
+
+    - Propagation time:                      4.380
+    = Slack (non-critical) :                 -0.296
+
+    Number of logic level(s):                16
+    Starting point:                          tx_fifo_i / full
+    Ending point:                            tx_dmac_if_i.tx_csum_gen.csum16_upper_i.checksum_i[16] / D
+    The start point is clocked by            TX_EMAC_PERIPH|SYS_CLK [rising]
+    The end   point is clocked by            TX_EMAC_PERIPH|SYS_CLK [rising] on pin C
+
+Instance / Net                                                                    Pin      Pin               Arrival     No. of    
+Name                                                                  Type        Name     Dir     Delay     Time        Fan Out(s)
+-----------------------------------------------------------------------------------------------------------------------------------
+tx_fifo_i                                                             tx_fifo     full     Out     0.000     0.000       -         
+data_rdy_n                                                            Net         -        -       0.492     -           6         
+g0_i_a4_0                                                             LUT2_L      I0       In      -         0.492       -         
+g0_i_a4_0                                                             LUT2_L      LO       Out     0.264     0.756       -         
+g0_i_a4_0                                                             Net         -        -       0.095     -           1         
+g0_1_0                                                                LUT4        I0       In      -         0.850       -         
+g0_1_0                                                                LUT4        O        Out     0.264     1.114       -         
+data_wren                                                             Net         -        -       0.640     -           20        
+tx_dmac_if_i.tx_csum_gen.un1_DIN_i_m2[5]                              LUT4        I0       In      -         1.754       -         
+tx_dmac_if_i.tx_csum_gen.un1_DIN_i_m2[5]                              LUT4        O        Out     0.264     2.018       -         
+N_159                                                                 Net         -        -       0.095     -           1         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_axb_5          LUT4        I2       In      -         2.113       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_axb_5          LUT4        O        Out     0.264     2.377       -         
+un3_checksum_i_axb_5                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_5          MUXCY_L     S        In      -         2.377       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_5          MUXCY_L     LO       Out     0.407     2.784       -         
+un3_checksum_i_cry_5                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_6          MUXCY_L     CI       In      -         2.784       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_6          MUXCY_L     LO       Out     0.036     2.820       -         
+un3_checksum_i_cry_6                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_7          MUXCY_L     CI       In      -         2.820       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_7          MUXCY_L     LO       Out     0.036     2.857       -         
+un3_checksum_i_cry_7                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_8          MUXCY_L     CI       In      -         2.857       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_8          MUXCY_L     LO       Out     0.036     2.893       -         
+un3_checksum_i_cry_8                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_9          MUXCY_L     CI       In      -         2.893       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_9          MUXCY_L     LO       Out     0.036     2.930       -         
+un3_checksum_i_cry_9                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_10         MUXCY_L     CI       In      -         2.930       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_10         MUXCY_L     LO       Out     0.036     2.966       -         
+un3_checksum_i_cry_10                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_11         MUXCY_L     CI       In      -         2.966       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_11         MUXCY_L     LO       Out     0.036     3.003       -         
+un3_checksum_i_cry_11                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_12         MUXCY_L     CI       In      -         3.003       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_12         MUXCY_L     LO       Out     0.036     3.039       -         
+un3_checksum_i_cry_12                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_13         MUXCY_L     CI       In      -         3.039       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_13         MUXCY_L     LO       Out     0.036     3.076       -         
+un3_checksum_i_cry_13                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_14         MUXCY_L     CI       In      -         3.076       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_14         MUXCY_L     LO       Out     0.036     3.112       -         
+un3_checksum_i_cry_14                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15         MUXCY       CI       In      -         3.112       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15         MUXCY       O        Out     0.036     3.149       -         
+un3_checksum_i_cry_15                                                 Net         -        -       0.270     -           1         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15_xor     XORCY_L     CI       In      -         3.419       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15_xor     XORCY_L     LO       Out     0.692     4.110       -         
+un3_checksum_i_cry_15_xor_n                                           Net         -        -       0.270     -           1         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.checksum_i[16]                FDR         D        In      -         4.380       -         
+===================================================================================================================================
+Total path delay (propagation time + setup) of 4.588 is 2.728(59.4%) logic and 1.861(40.6%) route.
+
+
+Path information for path number 2: 
+    Requested Period:                        4.292
+    - Setup time:                            0.208
+    = Required time:                         4.084
+
+    - Propagation time:                      4.344
+    = Slack (non-critical) :                 -0.260
+
+    Number of logic level(s):                15
+    Starting point:                          tx_fifo_i / full
+    Ending point:                            tx_dmac_if_i.tx_csum_gen.csum16_upper_i.checksum_i[16] / D
+    The start point is clocked by            TX_EMAC_PERIPH|SYS_CLK [rising]
+    The end   point is clocked by            TX_EMAC_PERIPH|SYS_CLK [rising] on pin C
+
+Instance / Net                                                                    Pin      Pin               Arrival     No. of    
+Name                                                                  Type        Name     Dir     Delay     Time        Fan Out(s)
+-----------------------------------------------------------------------------------------------------------------------------------
+tx_fifo_i                                                             tx_fifo     full     Out     0.000     0.000       -         
+data_rdy_n                                                            Net         -        -       0.492     -           6         
+g0_i_a4_0                                                             LUT2_L      I0       In      -         0.492       -         
+g0_i_a4_0                                                             LUT2_L      LO       Out     0.264     0.756       -         
+g0_i_a4_0                                                             Net         -        -       0.095     -           1         
+g0_1_0                                                                LUT4        I0       In      -         0.850       -         
+g0_1_0                                                                LUT4        O        Out     0.264     1.114       -         
+data_wren                                                             Net         -        -       0.640     -           20        
+tx_dmac_if_i.tx_csum_gen.un1_DIN_i_m2[6]                              LUT4        I0       In      -         1.754       -         
+tx_dmac_if_i.tx_csum_gen.un1_DIN_i_m2[6]                              LUT4        O        Out     0.264     2.018       -         
+N_160                                                                 Net         -        -       0.095     -           1         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_axb_6          LUT4        I2       In      -         2.113       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_axb_6          LUT4        O        Out     0.264     2.377       -         
+un3_checksum_i_axb_6                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_6          MUXCY_L     S        In      -         2.377       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_6          MUXCY_L     LO       Out     0.407     2.784       -         
+un3_checksum_i_cry_6                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_7          MUXCY_L     CI       In      -         2.784       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_7          MUXCY_L     LO       Out     0.036     2.820       -         
+un3_checksum_i_cry_7                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_8          MUXCY_L     CI       In      -         2.820       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_8          MUXCY_L     LO       Out     0.036     2.857       -         
+un3_checksum_i_cry_8                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_9          MUXCY_L     CI       In      -         2.857       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_9          MUXCY_L     LO       Out     0.036     2.893       -         
+un3_checksum_i_cry_9                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_10         MUXCY_L     CI       In      -         2.893       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_10         MUXCY_L     LO       Out     0.036     2.930       -         
+un3_checksum_i_cry_10                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_11         MUXCY_L     CI       In      -         2.930       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_11         MUXCY_L     LO       Out     0.036     2.966       -         
+un3_checksum_i_cry_11                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_12         MUXCY_L     CI       In      -         2.966       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_12         MUXCY_L     LO       Out     0.036     3.003       -         
+un3_checksum_i_cry_12                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_13         MUXCY_L     CI       In      -         3.003       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_13         MUXCY_L     LO       Out     0.036     3.039       -         
+un3_checksum_i_cry_13                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_14         MUXCY_L     CI       In      -         3.039       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_14         MUXCY_L     LO       Out     0.036     3.076       -         
+un3_checksum_i_cry_14                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15         MUXCY       CI       In      -         3.076       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15         MUXCY       O        Out     0.036     3.112       -         
+un3_checksum_i_cry_15                                                 Net         -        -       0.270     -           1         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15_xor     XORCY_L     CI       In      -         3.382       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15_xor     XORCY_L     LO       Out     0.692     4.074       -         
+un3_checksum_i_cry_15_xor_n                                           Net         -        -       0.270     -           1         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.checksum_i[16]                FDR         D        In      -         4.344       -         
+===================================================================================================================================
+Total path delay (propagation time + setup) of 4.552 is 2.691(59.1%) logic and 1.861(40.9%) route.
+
+
+Path information for path number 3: 
+    Requested Period:                        4.292
+    - Setup time:                            0.208
+    = Required time:                         4.084
+
+    - Propagation time:                      4.307
+    = Slack (non-critical) :                 -0.223
+
+    Number of logic level(s):                14
+    Starting point:                          tx_fifo_i / full
+    Ending point:                            tx_dmac_if_i.tx_csum_gen.csum16_upper_i.checksum_i[16] / D
+    The start point is clocked by            TX_EMAC_PERIPH|SYS_CLK [rising]
+    The end   point is clocked by            TX_EMAC_PERIPH|SYS_CLK [rising] on pin C
+
+Instance / Net                                                                    Pin      Pin               Arrival     No. of    
+Name                                                                  Type        Name     Dir     Delay     Time        Fan Out(s)
+-----------------------------------------------------------------------------------------------------------------------------------
+tx_fifo_i                                                             tx_fifo     full     Out     0.000     0.000       -         
+data_rdy_n                                                            Net         -        -       0.492     -           6         
+g0_i_a4_0                                                             LUT2_L      I0       In      -         0.492       -         
+g0_i_a4_0                                                             LUT2_L      LO       Out     0.264     0.756       -         
+g0_i_a4_0                                                             Net         -        -       0.095     -           1         
+g0_1_0                                                                LUT4        I0       In      -         0.850       -         
+g0_1_0                                                                LUT4        O        Out     0.264     1.114       -         
+data_wren                                                             Net         -        -       0.640     -           20        
+tx_dmac_if_i.tx_csum_gen.un1_DIN_i_m2[7]                              LUT4        I0       In      -         1.754       -         
+tx_dmac_if_i.tx_csum_gen.un1_DIN_i_m2[7]                              LUT4        O        Out     0.264     2.018       -         
+N_161                                                                 Net         -        -       0.095     -           1         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_axb_7          LUT4        I2       In      -         2.113       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_axb_7          LUT4        O        Out     0.264     2.377       -         
+un3_checksum_i_axb_7                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_7          MUXCY_L     S        In      -         2.377       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_7          MUXCY_L     LO       Out     0.407     2.784       -         
+un3_checksum_i_cry_7                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_8          MUXCY_L     CI       In      -         2.784       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_8          MUXCY_L     LO       Out     0.036     2.820       -         
+un3_checksum_i_cry_8                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_9          MUXCY_L     CI       In      -         2.820       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_9          MUXCY_L     LO       Out     0.036     2.857       -         
+un3_checksum_i_cry_9                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_10         MUXCY_L     CI       In      -         2.857       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_10         MUXCY_L     LO       Out     0.036     2.893       -         
+un3_checksum_i_cry_10                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_11         MUXCY_L     CI       In      -         2.893       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_11         MUXCY_L     LO       Out     0.036     2.930       -         
+un3_checksum_i_cry_11                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_12         MUXCY_L     CI       In      -         2.930       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_12         MUXCY_L     LO       Out     0.036     2.966       -         
+un3_checksum_i_cry_12                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_13         MUXCY_L     CI       In      -         2.966       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_13         MUXCY_L     LO       Out     0.036     3.003       -         
+un3_checksum_i_cry_13                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_14         MUXCY_L     CI       In      -         3.003       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_14         MUXCY_L     LO       Out     0.036     3.039       -         
+un3_checksum_i_cry_14                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15         MUXCY       CI       In      -         3.039       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15         MUXCY       O        Out     0.036     3.076       -         
+un3_checksum_i_cry_15                                                 Net         -        -       0.270     -           1         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15_xor     XORCY_L     CI       In      -         3.346       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15_xor     XORCY_L     LO       Out     0.692     4.037       -         
+un3_checksum_i_cry_15_xor_n                                           Net         -        -       0.270     -           1         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.checksum_i[16]                FDR         D        In      -         4.307       -         
+===================================================================================================================================
+Total path delay (propagation time + setup) of 4.515 is 2.655(58.8%) logic and 1.861(41.2%) route.
+
+
+Path information for path number 4: 
+    Requested Period:                        4.292
+    - Setup time:                            0.208
+    = Required time:                         4.084
+
+    - Propagation time:                      4.204
+    = Slack (non-critical) :                 -0.120
+
+    Number of logic level(s):                20
+    Starting point:                          tx_fifo_i / full
+    Ending point:                            tx_dmac_if_i.tx_csum_gen.csum16_upper_i.checksum_i[16] / D
+    The start point is clocked by            TX_EMAC_PERIPH|SYS_CLK [rising]
+    The end   point is clocked by            TX_EMAC_PERIPH|SYS_CLK [rising] on pin C
+
+Instance / Net                                                                    Pin      Pin               Arrival     No. of    
+Name                                                                  Type        Name     Dir     Delay     Time        Fan Out(s)
+-----------------------------------------------------------------------------------------------------------------------------------
+tx_fifo_i                                                             tx_fifo     full     Out     0.000     0.000       -         
+data_rdy_n                                                            Net         -        -       0.492     -           6         
+g0_0_a2_1_0                                                           LUT3_L      I0       In      -         0.492       -         
+g0_0_a2_1_0                                                           LUT3_L      LO       Out     0.264     0.756       -         
+g0_0_a2_1_0                                                           Net         -        -       0.095     -           1         
+g0_0_a2                                                               LUT4        I0       In      -         0.850       -         
+g0_0_a2                                                               LUT4        O        Out     0.264     1.114       -         
+tx_dmac_if_i.start_calc                                               Net         -        -       0.640     -           20        
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_axb_0          LUT4        I0       In      -         1.754       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_axb_0          LUT4        O        Out     0.264     2.018       -         
+un3_checksum_i_axb_0                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_0          MUXCY_L     S        In      -         2.018       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_0          MUXCY_L     LO       Out     0.407     2.425       -         
+un3_checksum_i_cry_0                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_1          MUXCY_L     CI       In      -         2.425       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_1          MUXCY_L     LO       Out     0.036     2.462       -         
+un3_checksum_i_cry_1                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_2          MUXCY_L     CI       In      -         2.462       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_2          MUXCY_L     LO       Out     0.036     2.498       -         
+un3_checksum_i_cry_2                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_3          MUXCY_L     CI       In      -         2.498       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_3          MUXCY_L     LO       Out     0.036     2.535       -         
+un3_checksum_i_cry_3                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_4          MUXCY_L     CI       In      -         2.535       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_4          MUXCY_L     LO       Out     0.036     2.571       -         
+un3_checksum_i_cry_4                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_5          MUXCY_L     CI       In      -         2.571       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_5          MUXCY_L     LO       Out     0.036     2.608       -         
+un3_checksum_i_cry_5                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_6          MUXCY_L     CI       In      -         2.608       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_6          MUXCY_L     LO       Out     0.036     2.644       -         
+un3_checksum_i_cry_6                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_7          MUXCY_L     CI       In      -         2.644       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_7          MUXCY_L     LO       Out     0.036     2.681       -         
+un3_checksum_i_cry_7                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_8          MUXCY_L     CI       In      -         2.681       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_8          MUXCY_L     LO       Out     0.036     2.717       -         
+un3_checksum_i_cry_8                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_9          MUXCY_L     CI       In      -         2.717       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_9          MUXCY_L     LO       Out     0.036     2.754       -         
+un3_checksum_i_cry_9                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_10         MUXCY_L     CI       In      -         2.754       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_10         MUXCY_L     LO       Out     0.036     2.790       -         
+un3_checksum_i_cry_10                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_11         MUXCY_L     CI       In      -         2.790       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_11         MUXCY_L     LO       Out     0.036     2.827       -         
+un3_checksum_i_cry_11                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_12         MUXCY_L     CI       In      -         2.827       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_12         MUXCY_L     LO       Out     0.036     2.863       -         
+un3_checksum_i_cry_12                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_13         MUXCY_L     CI       In      -         2.863       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_13         MUXCY_L     LO       Out     0.036     2.900       -         
+un3_checksum_i_cry_13                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_14         MUXCY_L     CI       In      -         2.900       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_14         MUXCY_L     LO       Out     0.036     2.936       -         
+un3_checksum_i_cry_14                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15         MUXCY       CI       In      -         2.936       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15         MUXCY       O        Out     0.036     2.973       -         
+un3_checksum_i_cry_15                                                 Net         -        -       0.270     -           1         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15_xor     XORCY_L     CI       In      -         3.243       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15_xor     XORCY_L     LO       Out     0.692     3.934       -         
+un3_checksum_i_cry_15_xor_n                                           Net         -        -       0.270     -           1         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.checksum_i[16]                FDR         D        In      -         4.204       -         
+===================================================================================================================================
+Total path delay (propagation time + setup) of 4.412 is 2.646(60.0%) logic and 1.766(40.0%) route.
+
+
+Path information for path number 5: 
+    Requested Period:                        4.292
+    - Setup time:                            0.208
+    = Required time:                         4.084
+
+    - Propagation time:                      4.168
+    = Slack (non-critical) :                 -0.084
+
+    Number of logic level(s):                19
+    Starting point:                          tx_fifo_i / full
+    Ending point:                            tx_dmac_if_i.tx_csum_gen.csum16_upper_i.checksum_i[16] / D
+    The start point is clocked by            TX_EMAC_PERIPH|SYS_CLK [rising]
+    The end   point is clocked by            TX_EMAC_PERIPH|SYS_CLK [rising] on pin C
+
+Instance / Net                                                                    Pin      Pin               Arrival     No. of    
+Name                                                                  Type        Name     Dir     Delay     Time        Fan Out(s)
+-----------------------------------------------------------------------------------------------------------------------------------
+tx_fifo_i                                                             tx_fifo     full     Out     0.000     0.000       -         
+data_rdy_n                                                            Net         -        -       0.492     -           6         
+g0_0_a2_1_0                                                           LUT3_L      I0       In      -         0.492       -         
+g0_0_a2_1_0                                                           LUT3_L      LO       Out     0.264     0.756       -         
+g0_0_a2_1_0                                                           Net         -        -       0.095     -           1         
+g0_0_a2                                                               LUT4        I0       In      -         0.850       -         
+g0_0_a2                                                               LUT4        O        Out     0.264     1.114       -         
+tx_dmac_if_i.start_calc                                               Net         -        -       0.640     -           20        
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_axb_1          LUT4        I0       In      -         1.754       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_axb_1          LUT4        O        Out     0.264     2.018       -         
+un3_checksum_i_axb_1                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_1          MUXCY_L     S        In      -         2.018       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_1          MUXCY_L     LO       Out     0.407     2.425       -         
+un3_checksum_i_cry_1                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_2          MUXCY_L     CI       In      -         2.425       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_2          MUXCY_L     LO       Out     0.036     2.462       -         
+un3_checksum_i_cry_2                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_3          MUXCY_L     CI       In      -         2.462       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_3          MUXCY_L     LO       Out     0.036     2.498       -         
+un3_checksum_i_cry_3                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_4          MUXCY_L     CI       In      -         2.498       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_4          MUXCY_L     LO       Out     0.036     2.535       -         
+un3_checksum_i_cry_4                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_5          MUXCY_L     CI       In      -         2.535       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_5          MUXCY_L     LO       Out     0.036     2.571       -         
+un3_checksum_i_cry_5                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_6          MUXCY_L     CI       In      -         2.571       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_6          MUXCY_L     LO       Out     0.036     2.608       -         
+un3_checksum_i_cry_6                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_7          MUXCY_L     CI       In      -         2.608       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_7          MUXCY_L     LO       Out     0.036     2.644       -         
+un3_checksum_i_cry_7                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_8          MUXCY_L     CI       In      -         2.644       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_8          MUXCY_L     LO       Out     0.036     2.681       -         
+un3_checksum_i_cry_8                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_9          MUXCY_L     CI       In      -         2.681       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_9          MUXCY_L     LO       Out     0.036     2.717       -         
+un3_checksum_i_cry_9                                                  Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_10         MUXCY_L     CI       In      -         2.717       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_10         MUXCY_L     LO       Out     0.036     2.754       -         
+un3_checksum_i_cry_10                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_11         MUXCY_L     CI       In      -         2.754       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_11         MUXCY_L     LO       Out     0.036     2.790       -         
+un3_checksum_i_cry_11                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_12         MUXCY_L     CI       In      -         2.790       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_12         MUXCY_L     LO       Out     0.036     2.827       -         
+un3_checksum_i_cry_12                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_13         MUXCY_L     CI       In      -         2.827       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_13         MUXCY_L     LO       Out     0.036     2.863       -         
+un3_checksum_i_cry_13                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_14         MUXCY_L     CI       In      -         2.863       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_14         MUXCY_L     LO       Out     0.036     2.900       -         
+un3_checksum_i_cry_14                                                 Net         -        -       0.000     -           2         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15         MUXCY       CI       In      -         2.900       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15         MUXCY       O        Out     0.036     2.936       -         
+un3_checksum_i_cry_15                                                 Net         -        -       0.270     -           1         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15_xor     XORCY_L     CI       In      -         3.206       -         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.un3_checksum_i_cry_15_xor     XORCY_L     LO       Out     0.692     3.898       -         
+un3_checksum_i_cry_15_xor_n                                           Net         -        -       0.270     -           1         
+tx_dmac_if_i.tx_csum_gen.csum16_upper_i.checksum_i[16]                FDR         D        In      -         4.168       -         
+===================================================================================================================================
+Total path delay (propagation time + setup) of 4.376 is 2.609(59.6%) logic and 1.766(40.4%) route.
+
+
+
+##### END OF TIMING REPORT #####]
+
+
+---------------------------------------
+Resource Usage Report for TX_EMAC_PERIPH 
+
+Mapping to part: xc2vp2fg256-7
+Cell usage:
+FD              9 uses
+FDE             46 uses
+FDR             57 uses
+FDRE            47 uses
+FDRS            19 uses
+FDRSE           10 uses
+FDS             3 uses
+FDSE            5 uses
+GND             6 uses
+MULT_AND        16 uses
+MUXCY           2 uses
+MUXCY_L         46 uses
+MUXF5           8 uses
+VCC             3 uses
+XORCY           49 uses
+XORCY_L         2 uses
+tx_csum_fifo    1 use
+tx_fifo         1 use
+
+I/O primitives: 80
+IBUF           44 uses
+OBUF           36 uses
+
+BUFGP          2 uses
+
+I/O Register bits:                  0
+Register bits not including I/Os:   196 (6%)
+
+Global Clock Buffers: 2 of 16 (12%)
+
+
+Mapping Summary:
+Total  LUTs: 208 (7%)
+
+Mapper successful!
+Process took 0h:0m:10s realtime, 0h:0m:8s cputime
+###########################################################]

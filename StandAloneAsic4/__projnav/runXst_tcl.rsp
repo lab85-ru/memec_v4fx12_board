@@ -1,0 +1,1 @@
+set allSynthModules {clockdoubler.MOD tx_port.MOD rx_port_1824.MOD fast_1824.MOD rabbit_slave_port.MOD sharc_state.MOD asic_port.MOD asic4.MOD}

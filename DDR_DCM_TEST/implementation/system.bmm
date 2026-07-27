@@ -1,0 +1,14 @@
+// File: D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\implementation\system.bmm
+
+ADDRESS_BLOCK plb_bram_if_cntlr_1_bram RAMB16 [0xffffc000:0xffffffff]
+	BUS_BLOCK
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_0 [63:56] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_1 [55:48] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_2 [47:40] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_3 [39:32] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_4 [31:24] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_5 [23:16] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_6 [15:8] ;
+	plb_bram_if_cntlr_1_bram/plb_bram_if_cntlr_1_bram/ramb16_7 [7:0] ;
+	END_BUS_BLOCK;
+END_ADDRESS_BLOCK;

@@ -1,0 +1,11 @@
+run
+-opt_level 2
+-opt_mode speed
+-ifmt MIXED
+-ifn system_xst.prj
+-top system
+-p xc4vfx12ff668-10
+-ofn ../implementation/system.ngc
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /

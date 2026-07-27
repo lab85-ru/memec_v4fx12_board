@@ -1,0 +1,734 @@
+# XAW : View HDL Source (VHDL)
+clockdoubler.vhd
+xaw2vhdl.log
+# XST (Creating Lso File) : 
+asic4.lso
+# xst flow : RunXST
+asic4_summary.html
+# xst flow : RunXST
+asic4.syr
+asic4.prj
+asic4.sprj
+asic4.ana
+asic4.stx
+asic4.cmd_log
+asic4.ngc
+asic4.ngr
+# Implmentation : Translate
+__projnav/ednTOngd_tcl.rsp
+"d:\devel\memec_fx12lc\v4fx12_lc_adsc\projnav/_ngo"
+asic4.ngd
+asic4_ngdbuild.nav
+asic4.bld
+asic4.ucf.untf
+asic4.cmd_log
+# Implementation : Map
+asic4_summary.html
+# Implementation : Map
+asic4_map.ncd
+asic4.ngm
+asic4.pcf
+asic4.nc1
+asic4.mrp
+asic4_map.mrp
+asic4.mdf
+asic4.cmd_log
+MAP_NO_GUIDE_FILE_CPF "asic4"
+asic4_map.ngm
+# Implmentation : Post-Place & Route Timing
+__projnav/ncdTOtwr_tcl.rsp
+asic4.twr
+asic4.twx
+asic4.tsi
+asic4.cmd_log
+# Implementation : Place & Route
+asic4_summary.html
+# Implmentation : Place & Route
+__projnav/nc1TOncd_tcl.rsp
+asic4.ncd
+asic4.par
+asic4.pad
+asic4_pad.txt
+asic4_pad.csv
+asic4.pad_txt
+asic4.dly
+reportgen.log
+asic4.xpi
+asic4.grf
+asic4.itr
+asic4_last_par.ncd
+asic4.placed_ncd_tracker
+asic4.routed_ncd_tracker
+asic4.cmd_log
+PAR_NO_GUIDE_FILE_CPF "asic4"
+# Generate Programming File
+__projnav/asic4_ncdTOut_tcl.rsp
+__projnav/bitgen.rsp
+bitgen.ut
+asic4.ut
+# Generate Programming File
+asic4.bgn
+asic4.rbt
+asic4.ll
+asic4.msk
+asic4.drc
+asic4.nky
+asic4.bit
+asic4.bin
+asic4.isc
+asic4.cmd_log
+# Configure Device (iMPACT)
+asic4.prm
+asic4.isc
+asic4.svf
+xilinx.sys
+asic4.mcs
+asic4.exo
+asic4.hex
+asic4.tek
+asic4.dst
+asic4.dst_compressed
+asic4.mpm
+_impact.cmd
+_impact.log
+# xst flow : RunXST
+asic4_summary.html
+# Generate PROM, ACE, or JTAG File
+asic4.ace
+xilinx.sys
+asic4.mpm
+asic4.mcs
+asic4.prm
+asic4.dst
+asic4.exo
+asic4.tek
+asic4.hex
+asic4.svf
+asic4.stapl
+impact.cmd
+_impact.log
+_impact.cmd
+# Configure Device (iMPACT)
+asic4.prm
+asic4.isc
+asic4.svf
+xilinx.sys
+asic4.mcs
+asic4.exo
+asic4.hex
+asic4.tek
+asic4.dst
+asic4.dst_compressed
+asic4.mpm
+_impact.cmd
+_impact.log
+# Generate PROM, ACE, or JTAG File
+asic4.ace
+xilinx.sys
+asic4.mpm
+asic4.mcs
+asic4.prm
+asic4.dst
+asic4.exo
+asic4.tek
+asic4.hex
+asic4.svf
+asic4.stapl
+impact.cmd
+_impact.log
+_impact.cmd
+# Generate PROM, ACE, or JTAG File
+asic4.ace
+xilinx.sys
+asic4.mpm
+asic4.mcs
+asic4.prm
+asic4.dst
+asic4.exo
+asic4.tek
+asic4.hex
+asic4.svf
+asic4.stapl
+impact.cmd
+_impact.log
+_impact.cmd
+# Configure Device (iMPACT)
+asic4.prm
+asic4.isc
+asic4.svf
+xilinx.sys
+asic4.mcs
+asic4.exo
+asic4.hex
+asic4.tek
+asic4.dst
+asic4.dst_compressed
+asic4.mpm
+_impact.cmd
+_impact.log
+# Configure Device (iMPACT)
+asic4.prm
+asic4.isc
+asic4.svf
+xilinx.sys
+asic4.mcs
+asic4.exo
+asic4.hex
+asic4.tek
+asic4.dst
+asic4.dst_compressed
+asic4.mpm
+_impact.cmd
+_impact.log
+# xst flow : RunXST
+asic4_summary.html
+# Generate Programming File
+__projnav/asic4_ncdTOut_tcl.rsp
+__projnav/bitgen.rsp
+bitgen.ut
+asic4.ut
+# Generate Programming File
+asic4.bgn
+asic4.rbt
+asic4.ll
+asic4.msk
+asic4.drc
+asic4.nky
+asic4.bit
+asic4.bin
+asic4.isc
+asic4.cmd_log
+# Configure Device (iMPACT)
+asic4.prm
+asic4.isc
+asic4.svf
+xilinx.sys
+asic4.mcs
+asic4.exo
+asic4.hex
+asic4.tek
+asic4.dst
+asic4.dst_compressed
+asic4.mpm
+_impact.cmd
+_impact.log
+# Configure Device (iMPACT)
+asic4.prm
+asic4.isc
+asic4.svf
+xilinx.sys
+asic4.mcs
+asic4.exo
+asic4.hex
+asic4.tek
+asic4.dst
+asic4.dst_compressed
+asic4.mpm
+_impact.cmd
+_impact.log
+# xst flow : RunXST
+asic4_summary.html
+# Configure Device (iMPACT)
+asic4.prm
+asic4.isc
+asic4.svf
+xilinx.sys
+asic4.mcs
+asic4.exo
+asic4.hex
+asic4.tek
+asic4.dst
+asic4.dst_compressed
+asic4.mpm
+_impact.cmd
+_impact.log
+# XST (Creating Lso File) : 
+asic4.lso
+# xst flow : RunXST
+asic4_summary.html
+# xst flow : RunXST
+asic4.syr
+asic4.prj
+asic4.sprj
+asic4.ana
+asic4.stx
+asic4.cmd_log
+asic4.ngc
+asic4.ngr
+# Implmentation : Translate
+__projnav/ednTOngd_tcl.rsp
+"d:\devel\memec_fx12lc\standaloneasic4/_ngo"
+asic4.ngd
+asic4_ngdbuild.nav
+asic4.bld
+asic4.ucf.untf
+asic4.cmd_log
+# Implementation : Map
+asic4_summary.html
+# Implementation : Map
+asic4_map.ncd
+asic4.ngm
+asic4.pcf
+asic4.nc1
+asic4.mrp
+asic4_map.mrp
+asic4.mdf
+asic4.cmd_log
+MAP_NO_GUIDE_FILE_CPF "asic4"
+asic4_map.ngm
+# Implmentation : Post-Place & Route Timing
+__projnav/ncdTOtwr_tcl.rsp
+asic4.twr
+asic4.twx
+asic4.tsi
+asic4.cmd_log
+# Implementation : Place & Route
+asic4_summary.html
+# Implmentation : Place & Route
+__projnav/nc1TOncd_tcl.rsp
+asic4.ncd
+asic4.par
+asic4.pad
+asic4_pad.txt
+asic4_pad.csv
+asic4.pad_txt
+asic4.dly
+reportgen.log
+asic4.xpi
+asic4.grf
+asic4.itr
+asic4_last_par.ncd
+asic4.placed_ncd_tracker
+asic4.routed_ncd_tracker
+asic4.cmd_log
+PAR_NO_GUIDE_FILE_CPF "asic4"
+# Generate Programming File
+__projnav/asic4_ncdTOut_tcl.rsp
+__projnav/bitgen.rsp
+bitgen.ut
+asic4.ut
+# Generate Programming File
+asic4.bgn
+asic4.rbt
+asic4.ll
+asic4.msk
+asic4.drc
+asic4.nky
+asic4.bit
+asic4.bin
+asic4.isc
+asic4.cmd_log
+# Generate Programming File
+__projnav/asic4_ncdTOut_tcl.rsp
+__projnav/bitgen.rsp
+bitgen.ut
+asic4.ut
+# Generate Programming File
+asic4.bgn
+asic4.rbt
+asic4.ll
+asic4.msk
+asic4.drc
+asic4.nky
+asic4.bit
+asic4.bin
+asic4.isc
+asic4.cmd_log
+# Configure Device (iMPACT)
+asic4.prm
+asic4.isc
+asic4.svf
+xilinx.sys
+asic4.mcs
+asic4.exo
+asic4.hex
+asic4.tek
+asic4.dst
+asic4.dst_compressed
+asic4.mpm
+_impact.cmd
+_impact.log
+# xst flow : RunXST
+asic4_summary.html
+# Configure Device (iMPACT)
+asic4.prm
+asic4.isc
+asic4.svf
+xilinx.sys
+asic4.mcs
+asic4.exo
+asic4.hex
+asic4.tek
+asic4.dst
+asic4.dst_compressed
+asic4.mpm
+_impact.cmd
+_impact.log
+# xst flow : RunXST
+asic4_summary.html
+# Configure Device (iMPACT)
+asic4.prm
+asic4.isc
+asic4.svf
+xilinx.sys
+asic4.mcs
+asic4.exo
+asic4.hex
+asic4.tek
+asic4.dst
+asic4.dst_compressed
+asic4.mpm
+_impact.cmd
+_impact.log
+# Generate Programming File
+__projnav/asic4_ncdTOut_tcl.rsp
+__projnav/bitgen.rsp
+bitgen.ut
+asic4.ut
+# Generate Programming File
+asic4.bgn
+asic4.rbt
+asic4.ll
+asic4.msk
+asic4.drc
+asic4.nky
+asic4.bit
+asic4.bin
+asic4.isc
+asic4.cmd_log
+# Configure Device (iMPACT)
+asic4.prm
+asic4.isc
+asic4.svf
+xilinx.sys
+asic4.mcs
+asic4.exo
+asic4.hex
+asic4.tek
+asic4.dst
+asic4.dst_compressed
+asic4.mpm
+_impact.cmd
+_impact.log
+# xst flow : RunXST
+asic4_summary.html
+# XST (Creating Lso File) : 
+asic4.lso
+# xst flow : RunXST
+asic4_summary.html
+# xst flow : RunXST
+asic4.syr
+asic4.prj
+asic4.sprj
+asic4.ana
+asic4.stx
+asic4.cmd_log
+asic4.ngc
+asic4.ngr
+# Implmentation : Translate
+__projnav/ednTOngd_tcl.rsp
+"d:\devel\memec_fx12lc\standaloneasic4/_ngo"
+asic4.ngd
+asic4_ngdbuild.nav
+asic4.bld
+asic4.ucf.untf
+asic4.cmd_log
+# Implementation : Map
+asic4_summary.html
+# Implementation : Map
+asic4_map.ncd
+asic4.ngm
+asic4.pcf
+asic4.nc1
+asic4.mrp
+asic4_map.mrp
+asic4.mdf
+asic4.cmd_log
+MAP_NO_GUIDE_FILE_CPF "asic4"
+asic4_map.ngm
+# Implmentation : Post-Place & Route Timing
+__projnav/ncdTOtwr_tcl.rsp
+asic4.twr
+asic4.twx
+asic4.tsi
+asic4.cmd_log
+# Implementation : Place & Route
+asic4_summary.html
+# Implmentation : Place & Route
+__projnav/nc1TOncd_tcl.rsp
+asic4.ncd
+asic4.par
+asic4.pad
+asic4_pad.txt
+asic4_pad.csv
+asic4.pad_txt
+asic4.dly
+reportgen.log
+asic4.xpi
+asic4.grf
+asic4.itr
+asic4_last_par.ncd
+asic4.placed_ncd_tracker
+asic4.routed_ncd_tracker
+asic4.cmd_log
+PAR_NO_GUIDE_FILE_CPF "asic4"
+# Generate Programming File
+__projnav/asic4_ncdTOut_tcl.rsp
+__projnav/bitgen.rsp
+bitgen.ut
+asic4.ut
+# Generate Programming File
+asic4.bgn
+asic4.rbt
+asic4.ll
+asic4.msk
+asic4.drc
+asic4.nky
+asic4.bit
+asic4.bin
+asic4.isc
+asic4.cmd_log
+# Configure Device (iMPACT)
+asic4.prm
+asic4.isc
+asic4.svf
+xilinx.sys
+asic4.mcs
+asic4.exo
+asic4.hex
+asic4.tek
+asic4.dst
+asic4.dst_compressed
+asic4.mpm
+_impact.cmd
+_impact.log
+# Generate Programming File
+__projnav/asic4_ncdTOut_tcl.rsp
+__projnav/bitgen.rsp
+bitgen.ut
+asic4.ut
+# Generate Programming File
+asic4.bgn
+asic4.rbt
+asic4.ll
+asic4.msk
+asic4.drc
+asic4.nky
+asic4.bit
+asic4.bin
+asic4.isc
+asic4.cmd_log
+# Generate PROM, ACE, or JTAG File
+asic4.ace
+xilinx.sys
+asic4.mpm
+asic4.mcs
+asic4.prm
+asic4.dst
+asic4.exo
+asic4.tek
+asic4.hex
+asic4.svf
+asic4.stapl
+impact.cmd
+_impact.log
+_impact.cmd
+# Generate PROM, ACE, or JTAG File
+asic4.ace
+xilinx.sys
+asic4.mpm
+asic4.mcs
+asic4.prm
+asic4.dst
+asic4.exo
+asic4.tek
+asic4.hex
+asic4.svf
+asic4.stapl
+impact.cmd
+_impact.log
+_impact.cmd
+# Configure Device (iMPACT)
+asic4.prm
+asic4.isc
+asic4.svf
+xilinx.sys
+asic4.mcs
+asic4.exo
+asic4.hex
+asic4.tek
+asic4.dst
+asic4.dst_compressed
+asic4.mpm
+_impact.cmd
+_impact.log
+# Configure Device (iMPACT)
+asic4.prm
+asic4.isc
+asic4.svf
+xilinx.sys
+asic4.mcs
+asic4.exo
+asic4.hex
+asic4.tek
+asic4.dst
+asic4.dst_compressed
+asic4.mpm
+_impact.cmd
+_impact.log
+# Configure Device (iMPACT)
+asic4.prm
+asic4.isc
+asic4.svf
+xilinx.sys
+asic4.mcs
+asic4.exo
+asic4.hex
+asic4.tek
+asic4.dst
+asic4.dst_compressed
+asic4.mpm
+_impact.cmd
+_impact.log
+# Configure Device (iMPACT)
+asic4.prm
+asic4.isc
+asic4.svf
+xilinx.sys
+asic4.mcs
+asic4.exo
+asic4.hex
+asic4.tek
+asic4.dst
+asic4.dst_compressed
+asic4.mpm
+_impact.cmd
+_impact.log
+# Configure Device (iMPACT)
+asic4.prm
+asic4.isc
+asic4.svf
+xilinx.sys
+asic4.mcs
+asic4.exo
+asic4.hex
+asic4.tek
+asic4.dst
+asic4.dst_compressed
+asic4.mpm
+_impact.cmd
+_impact.log
+# Configure Device (iMPACT)
+asic4.prm
+asic4.isc
+asic4.svf
+xilinx.sys
+asic4.mcs
+asic4.exo
+asic4.hex
+asic4.tek
+asic4.dst
+asic4.dst_compressed
+asic4.mpm
+_impact.cmd
+_impact.log
+# Generate Programming File
+__projnav/asic4_ncdTOut_tcl.rsp
+__projnav/bitgen.rsp
+bitgen.ut
+asic4.ut
+# Generate Programming File
+asic4.bgn
+asic4.rbt
+asic4.ll
+asic4.msk
+asic4.drc
+asic4.nky
+asic4.bit
+asic4.bin
+asic4.isc
+asic4.cmd_log
+# Configure Device (iMPACT)
+asic4.prm
+asic4.isc
+asic4.svf
+xilinx.sys
+asic4.mcs
+asic4.exo
+asic4.hex
+asic4.tek
+asic4.dst
+asic4.dst_compressed
+asic4.mpm
+_impact.cmd
+_impact.log
+# Configure Device (iMPACT)
+asic4.prm
+asic4.isc
+asic4.svf
+xilinx.sys
+asic4.mcs
+asic4.exo
+asic4.hex
+asic4.tek
+asic4.dst
+asic4.dst_compressed
+asic4.mpm
+_impact.cmd
+_impact.log
+# Configure Device (iMPACT)
+asic4.prm
+asic4.isc
+asic4.svf
+xilinx.sys
+asic4.mcs
+asic4.exo
+asic4.hex
+asic4.tek
+asic4.dst
+asic4.dst_compressed
+asic4.mpm
+_impact.cmd
+_impact.log
+# Configure Device (iMPACT)
+asic4.prm
+asic4.isc
+asic4.svf
+xilinx.sys
+asic4.mcs
+asic4.exo
+asic4.hex
+asic4.tek
+asic4.dst
+asic4.dst_compressed
+asic4.mpm
+_impact.cmd
+_impact.log
+# Configure Device (iMPACT)
+asic4.prm
+asic4.isc
+asic4.svf
+xilinx.sys
+asic4.mcs
+asic4.exo
+asic4.hex
+asic4.tek
+asic4.dst
+asic4.dst_compressed
+asic4.mpm
+_impact.cmd
+_impact.log
+# Configure Device (iMPACT)
+asic4.prm
+asic4.isc
+asic4.svf
+xilinx.sys
+asic4.mcs
+asic4.exo
+asic4.hex
+asic4.tek
+asic4.dst
+asic4.dst_compressed
+asic4.mpm
+_impact.cmd
+_impact.log

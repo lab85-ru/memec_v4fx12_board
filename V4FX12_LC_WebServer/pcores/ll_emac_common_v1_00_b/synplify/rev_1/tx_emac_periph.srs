@@ -1,0 +1,1208 @@
+#
+#
+#
+# Created by Synplify Verilog HDL Compiler version Compilers 2.6.0, Build 102R from Synplicity, Inc.
+# Copyright 1994-1999 Synplicity, Inc. , All rights reserved.
+# Synthesis Netlist written on Tue Nov  9 17:36:25 2004
+#
+#
+#OPTIONS:"|-ram|-primux|-fixsmult|-sdff_counter|-infer_seqShift|-I/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/synplify/|-I/tools/packages/synplicity/synplify/7.5.1/lib|-v2001|-autosm|-fid2|-sharing|on|-encrypt|-ui|-pro|-loga|/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/synplify/rev_1/tx_emac_periph.srr"
+#CUR:"/tools/packages/synplicity/synplify/7.5.1/solaris/c_ver":1075404339l
+#CUR:"/tools/packages/synplicity/synplify/7.5.1/i686Linux2.4/lib/xilinx/virtex2p.v":1073968083l
+#CUR:"/tools/packages/synplicity/synplify/7.5.1/i686Linux2.4/lib/xilinx/virtex2p.v":1073968083l
+#CUR:"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_csum_fifo.v":1099104635l
+#CUR:"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_csum_fifo.v":1099104635l
+#CUR:"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_fifo.v":1099104636l
+#CUR:"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_fifo.v":1099104636l
+#CUR:"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/ll_dst_if.v":1100050579l
+#CUR:"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/ll_dst_if.v":1100050579l
+#CUR:"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/csum16.v":1099104632l
+#CUR:"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/csum16.v":1099104632l
+#CUR:"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/ll_src_if.v":1099104633l
+#CUR:"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/ll_src_if.v":1099104633l
+#CUR:"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/shifter.v":1099104634l
+#CUR:"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/shifter.v":1099104634l
+#CUR:"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_csum_control.v":1099104635l
+#CUR:"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_csum_control.v":1099104635l
+#CUR:"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_csum_gen.v":1099104635l
+#CUR:"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_csum_gen.v":1099104635l
+#CUR:"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_ctrl.v":1099104635l
+#CUR:"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_ctrl.v":1099104635l
+#CUR:"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_descriptor_capture.v":1099104635l
+#CUR:"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_descriptor_capture.v":1099104635l
+#CUR:"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_dmac_if.v":1100048647l
+#CUR:"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_dmac_if.v":1100048647l
+#CUR:"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_emac_if.v":1099104636l
+#CUR:"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_emac_if.v":1099104636l
+#CUR:"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_emac_periph.v":1099104636l
+#CUR:"/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_emac_periph.v":1099104636l
+f "/tools/packages/synplicity/synplify/7.5.1/i686Linux2.4/lib/xilinx/virtex2p.v"; # file 0
+f "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_csum_fifo.v"; # file 1
+f "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_fifo.v"; # file 2
+f "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/ll_dst_if.v"; # file 3
+f "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/csum16.v"; # file 4
+f "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/ll_src_if.v"; # file 5
+f "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/shifter.v"; # file 6
+f "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_csum_control.v"; # file 7
+f "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_csum_gen.v"; # file 8
+f "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_ctrl.v"; # file 9
+f "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_descriptor_capture.v"; # file 10
+f "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_dmac_if.v"; # file 11
+f "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_emac_if.v"; # file 12
+f "/home/cborrelli/proj/gsrd/gsrd/edk_libs/gsrd_lib/pcores/ll_emac_common_v1_00_b/hdl/verilog/tx_emac_periph.v"; # file 13
+@E
+@ 
+ftell;
+@E@MR@.d:g::(.4g:6FRIsp	Rp1_7aw_Q__d..R_4PHCsD;Fo
+RNP3PH#CDsHF4oR;P
+NRs3FHNohl"CRp7p_1Qa_w
+";N3PRDoNMuNNsl"#RB _)taQ1 7)_q"aq;P
+NR7B_WaQ7].Rd;P
+NRpB_m_t.A Ya1;R.
+RNPB _)taQ1 7)_qRaq4
+;
+
+@FR@dd:nn:d::dnc]6R  q7)p_e7 R]q)7 _7ep;
+
+
+
+@FR@dd:(n:d::d(cunRqmYpqe7_pu7RqmYpqe7_p
+7;
+@FR@dd:Un:d::dUcw6Rm ma)p_e7mRwm)a _7ep;
+
+
+
+@FR@cd:jn:d::cjc](R  q7)a_1qRa ]7 q 1)_a qa;
+
+
+
+@FR@cd:4n:d::c4cuURqmYpq17_a qaRYuqp7mq_q1aa
+ ;
+@FR@cd:.n:d::c.cw(Rm ma)a_1qRa wamm 1)_a qa;
+
+
+
+@FR@cd:cn:d::ccd7gRmrzadj4:9mR7zdar49:j;
+
+
+
+@FR@cd:6n:d::c6c7(Rq_aq)_ v rhB49:jRa7qq _)vh_ B:r4j
+9;
+@FR@cd:nn:d::cnc7dRq_aq)r vd9:jRa7qq _)v:rdj
+9;
+@FR@cd:(n:d::c(c7dRq_aq1Rmw7qqa_w1m;
+
+
+
+@FR@cd:Un:d::cUc7dRq_aq Rmw7qqa_w m;
+
+
+
+@FR@cd:gn:d::cgc7cR1)a_7hY_Ra71_Y)7_
+h;
+@HR@6d:4n:d::64d7URQdhr49:jRh7Qr:d4j
+9;
+@HR@6d:.n:d::6.d)UR dvr:Rj9)r vd9:j;
+
+
+
+@HR@6d:dn:d::6dc1jRmhw_Rw1m_
+h;
+@HR@6d:cn:d::6cc1jRmhu_Ru1m_
+h;
+@HR@6d:6n:d::66c jRmhu_Ru m_
+h;
+@HR@6d:nn:d::6nc jRmhw_Rw m_
+h;
+@HR@6d:(n:d::6(c1cR))B_7hY_RB1)_Y)7_
+h;
+@HR@6d:Un:d::6Uc7dRq_aq)R7Y7qqa_Y)7;
+
+
+
+@HR@nd:jn:d::njdBURpBiRp
+i;
+@HR@nd:4n:d::n4c)jR a1 R1)  
+a;b@R@d.:6::dn6d.:UMRHPMRk4 _)v:rd4k9RM)4_ dvr:R49)r vd9:4;R
+b@:@d6dd:nd:6:RcjHRMPk_M41_mwhMRk4m_1wR_h1_mwhb;
+Rd@@::6cd6n:cj:cRPHMR4kM_u1m_khRM14_mhu_Ru1m_
+h;b@R@d(:6::dn6c(:cMRHPMRk4)_1B7_)YR_hk_M41_)B)_7Yh)R1B7_)Y;_h
+@bR@gd:g::cggg:RPHMRa7qqm_ wqR7a q_mCwRFMb__
+s;b@R@dg:g:gc:gR:gHRMPk_M4C_FVMR_sk_M4C_FVMR_sC_FVM;_s
+@bR@gd:g::cggg:RPHMR4kM_O#s_$s8_sM_R4kM_O#s_$s8_sM_RO#s_$s8_sM_;R
+b@:@d.:4c4.g:4.c:6MRHPqR7a1q_m7wRq_aq1Rmw#_FbM;_s
+@bR@4j::44::0.RsRkC0CskRk0sCb;
+Rj@@:44::.4:RDVN#VCRNCD#RDVN#
+C;b@R@d6:U::4jUd6:4sRFPFRM_bHMks0_C_o#HC3slM_CO._s6FRM_bHMks0_C_o#HC3slM_CO._s6R
+RRqR7a)q_7#YRssO_8M$__
+s;b@R@d6:U::4jUd6:4MRHP1R7a7_)YR_h7_1a)_7YhFRM_bHMks0_C_o#HC3slM_CO._s6b;
+Rd@@:U4c::4.4:cU.NgRMR8Pk_M41_)B)_7YhR_4k_M41_)B)_7YhR_4k_M41_)B)_7YhMRk4m_1w;_h
+@bR@4d:64n:.6:4nj:cR8NMPMRk4q_7a)q_7kYRM74_q_aq)R7Y7qqa_Y)7R4kM_u1m_khRM14_))B_7hY_;R
+b@:@d4:n.44n:nc.:UMRN8kPRM74_q_aq)_7Y4MRk4q_7a)q_74Y_Ra7qq7_)YMRk4s_#O8_s$__MsR
+RRMRk4F_CV__Msb;
+Rd@@:c4n::4.4:nccNcRMR8Pk_M47qqa_Y)7_k.RM74_q_aq)_7Y.qR7a)q_7kYRM#4_ssO_8M$__Rs
+R7RRq_aq ;mw
+@bR@.d:j.4:.j:.4c:nR8NMP R]q)7 _7epRq] 7_ )eRp77qqa_Y)7R4kM_O#s_$s8_sM_Rq] 7_ )1aaq b;
+Rd@@:..j::...:j.nNcRMR8PupqYm_q7eRp7upqYm_q7eRp77qqa_Y)7R4kM_O#s_$s8_sM_RYuqp7mq_q1aa
+ ;b@R@dj:.d.:.:d.j:RncNPM8Rmwma_ )eRp7wamm e)_p77Rq_aq)R7Yk_M4#_sOs_8$MR_swamm 1)_a qa;R
+b@:@dUcc:::UcgVR8V7CRq_aq)r vd9:jRa7qq _)v:rdj)9R dvr:Rj9BRpiMHF_M0bk_osC#3_Hs_ClC_MOs;.6
+@bR@Ud:c::cUgc:RV8VCmR7zdar49:jRz7ma4rd:Rj97rQhdj4:9pRBiFRM_bHMks0_C_o#HC3slM_CO._s6b;
+Rd@@::ggcg:g:#gR8#VVCFRCV__MsFRCV__MsmR wR_hBRpi)  1aFRM_bHMks0_C_o#HC3slM_CO._s6b;
+Rd@@::ggcg:g:#gR8#VVCFRCb__MsFRCb__MsmR uR_hBRpi)  1aFRM_bHMks0_C_o#HC3slM_CO._s6b;
+Rd@@::ggcg:g:#gR8#VVCFR#b__MsFR#b__MsmR1uR_hBRpi)  1aFRM_bHMks0_C_o#HC3slM_CO._s6b;
+Rd@@::ggcg:g:#gR8#VVCsR#O8_s$__MssR#O8_s$__Ms)R1B7_)YR_hBRpi)  1aFRM_bHMks0_C_o#HC3slM_CO._s6b;
+Rd@@::g.4gj:.n:4R8NMPFRM_bHMks0_C_o#HC3slM_CO4_sUFRM_bHMks0_C_o#HC3slM_CO4_sUR
+RR R)v9rjRv) rR49)r v.k9RM)4_ dvr9b;
+Rd@@::gd4gj:dn:4R8NMPFRM_bHMks0_C_o#HC3slM_CO4_sgFRM_bHMks0_C_o#HC3slM_CO4_sgR
+RR R)v9rjRv) rR49k_M4)r v.k9RM)4_ dvr9b;
+Rd@@::gc4gj:cn:4R8NMPFRM_bHMks0_C_o#HC3slM_CO._sjFRM_bHMks0_C_o#HC3slM_CO._sjR
+RR R)v9rjR4kM_v) rR49k_M4)r v.k9RM)4_ dvr9b;
+Rd@@::g.4gj:.n:4RPHMR4kM_lsC_OCM_Us4R4kM_lsC_OCM_Us4R_MFHkMb0C_soH#_3lsC_OCM_Us4;R
+b@:@dg4d:jd:g:R4nHRMPk_M4s_ClC_MOsR4gk_M4s_ClC_MOsR4gMHF_M0bk_osC#3_Hs_ClC_MOs;4g
+@bR@gd:cj:4::gc4HnRMkPRMs4_CCl_MsO_.kjRMs4_CCl_MsO_.MjRFM_Hb_k0s#Co_sH3CCl_MsO_.
+j;b@R@dc:4n::n4:cncF6RsEPRCCN8sM_CPFCDbjC4RNEC8_CsCCMPDCFb4)jR a1 R4kM_a7qq7_)Yb;
+Rd@@:c46:4n:6cc:gsRFPNRb$NDF8M_CPFCDbjC4R$bND8FN_PCMCbDFCR4j)  1aMRk4q_7a)q_7.Y_;R
+b@:@d4:n.nn:4.g:cRPFsRFVF0_CsCCMPDCFb4VjRFCF0sM_CPFCDbjC4R1)  kaRM74_q_aq)_7Y4b;
+Rd@@:44:::gd4FnRsMPRFM_Hb_k0s#Co_kH3Ms4_CCl_MsO_4MgRFM_Hb_k0s#Co_kH3Ms4_CCl_MsO_4Rg
+RMRRFM_Hb_k0s#Co_sH3CCl_MsO_4MgRFM_Hb_k0s#Co_sH3CCl_MsO_4
+U;b@R@d::44d:g:R4nHRMPk_M4s_ClC_MOs_4g4MRk4C_slM_CO4_sgR_4MHF_M0bk_osC#3_Hk_M4s_ClC_MOs;4g
+@bR@Ud:6j:4::U6dN4RMR8Pk_M4s_ClC_MOs_.j4MRk4C_slM_CO._sjR_4k_M4s_ClC_MOsR.jk_M4s_ClC_MOs
+4gRRRRk_M4s_ClC_MOs;4U
+@bR@4d:c.n::n4c:bdRlRkGE8CNCCs_MDPCF_bC6CRENs8C_PCMCbDFCR_6V#NDCs,0k0CRs,kC0Csk
+RRRRk0sCs,0k
+C;b@R@d6:4c::.4:6cdlRbkbGRNF$DNC8_MDPCF_bC6NRb$NDF8M_CPFCDb6C_RDVN#0C,sRkC0Csk,k0sCR
+RRsR0k0C,s;kC
+@bR@4d:n..::.4n:bdRlRkGV0FFCCs_MDPCF_bC6FRVFs0C_PCMCbDFCR_6V#NDCs,0k0CRs,kC0Csk
+RRRRk0sCs,0k
+C;b@R@dc:4c::j4:cc68R#V#VsC R]q)7 _q1aa] R  q7)a_1qRa E8CNCCs_MDPCF_bC6pRBiCRENs8C_PCMCbDFC
+4jRRRRk_M41_)B)_7YhR_4V#NDCb;
+Rd@@:.46:4j:66.:RV#8VCs#RYuqp7mq_q1aau RqmYpq17_a qaR$bND8FN_PCMCbDFCR_6B
+piRRRRbDN$F_N8CCMPDCFb4kjRM74_q_aq)R7YV#NDCb;
+Rd@@:j4n:4j:n6j:RV#8VCs#Rmwma_ )1aaq mRwm)a _q1aaV RFCF0sM_CPFCDb6C_RiBpRFVF0_CsCCMPDCFb4Rj
+RkRRM74_q_aq)_7Y.NRVD;#C
+@bR@gd:4::Ug44:4lRbksGRCCl_MsO__j(r9CRslM_CO__s(9rjRDVN#MC,FM_Hb_k0s#Co_sH3CCl_MsO_4RU
+R0RRs,kCMHF_M0bk_osC#3_Hs_ClC_MOsR4gV#NDCF,M_bHMks0_C_o#HC3slM_CO._sjR
+RRsR0kkC,Ms4_CCl_MsO_.4j_;R
+b@:@dUcc:::UcgVR8V7CRq_aq)_ v rhB49:jRa7qq _)vh_ B:r4jk9RMs4_CCl_MsO_44g_,lsC_OCM_(s_r
+j9RRRRBRpiMHF_M0bk_osC#3_Hs_ClC_MOs;.6
+-y---------------------------------
+
+@ 
+ftell;
+@E@MR@dn:(::(d4(:dFRIs1	R]aQw U)_RsPCHoDF;P
+NR#3HPHCsDRFo4N;
+PFR3shHoNRlC"Q1]w)a "N;
+P_RB77WQaU]R;
+
+
+
+@FR@cn:4d:d::c4d1dRrj(:9NRLsDsC_H#EVs0Cr,j9LsNsC#D_E0HVC4sr9N,LsDsC_H#EVs0Cr,.9LsNsC#D_E0HVCdsr9N,LsDsC_H#EVs0Cr,c9LsNsC#D_E0HVC6sr9N,LsDsC_H#EVs0Cr,n9LsNsC#D_E0HVC(sr9
+;
+
+@HR@cn:.d:d::c.d cRhhR ;
+
+
+
+@HR@cn:dd:d::cddB6RpBiRp
+i;
+@HR@cn:cd:d::ccd)(R a1 R1)  
+a;b@R@j::44::4.sR0k0CRsRkC0Csk;R
+b@:@j4::44R:.V#NDCNRVDR#CV#NDCb;
+Rn@@::6djd:6:#6R8bVVNC0sRsLNs_CD#VEH0rCs(9:jRsLNs_CD#VEH0rCs(9:jRsLNs_CD#VEH0rCsjL9,NCssDE_#HCV0s:r(4R9
+RBRRp)iR a1 R; h
+RNH3#sCCN0b0GR"GGGGG"GG;H
+NRC3s#bC0N"0R4jjjjjjj"y;
+---------------------------------@-
+ ftell;
+@E@MR@:4jc((:::c(.I(RFRs	a7X_ )1BQmua)q_Bu)az ._d_Uc___4j44n_jCRPsFHDoN;
+PHR3#sPCHoDFR
+4;N3PRFosHhCNlRX"a_17 Bu)Qa_m)Baquz") ;P
+NRN3DMNous#NlR_"BBv1z_q1a)va_q_1iWaQ7]
+";NBPR_Q7W7Ra]d
+.;NBPR_zB1va_1q_)aviq1_7WQac]R;P
+NRaB_Xm_Bhma)pQ_W7Ra]UN;
+P_RBBv1z_1Qh_wmw1_ aWaQ7]jR4;P
+NRBB_1_zvQahQ_peqzW _Q]7aR;4n
+RNPB1_Bz1v_aaq)_wmw1_ aWaQ7]jR4;
+
+
+
+@FR@:4j6c(:U(:6:R6(aBX_m)ham(pr:Rj9aBX_m)ham(pr:;j9
+@FR@:4j6cU:UU:6:Rn6Bv1z_1Qh _)am1ww gar:Rj9Bv1z_1Qh _)am1ww gar:;j9
+@FR@:4j6cg:Ug:6:Rn.Bv1z_QQhaq_eprz 4j6:91RBzQv_h_Qaezqp 6r4:;j9
+@FR@:4jncj:Uj:n:Rn.Bv1z_q1a)va_qr1id9:jRzB1va_1q_)aviq1rjd:9
+;
+
+@FR@:4jnc4:U4:n:R6(1)aqaq_Bp1BRaaq)_pBqB
+;
+
+@HR@:4jncd:Ud:n:R6j7rQhdj4:9QR7h4rd:;j9
+@HR@:4jncc:Uc:n:R6(]7 q e)_p]7R  q7)p_e7
+;
+
+@HR@:4jnc6:U6:n:R6UupqYm_q7eRp7upqYm_q7e;p7
+@HR@:4jncn:Un:n:R6jBRpiB;pi
+@HR@:4jnc(:U(:n:R6.)  1a R)1; a
+@sR@:4j4:..j.:4.R:UI	FsRQ1]w)a _PURCDsHF#oRE0HVCHs_
+rS1(9:j=(#r:
+j9S= h]7 q e)_pS7
+B=piB
+piS1)  )a= a1 ;H
+NR7B_WaQ7]dR".j'Ljjjjjjjjjjjjjjjjjjjjjjjjj4jjj"jj;R
+b@j@4::n(cnU:(.:6RPHMR4kM_1)  kaRM)4_ a1 R1)  
+a;bFR[H#MR_64r:Rd9#r_469:dR6#r:;d9
+@bR@:4j4:jjjj:4jR:6HRMPk_M4Ol#k_N#0sF0_VCV#0:rgjk9RMO4_#_kl#s0N0V_FV0#Crjg:9#ROk#l_00Ns_VFV#rC0g9:j;R
+b@:@j4::44R:.0CskRk0sCsR0k
+C;b@R@j::44::4.NRVDR#CV#NDCNRVD;#C
+@bR@:4j4:cc.4d:ccc:UMRN81PRaaq)_pBqBaR1q_)aBBqpRYuqp7mq_7epRN#0sO0_N_DOsb;
+R4@@j::446:4nj:4R8NMP1RBz1v_aaq)_1vqiR..Bv1z_q1a)va_q.1i.#ROk#l_00Ns_VFV#rC0jR9
+RkRRMO4_#_kl#s0N0V_FV0#Cr;49
+@bR@:4j4::44:6(4NjRMR8PBv1z_q1a)va_q.1id1RBz1v_aaq)_1vqiR.dOl#k_N#0sF0_VCV#09r4
+RRRR4kM_kO#l0_#N_s0F#VVCj0r9b;
+R4@@j.:4gd:.:g4.:RdgNPM8RbON0Cks_rCM4O9RNkb0sCC_M9r4Rq] 7_ )eRp7#r_4c
+9;b@R@44j:d.j:cd:4j4:cRPFsR6kM_bON0Cks_RCMk_M6O0Nbk_sCC#MR_d4r9_R#49rcR4#_r;69
+@bR@:4j4:66n6:46j:4R8NMP1RBz1v_aaq)_1vqiR.4Bv1z_q1a)va_q.1i4MRk4#_Ok#l_00Ns_VFV#rC0jR9
+RkRRMO4_#_kl#s0N0V_FV0#Cr;49
+@bR@:4j4::44:6n4HjRMkPRMB4_1_zv1)aqaq_v1.i.R4kM_zB1va_1q_)aviq1.B.R1_zv1)aqaq_v1.i.;R
+b@j@4:(4d:4n:d.(:dsRFP0R#N_s0OOND_js4RN#0sO0_N_DOsR4j)  1aaR1q_)aBBqp;R
+b@j@4:44::(46:RdjFRsPk_M4Ol#k_N#0sF0_VCV#0R_4k_M4Ol#k_N#0sF0_VCV#0R_4k_M4Ol#k_N#0sF0_VCV#09r4
+RRRRzB1va_1q_)aviq1.
+d;b@R@44j:4gc::c44:Rn4NPM8RUkM_O8C_N#0sO0_F0kMCksRM8U_C#O_00Ns_kOFMs0CR4kM_kO#l0_#N_s0F#VVC.0r9R
+RRMRk4#_Ok#l_00Ns_VFV#rC0dk9RMO4_#_kl#s0N0V_FV0#CrRc9k_M4Ol#k_N#0sF0_VCV#09r6
+RRRR4kM_kO#l0_#N_s0F#VVCn0r9MRk4#_Ok#l_00Ns_VFV#rC0(k9RMO4_#_kl#s0N0V_FV0#Cr
+U9RRRRk_M4Ol#k_N#0sF0_VCV#09rg;R
+b@j@4:j4d::.c4:dj6N6RMR8PO0Nbk_sCCjMr9NRObs0kCM_CrRj9]7 q e)_pk7RMO6_Nkb0sCC_Mb;
+R4@@j::446:4(j:dRPHMR4kM_kO#l0_#N_s0F#VVC.0_R4kM_kO#l0_#N_s0F#VVC.0_R4kM_kO#l0_#N_s0F#VVC40_;R
+b@j@4:c44:4g:4nc:4MRHPMRk4C_8O0_#N_s0OMFk0RCsk_M48_CO#s0N0F_OkCM0sMRkUC_8O0_#N_s0OMFk0;Cs
+@bR@:4jUjj:::Uj68R#VCVsR_aXBamh)rmp(9:jR_aXBamh)rmp(9:jRzB1vh_Q1a )_wmw1r a(9:j
+RRRRiBpR1)  OaRNkb0sCC_M9rj;R
+b@j@4::Ujjj:U:#6R8sVVC1RBzQv_h)1 aw_mwa1 rjg:91RBzQv_h)1 aw_mwa1 rjg:91RBzQv_h_Qaezqp :rgjR9
+RBRRp)iR a1 RbON0Cks_rCMj
+9;b@R@4Uj:j::jU6j:RV#8VRsCBv1z_QQhaq_eprz 4j6:91RBzQv_h_Qaezqp 6r4:Rj97rQh4j6:9R
+RRpRBi R)1R aO0Nbk_sCCjMr9b;
+R4@@jd:4(::.4:d(dlRbk#GR00Ns_DONO__s60R#N_s0OOND_6s_RDVN#0C,sRkC0Csk,k0sCsR0k0C,s;kC
+@bR@:4j4:4d.4(:4nc:.MRN88PRC#O_00Ns_kOFMs0CRO8C_N#0sO0_F0kMCusRqmYpqe7_pa7RXm_Bhma)p9rj
+RRRR4kM_O8C_N#0sO0_F0kMC
+s;b@R@44j:6cc::c46:b(RlRkGBv1z_q1a)va_q_1iU9r.RzB1va_1q_)aviq1_.Ur9sR0kBC,1_zv1)aqaq_v14i.
+RRRRDVN#BC,1_zv1)aqaq_v1.i.RDVN#BC,1_zv1)aqaq_v1di.Rk0sCM,k4#_Ok#l_00Ns_VFV#_C0.b;
+R4@@jd:4gd:4:j4c:Rd4NPM8R4kM_O8C_N#0sO0_F0kMC4s_R4kM_O8C_N#0sO0_F0kMC4s_RO8C_N#0sO0_F0kMCRs
+RkRRMO4_#_kl#s0N0V_FV0#CrR.9k_M4Ol#k_N#0sF0_VCV#09rcR4kM_kO#l0_#N_s0F#VVC60r9R
+RRMRk4#_Ok#l_00Ns_VFV#rC0nk9RMO4_#_kl#s0N0V_FV0#CrR(9k_M4Ol#k_N#0sF0_VCV#09rU
+RRRR4kM_kO#l0_#N_s0F#VVCg0r9b;
+R4@@jd:46::j4:d668R#V#VsC0R#N_s0OOND_#sR00Ns_DONOR_s#s0N0N_ODsO__B6Rp#iR00Ns_DONO4_sjR
+RRMRk4C_8O0_#N_s0OMFk0_Cs4NRVD;#C
+@bR@:4j4:64.6:44R:dlRkGBv1z_q1a)va_q_1i4djr:R49Bv1z_q1a)va_q_1i4djr:R49Bv1z_q1a)va_q.1i41,Bz1v_aaq)_1vqir_U.k9,MB4_1_zv1)aqaq_v1.i.
+RRRRDVN#VC,NCD#,DVN#)CR a1 ;R
+b@j@4:g4c:4j:c6g:RV8VRzB1va_1q_)aviq1rjd:91RBz1v_aaq)_1vqi:rdjB9R1_zv1)aqaq_v14i_j:rd4k9,M)4_ a1 
+RRRRiBp;R
+b@j@4:g4j::.(4:jgcN(R8k8RMO4_#_kl#s0N0V_FV0#C_(dr:Rj9k_M4Ol#k_N#0sF0_VCV#0r_d(9:j
+RRRRkO#l0_#N_s0F#VVCg0r:R.98_CO#s0N0F_OkCM0sC,8O0_#N_s0OMFk0,Cs8_CO#s0N0F_OkCM0sC,8O0_#N_s0OMFk0,Cs8_CO#s0N0F_OkCM0sC,8O0_#N_s0OMFk0,Cs8_CO#s0N0F_OkCM0sC,8O0_#N_s0OMFk0;Cs
+@bR@:4j4:j..j:4.R:dlRkGOl#k_N#0sF0_VCV#0r_Ug9:jRkO#l0_#N_s0F#VVCU0_rjg:9MRk4#_Ok#l_00Ns_VFV#_C0d:r(jO9,#_kl#s0N0V_FV0#Crj4:9R
+RRQR7h6r.:94nRbON0Cks_rCM4
+9;b@R@44j:jjj::j4j:#6R8sVVRkO#l0_#N_s0F#VVCg0r:Rj9Ol#k_N#0sF0_VCV#0:rgjO9R#_kl#s0N0V_FV0#C_gUr:
+j9RRRRBRpi)  1ay;
+---------------------------------@-
+ ftell;
+@E@MR@.c:g::(.4g:.FRIsB	R14zvnCRPsFHDoN;
+PHR3#sPCHoDFR
+4;N3PRFosHhCNlR1"Bznv4"
+;
+
+@FR@dc:4n:.::d4.BgR1rzv4j6:9EROC#O	kHl_r:46j
+9;
+@FR@dc:.n:.::d.dBdR1_zveRp7Bv1z_7ep;
+
+
+
+@HR@dc:dn:.::dd.7URQ4hr69:jRh7Qr:46j
+9;
+@HR@dc:cn:.::dc. (Rh:r4j 9Rh:r4j
+9;
+@HR@dc:6n:.::d6.BURpBiRp
+i;
+@HR@dc:nn:.::dnd)jR a1 R1)  
+a;b@R@j::44::4.sR0k0CRsRkC0Csk;R
+b@:@j4::44R:.V#NDCNRVDR#CV#NDCb;
+Rc@@::nc.nj:cg:cRPFsR4kM_zB1vp_e7MRk41_Bzev_p 7Rh9rjRr h4O9RE	CO#_klHnr49b;
+Rc@@::nc.nj:cj:6RPHMRzB1vp_e71RBzev_pk7RMB4_1_zve;p7
+@bR@6c:(g:.::6(nljRkkGRMNc_8s8C_bHMk(0r:Rj9k_McNC88sM_Hbrk0(9:jRDVN#VC,NCD#,DVN#VC,NCD#,DVN#VC,NCD#,DVN#VC,NCD#
+RRRRh7Qr:46U 9Rh9r4;R
+b@:@c6.U:gU:6:RnjlRkGk.M4_8N8CHs_M0bkrj(:9MRk4N._8s8C_bHMk(0r:Rj9V#NDCN,VD,#CV#NDCN,VD,#CV#NDCN,VD,#CV#NDCN,VD
+#CRRRR7rQh(9:jRr hj
+9;b@R@cj:6::4g664:68RN8MRkdE_OC#O	kHl_r:4njk9RMOd_E	CO#_klHnr4:Rj9OOEC	l#k_4Hr69:j
+RRRRckM_8N8CHs_M0bkrj(:9M,k4N._8s8C_bHMk(0r:Rj9OOEC	l#k_4Hrn
+9;b@R@c6:c:cj:6R:6#V8VsEROC#O	kHl_r:4njO9RE	CO#_klHnr4:Rj9k_MdOOEC	l#k_4Hrn9:j
+RRRRiBpR1)  
+a;y--------------------------------
+--@
+ 
+
+ftell;
+@E@MR@.j:n(n::n.n:R44I	FsR)w71P RCDsHF
+o;N3PRCCG0sDMNR
+4;N3PRHC#PsFHDo;R4
+RNP3HFsolhNCwR"7 )1"
+;
+
+@FR@.j:n((::(.n:T(RR
+T;
+@HR@.j:nnU::U.n:BnRR
+B;
+@HR@.j:nng::g.n:B(R  RB;
+
+
+
+@HR@.j:(nj::j.(:7nRR
+7;
+@HR@.j:(n4::4.(:)nRR
+);
+@HR@.j:(n.::..(:1nRR
+1;b@R@j::44::4.sR0k0CRsRkC0Csk;R
+b@:@j4::44R:.V#NDCNRVDR#CV#NDCb;
+Rj@@:(.n:.(:n((:RTxRR
+T;y--------------------------------
+--@
+ 
+
+ftell;
+@E@MR@.(:g::(..g:4FRIsa	RX1_BzBv_m)hamPpRCDsHF
+o;N3PRHC#PsFHDo;R4
+RNP3HFsolhNCaR"X1_BzBv_m)ham;p"
+RNP3MDNosuNNRl#")B_ QvW7"a];P
+NR7B_WaQ7].Rd;P
+NR)B_ QvW7Ra]cN;
+P_RBQ 7pR
+4;NBPR_pBqB;R.
+RNPBq_WQBa_1jzv_7epR
+c;NBPR_hwQqqp_BUBR;P
+NRWB_q_QawqQhpp_e7nR4;P
+NRWB_) Qa_zB1v.Rd;
+
+
+
+@HR@d(:6.:d::d6c14Raaq)_pBqBaR1q_)aBBqp;
+
+
+
+@HR@d(:n.:d::dncu.RqmYpqe7_pu7RqmYpqe7_p
+7;
+@HR@d(:(.:d::d(d)cR dvr:Rj9)r vd9:j;
+
+
+
+@HR@d(:U.:d::dUd7gRq_aq Rmw7qqa_w m;
+
+
+
+@HR@d(:g.:d::dgc1nRaaq)_zB1vq_v1dir:Rj91)aqa1_Bzvv_qr1id9:j;
+
+
+
+@HR@c(:j.:d::cjcBjR1jzv_7epRzB1vej_p
+7;
+@HR@c(:4.:d::c4cB6R1_zvwqQhpp_e71RBzwv_Qphq_7ep;
+
+
+
+@HR@c(:..:d::c.cB4R1_zvWB)qi1RBzWv_)iqB;
+
+
+
+@HR@c(:d.:d::cdd)nR a1 R1)  
+a;
+@HR@c(:c.:d::ccdBcRpBiRp
+i;
+@FR@c(:n.:d::cndBgR1jzv_r h49:jRzB1v j_h:r4j
+9;
+@FR@c(:(.:d::c(dBgR14zv_r h49:jRzB1v 4_h:r4j
+9;
+@FR@c(:U.:d::cUdBgR1_zv1R pBv1z_p1 ;
+
+
+
+@FR@c(:g.:d::cgcBjR1_zvWh) RN#006Cr9
+;
+
+@FR@6(:j.:d::6jcB4R1_zvBqp )1RBzBv_p) q;R
+s@:@(Unn:::Un4InRFRs	w17) CRPsFHDo0R#N_s0CVM_VT
+S=N#0sC0_MB
+S=iBp
+ SB=q1a)Ba_q
+pBS07=s
+kCSk)=M)4_ a1 
+=S1V#NDCb;
+R(@@::d6dd.:64:cRPHMR4kM_q1a)Ba_qRpBk_M41)aqaq_Bp1BRaaq)_pBqBb;
+Rj@@:44::.4:Rk0sCsR0k0CRs;kC
+@bR@4j::44::V.RNCD#RDVN#VCRNCD#;R
+b@:@(g.6:c6:g:Rc6NPM8RD#C_N#0sl0_NR#	#_CD#s0N0N_l#u	RqmYpqe7_p#7R00Ns_;CM
+@bR@4(:4.6:g4:46j:6R8NMPMRk4C_MG#0_0CN0R4kM_GMC00_#NR0CupqYm_q7eRp77qqa_w m;R
+b@:@(4:dU.d:4UR:6FRsPhNFhlkC3M#4_0CN0RhhFN3lCk_M4#00NC0R#Nr0C4#9R0CN0r;d9
+@bR@4(:c(U:nc:4U6:gR8NMPMRkn1_Bz_vj khRMBn_1jzv_R hupqYm_q7eRp7)r vd
+9;b@R@(c:4gn:(:g4c:Rg6NPM8R4kMn1_Bz_vj khRM_4nBv1zjh_ RYuqp7mq_7epRv) r;.9
+@bR@4(:6(j:n6:4j6:gR8NMPMRkn1_Bz_v4 khRMBn_14zv_R hupqYm_q7eRp7)r v4
+9;b@R@(6:44n:(:446:Rg6NPM8R4kMn1_Bz_v4 khRM_4nBv1z4h_ RYuqp7mq_7epRv) r;j9
+@bR@g(:n4:.::gn6N4RMR8PBv1z_ BpqB)R1_zvBqp )0R#Nr0Cjk9RM14_aaq)_pBqBb;
+R(@@:U4d:4.:d6U:RPHMR4kM_N#00kCRM#4_0CN0RhhFN3lCk_M4#00NC#;
+R(@@:.4j:4j:j6.:RN#006Cr:Rj9y0R#NR0ClENOH
+MC3N#00RC#jjjjjj4Rj4jjjjRjjj4jR4jjjRjjjj4jj4jRjjjjj#
+30CN0_VHMF@R@(4:4d::c4:4dgjRjj4jjRQB_7
+p 3N#00HC_MRVF@:@(4:4(c4:4(R:gjjjj4BjR_pBqB#
+30CN0_VHMF@R@(.:4j::c4:.j4jgRjjj4j_RBWaqQ_zB1vej_p37
+#00NCM_HV@FR@4(:.cd::d4.:R4cjjj4jBjR_hwQqqp_B3B
+#00NCM_HV@FR@4(:.cn::n4.:R4gjj4jjBjR_QWqaQ_wh_qpe
+p73N#00HC_MRVF@:@(4:.gc.:4g6:4Rj4jjRjjB)_WQ_a Bv1z
+M3HbMk0N#lCR1)  BaR1_zvwqQhpp_e71RBz_vjeRp7k_M4M0CG_N#001CRaaq)_pBqBO
+3D	FORiBpR#sHH_MoCC8o
+-j4-j-R4jjjjjR4jjjjR-
+j-R4jjjjjj44RjjjjjjR
+j---Rjj4jRjjjj4jj
+jRj----jRj4jjjRjj4jRjj
+4j--j-Rjjj4jjRj4jjjR-
+jjR--j4jjjjjRjjj4jjR
+---4RjjjjR4jj4jjj
+jRjj---jRjjjj4RjjjjR4j
+-j--j4Rjjjj4jRjjjj4R-
+--R--4jjjjjjRjjjj44R
+----Rjj4jRjjjjjjj
+4R4----jRj4jjjRjjjjRj4
+-4--j-Rjjj4jjRjj4jjR-
+4-R--jjjj4jjRjjjj44R
+----RjjjjRj4jjjjj
+4R-j--jjRjj4jjRjjjjRj4
+y;RR8CMRRFV#00NCNRlOMEHCH
+NRM#$_lV#_RH8"j(4.jj4.;4"
+@bR@g(:4::cg.4:6sRFPMRk4 _)1R ak_M4)  1a R)1R a#_CD#s0N0N_l#
+	;b@R@(c:4U4:.:U4c:RgnlRkGBv1zjh_ _4cr91RBz_vj ch_rR49k_MnBv1zjh_ Rq1a)Ba_1_zvviq1r
+d9RRRR#_CD#s0N0N_l#
+	;b@R@(c:4g4:.:g4c:RgnlRkGBv1zjh_ _jcr91RBz_vj ch_rRj9knM4_zB1v j_haR1q_)aBv1z_1vqi9r.
+RRRRD#C_N#0sl0_N;#	
+@bR@4(:6.j:46:4jn:gRGlkRzB1v 4_hr_c4B9R14zv__ hc9r4RnkM_zB1v 4_haR1q_)aBv1z_1vqi9r4
+RRRRD#C_N#0sl0_N;#	
+@bR@4(:6.4:46:44n:gRGlkRzB1v 4_hr_cjB9R14zv__ hc9rjR4kMn1_Bz_v4 1hRaaq)_zB1vq_v1jir9R
+RRCR#D0_#N_s0l	N#;R
+b@:@(4:dU.d:4UR:6bGlkRzB1v _1p1RBz1v_ VpRNCD#,N#00jCr9NRVD,#C#00NC9r4Rk0sC0,#Nr0C.R9
+R0RRs,kC#00NC9rdRDVN##C,0CN0rRc9V#NDC0,#Nr0C6
+9;b@R@(d:4U::.4:dU6kRlG1RBz_vj 4hr:Rj9Bv1zjh_ rj4:9NRVD,#CV#NDC1RBz_vj ch_r,49Bv1zjh_ _jcr9R
+RR0R#Nr0C4
+9;b@R@(d:4U::.4:dU6lRbkBGR14zv_r h49:jRzB1v 4_h:r4jV9RNCD#,DVN#kC,M#4_0CN0RzB1v 4_hr_c4B9,14zv__ hc9rj,N#004Cr9R
+RRsR0k0C,s,kC#00NC9rd;-
+y--------------------------------- 
+@
+ftell;
+@E@MR@cU:.::(c4.:(FRIsa	RX1_Bztv_ dh_.__c.__U44j_nj_4RsPCHoDF;P
+NR#3HPHCsDRFo4N;
+PFR3shHoNRlC"_aXBv1z_ht "N;
+PDR3NuMoNlsN#BR"_v) WaQ7]
+";NBPR_Q7W7Ra]d
+.;NBPR_v) WaQ7];Rc
+RNPBm_pt .)v7WQa.]R;P
+NRaB_Xm_Bhma)pQ_W7Ra]UN;
+P_RBBv1z_1Qh_wmw1_ aWaQ7]jR4;P
+NRBB_1_zvQahQ_peqzW _Q]7aR;4n
+RNPB1_Bz1v_aaq)_wmw1_ aWaQ7]jR4;
+
+
+
+@HR@6U:c.:d::6cd7cRQdhr49:jRh7Qr:d4j
+9;
+@HR@6U:6.:d::66d)cR dvr:Rj9)r vd9:j;
+
+
+
+@HR@6U:n.:d::6nd7gRq_aq Rmw7qqa_w m;
+
+
+
+@HR@6U:(.:d::6(cu.RqmYpqe7_pu7RqmYpqe7_p
+7;
+@HR@6U:U.:d::6Uc1nRaaq)_zB1vq_v1dir:Rj91)aqa1_Bzvv_qr1id9:j;
+
+
+
+@HR@6U:g.:d::6gc14Raaq)_pBqBaR1q_)aBBqp;
+
+
+
+@HR@nU:j.:d::njcajRBzu_7hu_RuaB_uz7_
+h;
+@HR@nU:d.:d::ndcBnR1_zvQahQ_peqz4 r69:jRzB1vh_QQea_q pzr:46j
+9;
+@FR@nU:c.:d::ncdB6R1rzv4j6:91RBz4vr69:j;
+
+
+
+@FR@nU:6.:d::n6cBjR1_zvWh) RzB1v)_W 
+h;
+@HR@nU:n.:d::nncB4R1_zvWB)qi1RBzWv_)iqB;
+
+
+
+@HR@nU:g.:d::ngdBcRpBiRp
+i;
+@HR@(U:j.:d::(jd)nR a1 R1)  
+a;s@R@Uj:g:g(:jj:.RsIF	1RBznv4RsPCHoDFRkO#l_4nkCbbs
+_HSzB1v6r4:=j9Ol#k_bkbC4sr69:j
+1SBzev_pB7=1jzv_7ep
+QS7h6r4:=j9k_M47rQh4j6:9 
+Sh:r4jk9=M14_aaq)_pBqBM,k4a_1q_)aBBqp_S4
+B=piB
+piS1)  Oa=#_klONDCss;
+RU@@:j4j:4(:j.j:jFRIsB	R14zvnCRPsFHDo#ROknl4_IDFCHs_
+1SBz4vr69:j=kO#lF_DIrCs4j6:9B
+S1_zve=p7Ol#k_IDFCPs_DS8
+7rQh4j6:9#=OkDl_FsIC_M8Hr:46jS9
+ 4hr:=j9Bv1z4h_ rj4:9B
+SpBi=pSi
+)  1a#=OkOl_DsCN;R
+s@:@U4:cd44n:cdd:.FRIsa	RX1_BzBv_m)hamPpRCDsHF0oRG#_OkOl_FsM0FHD_
+aS1q_)aBBqp=q1a)Ba_q
+pBSYuqp7mq_7ep=Yuqp7mq_7ep
+ S)v:rdj)9= dvr:
+j9Sa7qqm_ wq=7a q_mSw
+1)aqa1_Bzvv_qr1id9:j=q1a)Ba_1_zvviq1rjd:9B
+S1jzv_7ep=zB1vej_pS7
+Bv1z_hwQqep_pB7=1_zvwqQhpp_e7B
+S1_zvWB)qi1=BzWv_)iqB
+ S)1= a)  1aB
+SpBi=pSi
+Bv1zjh_ rj4:91=Bz_vj 4hr:
+j9SzB1v 4_h:r4jB9=14zv_r h49:j
+1SBz1v_ Bp=1_zv1
+ pSzB1v)_W Bh=1_zvWh) 
+1SBzBv_p) q=kO#lD_OC;Ns
+@bR@nU:j.:d::njcHjRMkPRMa4_Bzu_7hu_R4kM_uaB_uz7_ahRBzu_7hu_;R
+b@:@U4:jj(j:4jj:.RPHMR4kM_kO#lF_DIrCs4j6:9MRk4#_OkDl_FsICr:46jO9R#_klDCFIs6r4:;j9
+@bR@4j::44::0.RsRkC0CskRk0sCb;
+Rj@@:44::.4:RDVN#VCRNCD#RDVN#
+C;b@R@Ud:4.::j4:d.68R#VRVsBv1z_hwQqep_pB7R1_zvwqQhpp_e7#ROkDl_FsIC_8PDRiBpR1)  
+a;b@R@Uc:g::4dg6c:dkRlGMRk4Q_7h6r4:Rj9k_M47rQh4j6:9QR7h4rd:94nRzB1vh_QQea_q pzr:46jR9
+R1RRaaq)_pBqBb;
+RU@@::g64g6:6U:dRPFsR4kM_q1a)Ba_qRpBk_M41)aqaq_Bp1BRaaq)_pBqB1RBz_vj 4hr9b;
+RU@@::g6cg.:66:nRPFsR4kM_q1a)Ba_q_pB4MRk4a_1q_)aBBqp_14Raaq)_pBqB1RBz_vj jhr9b;
+RU@@:j44::.64:4j6lURkOGR#_klDCFIsH_8M6r4:Rj9Ol#k_IDFC8s_H4Mr69:jRh7Qr:46jO9R#_klkCbbs6r4:
+j9RRRRBv1z_p1 ;R
+b@:@U4:.(c46:.((:dMRN8kPRMkc_8xb_CRsFk_Mck_8bxFCsRkO#lF_DI_CsPRD8k_M4a_Buz_7uhb;
+RU@@:(4.::4g4:.(dNgRMR8Pk_M.k_8bxFCsR.kM_bk8_sxCF#ROkDl_FsICrRj9Ol#k_IDFC4sr9R
+RR#ROkDl_FsICrR.9Ol#k_IDFCdsr9#ROkDl_FsICrRc9Ol#k_IDFC6sr9#ROkDl_FsICr
+n9RRRROl#k_IDFC(sr9#ROkDl_FsICrRU9Ol#k_IDFCgsr9#ROkDl_FsICr94jRkO#lF_DIrCs4
+49RRRROl#k_IDFC4sr.O9R#_klDCFIsdr49#ROkDl_FsICr94cRkO#lF_DIrCs4;69
+@bR@4U:.4(:g.:4(g:(RGlkRbk8_sxCF8RkbC_xsVFRNCD#RckM_bk8_sxCFMRk.8_kbC_xs
+F;b@R@U4:4(::j4:4(68R#V#VsRzB1v6r4:Rj9Bv1zr:46jk9RMO4_#_klDCFIs6r4:Rj9BRpi)  1aR
+RR8RkbC_xs
+F;y--------------------------------
+--@
+ 
+
+ftell;
+@E@MR@:44.(g:::.g4InRFRs	a7X_v_qBQdw_.__c.__U44j_nj_4RsPCHoDF;P
+NR#3HPHCsDRFo4N;
+PFR3shHoNRlC"_aX7Bvq_"Qw;P
+NRN3DMNous#NlR_"B)W vQ]7a"N;
+P_RB77WQad]R.N;
+P_RB)W vQ]7aR
+c;NBPR_tpm.v) WaQ7];R.
+RNPBX_a_hBmap)m_7WQaU]R;P
+NRBB_1_zvQ_h1m1ww Wa_Q]7aR;4j
+RNPB1_BzQv_h_Qaezqp Q_W7Ra]4
+n;NBPR_zB1va_1q_)am1ww Wa_Q]7aR;4j
+@HR@:44cd4:.4:c:Rdc7rQhdj4:9QR7h4rd:;j9
+@HR@:44cd.:..:c:Rdc)r vd9:jRv) rjd:9
+;
+
+@HR@:44cdd:.d:c:Rcj1_)B)_7Yh)R1B7_)Y;_h
+@FR@:44cdc:.c:c:Rcj7_1a)_7Yh1R7a7_)Y;_h
+@HR@:44cd6:.6:c:Rdn1_mwhmR1w;_h
+@HR@:44cdn:.n:c:Rdn1_muhmR1u;_h
+@HR@:44cd(:.(:c:Rdn _muhmR u;_h
+@HR@:44cdU:.U:c:Rdn _mwhmR w;_h
+@FR@:446d4:.4:6:Rd67amzr:d4j79Rmrzadj4:9
+;
+
+@FR@:446d.:..:6:RdU)_ v rhB49:jRv) _B hrj4:9
+;
+
+@FR@:446dd:.d:6:Rdg7qqa_w1mRa7qqm_1w
+;
+
+@FR@:446dc:.c:6:Rdg7qqa_w mRa7qqm_ w
+;
+
+@FR@:446d6:.6:6:Rcj7qqa_ W)hqR7aWq_); h
+@HR@:446dn:.n:6:Rdg7qqa_Y)7Ra7qq7_)Y
+;
+
+@FR@:446dg:.g:6:Rd6Bv1zr:46jB9R1rzv4j6:9
+;
+
+@FR@:44nd4:.4:n:Rc.Bv1z_wmw1r ag9:jRzB1vw_mwa1 rjg:9
+;
+
+@FR@:44nd.:..:n:RdUBv1z_R hBv1z_; h
+@FR@:44ndd:.d:n:RcjBv1z_ W)h1RBzWv_); h
+@HR@:44ndc:.c:n:Rc4Bv1z_qW)BBiR1_zvWB)qi
+;
+
+@HR@:44nd(:.(:n:RdcBRpiB;pi
+@HR@:44ndU:.U:n:Rdn)  1a R)1; a
+@sR@:44gjg:::gg4IjRFRs	p7p_1Qa_w._d_4._RsPCHoDFR_DD8_#0HHV_
+ S]q)7 _7ep=NEC8_CsP
+D8SYuqp7mq_7ep=a7qq)_W Sh
+wamm e)_pV7=FCF0sD_P8]
+S  q7)a_1q=a E8CNC#s_0CN0
+qSuYqpm7a_1q=a bDN$F_N8#00NCw
+Sm ma)a_1q=a V0FFC#s_0CN0
+mS7zdar49:j=z7ma4rd:
+j9Sa7qq _)vh_ B:r4j)9=  v_h4Br:
+j9Sa7qq _)v:rdj89=N_0NsrCld9:j
+qS7a1q_m7w=q_aq1
+mwSa7qqm_ wq=7a q_mSw
+7_1a)_7Yh1=7a7_)Y
+_hSh7Qr:d4j79=Qdhr49:j
+ S)v:rdj)9= dvr:
+j9Sw1m_1h=mhw_
+mS1u=_h1_muh 
+Smhu_=u m_Sh
+ _mwhm= w
+_hSB1)_Y)7_1h=))B_7hY_
+qS7a)q_7kY=M74_q_aq)
+7YSiBp=iBp
+ S)1= a)  1aN;
+H_RB)Q t1)a _a7qq4R"'"L4;H
+NRpB_m_t.A Ya1dR".j'Ljjjjjjjjjjjjjjjjjjjjjjjjjjjjj"4j;H
+NR7B_WaQ7]dR".j'Ljjjjjjjjjjjjjjjjjjjjjjjjjj4jj"jj;R
+s@4@4:g4d:4j:d.g:jFRIsa	RX _71QB)u)am_uBqa z)__d.c__U44j_nj_4RsPCHoDFR_0G8OC#s0HbFOs_Nkb0sSC
+aBX_m)ham(pr:=j90OG_FsM0F(Dr:
+j9SzB1vh_Q1a )_wmw1r ag9:j=zB1vw_mwa1 rjg:9B
+S1_zvQahQ_peqz4 r69:j=kO#lM_HHP0_NCDkr:46jS9
+Bv1z_q1a)va_qr1id9:j=N#0sO0_#_kll	N#rjd:91
+Saaq)_pBqB0=#N_s0OOND
+QS7h4rd:=j97amzr:d4jS9
+]7 q e)_pE7=CCN8sD_P8u
+SqmYpqe7_p77=q_aqWh) 
+pSBip=Bi)
+S a1 =1)  
+a;NBHR_zB1va_1q_)am1ww Wa_Q]7aR."d'jLjjjjjjjjjjjjjjjjjjjjjjjjjjjj44;j"
+RNHB1_BzQv_h_Qaezqp Q_W7Ra]"'d.Ljjjjjjjjjjjjjjjjjjjjjjjjjjj4jjjj
+";NBHR_zB1vh_Q1w_mwa1 _7WQa"]RdL.'jjjjjjjjjjjjjjjjjjjjjjjjjjjj4jj4"N;
+H_RBaBX_m)hamWp_Q]7aR."d'jLjjjjjjjjjjjjjjjjjjjjjjjjjjjj4j;j"
+RNHBW_7Q]7aR."d'jLjjjjjjjjjjjjjjjjjjjjjjjjj4jjjj;j"
+@sR@:444:n(jn:4(j:4RsIF	XRa_zB1v _th._d_.c__4U_jn_4_R4jPHCsDRFo0OG_#_klo
+CMSh7Qr:d4j79=mrzadj4:9)
+S dvr:=j98NN0_lsCrjd:97
+Sq_aq =mw7qqa_w m
+qSuYqpm7p_e7q=7aWq_)
+ hSq1a)Ba_1_zvviq1rjd:90=#N_s0Ol#k_#lN	:rdjS9
+1)aqaq_Bp#B=00Ns_DONOa
+SBzu_7hu_=_0GO0FMs_FD49r4
+1SBzQv_h_Qaezqp 6r4:=j9Ol#k_HHM0N_PDrkC4j6:9B
+S1rzv4j6:91=Bz4vr69:j
+1SBzWv_)= hBv1z_ W)hB
+S1_zvWB)qi1=BzWv_)iqB
+pSBip=Bi)
+S a1 =1)  
+a;NBHR_zB1va_1q_)am1ww Wa_Q]7aR."d'jLjjjjjjjjjjjjjjjjjjjjjjjjjjjj44;j"
+RNHB1_BzQv_h_Qaezqp Q_W7Ra]"'d.Ljjjjjjjjjjjjjjjjjjjjjjjjjjj4jjjj
+";NBHR_zB1vh_Q1w_mwa1 _7WQa"]RdL.'jjjjjjjjjjjjjjjjjjjjjjjjjjjj4jj4"N;
+H_RBaBX_m)hamWp_Q]7aR."d'jLjjjjjjjjjjjjjjjjjjjjjjjjjjjj4j;j"
+RNHB _)v7WQa"]RdL.'jjjjjjjjjjjjjjjjjjjjjjjjjjjjjj4j"N;
+H_RB77WQa"]RdL.'jjjjjjjjjjjjjjjjjjjjjjjjjjj4jjjj"b;
+RH[FMGR0_MOF0DsF_44r:Rj90OG_FsM0F4D_rj4:9GR0_MOF0DsFrj4:9b;
+Rj@@:44::.4:Rk0sCsR0k0CRs;kC
+@bR@4j::44::V.RNCD#RDVN#VCRNCD#;R
+b@4@4::n.dn.:.U:dRVLkRzB1vh_ RzB1vh_ R_0GO0FMs_FD49rj;R
+b@4@4:d4.::4U4:.d6F6RskPRM74_q_aq)R7Yk_M47qqa_Y)7Ra7qq7_)YCRENs8C_N#00VCRFCF0s0_#N;0C
+-y---------------------------------
+
+@ 
+ftell;
+@E@MR@64:d::(64d:UFRIs0	RG#_OkVl_HRVFPHCsD;Fo
+RNP30CGCNsMD;R4
+RNP3PH#CDsHF4oR;P
+NRs3FHNohl"CR0OG_#_klVFHV"
+;
+
+@FR@64:n::g64n:c8Rs_	NOR_s8N;O	
+@HR@64:(::U64(:.8Rs_RCMsC8_M
+;
+
+@HR@64:U::U64U:.sRI_RCMICs_M
+;
+
+@FR@64:g::g64g:.kRVDVDRk;DD
+@FR@n4:j::gn4j:dlRCbR0$C0lb$
+;
+
+@HR@n4:4::Un44:dsRI_	ODR_IsO;D	
+@HR@n4:.::Un4.:.HRNMRH0NHHM0
+;
+
+@FR@n4:d::gn4d:csRI_	NOR_IsN;O	
+@HR@n4:c::Un4c:d8Rs_	ODR_s8O;D	
+@FR@n4:6U:4::n6.84RFrk0dj6:9FR8kd0r69:j;
+
+
+
+@HR@n4:n(:4::nn48gRHdMr69:jRM8Hr:d6j
+9;b@R@j::44::4.sR0k0CRsRkC0Csk;R
+b@:@j4::44R:.V#NDCNRVDR#CV#NDCb;
+R4@@::6ngn:6:R4cx8Rs_	NOR_s8N;O	
+@bR@64:g::g64g:.RRxVDkDRDVkDb;
+R4@@::njgj:n:R4dxlRCbR0$C0lb$b;
+R4@@::ndgd:n:R4cxsRI_	NOR_IsN;O	
+@bR@n4:6U:4::n6.x4RRk8F06rd:Rj980Fkr:d6j
+9;y--------------------------------
+--@
+ 
+
+ftell;
+@E@MR@6.:d::(64d:dFRIs0	RGH_VVPFRCDsHF
+o;N3PRCCG0sDMNR
+4;N3PRHC#PsFHDo;R4
+RNP3HFsolhNC0R"GH_VV;F"
+@FR@6.:n::g64n:c8Rs_	NOR_s8N;O	
+@HR@6.:(::U64(:.8Rs_RCMsC8_M
+;
+
+@HR@6.:U::U64U:.sRI_RCMICs_M
+;
+
+@FR@6.:g::g64g:.kRVDVDRk;DD
+@FR@n.:j::gn4j:dlRCbR0$C0lb$
+;
+
+@HR@n.:4::Un44:dsRI_	ODR_IsO;D	
+@HR@n.:.::Un4.:.HRNMRH0NHHM0
+;
+
+@FR@n.:d::gn4d:csRI_	NOR_IsN;O	
+@HR@n.:c::Un4c:d8Rs_	ODR_s8O;D	
+@FR@n.:6U:4::n6.84RFrk0dj6:9FR8kd0r69:j;
+
+
+
+@HR@n.:n(:4::nn48gRHdMr69:jRM8Hr:d6j
+9;b@R@j::44::4.sR0k0CRsRkC0Csk;R
+b@:@j4::44R:.V#NDCNRVDR#CV#NDCb;
+R.@@::6ngn:6:R4cx8Rs_	NOR_s8N;O	
+@bR@6.:g::g64g:.RRxVDkDRDVkDb;
+R.@@::njgj:n:R4dxlRCbR0$C0lb$b;
+R.@@::ndgd:n:R4cxsRI_	NOR_IsN;O	
+@bR@n.:6U:4::n6.x4RRk8F06rd:Rj980Fkr:d6j
+9;y--------------------------------
+--@
+ 
+
+ftell;
+@E@MR@dg:j::(d4j:dFRIsa	RXa_B)4p__jj___.g4__.c__U4dn_.CRPsFHDoN;
+PHR3#sPCHoDFR
+4;N3PRFosHhCNlRX"a_)Bap
+";NBPR_ z1_w1ma _tvRqB4N;
+P_RBz_1 ]7q)_va qjBR;P
+NRzB_11 _m_waaq vB;Rj
+RNPBX_a_q1aaQ_W7Ra].
+g;NQPR7Rp 4N;
+P R)qw7_Qa)1_)Wm7;R.
+RNP1)aqa)_aqvh1QcaR;P
+NRQWqam_w)X_a_iqBR
+U;N1PRaq) vnR4;P
+NR BpquhzR;d.
+@FR@dg:Uj:d::dUca4RXQ_ww)m_7R hawX_Q_wm)h7 ;
+
+
+
+@HR@dg:gj:d::dgca.RXQ_ww)m_7iqBR_aXwmQw_q)7B
+i;
+@FR@cg:.j:d::c.dBUR1_zv)h7 RzB1v7_) 
+h;
+@HR@cg:dj:d::cddBgR1_zv)B7qi1RBz)v_7iqB;
+
+
+
+@HR@cg:cj:d::ccdBgR1_zv avuY1RBz v_vYua;
+
+
+
+@HR@cg:6j:d::c6cBjR1_zvm1ww gar:Rj9Bv1z_wmw1r ag9:j;
+
+
+
+@HR@cg:nj:d::cndBnR1_zv BhR1_zv 
+h;
+@HR@cg:(j:d::c(d .Rm wRm
+w;
+@HR@cg:Uj:d::cUd)nR  v_h4Br:Rj9)_ v rhB49:j;
+
+
+
+@FR@6g:4j:d::64c74Rq_aqA Ya_R h7qqa_aAY h_ ;
+
+
+
+@FR@6g:.j:d::6.c7.Rq_aqA Ya_p1 rj4:9qR7aAq_Y_a 1r p49:j;
+
+
+
+@FR@6g:dj:d::6dd7(Rq_aq1R p7qqa_p1 ;
+
+
+
+@FR@6g:nj:d::6nca.RXq_7aeq_q7pQR_aX7qqa_peqQ
+7;
+@FR@6g:(j:d::6(cajRXh_z7) )zahRXh_z7) )z
+h;
+@HR@6g:Uj:d::6Uda6RXB_qiXRa_iqB;
+
+
+
+@HR@ng:jj:d::njca.RX _)ah)q1avQR_aX)) aqvh1Q
+a;
+@HR@ng:4j:d::n4ca4RXm_Bp1pQQRmhaBX_mQpp1hQm;
+
+
+
+@FR@ng:dj:d::ndca4RXw_Qt _7prqY(9:jRDVN#VC,NCD#,DVN#VC,NCD#,k0sCs,0kVC,NCD#,DVN#
+C;
+@FR@ng:6j:d::n6duURq z1_T) Rzuq1) _ 
+T;
+@FR@ng:nj:d::nnduURq z1_peqr:46jV9RNCD#,DVN#VC,NCD#,DVN#VC,NCD#,DVN#VC,NCD#,DVN#VC,NCD#,DVN#VC,NCD#,DVN#VC,NCD#,DVN#VC,NCD#,DVN#
+C;
+@HR@ng:(.:d::n(6a4RXa_1q1aQa1QB_Be arm).jU:9XRa_q1aaaQ1Q_B1ea Bm.)rU9:j;
+
+
+
+@HR@ng:Uj:d::nUcaURXa_1q1aQa1QB_peqQa7RXa_1q1aQa1QB_peqQ
+7;
+@HR@(g:4j:d::(4da6RXp_BiXRa_iBp;
+
+
+
+@HR@(g:.j:d::(.d)cR a1 R1)  
+a;b@R@gg:d::djdcg:.MRHPMRk4X_a_wwQm7_)qRBik_M4awX_Q_wm)B7qiXRa_wwQm7_)q;Bi
+@bR@cg:dj:d::cddHgRMkPRMB4_1_zv)B7qiMRk41_Bz)v_7iqBRzB1v7_)q;Bi
+@bR@cg:cj:d::ccdHgRMkPRMB4_1_zv avuYMRk41_Bz v_vYuaRzB1vv_ u;aY
+@bR@cg:(j:d::c(dH.RMkPRM 4_mkwRM 4_m wRm
+w;b@R@g(:4g::j4:(g6MRHPMRk4V_FV0#C_kOFMs0Crjg:9MRk4V_FV0#C_kOFMs0Crjg:9VRFV0#C_kOFMs0Crjg:9b;
+Rj@@:44::.4:Rk0sCsR0k0CRs;kC
+@bR@4j::44::V.RNCD#RDVN#VCRNCD#;R
+b@:@g4:g6jg:46R:6#V8VsVRFV0#C_Jx_RVFV#_C0xR_JF#VVCx0_R_aXBRpi)  1ab;
+Rj@@:44::.4:RVLkRzuq1) _ uTRq z1_T) RDVN#
+C;b@R@j::44::4.kRLVXRa_7zh z))hXRa_7zh z))hNRVD;#C
+@bR@4g:cnd::d4c:R.(FRsP8NN0_0L$CF_OkCM0sR448NN0_0L$CF_OkCM0sR44)  1a0R#Nr0C6
+9;b@R@g6:4jg:d:j46:R(jNPM8RckM_08NN$_L0OC_F0kMCCs_MMRkcN_80LN_$_0COMFk0_CsC#MR0CN0r
+d9RRRRaqX_B
+i;b@R@g6:4d6:.:d46:R6jNPM8RV0G_NsC80_#sCFLRV0G_NsC80_#sCFLRa7qqY_Aa1 _ jpr9qR7aAq_Y_a 1r p4
+9;b@R@gj:.(4:d:(.j:R64FRsPk_M.7qqa_p1 R.kM_a7qq _1pVRFV0#C_FxRVCV#0__xJb;
+Rg@@:(.4::.(.:4gcF.Rs0PRGN_80PN_N8DH_0HRGN_80PN_N8DH_#HR0CN0rR.9#00NC9rdRN#00cCr9b;
+Rg@@:(44::.n4:4(6C4RJMRk.M6_G#0_0CN0R.kM6G_M00_#NR0C)_ v rhB49:jRa7qqY_Aa1 _ 4pr:;j9
+@bR@4g:n..:jn:4.4:nR8NMP1RBz)v_7R hBv1z_ )7hMRk41_Bz v_vYuaRN#00jCr9MRk41_Bz)v_7iqB;R
+b@:@g4:n(.4d:nn(:dMRN8kPRMa4_XQ_ww)m_7R hk_M4awX_Q_wm)h7 RN#004Cr9MRk4X_a_wwQm7_)q;Bi
+@bR@.g:jjg::g.j:#6R8sVVR_aX7qqa_peqQa7RXq_7aeq_q7pQR_0G8NN0_DPNHH8_R_aXBRpi)  1ab;
+Rg@@:j46::444:64.F6Rs8PRN_0NLC$0_kOFMs0C_RCM8NN0_0L$CF_OkCM0sM_CRN#00.Cr9MRkcN_80LN_$_0COMFk0_CsCRM
+R#RR0CN0r;c9
+@bR@4g:6gn::(46:R..FRsP7qqa_aAY h_ Ra7qqY_Aa  _hMRkcN_80LN_$_0COMFk0_CsC#MR0CN0r
+c9RRRR#00NC9r4;R
+b@:@g4:nU.4c:nnU:cMRN8kPRMan_XQ_ww)m_7R hk_MnawX_Q_wm)h7 RV0G_NsC80_#sCFLRN#00cCr9R
+RRMRk4m_ wb;
+Rg@@:(.j::.j.:j(6N.RMR8Pk_M47qqa_p1 R4kM_a7qq _1p1RBz v_hMRk.q_7a1q_ 
+p;b@R@g4:4(g:4:(44:R64NPM8R.kMcG_M00_#NR0CkcM._0MG_N#00 CRmkwRM_.6M_G0#00NCb;
+Rg@@:g4U::.g4:UgcN(RMR8Pk_Mn8_COF#VVCO0_F0kMCksRM8n_CFO_VCV#0F_OkCM0sMRk4V_FV0#C_kOFMs0Cr
+j9RRRRk_M4F#VVCO0_F0kMC4sr9MRk4V_FV0#C_kOFMs0CrR.9k_M4F#VVCO0_F0kMCdsr9R
+RRMRk4V_FV0#C_kOFMs0CrRc9k_M4F#VVCO0_F0kMC6sr9MRk4V_FV0#C_kOFMs0Cr
+n9RRRRk_M4F#VVCO0_F0kMC(sr9MRk4V_FV0#C_kOFMs0CrRU9k_M4F#VVCO0_F0kMCgsr9b;
+Rg@@:..j::.j.:j.dNURMR8PF#VVCx0__FdRVCV#0__xdVRFV0#C_kOFMs0CrRj9k_M4F#VVCO0_F0kMC4sr9R
+RRMRk4V_FV0#C_kOFMs0CrR.9k_M4F#VVCO0_F0kMCdsr9MRk4V_FV0#C_kOFMs0Cr
+c9RRRRk_M4F#VVCO0_F0kMC6sr9MRk4V_FV0#C_kOFMs0CrRn9k_M4F#VVCO0_F0kMC(sr9R
+RRMRk4V_FV0#C_kOFMs0CrRU9k_M4F#VVCO0_F0kMCgsr9b;
+Rg@@:(.j::.j.:j(6HdRM7PRq_aq1R p7qqa_p1 R4kM_a7qq _1pb;
+Rg@@:g4U::.g4:UgcH(RMkPRM84_CFO_VCV#0F_OkCM0sMRk4C_8OV_FV0#C_kOFMs0CRnkM_O8C_VFV#_C0OMFk0;Cs
+@#R@4g:djj::j4d:#6R0CN0rj6:9RRy#00NCNRlOMEHC#
+30CN0#jRjj4jjRjjjjR4jj4jjjjjRjj4jj4RjjjjjRj4jj
+jj3N#00HC_MRVF@:@g4:jjcj:4jR:(jjjjjQ4R7
+p 3N#00HC_MRVF@:@g4:jccj:4cU:4RjjjjR4j)7 q_)wQ1Wa_m
+)73N#00HC_MRVF@:@g4:jUcj:4U(:4Rjjj4Rjj1)aqa)_aqvh1Q3a
+#00NCM_HV@FR@4g:4c.::.44:R4Ujjj4jWjRq_Qaw_m)aqX_B3i
+#00NCM_HV@FR@4g:4cn::n44:jgR4jjjjaR1)v q
+03#N_0CHFMVRg@@:j4.:4c:.4j:jjR4jjjjR Bpquhz
+M3HbMk0N#lCR1)  kaRM_.cM_G0#00NCXRa_iqBR_aXwmQw_q)7BBiR1_zv avuYO
+3D	FOR_aXBRpisHH#MCo_8
+oCj-4--4RjjjjjRj4jjRjj
+-jj-j-R4jjjj4RjjjjjR-
+j4R--jjj4jjjR4jjjjjR
+--j-R4jjjRjjjjj4j
+jRj----jRjjj4jR4jjjRjj
+-j-4j-Rj4jjjjRjjj4jR-
+j-Rj-jjjj4jjRj4jjjjR
+-j--RjjjjRj4jjjj4
+jR-----jR4jjjjRjjjjRj4
+-4--j-R4jjjjjRjj4jjR-
+4-R--jjj4jjjRjjjj44R
+----Rjjj4Rjjjjjjj
+4R4----jRjjjj4RjjjjRj4
+----j4Rjjjj4jRjj4jjR-
+4-R--jjjjjj4Rjjjj4;R
+RCyRMF8RV0R#NR0ClENOH
+MCN#HR$VM_#Hl_8gR"4jdj4.dj"b;
+Rg@@:64g:4j:g66:RV#8VFsRVCV#0R_xF#VVCx0_RVFV#_C0xR_daBX_p)iR a1 ;R
+b@:@g4:n(.4d:nnU:6sRFPXRa_wwQm7_) ahRXQ_ww)m_7R hk_M4awX_Q_wm)h7 RnkM__aXwmQw_ )7hb;
+Rg@@:g4U::.g4:g4.NnRMR8P8_COF#VVCO0_F0kMC8sRCFO_VCV#0F_OkCM0sNR80LN_$_0COMFk0_CsCRM
+RkRRM84_CFO_VCV#0F_OkCM0sb;
+Rg@@:n4c::.64:cncN6R8k8RM84_N_0NLC$0_kOFMs0Crj4:9MRk4N_80LN_$_0COMFk0rCs49:jRa7qqY_Aa1 _ 4pr:
+j9RRRR8NN0_0L$CF_OkCM0sM_C;R
+b@:@g4:c4jc:44R:6#V8VsqR7aAq_Y_a 1r p49:jRa7qqY_Aa1 _ 4pr:Rj9k_M48NN0_0L$CF_OkCM0s:r4jR9
+RaRRXp_BiNR80LN_$_0COMFk04Cs4N;
+HsR30FD_sMHoNRlC"08NN$_L0OC_F0kMC;s"
+@bR@4g:U.n:.U:4ng:dR8N8R4kM_VFV#_C0OMFk0_Cs4:rgjk9RMF4_VCV#0F_OkCM0sr_4g9:jRVFV#_C0OMFk0rCsg9:j
+RRRRO8C_VFV#_C0OMFk0,Cs8_COF#VVCO0_F0kMC8s,CFO_VCV#0F_OkCM0sC,8OV_FV0#C_kOFMs0C,O8C_VFV#_C0OMFk0,Cs8_COF#VVCO0_F0kMC8s,CFO_VCV#0F_OkCM0sC,8OV_FV0#C_kOFMs0C,O8C_VFV#_C0OMFk0,Cs8_COF#VVCO0_F0kMC
+s;b@R@gU:44::.4:U4dkRlGVRFV0#C_kOFMs0C_gnr:Rj9F#VVCO0_F0kMCns_rjg:9MRk4V_FV0#C_kOFMs0C_g4r:
+j9RRRRBv1z_wmw1r ag9:jRzB1v7_)q;Bi
+@bR@4g:(jg::g4(:#6R8sVVRVFV#_C0OMFk0rCsg9:jRVFV#_C0OMFk0rCsg9:jRVFV#_C0OMFk0_Csn:rgjR9
+RaRRXp_Bi R)1; a
+-y---------------------------------
+
+@ 
+ftell;
+@E@MR@:4..(g:::.g4InRFRs	a X_v_qBQdw_.__c4__jjg_._PjRCDsHF
+o;N3PRHC#PsFHDo;R4
+RNP3HFsolhNCaR"Xv_ qQB_w
+";N3PRDoNMuNNsl"#RB _)v7WQa;]"
+RNPBW_7Q]7aR;d.
+RNPB _)v7WQac]R;P
+NRzB_11 _m_watq vB;R4
+RNPB1_z q_])a7_ BvqR
+j;NBPR_ z1_w1ma _avRqBjN;
+P_RBa1X_a_qaWaQ7]gR.;P
+NR)B_ at_Xq_7ajqR;
+
+
+
+@FR@:4.cdj:nj:c:Rcc7qqa_ )7hqR7a)q_7; h
+@HR@:4.cd4:n4:c:RccwmQw_a7qq6rd:Rj9wmQw_a7qq6rd:;j9
+@HR@:4.cd.:n.:c:Rc67qqa_q)7B7iRq_aq)B7qi
+;
+
+@FR@:4.cd6:n6:c:RccBv1z_ )7h1RBz)v_7; h
+@HR@:4.cdn:nn:c:RccwmQw_zB1v6rd:Rj9wmQw_zB1v6rd:;j9
+@HR@:4.cd(:n(:c:Rc6Bv1z_q)7BBiR1_zv)B7qi
+;
+
+@HR@:4.cdU:nU:c:Rc6Bv1z_u vaBYR1_zv avuY
+;
+
+@HR@:4.6d.:n.:6:Rc4aBX_paiRXp_Bi
+;
+
+@FR@:4.6dd:nd:6:Rc.a7X_qraq(9:jR_aX7qqarj(:9
+;
+
+@FR@:4.6dc:nc:6:RcUa7X_q_aqeQqp7XRa_a7qqq_ep;Q7
+@FR@:4.6d6:n6:6:Rc(aQX_w7t_ Ypqrj(:9XRa_tQw_p7 q(Yr:;j9
+@HR@:4.6dn:nn:6:Rc4aqX_BaiRXB_qi
+;
+
+@FR@:4.6d(:n(:6:RcnazX_h)7 )RzhazX_h)7 );zh
+@HR@:4.6dU:nU:6:Rc(aBX_mQpp1hQmR_aXBpmpQm1Qh
+;
+
+@HR@:4.6dg:ng:6:RcUa)X_ qa)hQ1vaXRa_a) )1qhv;Qa
+@FR@:4.ndj:nj:n:Rccu1qz  _)TqRuz_1 ); T
+@FR@:4.nd4:n4:n:Rccu1qz q_ep6r4:Rj9u1qz q_ep6r4:;j9
+@HR@:4.nd.:U.:n:R6(a1X_aQqa1BaQ1 _eB)amr:.Uja9RXa_1q1aQa1QB_Be arm).jU:9
+;
+
+@HR@:4.ndd:nd:n:R6ca1X_aQqa1BaQ1q_epRQ7a1X_aQqa1BaQ1q_ep;Q7
+@HR@:4.ndn:nn:n:Rcj)  1a R)1; a
+@sR@:4.U.U:::UU4IjRFRs	aBX_a_)p4__jjg_._.4__Uc___4ndP.RCDsHF0oRG0_OsHD_
+XSa_wwQm7_) 7h=q_aq)h7 
+XSa_wwQm7_)q=Bi7qqa_q)7BSi
+Bv1z_ )7h1=Bz)v_7
+ hSzB1v7_)q=BiBv1z_q)7BSi
+Bv1z_u vaBY=1_zv avuYB
+S1_zvm1ww gar:=j9wmQw_zB1v6r.:94n
+1SBz v_hQ=wwBm_1rzv.
+n9Sw m=wwQmq_7adqrcS9
+)_ v rhB49:j=wwQmq_7adqrd.:d97
+Sq_aqA Ya_= h8NN0_0L$CM_C
+qS7aAq_Y_a 1r p49:j=08NN$_L0#C_C4Dr:
+j9Sa7qq _1pN=80#N_CSD
+a7X_q_aqeQqp7X=a_a7qqq_ep
+Q7S_aXz h7)h)z=_aXz h7)h)z
+XSa_iqB=_aXq
+BiS_aX)) aqvh1Qaa=X _)ah)q1avQ
+XSa_pBmpQQ1mah=Xm_Bp1pQQ
+mhS_aXQ_wt7q pY:r(ja9=Xw_Qt _7prqY(9:j
+qSuz_1 )= Tu1qz  _)Tu
+Sq z1_peqr:46ju9=q z1_peqr:46jS9
+a1X_aQqa1BaQ1 _eB)amr:.Uja9=Xa_1q1aQa1QB_Be arm).jU:9a
+SXa_1q1aQa1QB_peqQa7=Xa_1q1aQa1QB_peqQS7
+aBX_pai=Xp_Bi)
+S a1 =1)  
+a;NBHR__aX1aaq_7WQa"]RdL.'jjjjjjjjjjjjjjjjjjjjjjjjj4jj444j"N;
+H_RBz_1 1amw_va q"BR4j'L"N;
+H_RBz_1 ]7q)_va q"BR4j'L"N;
+H_RBz_1 1amw_vt q"BR44'L"b;
+R4@@.U:U:U.:Uj:4RPHMR4kM_08NN$_L0#C_C4Dr:Rj9k_M48NN0_0L$CC_#D:r4j89RN_0NLC$0_D#Crj4:9b;
+Rj@@:44::.4:Rk0sCsR0k0CRs;kC
+@bR@4j::44::V.RNCD#RDVN#VCRNCD#;R
+b@.@4:g4c:4j:c6g:RV#8V8#RN_0N#_CDJNR80#N_CJD_R08NNC_#DXRa_iBpR1)  
+a;b@R@44.:..(:4.:4(.:(RGlkRkO#lN_80LN_$_0C.:r(jO9R#_kl8NN0_0L$Cr_.(9:jRwwQm1_Bz4vr69:U
+RRRRwwQm1_Bz(vr:Rj98NN0_0L$CC_#D9rj;R
+b@.@4:g46::..4:6gnlnRkaGRXq_7a(qr:Rj9a7X_qraq(9:jRkO#lN_80LN_$r0C(9:jRVVHFN_80LN_$r0C(9:j
+RRRR08NNC_#D;_J
+@bR@:4.4:dUnd:4Uj:4R8NMPHRVV8F_N_0NLC$04VcRH_VF8NN0_0L$CR4ck_M48NN0_0L$CC_#D9rj
+RRRR4kM_08NN$_L0#C_C4Dr9b;
+R4@@.d:4g::n4:dg4NjRMR8PVFHV_08NN$_L06C4RVVHFN_80LN_$40C6NR80LN_$_0C#rCDjk9RM84_N_0NLC$0_D#Cr;49
+@bR@:4.4:cjnc:4jj:4R8NMPHRVV8F_N_0NLC$04VnRH_VF8NN0_0L$CR4n8NN0_0L$CC_#D9r4R4kM_08NN$_L0#C_CjDr9b;
+R4@@..:46::j4:.66VR8V#ROk8l_N_0NLC$0rj(:9#ROk8l_N_0NLC$0rj(:9#ROk8l_N_0NLC$0_(.r:
+j9RRRRaBX_p
+i;b@R@44.::44:c4j:jsRFPMRk4H_VV8F_N_0NLC$04knRMV4_H_VF8NN0_0L$CR4nVFHV_08NN$_L0nC4
+RRRR4kM_08NN$_L0#C_C4Dr9b;
+R4@@.::44c:4jj:4RPHMR4kM_VVHFN_80LN_$40CnR_4k_M4VFHV_08NN$_L0nC4_k4RMV4_H_VF8NN0_0L$C;4n
+@bR@:4.4:d(cd:4(R:(bGlkRVVHFN_80LN_$_0C(:r(jV9RH_VF8NN0_0L$Cr_((9:jRwwQmq_7adqr4c:.9H,VV8F_N_0NLC$04Rc
+RwRRQ_wm7qqar:.d4,n9VFHV_08NN$_L06C4RwwQmq_7a4qr69:U,VVHFN_80LN_$40CnR
+RRQRww7m_qraq(9:j,4kM_VVHFN_80LN_$40Cn;_4
+@bR@:4.4:ddjd:4dR:68CVVRVVHFN_80LN_$r0C(9:jRVVHFN_80LN_$r0C(9:jRVVHFN_80LN_$_0C(:r(jR9
+RaRRXp_BiNR80LN_$_0CC
+M;y--------------------------------
+--@
+ 
+
+ftell;
+@E@MR@:4d.(g:::.g.IjRFRs	a X_v_qBuQ )uP]RCDsHF
+o;N3PRHC#PsFHDo;R4
+RNP3HFsolhNCaR"Xv_ quB_ u)Q]
+";N3PRDoNMuNNsl"#RB _)v7WQa;]"
+RNPBW_7Q]7aR;d.
+RNPB _)v7WQac]R;P
+NRpB_m)t. QvW7Ra].N;
+P_RBaBX_m)hamWp_Q]7aR
+U;NBPR_zB1vh_Q1w_mwa1 _7WQa4]RjN;
+P_RBBv1z_QQhaq_ep_z WaQ7]nR4;P
+NRBB_1_zv1)aqaw_mwa1 _7WQa4]RjN;
+P_RBz_1 1amw_vt q4BR;P
+NRzB_1] _q_)7aq vB;Rj
+RNPB1_z m_1waa_ BvqR
+j;NBPR__aX1aaq_7WQa.]Rg
+;
+
+@HR@:4dcd6:j6:c:Rd.7rQhdj4:9QR7h4rd:;j9
+@HR@:4dcdn:jn:c:Rd.)r vd9:jRv) rjd:9
+;
+
+@HR@:4dcd(:j(:c:RdU1_)B)_7Yh)R1B7_)Y;_h
+@FR@:4dcdU:jU:c:RdU7_1a)_7Yh1R7a7_)Y;_h
+@HR@:4dcdg:jg:c:Rdc1_mwhmR1w;_h
+@HR@:4d6dj:jj:6:Rdc1_muhmR1u;_h
+@HR@:4d6d4:j4:6:Rdc _muhmR u;_h
+@HR@:4d6d.:j.:6:Rdc _mwhmR w;_h
+@FR@:4d6d6:j6:6:Rdna7X_qraq(9:jR_aX7qqarj(:9
+;
+
+@FR@:4d6dn:jn:6:Rc.a7X_q_aqeQqp7XRa_a7qqq_ep;Q7
+@HR@:4d6d(:j(:6:Rd6aqX_BaiRXB_qi
+;
+
+@FR@:4d6dg:jg:6:Rc4aQX_w7t_ Ypqrj(:9XRa_tQw_p7 q(Yr:;j9
+@FR@:4dndj:jj:n:RcjazX_h)7 )RzhazX_h)7 );zh
+@HR@:4dnd.:j.:n:Rc4aBX_mQpp1hQmR_aXBpmpQm1Qh
+;
+
+@HR@:4dndd:jd:n:Rc.a)X_ qa)hQ1vaXRa_a) )1qhv;Qa
+@FR@:4dnd6:j6:n:RdUu1qz  _)TqRuz_1 ); T
+@FR@:4dndn:jn:n:RdUu1qz q_ep6r4:Rj9u1qz q_ep6r4:;j9
+@HR@:4dndU:.U:n:R64a1X_aQqa1BaQ1 _eB)amr:.Uja9RXa_1q1aQa1QB_Be arm).jU:9
+;
+
+@HR@:4dndg:jg:n:RcUa1X_aQqa1BaQ1q_epRQ7a1X_aQqa1BaQ1q_ep;Q7
+@HR@:4d(d.:j.:(:Rd6aBX_paiRXp_Bi
+;
+
+@HR@:4d(dd:jd:(:Rdn1_Y1BRpi1_Y1B;pi
+@HR@:4d(dc:jc:(:Rd(a)X_ a1 R_aX)  1a
+;
+
+@HR@:4d(d6:j6:(:RdU1_Y1)  1aYR11 _)1; a
+@sR@:4d4:46j4:464:4RsIF	XRa_q7vBw_Q__d.c__.Uj_4__4n4PjRCDsHF0oRGl_8NHO_V
+_HSh7Qr:d4j79=Qdhr49:j
+ S)v:rdj)9= dvr:
+j9SB1)_Y)7_1h=))B_7hY_
+1S7a7_)Y=_h7_1a)_7Yh1
+Smhw_=w1m_Sh
+1_muhm=1u
+_hSu m_ h=mhu_
+mS w=_h _mwh7
+Smrzadj4:9l=8N8O_Frk0dj4:9)
+S  v_h4Br:=j9s_ClCrMO49:j
+qS7a1q_m8w=N_0N#
+FVSa7qqm_ wN=80CN_FSV
+7qqa_ W)hN=80IN_s
+CMSa7qq7_)YN=80sN_8S$
+Bv1zr:46jO9=#rkl4j6:9B
+S1_zvm1ww gar:=j9Ol#k_VFV#rC0g9:j
+1SBz v_h#=OkCl_MB
+S1_zvWh) =kO#ls_ICSM
+Bv1z_qW)BOi=#_klIOsN	B
+Sp1i=YB1_pSi
+)  1aY=11 _)1; a
+RNHB1_Bz1v_aaq)_wmw1_ aWaQ7]dR".j'Ljjjjjjjjjjjjjjjjjjjjjjjjj4jjj"4j;H
+NRBB_1_zvQahQ_peqzW _Q]7aR."d'jLjjjjjjjjjjjjjjjjjjjjjjjjjjj4jj;j"
+RNHB1_BzQv_hm1_w w1aQ_W7Ra]"'d.Ljjjjjjjjjjjjjjjjjjjjjjjjjjjj44jj
+";NBHR__aXBamh)_mpWaQ7]dR".j'Ljjjjjjjjjjjjjjjjjjjjjjjjj4jjj"jj;H
+NRpB_m)t. QvW7Ra]"'d.Ljjjjjjjjjjjjjjjjjjjjjjjjjjjj4jjj
+";NBHR_v) WaQ7]dR".j'Ljjjjjjjjjjjjjjjjjjjjjjjjjjjj4"jj;H
+NR7B_WaQ7]dR".j'Ljjjjjjjjjjjjjjjjjjjjjjjjjj4jj"jj;R
+s@d@4:.46::4d4:6..InRFRs	0OG_#_klVFHVRsPCHoDFR_0GOl#k_VVHF
+_HS_s8N=O	Ol#k_Ns8OS	
+sC8_M#=Oksl_8
+CMS_IsCOM=#_klIMsC
+kSVDkD=M04_G#_OkVl_H_VFHC
+Sl$b0=kO#ll_Cb
+0$S_IsO=D	1_Y1B
+piSMNHH10=Y)1_ a1 
+sSI_	NO=kO#ls_IN
+O	S_s8O=D	aBX_pSi
+80Fkr:d6j09=G#_OkVl_H_VF80Fkr:d6jS9
+8rHMdj6:9N=VD,#CV#NDCN,VD,#CV#NDCN,VD,#CV#NDCN,VD,#CV#NDCN,VD,#COl#k_,CMOl#k_VFV#rC0g9:j,kO#l6r4:;j9
+@sR@:4d4:ngUn:4gn:4RsIF	GR0_VVHFCRPsFHDoGR0_VVHF
+_HS_s8N=O	8NN0_Ns8OS	
+sC8_MN=80sN_8
+CMS_IsC8M=N_0NIMsC
+kSVD8D=N_0Ns_8$MC
+Sl$b0=4kM__0GVFHV_SH
+IOs_D1	=YB1_pSi
+NHHM0Y=11 _)1
+ aS_IsN=O	k_M40VG_H_VFH
+_4S_s8O=D	aBX_pSi
+80Fkr:d6j09=GH_VV8F_Frk0dj6:98
+SHdMr69:j=08NNF_#VN,80CN_FsV,CCl_M4Or:,j98OlN_k8F04rd:;j9
+@sR@:4d4:gcjg:4cR:gI	FsR_aX Bvq__Qwdc.__j4__.j_gR_jPHCsDRFo0CG_l_NOHSV
+7qqa_ )7hN=80sN_8
+CMSwwQmq_7adqr69:j=_0GVFHV_k8F06rd:
+j9Sa7qq7_)q=Bi8NN0_Ns8OS	
+Bv1z_ )7h#=Oksl_8
+CMSwwQm1_Bzdvr69:j=_0GOl#k_VVHFF_8kd0r69:j
+1SBz)v_7iqB=kO#l8_sN
+O	SzB1vv_ u=aYOl#k_bCl0S$
+aBX_pai=Xp_Bia
+SXq_7a(qr:=j9a7X_qraq(9:j
+XSa_a7qqq_ep=Q7a7X_q_aqeQqp7a
+SXw_Qt _7prqY(9:j=_aXQ_wt7q pY:r(jS9
+aqX_Bai=XB_qia
+SXh_z7) )zah=Xh_z7) )zSh
+aBX_mQpp1hQm=_aXBpmpQm1Qha
+SX _)ah)q1avQ=_aX)) aqvh1QSa
+u1qz  _)Tq=uz_1 )
+ TSzuq1e _q4pr69:j=zuq1e _q4pr69:j
+XSa_q1aaaQ1Q_B1ea Bm.)rU9:j=_aX1aaqQQ1aBe1_ mBa)Ur.:
+j9S_aX1aaqQQ1aBe1_q7pQ=_aX1aaqQQ1aBe1_q7pQ
+ S)1= aa)X_ a1 ;H
+NRaB_Xa_1qWa_Q]7aR."d'jLjjjjjjjjjjjjjjjjjjjjjjjjjj444j;4"
+RNHB1_z m_1waa_ BvqR'"4L;j"
+RNHB1_z q_])a7_ BvqR'"4L;j"
+RNHB1_z m_1wta_ BvqR'"4L;4"
+RNHB _)v7WQa"]RdL.'jjjjjjjjjjjjjjjjjjjjjjjjjjjjjj4j"N;
+H_RB77WQa"]RdL.'jjjjjjjjjjjjjjjjjjjjjjjjjjj4jjjj"b;
+R4@@dc:4(g:4:(4c:R.UHRMP8NN0_$s8R08NN8_s$NR80sN_8M$_;R
+b@:@j4::44R:.0CskRk0sCsR0k
+C;b@R@j::44::4.NRVDR#CV#NDCNRVD;#C
+
+C;

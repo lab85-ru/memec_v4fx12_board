@@ -1,0 +1,2 @@
+vhdl work "../hdl/system.vhd"
+vhdl work "uc_4i_4d.vhd"

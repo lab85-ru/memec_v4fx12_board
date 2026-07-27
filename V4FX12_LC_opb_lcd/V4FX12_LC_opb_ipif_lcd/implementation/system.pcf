@@ -1,0 +1,19 @@
+//! **************************************************************************
+// Written by: Map H.40 on Fri Jun 03 12:05:29 2005
+//! **************************************************************************
+
+SCHEMATIC START;
+COMP "system_reset" LOCATE = SITE "C14" LEVEL 1;
+COMP "sys_clk" LOCATE = SITE "B15" LEVEL 1;
+COMP "lcd_en" LOCATE = SITE "H4" LEVEL 1;
+COMP "lcd_rs" LOCATE = SITE "H5" LEVEL 1;
+COMP "lcd_data<0>" LOCATE = SITE "D3" LEVEL 1;
+COMP "lcd_data<1>" LOCATE = SITE "E4" LEVEL 1;
+COMP "lcd_data<2>" LOCATE = SITE "E3" LEVEL 1;
+COMP "lcd_data<3>" LOCATE = SITE "F4" LEVEL 1;
+COMP "lcd_data<4>" LOCATE = SITE "F3" LEVEL 1;
+COMP "lcd_data<5>" LOCATE = SITE "G3" LEVEL 1;
+COMP "lcd_data<6>" LOCATE = SITE "G4" LEVEL 1;
+COMP "lcd_data<7>" LOCATE = SITE "H3" LEVEL 1;
+NET "bufgp_0/IBUFG" PERIOD = 10 ns HIGH 50%;
+SCHEMATIC END;

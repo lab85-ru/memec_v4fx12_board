@@ -1,0 +1,297 @@
+Release 7.1.02i - xst H.42
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+--> 
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Compilation
+  3) HDL Analysis
+  4) HDL Synthesis
+  5) Advanced HDL Synthesis
+     5.1) HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Final Report
+     7.1) Device utilization summary
+     7.2) TIMING REPORT
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input Format                       : MIXED
+Input File Name                    : "clocks_0_wrapper_xst.prj"
+Verilog Include Directory          : {D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\pcores\clocks_v1_00_c\hdl\verilog\ }
+
+---- Target Parameters
+Target Device                      : xc4vfx12ff668-10
+Output File Name                   : "../implementation/clocks_0_wrapper/clocks_0_wrapper.ngc"
+
+---- Source Options
+Top Module Name                    : clocks_0_wrapper
+
+---- Target Options
+Add IO Buffers                     : NO
+
+---- General Options
+Optimization Goal                  : speed
+RTL Output                         : YES
+Hierarchy Separator                : /
+
+---- Other Options
+Cores Search Directories           : {../implementation/clocks_0_wrapper}
+
+=========================================================================
+
+WARNING:Xst:29 - Optimization Effort not specified
+The following parameters have been added:
+Optimization Effort                : 1
+
+=========================================================================
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+Compiling verilog file "D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\pcores\clocks_v1_00_c/hdl/verilog/clocks.v"
+Module <clocks> compiled
+Compiling verilog file "../hdl/clocks_0_wrapper.v"
+Module <clocks_0_wrapper> compiled
+No errors in compilation
+Analysis of file <"clocks_0_wrapper_xst.prj"> succeeded.
+ 
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+Analyzing top module <clocks_0_wrapper>.
+Module <clocks_0_wrapper> is correct for synthesis.
+ 
+Analyzing module <clocks>.
+WARNING:Xst:2185 - "D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\pcores\clocks_v1_00_c/hdl/verilog/clocks.v" line 80: Possible simulation mismatch on property <CLKDV_DIVIDE> of instance <dcm1> set by attribute.
+WARNING:Xst:2185 - "D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\pcores\clocks_v1_00_c/hdl/verilog/clocks.v" line 80: Possible simulation mismatch on property <CLKFX_DIVIDE> of instance <dcm1> set by attribute.
+WARNING:Xst:2185 - "D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\pcores\clocks_v1_00_c/hdl/verilog/clocks.v" line 80: Possible simulation mismatch on property <CLKFX_MULTIPLY> of instance <dcm1> set by attribute.
+WARNING:Xst:2185 - "D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\pcores\clocks_v1_00_c/hdl/verilog/clocks.v" line 80: Possible simulation mismatch on property <CLKIN_DIVIDE_BY_2> of instance <dcm1> set by attribute.
+WARNING:Xst:2185 - "D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\pcores\clocks_v1_00_c/hdl/verilog/clocks.v" line 80: Possible simulation mismatch on property <CLKIN_PERIOD> of instance <dcm1> set by attribute.
+WARNING:Xst:2185 - "D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\pcores\clocks_v1_00_c/hdl/verilog/clocks.v" line 80: Possible simulation mismatch on property <CLKOUT_PHASE_SHIFT> of instance <dcm1> set by attribute.
+WARNING:Xst:2185 - "D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\pcores\clocks_v1_00_c/hdl/verilog/clocks.v" line 80: Possible simulation mismatch on property <CLK_FEEDBACK> of instance <dcm1> set by attribute.
+WARNING:Xst:2185 - "D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\pcores\clocks_v1_00_c/hdl/verilog/clocks.v" line 80: Possible simulation mismatch on property <DESKEW_ADJUST> of instance <dcm1> set by attribute.
+WARNING:Xst:2185 - "D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\pcores\clocks_v1_00_c/hdl/verilog/clocks.v" line 80: Possible simulation mismatch on property <DFS_FREQUENCY_MODE> of instance <dcm1> set by attribute.
+WARNING:Xst:2185 - "D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\pcores\clocks_v1_00_c/hdl/verilog/clocks.v" line 80: Possible simulation mismatch on property <DLL_FREQUENCY_MODE> of instance <dcm1> set by attribute.
+WARNING:Xst:2185 - "D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\pcores\clocks_v1_00_c/hdl/verilog/clocks.v" line 80: Possible simulation mismatch on property <DUTY_CYCLE_CORRECTION> of instance <dcm1> set by attribute.
+WARNING:Xst:2185 - "D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\pcores\clocks_v1_00_c/hdl/verilog/clocks.v" line 80: Possible simulation mismatch on property <PHASE_SHIFT> of instance <dcm1> set by attribute.
+WARNING:Xst:2185 - "D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\pcores\clocks_v1_00_c/hdl/verilog/clocks.v" line 80: Possible simulation mismatch on property <STARTUP_WAIT> of instance <dcm1> set by attribute.
+WARNING:Xst:2185 - "D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\pcores\clocks_v1_00_c/hdl/verilog/clocks.v" line 80: Possible simulation mismatch on property <CLKIN_PERIOD> of instance <dcm2> set by attribute.
+WARNING:Xst:2185 - "D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\pcores\clocks_v1_00_c/hdl/verilog/clocks.v" line 80: Possible simulation mismatch on property <CLKOUT_PHASE_SHIFT> of instance <dcm2> set by attribute.
+WARNING:Xst:2185 - "D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\pcores\clocks_v1_00_c/hdl/verilog/clocks.v" line 80: Possible simulation mismatch on property <DLL_FREQUENCY_MODE> of instance <dcm2> set by attribute.
+WARNING:Xst:2185 - "D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\pcores\clocks_v1_00_c/hdl/verilog/clocks.v" line 80: Possible simulation mismatch on property <PHASE_SHIFT> of instance <dcm2> set by attribute.
+WARNING:Xst:2185 - "D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\pcores\clocks_v1_00_c/hdl/verilog/clocks.v" line 200: Possible simulation mismatch on property <INIT> of instance <por_ff3> set by attribute.
+WARNING:Xst:2185 - "D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\pcores\clocks_v1_00_c/hdl/verilog/clocks.v" line 200: Possible simulation mismatch on property <INIT> of instance <por_ff2> set by attribute.
+WARNING:Xst:2185 - "D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\pcores\clocks_v1_00_c/hdl/verilog/clocks.v" line 200: Possible simulation mismatch on property <INIT> of instance <por_ff1> set by attribute.
+WARNING:Xst:2185 - "D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\pcores\clocks_v1_00_c/hdl/verilog/clocks.v" line 200: Possible simulation mismatch on property <INIT> of instance <por_ff0> set by attribute.
+Module <clocks> is correct for synthesis.
+ 
+    Set user-defined property "DSS_MODE =  NONE" for instance <dcm1> in unit <clocks>.
+    Set user-defined property "FACTORY_JF =  C080" for instance <dcm1> in unit <clocks>.
+    Set user-defined property "CLKDV_DIVIDE =  2.0000000000000000" for instance <dcm2> in unit <clocks>.
+    Set user-defined property "CLKFX_DIVIDE =  1" for instance <dcm2> in unit <clocks>.
+    Set user-defined property "CLKFX_MULTIPLY =  4" for instance <dcm2> in unit <clocks>.
+    Set user-defined property "CLKIN_DIVIDE_BY_2 =  FALSE" for instance <dcm2> in unit <clocks>.
+    Set user-defined property "CLK_FEEDBACK =  1X" for instance <dcm2> in unit <clocks>.
+    Set user-defined property "DESKEW_ADJUST =  SYSTEM_SYNCHRONOUS" for instance <dcm2> in unit <clocks>.
+    Set user-defined property "DFS_FREQUENCY_MODE =  LOW" for instance <dcm2> in unit <clocks>.
+    Set user-defined property "DSS_MODE =  NONE" for instance <dcm2> in unit <clocks>.
+    Set user-defined property "DUTY_CYCLE_CORRECTION =  TRUE" for instance <dcm2> in unit <clocks>.
+    Set user-defined property "FACTORY_JF =  C080" for instance <dcm2> in unit <clocks>.
+    Set user-defined property "STARTUP_WAIT =  FALSE" for instance <dcm2> in unit <clocks>.
+    Set user-defined property "INIT =  0" for instance <dff0> in unit <clocks>.
+    Set user-defined property "INIT =  0" for instance <dff1> in unit <clocks>.
+    Set user-defined property "INIT =  0" for instance <dff2> in unit <clocks>.
+    Set user-defined property "INIT =  0" for instance <dff3> in unit <clocks>.
+    Set user-defined property "INIT =  0" for instance <dff4> in unit <clocks>.
+    Set user-defined property "CLK_FEEDBACK =  1X" for instance <dcm1> in unit <clocks>.
+    Set user-defined property "CLKDV_DIVIDE =  3.0" for instance <dcm1> in unit <clocks>.
+    Set user-defined property "CLKFX_DIVIDE =  1" for instance <dcm1> in unit <clocks>.
+    Set user-defined property "CLKFX_MULTIPLY =  3" for instance <dcm1> in unit <clocks>.
+    Set user-defined property "CLKIN_DIVIDE_BY_2 =  FALSE" for instance <dcm1> in unit <clocks>.
+    Set user-defined property "CLKIN_PERIOD =  10" for instance <dcm1> in unit <clocks>.
+    Set user-defined property "CLKOUT_PHASE_SHIFT =  NONE" for instance <dcm1> in unit <clocks>.
+    Set user-defined property "DESKEW_ADJUST =  SYSTEM_SYNCHRONOUS" for instance <dcm1> in unit <clocks>.
+    Set user-defined property "DFS_FREQUENCY_MODE =  HIGH" for instance <dcm1> in unit <clocks>.
+    Set user-defined property "DLL_FREQUENCY_MODE =  LOW" for instance <dcm1> in unit <clocks>.
+    Set user-defined property "DUTY_CYCLE_CORRECTION =  TRUE" for instance <dcm1> in unit <clocks>.
+    Set user-defined property "PHASE_SHIFT =  0" for instance <dcm1> in unit <clocks>.
+    Set user-defined property "STARTUP_WAIT =  FALSE" for instance <dcm1> in unit <clocks>.
+    Set user-defined property "DLL_FREQUENCY_MODE =  LOW" for instance <dcm2> in unit <clocks>.
+    Set user-defined property "CLKOUT_PHASE_SHIFT =  VARIABLE" for instance <dcm2> in unit <clocks>.
+    Set user-defined property "PHASE_SHIFT =  0" for instance <dcm2> in unit <clocks>.
+    Set user-defined property "CLKIN_PERIOD =  10" for instance <dcm2> in unit <clocks>.
+    Set user-defined property "INIT =  1" for instance <por_ff3> in unit <clocks>.
+    Set user-defined property "INIT =  1" for instance <por_ff2> in unit <clocks>.
+    Set user-defined property "INIT =  1" for instance <por_ff1> in unit <clocks>.
+    Set user-defined property "INIT =  1" for instance <por_ff0> in unit <clocks>.
+    Set user-defined property "X_CORE_INFO =  clocks_v1_00_c" for unit <clocks_0_wrapper>.
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <clocks>.
+    Related source file is "D:\Devel\MEMEC_FX12LC\DDR_DCM_TEST\pcores\clocks_v1_00_c/hdl/verilog/clocks.v".
+Unit <clocks> synthesized.
+
+
+Synthesizing Unit <clocks_0_wrapper>.
+    Related source file is "../hdl/clocks_0_wrapper.v".
+Unit <clocks_0_wrapper> synthesized.
+
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Advanced RAM inference ...
+MAC inference ...
+Advanced multiplier inference ...
+Advanced Registered AddSub inference ...
+DSP optimizations ...
+Dynamic shift register inference ...
+
+=========================================================================
+HDL Synthesis Report
+
+Found no macro
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+Instance dcm1 in unit clocks of type DCM has been replaced by DCM_ADV
+Instance dcm2 in unit clocks of type DCM has been replaced by DCM_ADV
+Loading device for application Rf_Device from file '4vfx12.nph' in environment C:/Xilinx7.
+
+Optimizing unit <clocks_0_wrapper> ...
+
+Optimizing unit <clocks> ...
+
+Mapping all equations...
+Building and optimizing final netlist ...
+
+=========================================================================
+*                            Final Report                               *
+=========================================================================
+Final Results
+RTL Top Level Output File Name     : ../implementation/clocks_0_wrapper/clocks_0_wrapper.ngr
+Top Level Output File Name         : ../implementation/clocks_0_wrapper/clocks_0_wrapper.ngc
+Output Format                      : ngc
+Optimization Goal                  : speed
+Keep Hierarchy                     : no
+
+Design Statistics
+# IOs                              : 13
+
+Cell Usage :
+# BELS                             : 8
+#      GND                         : 1
+#      INV                         : 4
+#      LUT2                        : 2
+#      LUT2_L                      : 1
+# FlipFlops/Latches                : 9
+#      FD                          : 5
+#      FDP                         : 4
+# Clock Buffers                    : 5
+#      BUFG                        : 5
+# DCMs                             : 2
+#      DCM_ADV                     : 2
+=========================================================================
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 4vfx12ff668-10 
+
+ Number of Slices:                       5  out of   5472     0%  
+ Number of Slice Flip Flops:             9  out of  10944     0%  
+ Number of 4 input LUTs:                 3  out of  10944     0%  
+ Number of bonded IOBs:                 13  out of    320     4%  
+ Number of GCLKs:                        5  out of     32    15%  
+ Number of DCM_ADVs:                     2  out of      4    50%  
+
+
+=========================================================================
+TIMING REPORT
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+-----------------------------------+------------------------+-------+
+Clock Signal                       | Clock buffer(FF name)  | Load  |
+-----------------------------------+------------------------+-------+
+dcm_clk                            | clocks_0/dcm1:CLK0     | 9     |
+-----------------------------------+------------------------+-------+
+
+Timing Summary:
+---------------
+Speed Grade: -10
+
+   Minimum period: 1.729ns (Maximum Frequency: 578.369MHz)
+   Minimum input arrival time before clock: 0.391ns
+   Maximum output required time after clock: No path found
+   Maximum combinational path delay: No path found
+
+Timing Detail:
+--------------
+All values displayed in nanoseconds (ns)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'dcm_clk'
+  Clock period: 1.729ns (frequency: 578.369MHz)
+  Total number of paths / destination ports: 7 / 6
+-------------------------------------------------------------------------
+Delay:               1.729ns (Levels of Logic = 1)
+  Source:            clocks_0/dff1 (FF)
+  Destination:       clocks_0/dff3 (FF)
+  Source Clock:      dcm_clk rising
+  Destination Clock: dcm_clk rising
+
+  Data Path: clocks_0/dff1 to clocks_0/dff3
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FD:C->Q               2   0.360   0.783  clocks_0/dff1 (clocks_0/ps_in_d1)
+     LUT2_L:I0->LO         1   0.195   0.000  clocks_0/ps_in_pulse1 (clocks_0/ps_in_pulse)
+     FD:D                      0.391          clocks_0/dff3
+    ----------------------------------------
+    Total                      1.729ns (0.946ns logic, 0.783ns route)
+                                       (54.7% logic, 45.3% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'dcm_clk'
+  Total number of paths / destination ports: 2 / 2
+-------------------------------------------------------------------------
+Offset:              0.391ns (Levels of Logic = 0)
+  Source:            ps_incdec (PAD)
+  Destination:       clocks_0/dff4 (FF)
+  Destination Clock: dcm_clk rising
+
+  Data Path: ps_incdec to clocks_0/dff4
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FD:D                      0.391          clocks_0/dff4
+    ----------------------------------------
+    Total                      0.391ns (0.391ns logic, 0.000ns route)
+                                       (100.0% logic, 0.0% route)
+
+=========================================================================
+CPU : 10.23 / 10.40 s | Elapsed : 10.00 / 10.00 s
+ 
+--> 
+
+Total memory usage is 177468 kilobytes
+
+Number of errors   :    0 (   0 filtered)
+Number of warnings :   22 (   0 filtered)
+Number of infos    :    0 (   0 filtered)
+

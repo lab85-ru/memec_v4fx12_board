@@ -1,0 +1,6 @@
+xst -intstyle ise -ifn __projnav/freq_if.xst -ofn freq_if.syr
+ngdbuild -intstyle ise -dd "d:\devel\memec_fx12lc\frequencycounter\projnav/_ngo" -nt timestamp -i  -sd "..\implementation"  -p xc4vfx12-ff668-10 freq_if.ngc freq_if.ngd
+map -intstyle ise -p xc4vfx12-ff668-10 -cm area -pr b -k 4 -c 100 -o freq_if_map.ncd freq_if.ngd freq_if.pcf
+par -w -intstyle ise -ol std -t 1 freq_if_map.ncd freq_if.ncd freq_if.pcf
+trce -intstyle ise -e 3 -l 3 -s 10 -xml freq_if freq_if.ncd -o freq_if.twr freq_if.pcf
+bitgen -intstyle ise -f freq_if.ut freq_if.ncd

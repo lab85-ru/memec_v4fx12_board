@@ -1,0 +1,18 @@
+# XST flow : Creating project file
+asic4.prj
+# xst flow : RunXST
+asic4.prj
+__projnav/asic4.xst
+./xst
+# XST flow : Creating project file
+asic4.prj
+# xst flow : RunXST
+asic4.prj
+__projnav/asic4.xst
+./xst
+# XST flow : Creating project file
+asic4.prj
+# xst flow : RunXST
+asic4.prj
+__projnav/asic4.xst
+./xst

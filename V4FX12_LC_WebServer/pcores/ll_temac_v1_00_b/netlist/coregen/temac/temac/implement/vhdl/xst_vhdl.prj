@@ -1,0 +1,9 @@
+work fifo.vhd
+work address_swap_module.vhd
+work client_loopback.vhd
+work clk_pack.vhd
+work clk_half.vhd
+work tx_clk_gen.vhd
+work rx_clk_gen.vhd
+work clk_gen.vhd
+work temac_top.vhd

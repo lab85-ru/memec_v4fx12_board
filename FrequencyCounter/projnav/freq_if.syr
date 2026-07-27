@@ -1,0 +1,428 @@
+Release 7.1.02i - xst H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+--> Parameter TMPDIR set to __projnav
+CPU : 0.01 / 1.15 s | Elapsed : 0.00 / 0.00 s
+ 
+--> Parameter xsthdpdir set to ./xst
+CPU : 0.00 / 1.15 s | Elapsed : 0.00 / 0.00 s
+ 
+--> Reading design: freq_if.prj
+
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Compilation
+  3) HDL Analysis
+  4) HDL Synthesis
+  5) Advanced HDL Synthesis
+     5.1) HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Final Report
+     7.1) Device utilization summary
+     7.2) TIMING REPORT
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input File Name                    : "freq_if.prj"
+Input Format                       : mixed
+Ignore Synthesis Constraint File   : NO
+
+---- Target Parameters
+Output File Name                   : "freq_if"
+Output Format                      : NGC
+Target Device                      : xc4vfx12-10-ff668
+
+---- Source Options
+Top Module Name                    : freq_if
+Automatic FSM Extraction           : YES
+FSM Encoding Algorithm             : Auto
+FSM Style                          : lut
+RAM Extraction                     : Yes
+RAM Style                          : Auto
+ROM Extraction                     : Yes
+ROM Style                          : Auto
+Mux Extraction                     : YES
+Mux Style                          : Auto
+Decoder Extraction                 : YES
+Priority Encoder Extraction        : YES
+Shift Register Extraction          : YES
+Logical Shifter Extraction         : YES
+XOR Collapsing                     : YES
+Resource Sharing                   : YES
+Automatic Register Balancing       : No
+
+---- Target Options
+Add IO Buffers                     : YES
+Global Maximum Fanout              : 500
+Add Generic Clock Buffer(BUFG)     : 32
+Number of Regional Clock Buffers   : Default
+Register Duplication               : YES
+Equivalent register Removal        : YES
+Slice Packing                      : YES
+Pack IO Registers into IOBs        : auto
+
+---- General Options
+Optimization Goal                  : Speed
+Optimization Effort                : 1
+Keep Hierarchy                     : NO
+Global Optimization                : AllClockNets
+RTL Output                         : Yes
+Write Timing Constraints           : NO
+Hierarchy Separator                : /
+Bus Delimiter                      : <>
+Case Specifier                     : maintain
+Slice Utilization Ratio            : 100
+Slice Utilization Ratio Delta      : 5
+
+---- Other Options
+lso                                : freq_if.lso
+Read Cores                         : YES
+cross_clock_analysis               : NO
+verilog2001                        : YES
+safe_implementation                : No
+use_dsp48                          : auto
+Optimize Instantiated Primitives   : NO
+use_clock_enable                   : Auto
+use_sync_set                       : Auto
+use_sync_reset                     : Auto
+enable_auto_floorplanning          : No
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Compilation                              *
+=========================================================================
+Compiling verilog file "freq_ctr.v"
+Module <freq_if> compiled
+Module <freq_ctr> compiled
+No errors in compilation
+Analysis of file <"freq_if.prj"> succeeded.
+ 
+
+=========================================================================
+*                            HDL Analysis                               *
+=========================================================================
+Analyzing top module <freq_if>.
+Module <freq_if> is correct for synthesis.
+ 
+Analyzing module <freq_ctr>.
+	PER_CNT = 100000000
+Module <freq_ctr> is correct for synthesis.
+ 
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <freq_ctr>.
+    Related source file is "freq_ctr.v".
+    Found 32-bit up counter for signal <period_ctr>.
+    Found 32-bit up counter for signal <event_ctr>.
+    Found 1-bit register for signal <ctr_done>.
+    Found 1-bit register for signal <event_run>.
+    Found 1-bit register for signal <per_done>.
+    Summary:
+	inferred   2 Counter(s).
+	inferred   3 D-type flip-flop(s).
+Unit <freq_ctr> synthesized.
+
+
+Synthesizing Unit <freq_if>.
+    Related source file is "freq_ctr.v".
+WARNING:Xst:647 - Input <ppc_ctl<2:31>> is never used.
+Unit <freq_if> synthesized.
+
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Advanced RAM inference ...
+MAC inference ...
+Advanced multiplier inference ...
+Advanced Registered AddSub inference ...
+DSP optimizations ...
+Dynamic shift register inference ...
+
+=========================================================================
+HDL Synthesis Report
+
+Macro Statistics
+# Counters                         : 2
+ 32-bit up counter                 : 2
+# Registers                        : 3
+ 1-bit register                    : 3
+
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+
+Optimizing unit <freq_if> ...
+
+Optimizing unit <freq_ctr> ...
+Loading device for application Rf_Device from file '4vfx12.nph' in environment C:/Xilinx7.
+
+Mapping all equations...
+Building and optimizing final netlist ...
+Found area constraint ratio of 100 (+ 5) on block freq_if, actual ratio is 1.
+
+=========================================================================
+*                            Final Report                               *
+=========================================================================
+Final Results
+RTL Top Level Output File Name     : freq_if.ngr
+Top Level Output File Name         : freq_if
+Output Format                      : NGC
+Optimization Goal                  : Speed
+Keep Hierarchy                     : NO
+
+Design Statistics
+# IOs                              : 66
+
+Macro Statistics :
+# Registers                        : 5
+#      1-bit register              : 3
+#      32-bit register             : 2
+# Adders/Subtractors               : 2
+#      32-bit adder                : 2
+
+Cell Usage :
+# BELS                             : 238
+#      GND                         : 1
+#      INV                         : 4
+#      LUT1                        : 12
+#      LUT1_L                      : 50
+#      LUT2                        : 2
+#      LUT2_L                      : 2
+#      LUT3                        : 32
+#      LUT4                        : 9
+#      LUT4_L                      : 1
+#      MUXCY                       : 62
+#      VCC                         : 1
+#      XORCY                       : 62
+# FlipFlops/Latches                : 67
+#      FDC                         : 1
+#      FDCE                        : 32
+#      FDRE                        : 33
+#      FDSE                        : 1
+# Clock Buffers                    : 2
+#      BUFGP                       : 2
+# IO Buffers                       : 34
+#      IBUF                        : 2
+#      OBUF                        : 32
+=========================================================================
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 4vfx12ff668-10 
+
+ Number of Slices:                      59  out of   5472     1%  
+ Number of Slice Flip Flops:            67  out of  10944     0%  
+ Number of 4 input LUTs:               108  out of  10944     0%  
+ Number of bonded IOBs:                 66  out of    320    20%  
+ Number of GCLKs:                        2  out of     32     6%  
+
+
+=========================================================================
+TIMING REPORT
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+-----------------------------------+------------------------+-------+
+Clock Signal                       | Clock buffer(FF name)  | Load  |
+-----------------------------------+------------------------+-------+
+sig_in                             | BUFGP                  | 33    |
+clk_100MHz                         | BUFGP                  | 34    |
+-----------------------------------+------------------------+-------+
+
+Timing Summary:
+---------------
+Speed Grade: -10
+
+   Minimum period: 4.122ns (Maximum Frequency: 242.571MHz)
+   Minimum input arrival time before clock: 4.257ns
+   Maximum output required time after clock: 4.961ns
+   Maximum combinational path delay: 6.134ns
+
+Timing Detail:
+--------------
+All values displayed in nanoseconds (ns)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'sig_in'
+  Clock period: 3.667ns (frequency: 272.702MHz)
+  Total number of paths / destination ports: 528 / 32
+-------------------------------------------------------------------------
+Delay:               3.667ns (Levels of Logic = 33)
+  Source:            uc_ctr/event_ctr_31 (FF)
+  Destination:       uc_ctr/event_ctr_0 (FF)
+  Source Clock:      sig_in rising
+  Destination Clock: sig_in rising
+
+  Data Path: uc_ctr/event_ctr_31 to uc_ctr/event_ctr_0
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDCE:C->Q             2   0.360   0.552  uc_ctr/event_ctr_31 (uc_ctr/event_ctr_31)
+     INV:I->O              2   0.426   0.000  uc_ctr/freq_ctr_event_ctr__n0000<0>lut_INV_0 (uc_ctr/N4)
+     MUXCY:S->O            1   0.366   0.000  uc_ctr/freq_ctr_event_ctr__n0000<0>cy (uc_ctr/freq_ctr_event_ctr__n0000<0>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<1>cy (uc_ctr/freq_ctr_event_ctr__n0000<1>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<2>cy (uc_ctr/freq_ctr_event_ctr__n0000<2>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<3>cy (uc_ctr/freq_ctr_event_ctr__n0000<3>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<4>cy (uc_ctr/freq_ctr_event_ctr__n0000<4>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<5>cy (uc_ctr/freq_ctr_event_ctr__n0000<5>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<6>cy (uc_ctr/freq_ctr_event_ctr__n0000<6>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<7>cy (uc_ctr/freq_ctr_event_ctr__n0000<7>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<8>cy (uc_ctr/freq_ctr_event_ctr__n0000<8>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<9>cy (uc_ctr/freq_ctr_event_ctr__n0000<9>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<10>cy (uc_ctr/freq_ctr_event_ctr__n0000<10>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<11>cy (uc_ctr/freq_ctr_event_ctr__n0000<11>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<12>cy (uc_ctr/freq_ctr_event_ctr__n0000<12>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<13>cy (uc_ctr/freq_ctr_event_ctr__n0000<13>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<14>cy (uc_ctr/freq_ctr_event_ctr__n0000<14>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<15>cy (uc_ctr/freq_ctr_event_ctr__n0000<15>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<16>cy (uc_ctr/freq_ctr_event_ctr__n0000<16>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<17>cy (uc_ctr/freq_ctr_event_ctr__n0000<17>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<18>cy (uc_ctr/freq_ctr_event_ctr__n0000<18>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<19>cy (uc_ctr/freq_ctr_event_ctr__n0000<19>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<20>cy (uc_ctr/freq_ctr_event_ctr__n0000<20>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<21>cy (uc_ctr/freq_ctr_event_ctr__n0000<21>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<22>cy (uc_ctr/freq_ctr_event_ctr__n0000<22>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<23>cy (uc_ctr/freq_ctr_event_ctr__n0000<23>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<24>cy (uc_ctr/freq_ctr_event_ctr__n0000<24>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<25>cy (uc_ctr/freq_ctr_event_ctr__n0000<25>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<26>cy (uc_ctr/freq_ctr_event_ctr__n0000<26>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<27>cy (uc_ctr/freq_ctr_event_ctr__n0000<27>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<28>cy (uc_ctr/freq_ctr_event_ctr__n0000<28>_cyo)
+     MUXCY:CI->O           1   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<29>cy (uc_ctr/freq_ctr_event_ctr__n0000<29>_cyo)
+     MUXCY:CI->O           0   0.044   0.000  uc_ctr/freq_ctr_event_ctr__n0000<30>cy (uc_ctr/freq_ctr_event_ctr__n0000<30>_cyo)
+     XORCY:CI->O           1   0.360   0.000  uc_ctr/freq_ctr_event_ctr__n0000<31>_xor (uc_ctr/event_ctr__n0000<31>)
+     FDCE:D                    0.268          uc_ctr/event_ctr_0
+    ----------------------------------------
+    Total                      3.667ns (3.115ns logic, 0.552ns route)
+                                       (84.9% logic, 15.1% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'clk_100MHz'
+  Clock period: 4.122ns (frequency: 242.571MHz)
+  Total number of paths / destination ports: 561 / 34
+-------------------------------------------------------------------------
+Delay:               4.122ns (Levels of Logic = 3)
+  Source:            uc_ctr/period_ctr_16 (FF)
+  Destination:       uc_ctr/per_done (FF)
+  Source Clock:      clk_100MHz rising
+  Destination Clock: clk_100MHz rising
+
+  Data Path: uc_ctr/period_ctr_16 to uc_ctr/per_done
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDRE:C->Q             3   0.360   0.781  uc_ctr/period_ctr_16 (uc_ctr/period_ctr_16)
+     LUT4:I0->O            1   0.195   0.547  uc_ctr/_n0001136 (CHOICE112)
+     LUT4:I3->O            1   0.195   0.712  uc_ctr/_n0001139 (CHOICE113)
+     LUT4:I1->O            1   0.195   0.534  uc_ctr/_n00011144 (uc_ctr/_n0001)
+     FDRE:CE                   0.605          uc_ctr/per_done
+    ----------------------------------------
+    Total                      4.122ns (1.550ns logic, 2.572ns route)
+                                       (37.6% logic, 62.4% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'clk_100MHz'
+  Total number of paths / destination ports: 34 / 34
+-------------------------------------------------------------------------
+Offset:              4.257ns (Levels of Logic = 2)
+  Source:            ppc_ctl<0> (PAD)
+  Destination:       uc_ctr/per_done (FF)
+  Destination Clock: clk_100MHz rising
+
+  Data Path: ppc_ctl<0> to uc_ctr/per_done
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     IBUF:I->O             2   0.965   0.552  ppc_ctl_0_IBUF (ppc_ctl_0_IBUF)
+     INV:I->O             35   0.426   1.187  uc_ctr/per_done_N01_INV_0 (uc_ctr/per_done_N0)
+     FDRE:R                    1.127          uc_ctr/per_done
+    ----------------------------------------
+    Total                      4.257ns (2.518ns logic, 1.739ns route)
+                                       (59.2% logic, 40.8% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'clk_100MHz'
+  Total number of paths / destination ports: 33 / 32
+-------------------------------------------------------------------------
+Offset:              4.942ns (Levels of Logic = 2)
+  Source:            uc_ctr/ctr_done (FF)
+  Destination:       freq_data<0> (PAD)
+  Source Clock:      clk_100MHz rising
+
+  Data Path: uc_ctr/ctr_done to freq_data<0>
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDSE:C->Q             1   0.360   0.765  uc_ctr/ctr_done (uc_ctr/ctr_done)
+     LUT4:I0->O            1   0.195   0.534  freq_data<0>1 (freq_data_0_OBUF)
+     OBUF:I->O                 3.089          freq_data_0_OBUF (freq_data<0>)
+    ----------------------------------------
+    Total                      4.942ns (3.644ns logic, 1.298ns route)
+                                       (73.7% logic, 26.3% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'sig_in'
+  Total number of paths / destination ports: 32 / 32
+-------------------------------------------------------------------------
+Offset:              4.961ns (Levels of Logic = 2)
+  Source:            uc_ctr/event_ctr_1 (FF)
+  Destination:       freq_data<1> (PAD)
+  Source Clock:      sig_in rising
+
+  Data Path: uc_ctr/event_ctr_1 to freq_data<1>
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDCE:C->Q             2   0.360   0.783  uc_ctr/event_ctr_1 (uc_ctr/event_ctr_1)
+     LUT3:I0->O            1   0.195   0.534  freq_data<1>1 (freq_data_1_OBUF)
+     OBUF:I->O                 3.089          freq_data_1_OBUF (freq_data<1>)
+    ----------------------------------------
+    Total                      4.961ns (3.644ns logic, 1.317ns route)
+                                       (73.5% logic, 26.5% route)
+
+=========================================================================
+Timing constraint: Default path analysis
+  Total number of paths / destination ports: 32 / 32
+-------------------------------------------------------------------------
+Delay:               6.134ns (Levels of Logic = 3)
+  Source:            ppc_ctl<1> (PAD)
+  Destination:       freq_data<0> (PAD)
+
+  Data Path: ppc_ctl<1> to freq_data<0>
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     IBUF:I->O            32   0.965   1.352  ppc_ctl_1_IBUF (ppc_ctl_1_IBUF)
+     LUT3:I1->O            1   0.195   0.534  freq_data<19>1 (freq_data_19_OBUF)
+     OBUF:I->O                 3.089          freq_data_19_OBUF (freq_data<19>)
+    ----------------------------------------
+    Total                      6.134ns (4.249ns logic, 1.885ns route)
+                                       (69.3% logic, 30.7% route)
+
+=========================================================================
+CPU : 11.83 / 13.12 s | Elapsed : 12.00 / 12.00 s
+ 
+--> 
+
+Total memory usage is 177476 kilobytes
+
+Number of errors   :    0 (   0 filtered)
+Number of warnings :    1 (   0 filtered)
+Number of infos    :    0 (   0 filtered)
+

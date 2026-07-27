@@ -1,0 +1,2940 @@
+Xilinx Platform Studio (XPS)
+Xilinx EDK 7.1.1 Build EDK_H.11.3
+
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+At Local date and time: Sat May 28 21:51:19 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/Xfest_2005/v4_temac/v4_temac/lab2/; /usr/bin/make -f system.make program; exit;" Started...
+powerpc-eabi-gcc -O2 tcp_websrv/src/echo.c tcp_websrv/src/fs.c tcp_websrv/src/httpd.c tcp_websrv/src/ll_temac_driver.c tcp_websrv/src/websrv.c  -o tcp_websrv/executable.elf \
+       -Wl,-T -Wl,tcp_websrv/linker_script  -g   -I./ppc405_0/include/  -Itcp_websrv/src/  -L./ppc405_0/lib/  \
+  
+powerpc-eabi-size tcp_websrv/executable.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 102089	   3748	9268236	9374073	 8f0979	tcp_websrv/executable.elf
+Done.
+At Local date and time: Sat May 28 21:52:34 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/Xfest_2005/v4_temac/v4_temac/lab2/; /usr/bin/make -f system.make download; exit;" Started...
+*********************************************
+Initializing BRAM contents of the bitstream
+*********************************************
+bitinit system.mhs -lp sw_services/liblwip/contrib/ports/ -pe ppc405_0  bootloops/ppc405_0.elf  \
+-bt implementation/system.bit -o implementation/download.bit
+
+bitinit version Xilinx EDK 7.1.1 Build EDK_H.11.3
+Copyright (c) Xilinx Inc. 2002.
+
+Parsing MHS File system.mhs...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/ppc405_virtex4_v1_00_a/data/ppc405_virtex4
+_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/jtagppc_cntlr_v2_00_a/data/jtagppc_cntlr_v
+2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_v34_v1_02_a/data/plb_v34_v2_1_0.tcl
+...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_uart16550_v1_00_c/data/plb_uart16550_v
+2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_bram_if_cntlr_v1_00_b/data/plb_bram_if
+_cntlr_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/opb_ddr_v1_10_a/data/opb_ddr_v2_1_0.tcl
+...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/plb2opb_bridge_v1_01_a/data/plb2opb_bridge
+_v2_1_0.tcl ...
+Sourcing tcl file
+D:/Devel/Xfest_2005/v4_temac/v4_temac/lab2/pcores/opb_v20_v1_10_b/data/opb_v20_v
+2_1_0.tcl ...
+
+Overriding IP level properties ...
+dcm_module (dcm_0) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\dcm_module_v1_00_a\data\dcm_module_v2_1_0.
+mpd:55 - tool overriding c_family value virtex2 to 
+dcm_module (dcm_1) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\dcm_module_v1_00_a\data\dcm_module_v2_1_0.
+mpd:55 - tool overriding c_family value virtex2 to 
+dcm_module (dcm_2) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\dcm_module_v1_00_a\data\dcm_module_v2_1_0.
+mpd:55 - tool overriding c_family value virtex2 to 
+jtagppc_cntlr (jtagppc_0) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\jtagppc_cntlr_v2_00_a\data\jtagppc_cntlr_v
+2_1_0.mpd:32 - tool overriding c_device value X2VP4 to 
+plb_uart16550 (rs232) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_uart16550_v1_00_c\data\plb_uart16550_v
+2_1_0.mpd:44 - tool overriding c_family value virtex2p to 
+bram_block (plb_bram_if_cntlr_1_bram) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1_0.
+mpd:38 - tool overriding c_family value virtex2 to 
+opb_ddr (ddr_sdram_32mx16) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\opb_ddr_v1_10_a\data\opb_ddr_v2_1_0.mpd:39
+- tool overriding c_family value virtex2 to 
+plb2opb_bridge (plb2opb_bridge_0) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_01_a\data\plb2opb_bridge
+_v2_1_0.mpd:35 - tool overriding c_family value virtex2p to 
+
+Performing IP level DRCs on properties...
+
+Running DRC Tcl procedures for OPTION IPLEVEL_DRC_PROC...
+Address Map for Processor ppc405_0
+  (0b0000110000-0b0000110011) ll_temac_0	dcr_0
+  (0x7c000000-0x7c00ffff) RS232	plb
+  (0x94000000-0x97ffffff) DDR_SDRAM_32Mx16	plb->plb2opb_bridge_0->opb_v20_0
+  (0xa0100000-0xa01000ff) plb_ll_if_0	plb
+  (0xffff8000-0xffffffff) plb_bram_if_cntlr_1	plb
+
+Initializing Memory...
+Checking ELFs associated with PPC405 instance ppc405_0 for overlap...
+
+
+Analyzing file bootloops/ppc405_0.elf...
+Running Data2Mem with the following command:
+data2mem -bm implementation/system_bd -bt implementation/system.bit  -bd
+bootloops/ppc405_0.elf tag plb_bram_if_cntlr_1_bram  -o b
+implementation/download.bit 
+Memory Initialization completed successfully.
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1.01i - iMPACT H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 03BCh.
+ ECP base address = FFFFFFFFh.
+Cable connection established.
+// *** BATCH CMD : identify
+Identifying chain contents ....'1': : Manufacturer's ID =Unknown 
+INFO:iMPACT:501 - '1': Added Device UNKNOWN successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Version is 0000
+INFO:iMPACT:1588 - '2':The part does not appear to be Xilinx Part.
+'2': : Manufacturer's ID =Unknown , Version : 0
+INFO:iMPACT:501 - '1': Added Device UNKNOWN successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Version is 1111
+INFO:iMPACT:1588 - '3':The part does not appear to be Xilinx Part.
+'3': : Manufacturer's ID =Unknown , Version : 15
+INFO:iMPACT:501 - '1': Added Device UNKNOWN successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+done.
+ERROR:iMPACT:477 - The bsdl for device 'UNKNOWN' is out of date. Please check
+   your installation.
+ERROR:iMPACT:477 - The bsdl for device 'UNKNOWN' is out of date. Please check
+   your installation.
+The bsdl for device 'UNKNOWN' is out of date. Please check your installation.
+ERROR:iMPACT:477 - The bsdl for device 'UNKNOWN' is out of date. Please check
+   your installation.
+ERROR:iMPACT:477 - The bsdl for device 'UNKNOWN' is out of date. Please check
+   your installation.
+ERROR:iMPACT:477 - The bsdl for device 'UNKNOWN' is out of date. Please check
+   your installation.
+Elapsed time =      0 sec.
+// *** BATCH CMD : identifyMPM
+Elapsed time =      0 sec.
+// *** BATCH CMD : setAttribute -position 2 -attr configFileName -value
+"implementation/download.bit"
+'2': Loading file 'implementation/download.bit' ...
+done.
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+INFO:iMPACT:501 - '2': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : program -p 2 
+ERROR:iMPACT:477 - The bsdl for device 'UNKNOWN' is out of date. Please check
+   your installation.
+ERROR:iMPACT:477 - The bsdl for device 'UNKNOWN' is out of date. Please check
+   your installation.
+ERROR:iMPACT:583 - '2': The idcode read from the device does not match the
+   idcode in the bsdl File.
+INFO:iMPACT:1578 - '2':  Device IDCODE :        00001110111111111111111111111111
+INFO:iMPACT:1579 - '2': Expected IDCODE:    00000001111001011000000010010011
+ERROR:iMPACT:477 - The bsdl for device 'UNKNOWN' is out of date. Please check
+   your installation.
+ERROR:iMPACT:477 - The bsdl for device 'UNKNOWN' is out of date. Please check
+   your installation.
+Elapsed time =      0 sec.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+make: *** [download] Error 1
+Done.
+WARNING:Portability:111 - Message file "MDT.msg" wasn't found.
+At Local date and time: Sat May 28 21:54:11 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/Xfest_2005/v4_temac/v4_temac/lab2/; /usr/bin/make -f system.make download; exit;" Started...
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1.01i - iMPACT H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 03BCh.
+ ECP base address = FFFFFFFFh.
+Cable connection established.
+// *** BATCH CMD : identify
+Identifying chain contents ....done.
+ERROR:iMPACT:585 - A problem may exist in the hardware configuration.
+   	Check that the cable, scan chain, and power connections are intact,
+   	that the specified scan chain configuration matches the actual hardware, and
+   	 that the power supply is adequate and delivering the correct voltage.
+Validating chain...
+Boundary-scan chain validated successfully.
+Elapsed time =      0 sec.
+// *** BATCH CMD : identifyMPM
+Elapsed time =      0 sec.
+ERROR:iMPACT:589 - No devices on chain, can't assign file 
+make: *** [download] Error 1
+Installing Cygwin from EDK installation area...
+Added registry entries for C:\EDK\cygwin
+Done.
+At Local date and time: Sat May 28 21:55:32 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/Xfest_2005/v4_temac/v4_temac/lab2/; /usr/bin/make -f system.make download; exit;" Started...
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1.01i - iMPACT H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 03BCh.
+ ECP base address = FFFFFFFFh.
+Cable connection established.
+// *** BATCH CMD : identify
+Identifying chain contents ....Version is 0000
+INFO:iMPACT:1588 - '1':The part does not appear to be Xilinx Part.
+'1': : Manufacturer's ID =Unknown , Version : 0
+INFO:iMPACT:501 - '1': Added Device UNKNOWN successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Version is 1111
+INFO:iMPACT:1588 - '2':The part does not appear to be Xilinx Part.
+'2': : Manufacturer's ID =Unknown , Version : 15
+INFO:iMPACT:501 - '1': Added Device UNKNOWN successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Version is 1111
+INFO:iMPACT:1588 - '3':The part does not appear to be Xilinx Part.
+'3': : Manufacturer's ID =Unknown , Version : 15
+INFO:iMPACT:501 - '1': Added Device UNKNOWN successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Version is 1111
+INFO:iMPACT:1588 - '4':The part does not appear to be Xilinx Part.
+'4': : Manufacturer's ID =Unknown , Version : 15
+INFO:iMPACT:501 - '1': Added Device UNKNOWN successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+done.
+ERROR:iMPACT:477 - The bsdl for device 'UNKNOWN' is out of date. Please check
+   your installation.
+ERROR:iMPACT:477 - The bsdl for device 'UNKNOWN' is out of date. Please check
+   your installation.
+ERROR:iMPACT:477 - The bsdl for device 'UNKNOWN' is out of date. Please check
+   your installation.
+The bsdl for device 'UNKNOWN' is out of date. Please check your installation.
+ERROR:iMPACT:477 - The bsdl for device 'UNKNOWN' is out of date. Please check
+   your installation.
+ERROR:iMPACT:477 - The bsdl for device 'UNKNOWN' is out of date. Please check
+   your installation.
+ERROR:iMPACT:477 - The bsdl for device 'UNKNOWN' is out of date. Please check
+   your installation.
+ERROR:iMPACT:477 - The bsdl for device 'UNKNOWN' is out of date. Please check
+   your installation.
+Elapsed time =      1 sec.
+// *** BATCH CMD : identifyMPM
+Elapsed time =      0 sec.
+// *** BATCH CMD : setAttribute -position 2 -attr configFileName -value
+"implementation/download.bit"
+'2': Loading file 'implementation/download.bit' ...
+done.
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+INFO:iMPACT:501 - '2': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : program -p 2 
+ERROR:iMPACT:477 - The bsdl for device 'UNKNOWN' is out of date. Please check
+   your installation.
+ERROR:iMPACT:477 - The bsdl for device 'UNKNOWN' is out of date. Please check
+   your installation.
+ERROR:iMPACT:477 - The bsdl for device 'UNKNOWN' is out of date. Please check
+   your installation.
+ERROR:iMPACT:583 - '2': The idcode read from the device does not match the
+   idcode in the bsdl File.
+INFO:iMPACT:1578 - '2':  Device IDCODE :        00001111111111111111111111111111
+INFO:iMPACT:1579 - '2': Expected IDCODE:    00000001111001011000000010010011
+ERROR:iMPACT:477 - The bsdl for device 'UNKNOWN' is out of date. Please check
+   your installation.
+ERROR:iMPACT:477 - The bsdl for device 'UNKNOWN' is out of date. Please check
+   your installation.
+ERROR:iMPACT:477 - The bsdl for device 'UNKNOWN' is out of date. Please check
+   your installation.
+Elapsed time =      0 sec.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+make: *** [download] Error 1
+Done.
+At Local date and time: Sat May 28 22:03:47 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/Xfest_2005/v4_temac/v4_temac/lab2/; /usr/bin/make -f system.make download; exit;" Started...
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1.01i - iMPACT H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port usb1 -baud -1
+Connecting to cable (USB Port).
+Cable connection failed.
+make: *** [download] Error 1
+Done.
+At Local date and time: Sat May 28 22:04:33 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/Xfest_2005/v4_temac/v4_temac/lab2/; /usr/bin/make -f system.make download; exit;" Started...
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1.01i - iMPACT H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port usb2 -baud -1
+Connecting to cable (USB Port).
+Cable connection failed.
+make: *** [download] Error 1
+Done.
+At Local date and time: Sat May 28 22:05:08 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/Xfest_2005/v4_temac/v4_temac/lab2/; /usr/bin/make -f system.make download; exit;" Started...
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1.01i - iMPACT H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port stapl -file "usb"
+ERROR:iMPACT:1484 - Invalid file type. Please specify a .svf , .xsvf or .stapl
+   file.
+make: *** [download] Error 1
+Done.
+At Local date and time: Sat May 28 22:05:49 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/Xfest_2005/v4_temac/v4_temac/lab2/; /usr/bin/make -f system.make download; exit;" Started...
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1.01i - iMPACT H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 03BCh.
+ ECP base address = FFFFFFFFh.
+Cable connection established.
+// *** BATCH CMD : identify
+Identifying chain contents ....Version is 1111
+INFO:iMPACT:1588 - '1':The part does not appear to be Xilinx Part.
+'1': : Manufacturer's ID =Unknown , Version : 15
+INFO:iMPACT:501 - '1': Added Device UNKNOWN successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Version is 1111
+INFO:iMPACT:1588 - '2':The part does not appear to be Xilinx Part.
+'2': : Manufacturer's ID =Unknown , Version : 15
+INFO:iMPACT:501 - '1': Added Device UNKNOWN successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+done.
+ERROR:iMPACT:477 - The bsdl for device 'UNKNOWN' is out of date. Please check
+   your installation.
+The bsdl for device 'UNKNOWN' is out of date. Please check your installation.
+ERROR:iMPACT:477 - The bsdl for device 'UNKNOWN' is out of date. Please check
+   your installation.
+ERROR:iMPACT:477 - The bsdl for device 'UNKNOWN' is out of date. Please check
+   your installation.
+Elapsed time =      1 sec.
+// *** BATCH CMD : identifyMPM
+Elapsed time =      0 sec.
+// *** BATCH CMD : setAttribute -position 2 -attr configFileName -value
+"implementation/download.bit"
+'2': Loading file 'implementation/download.bit' ...
+done.
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+INFO:iMPACT:501 - '2': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : program -p 2 
+ERROR:iMPACT:477 - The bsdl for device 'UNKNOWN' is out of date. Please check
+   your installation.
+ERROR:iMPACT:583 - '2': The idcode read from the device does not match the
+   idcode in the bsdl File.
+INFO:iMPACT:1578 - '2':  Device IDCODE :        00001111111111111111111111111111
+INFO:iMPACT:1579 - '2': Expected IDCODE:    00000001111001011000000010010011
+ERROR:iMPACT:477 - The bsdl for device 'UNKNOWN' is out of date. Please check
+   your installation.
+Elapsed time =      0 sec.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+make: *** [download] Error 1
+Installing Cygwin from EDK installation area...
+Added registry entries for C:\EDK\cygwin
+Done.
+At Local date and time: Sat May 28 22:06:41 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/Xfest_2005/v4_temac/v4_temac/lab2/; /usr/bin/make -f system.make download; exit;" Started...
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1.01i - iMPACT H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 03BCh.
+ ECP base address = FFFFFFFFh.
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT2).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT3).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT4).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Usb Port - USB21).
+Checking cable driver.
+ Driver xusbdfwu.sys version: 1018 (1018).
+ Driver windrvr6.sys version = 6.2.2.2.Calling setinterface num=0, alternate=0.
+DeviceAttach: received and accepted attach for:
+  vendor id 0x3fd, product id 0x8, device handle 0x11a09ec
+ Max current requested during enumeration is 280 mA.
+ Cable Type = 3, Revision = 0.
+ Setting cable speed to 6 MHz.
+Cable connection established.
+Firmware version = 1018.
+CPLD file version = 0006h.
+CPLD version = 0006h.
+// *** BATCH CMD : identify
+Identifying chain contents ....Version is 0000
+'1': : Manufacturer's ID =Xilinx xc4vfx12, Version : 0
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+INFO:iMPACT:501 - '1': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Version is 1111
+'2': : Manufacturer's ID =Xilinx xcf08p, Version : 15
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/xcfp/data/xcf08p.bsd...
+INFO:iMPACT:501 - '1': Added Device xcf08p successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+done.
+Validating chain...
+Boundary-scan chain validated successfully.
+Elapsed time =      1 sec.
+// *** BATCH CMD : identifyMPM
+Elapsed time =      0 sec.
+// *** BATCH CMD : setAttribute -position 2 -attr configFileName -value
+"implementation/download.bit"
+'2': Loading file 'implementation/download.bit' ...
+done.
+INFO:iMPACT:501 - '2': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : program -p 2 
+Validating chain...
+Boundary-scan chain validated successfully.
+'2':Programming  device...
+'2': Reading status register contents...
+CRC error                                         :         0
+Decryptor security set                            :         0
+DCM locked                                        :         1
+DCI matched                                       :         1
+End of startup signal from Startup block          :         1
+status of GTS_CFG_B                               :         1
+status of GWE                                     :         1
+status of GHIGH                                   :         1
+value of MODE pin M0                              :         0
+value of MODE pin M1                              :         0
+Value of MODE pin M2                              :         0
+Internal signal indicates when housecleanign is completed:         1
+Value driver in from INIT pad                     :         1
+Internal signal indicates that chip is configured :         1
+Value of DONE pin                                 :         1
+Indicates when ID value written does not match chip ID:         0
+Decryptor error Signal                            :         0
+System Monitor Over-Temperature Alarm             :         0
+INFO:iMPACT:2219 - Status register values:
+INFO:iMPACT - 0011 1111 0001 1110 0000 0000 0000 0000 
+done.
+INFO:iMPACT:579 - '2': Completed downloading bit file to device.
+INFO:iMPACT:580 - '2':Checking done pin ....done.
+'2': Programmed successfully.
+Elapsed time =      2 sec.
+// *** BATCH CMD : quit
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Done.
+No changes to be saved in XMP file
+Xilinx Platform Studio (XPS)
+Xilinx EDK 7.1.1 Build EDK_H.11.3
+
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+At Local date and time: Sun May 29 08:46:07 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/Xfest_2005/v4_temac/v4_temac/lab2/; /usr/bin/make -f system.make download; exit;" Started...
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1.01i - iMPACT H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 03BCh.
+ ECP base address = FFFFFFFFh.
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT2).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT3).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT4).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Usb Port - USB21).
+Checking cable driver.
+ Driver xusbdfwu.sys version: 1018 (1018).
+ Driver windrvr6.sys version = 6.2.2.2.Calling setinterface num=0, alternate=0.
+DeviceAttach: received and accepted attach for:
+  vendor id 0x3fd, product id 0x8, device handle 0x1770038
+ Max current requested during enumeration is 280 mA.
+ Cable Type = 3, Revision = 0.
+ Setting cable speed to 6 MHz.
+Cable connection established.
+Firmware version = 1018.
+CPLD file version = 0006h.
+CPLD version = 0006h.
+// *** BATCH CMD : identify
+Identifying chain contents ....Version is 0000
+'1': : Manufacturer's ID =Xilinx xc4vfx12, Version : 0
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+INFO:iMPACT:501 - '1': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Version is 1111
+'2': : Manufacturer's ID =Xilinx xcf08p, Version : 15
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/xcfp/data/xcf08p.bsd...
+INFO:iMPACT:501 - '1': Added Device xcf08p successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+done.
+Validating chain...
+Boundary-scan chain validated successfully.
+Elapsed time =      0 sec.
+// *** BATCH CMD : identifyMPM
+Elapsed time =      0 sec.
+// *** BATCH CMD : setAttribute -position 2 -attr configFileName -value
+"implementation/download.bit"
+'2': Loading file 'implementation/download.bit' ...
+done.
+INFO:iMPACT:501 - '2': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : program -p 2 
+Validating chain...
+Boundary-scan chain validated successfully.
+'2':Programming  device...
+'2': Reading status register contents...
+CRC error                                         :         0
+Decryptor security set                            :         0
+DCM locked                                        :         1
+DCI matched                                       :         1
+End of startup signal from Startup block          :         1
+status of GTS_CFG_B                               :         1
+status of GWE                                     :         1
+status of GHIGH                                   :         1
+value of MODE pin M0                              :         0
+value of MODE pin M1                              :         0
+Value of MODE pin M2                              :         0
+Internal signal indicates when housecleanign is completed:         1
+Value driver in from INIT pad                     :         1
+Internal signal indicates that chip is configured :         1
+Value of DONE pin                                 :         1
+Indicates when ID value written does not match chip ID:         0
+Decryptor error Signal                            :         0
+System Monitor Over-Temperature Alarm             :         0
+INFO:iMPACT:2219 - Status register values:
+INFO:iMPACT - 0011 1111 0001 1110 0000 0000 0000 0000 
+done.
+INFO:iMPACT:579 - '2': Completed downloading bit file to device.
+INFO:iMPACT:580 - '2':Checking done pin ....done.
+'2': Programmed successfully.
+Elapsed time =      2 sec.
+// *** BATCH CMD : quit
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Done.
+WARNING:Portability:111 - Message file "MDT.msg" wasn't found.
+At Local date and time: Sun May 29 08:51:47 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/Xfest_2005/v4_temac/v4_temac/lab2/; /usr/bin/make -f system.make program; exit;" Started...
+make: Nothing to be done for `program'.
+Done.
+At Local date and time: Sun May 29 08:52:10 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/Xfest_2005/v4_temac/v4_temac/lab2/; /usr/bin/make -f system.make download; exit;" Started...
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1.01i - iMPACT H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 03BCh.
+ ECP base address = FFFFFFFFh.
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT2).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT3).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT4).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Usb Port - USB21).
+Checking cable driver.
+ Driver xusbdfwu.sys version: 1018 (1018).
+ Driver windrvr6.sys version = 6.2.2.2.Calling setinterface num=0, alternate=0.
+DeviceAttach: received and accepted attach for:
+  vendor id 0x3fd, product id 0x8, device handle 0x1770038
+ Max current requested during enumeration is 280 mA.
+ Cable Type = 3, Revision = 0.
+ Setting cable speed to 6 MHz.
+Cable connection established.
+Firmware version = 1018.
+CPLD file version = 0006h.
+CPLD version = 0006h.
+// *** BATCH CMD : identify
+Identifying chain contents ....Version is 0000
+'1': : Manufacturer's ID =Xilinx xc4vfx12, Version : 0
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+INFO:iMPACT:501 - '1': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Version is 1111
+'2': : Manufacturer's ID =Xilinx xcf08p, Version : 15
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/xcfp/data/xcf08p.bsd...
+INFO:iMPACT:501 - '1': Added Device xcf08p successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+done.
+Validating chain...
+Boundary-scan chain validated successfully.
+Elapsed time =      0 sec.
+// *** BATCH CMD : identifyMPM
+Elapsed time =      0 sec.
+// *** BATCH CMD : setAttribute -position 2 -attr configFileName -value
+"implementation/download.bit"
+'2': Loading file 'implementation/download.bit' ...
+done.
+INFO:iMPACT:501 - '2': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : program -p 2 
+Validating chain...
+Boundary-scan chain validated successfully.
+'2':Programming  device...
+'2': Reading status register contents...
+CRC error                                         :         0
+Decryptor security set                            :         0
+DCM locked                                        :         1
+DCI matched                                       :         1
+End of startup signal from Startup block          :         1
+status of GTS_CFG_B                               :         1
+status of GWE                                     :         1
+status of GHIGH                                   :         1
+value of MODE pin M0                              :         0
+value of MODE pin M1                              :         0
+Value of MODE pin M2                              :         0
+Internal signal indicates when housecleanign is completed:         1
+Value driver in from INIT pad                     :         1
+Internal signal indicates that chip is configured :         1
+Value of DONE pin                                 :         1
+Indicates when ID value written does not match chip ID:         0
+Decryptor error Signal                            :         0
+System Monitor Over-Temperature Alarm             :         0
+INFO:iMPACT:2219 - Status register values:
+INFO:iMPACT - 0011 1111 0001 1110 0000 0000 0000 0000 
+done.
+INFO:iMPACT:579 - '2': Completed downloading bit file to device.
+INFO:iMPACT:580 - '2':Checking done pin ....done.
+'2': Programmed successfully.
+Elapsed time =      2 sec.
+// *** BATCH CMD : quit
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Done.
+At Local date and time: Sun May 29 09:18:52 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/Xfest_2005/v4_temac/v4_temac/lab2/; /usr/bin/make -f system.make download; exit;" Started...
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1.01i - iMPACT H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 03BCh.
+ ECP base address = FFFFFFFFh.
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT2).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT3).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT4).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Usb Port - USB21).
+Checking cable driver.
+ Driver xusbdfwu.sys version: 1018 (1018).
+ Driver windrvr6.sys version = 6.2.2.2.Calling setinterface num=0, alternate=0.
+DeviceAttach: received and accepted attach for:
+  vendor id 0x3fd, product id 0x8, device handle 0x1770038
+ Max current requested during enumeration is 280 mA.
+ Cable Type = 3, Revision = 0.
+ Setting cable speed to 6 MHz.
+Cable connection established.
+Firmware version = 1018.
+CPLD file version = 0006h.
+CPLD version = 0006h.
+// *** BATCH CMD : identify
+Identifying chain contents ....Version is 0000
+'1': : Manufacturer's ID =Xilinx xc4vfx12, Version : 0
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+INFO:iMPACT:501 - '1': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Version is 1111
+'2': : Manufacturer's ID =Xilinx xcf08p, Version : 15
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/xcfp/data/xcf08p.bsd...
+INFO:iMPACT:501 - '1': Added Device xcf08p successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+done.
+Validating chain...
+Boundary-scan chain validated successfully.
+Elapsed time =      0 sec.
+// *** BATCH CMD : identifyMPM
+Elapsed time =      0 sec.
+// *** BATCH CMD : setAttribute -position 2 -attr configFileName -value
+"implementation/download.bit"
+'2': Loading file 'implementation/download.bit' ...
+done.
+INFO:iMPACT:501 - '2': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : program -p 2 
+Validating chain...
+Boundary-scan chain validated successfully.
+'2':Programming  device...
+'2': Reading status register contents...
+CRC error                                         :         0
+Decryptor security set                            :         0
+DCM locked                                        :         1
+DCI matched                                       :         1
+End of startup signal from Startup block          :         1
+status of GTS_CFG_B                               :         1
+status of GWE                                     :         1
+status of GHIGH                                   :         1
+value of MODE pin M0                              :         0
+value of MODE pin M1                              :         0
+Value of MODE pin M2                              :         0
+Internal signal indicates when housecleanign is completed:         1
+Value driver in from INIT pad                     :         1
+Internal signal indicates that chip is configured :         1
+Value of DONE pin                                 :         1
+Indicates when ID value written does not match chip ID:         0
+Decryptor error Signal                            :         0
+System Monitor Over-Temperature Alarm             :         0
+INFO:iMPACT:2219 - Status register values:
+INFO:iMPACT - 0011 1111 0001 1110 0000 0000 0000 0000 
+done.
+INFO:iMPACT:579 - '2': Completed downloading bit file to device.
+INFO:iMPACT:580 - '2':Checking done pin ....done.
+'2': Programmed successfully.
+Elapsed time =      1 sec.
+// *** BATCH CMD : quit
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Installing Cygwin from EDK installation area...
+Added registry entries for C:\EDK\cygwin
+Done.
+At Local date and time: Sun May 29 09:26:48 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/Xfest_2005/v4_temac/v4_temac/lab2/; /usr/bin/make -f system.make program; exit;" Started...
+make: Nothing to be done for `program'.
+Done.
+At Local date and time: Sun May 29 09:27:10 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/Xfest_2005/v4_temac/v4_temac/lab2/; /usr/bin/make -f system.make tcp_websrv_programclean; exit;" Started...
+rm -f tcp_websrv/executable.elf 
+Done.
+At Local date and time: Sun May 29 09:27:19 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/Xfest_2005/v4_temac/v4_temac/lab2/; /usr/bin/make -f system.make program; exit;" Started...
+powerpc-eabi-gcc -O2 tcp_websrv/src/echo.c tcp_websrv/src/fs.c tcp_websrv/src/httpd.c tcp_websrv/src/ll_temac_driver.c tcp_websrv/src/websrv.c  -o tcp_websrv/executable.elf \
+       -Wl,-T -Wl,tcp_websrv/linker_script  -g   -I./ppc405_0/include/  -Itcp_websrv/src/  -L./ppc405_0/lib/  \
+  
+powerpc-eabi-size tcp_websrv/executable.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 102089	   3748	9268236	9374073	 8f0979	tcp_websrv/executable.elf
+Done.
+At Local date and time: Sun May 29 09:37:36 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/Xfest_2005/v4_temac/v4_temac/lab2/; /usr/bin/make -f system.make download; exit;" Started...
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1.01i - iMPACT H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 03BCh.
+ ECP base address = FFFFFFFFh.
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT2).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT3).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT4).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Usb Port - USB21).
+Checking cable driver.
+ Driver xusbdfwu.sys version: 1018 (1018).
+ Driver windrvr6.sys version = 6.2.2.2.Calling setinterface num=0, alternate=0.
+DeviceAttach: received and accepted attach for:
+  vendor id 0x3fd, product id 0x8, device handle 0x1770038
+ Max current requested during enumeration is 280 mA.
+ Cable Type = 3, Revision = 0.
+ Setting cable speed to 6 MHz.
+Cable connection established.
+Firmware version = 1018.
+CPLD file version = 0006h.
+CPLD version = 0006h.
+// *** BATCH CMD : identify
+Identifying chain contents ....Version is 0000
+'1': : Manufacturer's ID =Xilinx xc4vfx12, Version : 0
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+INFO:iMPACT:501 - '1': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Version is 1111
+'2': : Manufacturer's ID =Xilinx xcf08p, Version : 15
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/xcfp/data/xcf08p.bsd...
+INFO:iMPACT:501 - '1': Added Device xcf08p successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+done.
+Validating chain...
+Boundary-scan chain validated successfully.
+Elapsed time =      1 sec.
+// *** BATCH CMD : identifyMPM
+Elapsed time =      0 sec.
+// *** BATCH CMD : setAttribute -position 2 -attr configFileName -value
+"implementation/download.bit"
+'2': Loading file 'implementation/download.bit' ...
+done.
+INFO:iMPACT:501 - '2': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : program -p 2 
+Validating chain...
+Boundary-scan chain validated successfully.
+'2':Programming  device...
+'2': Reading status register contents...
+CRC error                                         :         0
+Decryptor security set                            :         0
+DCM locked                                        :         1
+DCI matched                                       :         1
+End of startup signal from Startup block          :         1
+status of GTS_CFG_B                               :         1
+status of GWE                                     :         1
+status of GHIGH                                   :         1
+value of MODE pin M0                              :         0
+value of MODE pin M1                              :         0
+Value of MODE pin M2                              :         0
+Internal signal indicates when housecleanign is completed:         1
+Value driver in from INIT pad                     :         1
+Internal signal indicates that chip is configured :         1
+Value of DONE pin                                 :         1
+Indicates when ID value written does not match chip ID:         0
+Decryptor error Signal                            :         0
+System Monitor Over-Temperature Alarm             :         0
+INFO:iMPACT:2219 - Status register values:
+INFO:iMPACT - 0011 1111 0001 1110 0000 0000 0000 0000 
+done.
+INFO:iMPACT:579 - '2': Completed downloading bit file to device.
+INFO:iMPACT:580 - '2':Checking done pin ....done.
+'2': Programmed successfully.
+Elapsed time =      2 sec.
+// *** BATCH CMD : quit
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Done.
+No changes to be saved in XMP file
+Project Opened.
+At Local date and time: Sun May 29 10:02:00 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/Xfest_2005/v4_temac/v4_temac/lab2/; /usr/bin/make -f system.make download; exit;" Started...
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1.01i - iMPACT H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 03BCh.
+ ECP base address = FFFFFFFFh.
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT2).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT3).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT4).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Usb Port - USB21).
+Checking cable driver.
+ Driver xusbdfwu.sys version: 1018 (1018).
+ Driver windrvr6.sys version = 6.2.2.2.Calling setinterface num=0, alternate=0.
+DeviceAttach: received and accepted attach for:
+  vendor id 0x3fd, product id 0x8, device handle 0x1770038
+ Max current requested during enumeration is 280 mA.
+ Cable Type = 3, Revision = 0.
+ Setting cable speed to 6 MHz.
+Cable connection established.
+Firmware version = 1018.
+CPLD file version = 0006h.
+CPLD version = 0006h.
+// *** BATCH CMD : identify
+Identifying chain contents ....Version is 0000
+'1': : Manufacturer's ID =Xilinx xc4vfx12, Version : 0
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+INFO:iMPACT:501 - '1': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Version is 1111
+'2': : Manufacturer's ID =Xilinx xcf08p, Version : 15
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/xcfp/data/xcf08p.bsd...
+INFO:iMPACT:501 - '1': Added Device xcf08p successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+done.
+Validating chain...
+Boundary-scan chain validated successfully.
+Elapsed time =      0 sec.
+// *** BATCH CMD : identifyMPM
+Elapsed time =      0 sec.
+// *** BATCH CMD : setAttribute -position 2 -attr configFileName -value
+"implementation/download.bit"
+'2': Loading file 'implementation/download.bit' ...
+done.
+INFO:iMPACT:501 - '2': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : program -p 2 
+Validating chain...
+Boundary-scan chain validated successfully.
+'2':Programming  device...
+'2': Reading status register contents...
+CRC error                                         :         0
+Decryptor security set                            :         0
+DCM locked                                        :         1
+DCI matched                                       :         1
+End of startup signal from Startup block          :         1
+status of GTS_CFG_B                               :         1
+status of GWE                                     :         1
+status of GHIGH                                   :         1
+value of MODE pin M0                              :         0
+value of MODE pin M1                              :         0
+Value of MODE pin M2                              :         0
+Internal signal indicates when housecleanign is completed:         1
+Value driver in from INIT pad                     :         1
+Internal signal indicates that chip is configured :         1
+Value of DONE pin                                 :         1
+Indicates when ID value written does not match chip ID:         0
+Decryptor error Signal                            :         0
+System Monitor Over-Temperature Alarm             :         0
+INFO:iMPACT:2219 - Status register values:
+INFO:iMPACT - 0011 1111 0001 1110 0000 0000 0000 0000 
+done.
+INFO:iMPACT:579 - '2': Completed downloading bit file to device.
+INFO:iMPACT:580 - '2':Checking done pin ....done.
+'2': Programmed successfully.
+Elapsed time =      2 sec.
+// *** BATCH CMD : quit
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Done.
+WARNING:Portability:111 - Message file "MDT.msg" wasn't found.
+ERROR:MDT - D:\Devel\Xfest_2005\v4_temac\v4_temac\lab2\system.mss_temp:101 - lwip_srcdir is not a configurable parameter for library lwip
+At Local date and time: Sun May 29 10:34:31 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/Xfest_2005/v4_temac/v4_temac/lab2/; /usr/bin/make -f system.make libs; exit;" Started...
+*********************************************
+Creating software libraries...
+*********************************************
+libgen -mhs system.mhs -p xc4vfx12ff668-10 -lp sw_services/liblwip/contrib/ports/ system.mss
+libgen
+Xilinx EDK 7.1.1 Build EDK_H.11.3
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+Command Line: libgen -mhs system.mhs -p xc4vfx12ff668-10 -lp
+sw_services/liblwip/contrib/ports/ system.mss 
+Output Directory (-od)		: D:\Devel\Xfest_2005\v4_temac\v4_temac\lab2\
+Part (-p)			: virtex4
+
+Software Specification file	: system.mss
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/ppc405_virtex4_v1_00_a/data/ppc405_virtex4
+_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/jtagppc_cntlr_v2_00_a/data/jtagppc_cntlr_v
+2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_v34_v1_02_a/data/plb_v34_v2_1_0.tcl
+...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_uart16550_v1_00_c/data/plb_uart16550_v
+2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_bram_if_cntlr_v1_00_b/data/plb_bram_if
+_cntlr_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/opb_ddr_v1_10_a/data/opb_ddr_v2_1_0.tcl
+...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/plb2opb_bridge_v1_01_a/data/plb2opb_bridge
+_v2_1_0.tcl ...
+Sourcing tcl file
+D:/Devel/Xfest_2005/v4_temac/v4_temac/lab2/pcores/opb_v20_v1_10_b/data/opb_v20_v
+2_1_0.tcl ...
+
+Overriding IP level properties ...
+dcm_module (dcm_0) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\dcm_module_v1_00_a\data\dcm_module_v2_1_0.
+mpd:55 - tool overriding c_family value virtex2 to virtex4
+dcm_module (dcm_1) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\dcm_module_v1_00_a\data\dcm_module_v2_1_0.
+mpd:55 - tool overriding c_family value virtex2 to virtex4
+dcm_module (dcm_2) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\dcm_module_v1_00_a\data\dcm_module_v2_1_0.
+mpd:55 - tool overriding c_family value virtex2 to virtex4
+jtagppc_cntlr (jtagppc_0) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\jtagppc_cntlr_v2_00_a\data\jtagppc_cntlr_v
+2_1_0.mpd:32 - tool overriding c_device value X2VP4 to 4vfx12
+plb_uart16550 (rs232) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_uart16550_v1_00_c\data\plb_uart16550_v
+2_1_0.mpd:44 - tool overriding c_family value virtex2p to virtex4
+bram_block (plb_bram_if_cntlr_1_bram) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1_0.
+mpd:38 - tool overriding c_family value virtex2 to virtex4
+opb_ddr (ddr_sdram_32mx16) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\opb_ddr_v1_10_a\data\opb_ddr_v2_1_0.mpd:39
+- tool overriding c_family value virtex2 to virtex4
+plb2opb_bridge (plb2opb_bridge_0) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_01_a\data\plb2opb_bridge
+_v2_1_0.mpd:35 - tool overriding c_family value virtex2p to virtex4
+
+Performing IP level DRCs on properties...
+
+Running DRC Tcl procedures for OPTION IPLEVEL_DRC_PROC...
+Address Map for Processor ppc405_0
+  (0b0000110000-0b0000110011) ll_temac_0	dcr_0
+  (0x7c000000-0x7c00ffff) RS232	plb
+  (0x94000000-0x97ffffff) DDR_SDRAM_32Mx16	plb->plb2opb_bridge_0->opb_v20_0
+  (0xa0100000-0xa01000ff) plb_ll_if_0	plb
+  (0xffff8000-0xffffffff) plb_bram_if_cntlr_1	plb
+
+Check platform configuration ...
+INFO:coreutil - License for feature <plb_uart16550_v1_00_c> found but the
+   generated design will become dysfunctional after operating for some period of
+   time in the target FPGA. This allows you to evaluate this feature in
+   hardware. You are encouraged to purchase this feature.
+   Contact Xilinx to obtain a full license for this LogiCORE. For more
+   information please refer to www.xilinx.com/ipcenter/ipevaluation/
+
+dcr_v29 (dcr_0) - D:\Devel\Xfest_2005\v4_temac\v4_temac\lab2\system.mhs:83 - 1
+master(s) : 1 slave(s)
+plb_v34 (plb) - D:\Devel\Xfest_2005\v4_temac\v4_temac\lab2\system.mhs:186 - 2
+master(s) : 4 slave(s)
+opb_v20 (opb_v20_0) - D:\Devel\Xfest_2005\v4_temac\v4_temac\lab2\system.mhs:287
+- 1 master(s) : 1 slave(s)
+
+Check port drivers...
+
+Check platform address map ...
+
+Overriding system level properties ...
+plb_ll_if (plb_ll_if_0) -
+D:\Devel\Xfest_2005\v4_temac\v4_temac\lab2\pcores\plb_ll_if_v1_00_a\data\plb_ll_
+if_v2_1_0.mpd:16 - tool overriding c_num_masters value 8 to 2
+plb_ll_if (plb_ll_if_0) -
+D:\Devel\Xfest_2005\v4_temac\v4_temac\lab2\pcores\plb_ll_if_v1_00_a\data\plb_ll_
+if_v2_1_0.mpd:21 - tool overriding c_plb_mid_width value 3 to 1
+dcr_v29 (dcr_0) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\dcr_v29_v1_00_a\data\dcr_v29_v2_1_0.mpd:35
+- tool overriding c_dcr_num_slaves value 4 to 1
+plb_v34 (plb) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_v34_v1_02_a\data\plb_v34_v2_1_0.mpd:38
+- tool overriding c_plb_num_masters value 4 to 2
+plb_v34 (plb) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_v34_v1_02_a\data\plb_v34_v2_1_0.mpd:40
+- tool overriding c_plb_mid_width value 2 to 1
+plb_uart16550 (rs232) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_uart16550_v1_00_c\data\plb_uart16550_v
+2_1_0.mpd:40 - tool overriding c_plb_num_masters value 8 to 2
+plb_uart16550 (rs232) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_uart16550_v1_00_c\data\plb_uart16550_v
+2_1_0.mpd:41 - tool overriding c_plb_mid_width value 3 to 1
+plb_bram_if_cntlr (plb_bram_if_cntlr_1) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_bram_if_cntlr_v1_00_b\data\plb_bram_if
+_cntlr_v2_1_0.mpd:39 - tool overriding c_num_masters value 8 to 2
+plb_bram_if_cntlr (plb_bram_if_cntlr_1) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_bram_if_cntlr_v1_00_b\data\plb_bram_if
+_cntlr_v2_1_0.mpd:46 - tool overriding c_plb_mid_width value 3 to 1
+bram_block (plb_bram_if_cntlr_1_bram) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1_0.
+mpd:34 - tool overriding c_memsize value 2048 to 32768
+bram_block (plb_bram_if_cntlr_1_bram) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1_0.
+mpd:35 - tool overriding c_port_dwidth value 32 to 64
+bram_block (plb_bram_if_cntlr_1_bram) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1_0.
+mpd:37 - tool overriding c_num_we value 4 to 8
+plb2opb_bridge (plb2opb_bridge_0) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_01_a\data\plb2opb_bridge
+_v2_1_0.mpd:47 - tool overriding c_plb_num_masters value 4 to 2
+plb2opb_bridge (plb2opb_bridge_0) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_01_a\data\plb2opb_bridge
+_v2_1_0.mpd:48 - tool overriding c_plb_mid_width value 4 to 1
+opb_v20 (opb_v20_0) -
+D:\Devel\Xfest_2005\v4_temac\v4_temac\lab2\pcores\opb_v20_v1_10_b\data\opb_v20_v
+2_1_0.mpd:39 - tool overriding c_num_masters value 4 to 1
+opb_v20 (opb_v20_0) -
+D:\Devel\Xfest_2005\v4_temac\v4_temac\lab2\pcores\opb_v20_v1_10_b\data\opb_v20_v
+2_1_0.mpd:40 - tool overriding c_num_slaves value 4 to 1
+
+Running DRC Tcl procedures for OPTION SYSLEVEL_DRC_PROC...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/data/ddr_v2_1_0.tcl ...
+WARNING: plb2opb_bridge_0 DCR bus interface is not set
+
+Performing System level DRCs on properties...
+WARNING:MDT - Peripheral dcm_0 is not connected to any of the processors in the
+   system. Check for the following reasons.
+   1. dcm_0 is not connected to any of the buses connected to a processor. 
+   2. dcm_0 does not have adresses set correctly. 
+   3. dcm_0's address is not within any of the bridge windows connected to a
+   processor.
+WARNING:MDT - Peripheral dcm_1 is not connected to any of the processors in the
+   system. Check for the following reasons.
+   1. dcm_1 is not connected to any of the buses connected to a processor. 
+   2. dcm_1 does not have adresses set correctly. 
+   3. dcm_1's address is not within any of the bridge windows connected to a
+   processor.
+WARNING:MDT - Peripheral dcm_2 is not connected to any of the processors in the
+   system. Check for the following reasons.
+   1. dcm_2 is not connected to any of the buses connected to a processor. 
+   2. dcm_2 does not have adresses set correctly. 
+   3. dcm_2's address is not within any of the bridge windows connected to a
+   processor.
+INFO:MDT - List of peripherals addressable from processor instance ppc405_0 : 
+  - ll_temac_0
+  - plb_ll_if_0
+  - RS232
+  - plb_bram_if_cntlr_1
+  - DDR_SDRAM_32Mx16
+
+Building Directory Structure for ppc405_0
+
+Generating platform libraries and device drivers ...
+
+Running CopyFiles ...
+
+Copying files for os standalone_v1_00_a from
+C:\EDK\sw\lib\bsp\standalone_v1_00_a\src\ to
+D:\Devel\Xfest_2005\v4_temac\v4_temac\lab2\ppc405_0\libsrc\standalone_v1_00_a\
+...
+
+Copying files for driver uartns550_v1_00_b from
+C:\EDK\sw\XilinxProcessorIPLib\drivers\uartns550_v1_00_b\src\ to
+D:\Devel\Xfest_2005\v4_temac\v4_temac\lab2\ppc405_0\libsrc\uartns550_v1_00_b\
+...
+
+Copying files for driver cpu_ppc405_v1_00_a from
+C:\EDK\sw\XilinxProcessorIPLib\drivers\cpu_ppc405_v1_00_a\src\ to
+D:\Devel\Xfest_2005\v4_temac\v4_temac\lab2\ppc405_0\libsrc\cpu_ppc405_v1_00_a\
+...
+
+Copying files for library lwip_v2_00_a from
+C:\EDK\sw\ThirdParty\sw_services\lwip_v2_00_a\src\ to
+D:\Devel\Xfest_2005\v4_temac\v4_temac\lab2\ppc405_0\libsrc\lwip_v2_00_a\ ...
+
+Running DRCs for OSes, Drivers and Libraries ... 
+LWIP DRC...
+ERROR:MDT - ERROR FROM TCL:- lwip () - lwIP library needs atleast 1 ethernet or
+   1 ethernetlite device to work. Please add a device to be used with lwIP 
+ERROR:MDT - Error while running DRC for processor ppc405_0...
+make: *** [ppc405_0/lib/libxil.a] Error 2
+Done.
+No changes to be saved in XMP file
+Xilinx Platform Studio (XPS)
+Xilinx EDK 7.1.1 Build EDK_H.11.3
+
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+At Local date and time: Sun May 29 10:45:17 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/Xfest_2005/v4_temac/lab2/; /usr/bin/make -f system.make libs; exit;" Started...
+*********************************************
+Creating software libraries...
+*********************************************
+libgen -mhs system.mhs -p xc4vfx12ff668-10 -lp sw_services/liblwip/contrib/ports/ system.mss
+libgen
+Xilinx EDK 7.1.1 Build EDK_H.11.3
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+Command Line: libgen -mhs system.mhs -p xc4vfx12ff668-10 -lp
+sw_services/liblwip/contrib/ports/ system.mss 
+Output Directory (-od)		: D:\Devel\Xfest_2005\v4_temac\lab2\
+Part (-p)			: virtex4
+
+Software Specification file	: system.mss
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/ppc405_virtex4_v1_00_a/data/ppc405_virtex4
+_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/jtagppc_cntlr_v2_00_a/data/jtagppc_cntlr_v
+2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_v34_v1_02_a/data/plb_v34_v2_1_0.tcl
+...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_uart16550_v1_00_c/data/plb_uart16550_v
+2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_bram_if_cntlr_v1_00_b/data/plb_bram_if
+_cntlr_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/opb_ddr_v1_10_a/data/opb_ddr_v2_1_0.tcl
+...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/plb2opb_bridge_v1_01_a/data/plb2opb_bridge
+_v2_1_0.tcl ...
+Sourcing tcl file
+D:/Devel/Xfest_2005/v4_temac/lab2/pcores/opb_v20_v1_10_b/data/opb_v20_v2_1_0.tcl
+...
+
+Overriding IP level properties ...
+dcm_module (dcm_0) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\dcm_module_v1_00_a\data\dcm_module_v2_1_0.
+mpd:55 - tool overriding c_family value virtex2 to virtex4
+dcm_module (dcm_1) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\dcm_module_v1_00_a\data\dcm_module_v2_1_0.
+mpd:55 - tool overriding c_family value virtex2 to virtex4
+dcm_module (dcm_2) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\dcm_module_v1_00_a\data\dcm_module_v2_1_0.
+mpd:55 - tool overriding c_family value virtex2 to virtex4
+jtagppc_cntlr (jtagppc_0) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\jtagppc_cntlr_v2_00_a\data\jtagppc_cntlr_v
+2_1_0.mpd:32 - tool overriding c_device value X2VP4 to 4vfx12
+plb_uart16550 (rs232) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_uart16550_v1_00_c\data\plb_uart16550_v
+2_1_0.mpd:44 - tool overriding c_family value virtex2p to virtex4
+bram_block (plb_bram_if_cntlr_1_bram) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1_0.
+mpd:38 - tool overriding c_family value virtex2 to virtex4
+opb_ddr (ddr_sdram_32mx16) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\opb_ddr_v1_10_a\data\opb_ddr_v2_1_0.mpd:39
+- tool overriding c_family value virtex2 to virtex4
+plb2opb_bridge (plb2opb_bridge_0) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_01_a\data\plb2opb_bridge
+_v2_1_0.mpd:35 - tool overriding c_family value virtex2p to virtex4
+
+Performing IP level DRCs on properties...
+
+Running DRC Tcl procedures for OPTION IPLEVEL_DRC_PROC...
+Address Map for Processor ppc405_0
+  (0b0000110000-0b0000110011) ll_temac_0	dcr_0
+  (0x7c000000-0x7c00ffff) RS232	plb
+  (0x94000000-0x97ffffff) DDR_SDRAM_32Mx16	plb->plb2opb_bridge_0->opb_v20_0
+  (0xa0100000-0xa01000ff) plb_ll_if_0	plb
+  (0xffff8000-0xffffffff) plb_bram_if_cntlr_1	plb
+
+Check platform configuration ...
+INFO:coreutil - License for feature <plb_uart16550_v1_00_c> found but the
+   generated design will become dysfunctional after operating for some period of
+   time in the target FPGA. This allows you to evaluate this feature in
+   hardware. You are encouraged to purchase this feature.
+   Contact Xilinx to obtain a full license for this LogiCORE. For more
+   information please refer to www.xilinx.com/ipcenter/ipevaluation/
+
+dcr_v29 (dcr_0) - D:\Devel\Xfest_2005\v4_temac\lab2\system.mhs:83 - 1 master(s)
+: 1 slave(s)
+plb_v34 (plb) - D:\Devel\Xfest_2005\v4_temac\lab2\system.mhs:186 - 2 master(s) :
+4 slave(s)
+opb_v20 (opb_v20_0) - D:\Devel\Xfest_2005\v4_temac\lab2\system.mhs:287 - 1
+master(s) : 1 slave(s)
+
+Check port drivers...
+
+Check platform address map ...
+
+Overriding system level properties ...
+plb_ll_if (plb_ll_if_0) -
+D:\Devel\Xfest_2005\v4_temac\lab2\pcores\plb_ll_if_v1_00_a\data\plb_ll_if_v2_1_0
+.mpd:16 - tool overriding c_num_masters value 8 to 2
+plb_ll_if (plb_ll_if_0) -
+D:\Devel\Xfest_2005\v4_temac\lab2\pcores\plb_ll_if_v1_00_a\data\plb_ll_if_v2_1_0
+.mpd:21 - tool overriding c_plb_mid_width value 3 to 1
+dcr_v29 (dcr_0) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\dcr_v29_v1_00_a\data\dcr_v29_v2_1_0.mpd:35
+- tool overriding c_dcr_num_slaves value 4 to 1
+plb_v34 (plb) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_v34_v1_02_a\data\plb_v34_v2_1_0.mpd:38
+- tool overriding c_plb_num_masters value 4 to 2
+plb_v34 (plb) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_v34_v1_02_a\data\plb_v34_v2_1_0.mpd:40
+- tool overriding c_plb_mid_width value 2 to 1
+plb_uart16550 (rs232) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_uart16550_v1_00_c\data\plb_uart16550_v
+2_1_0.mpd:40 - tool overriding c_plb_num_masters value 8 to 2
+plb_uart16550 (rs232) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_uart16550_v1_00_c\data\plb_uart16550_v
+2_1_0.mpd:41 - tool overriding c_plb_mid_width value 3 to 1
+plb_bram_if_cntlr (plb_bram_if_cntlr_1) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_bram_if_cntlr_v1_00_b\data\plb_bram_if
+_cntlr_v2_1_0.mpd:39 - tool overriding c_num_masters value 8 to 2
+plb_bram_if_cntlr (plb_bram_if_cntlr_1) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_bram_if_cntlr_v1_00_b\data\plb_bram_if
+_cntlr_v2_1_0.mpd:46 - tool overriding c_plb_mid_width value 3 to 1
+bram_block (plb_bram_if_cntlr_1_bram) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1_0.
+mpd:34 - tool overriding c_memsize value 2048 to 32768
+bram_block (plb_bram_if_cntlr_1_bram) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1_0.
+mpd:35 - tool overriding c_port_dwidth value 32 to 64
+bram_block (plb_bram_if_cntlr_1_bram) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1_0.
+mpd:37 - tool overriding c_num_we value 4 to 8
+plb2opb_bridge (plb2opb_bridge_0) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_01_a\data\plb2opb_bridge
+_v2_1_0.mpd:47 - tool overriding c_plb_num_masters value 4 to 2
+plb2opb_bridge (plb2opb_bridge_0) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_01_a\data\plb2opb_bridge
+_v2_1_0.mpd:48 - tool overriding c_plb_mid_width value 4 to 1
+opb_v20 (opb_v20_0) -
+D:\Devel\Xfest_2005\v4_temac\lab2\pcores\opb_v20_v1_10_b\data\opb_v20_v2_1_0.mpd
+:39 - tool overriding c_num_masters value 4 to 1
+opb_v20 (opb_v20_0) -
+D:\Devel\Xfest_2005\v4_temac\lab2\pcores\opb_v20_v1_10_b\data\opb_v20_v2_1_0.mpd
+:40 - tool overriding c_num_slaves value 4 to 1
+
+Running DRC Tcl procedures for OPTION SYSLEVEL_DRC_PROC...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/data/ddr_v2_1_0.tcl ...
+WARNING: plb2opb_bridge_0 DCR bus interface is not set
+
+Performing System level DRCs on properties...
+WARNING:MDT - Peripheral dcm_0 is not connected to any of the processors in the
+   system. Check for the following reasons.
+   1. dcm_0 is not connected to any of the buses connected to a processor. 
+   2. dcm_0 does not have adresses set correctly. 
+   3. dcm_0's address is not within any of the bridge windows connected to a
+   processor.
+WARNING:MDT - Peripheral dcm_1 is not connected to any of the processors in the
+   system. Check for the following reasons.
+   1. dcm_1 is not connected to any of the buses connected to a processor. 
+   2. dcm_1 does not have adresses set correctly. 
+   3. dcm_1's address is not within any of the bridge windows connected to a
+   processor.
+WARNING:MDT - Peripheral dcm_2 is not connected to any of the processors in the
+   system. Check for the following reasons.
+   1. dcm_2 is not connected to any of the buses connected to a processor. 
+   2. dcm_2 does not have adresses set correctly. 
+   3. dcm_2's address is not within any of the bridge windows connected to a
+   processor.
+INFO:MDT - List of peripherals addressable from processor instance ppc405_0 : 
+  - ll_temac_0
+  - plb_ll_if_0
+  - RS232
+  - plb_bram_if_cntlr_1
+  - DDR_SDRAM_32Mx16
+
+Building Directory Structure for ppc405_0
+
+Generating platform libraries and device drivers ...
+
+Running CopyFiles ...
+
+Copying files for os standalone_v1_00_a from
+C:\EDK\sw\lib\bsp\standalone_v1_00_a\src\ to
+D:\Devel\Xfest_2005\v4_temac\lab2\ppc405_0\libsrc\standalone_v1_00_a\ ...
+
+Copying files for driver uartns550_v1_00_b from
+C:\EDK\sw\XilinxProcessorIPLib\drivers\uartns550_v1_00_b\src\ to
+D:\Devel\Xfest_2005\v4_temac\lab2\ppc405_0\libsrc\uartns550_v1_00_b\ ...
+
+Copying files for driver cpu_ppc405_v1_00_a from
+C:\EDK\sw\XilinxProcessorIPLib\drivers\cpu_ppc405_v1_00_a\src\ to
+D:\Devel\Xfest_2005\v4_temac\lab2\ppc405_0\libsrc\cpu_ppc405_v1_00_a\ ...
+
+Copying files for library lwip_v2_00_a from
+C:\EDK\sw\ThirdParty\sw_services\lwip_v2_00_a\src\ to
+D:\Devel\Xfest_2005\v4_temac\lab2\ppc405_0\libsrc\lwip_v2_00_a\ ...
+
+Running DRCs for OSes, Drivers and Libraries ... 
+LWIP DRC...
+ERROR:MDT - ERROR FROM TCL:- lwip () - lwIP library needs atleast 1 ethernet or
+   1 ethernetlite device to work. Please add a device to be used with lwIP 
+ERROR:MDT - Error while running DRC for processor ppc405_0...
+make: *** [ppc405_0/lib/libxil.a] Error 2
+Done.
+No changes to be saved in XMP file
+Xilinx Platform Studio (XPS)
+Xilinx EDK 7.1.1 Build EDK_H.11.3
+
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+No changes to be saved in XMP file
+Project Opened.
+No changes to be saved in XMP file
+Xilinx Platform Studio (XPS)
+Xilinx EDK 7.1.1 Build EDK_H.11.3
+
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+At Local date and time: Sun May 29 15:14:03 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/Xfest_2005/my_temac/lab2/; /usr/bin/make -f system.make libs; exit;" Started...
+*********************************************
+Creating software libraries...
+*********************************************
+libgen -mhs system.mhs -p xc4vfx12ff668-10 -lp sw_services/liblwip/contrib/ports/ system.mss
+libgen
+Xilinx EDK 7.1.1 Build EDK_H.11.3
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+Command Line: libgen -mhs system.mhs -p xc4vfx12ff668-10 -lp
+sw_services/liblwip/contrib/ports/ system.mss 
+
+Output Directory (-od)		: D:\Devel\Xfest_2005\my_temac\lab2\
+Part (-p)			: virtex4
+
+Software Specification file	: system.mss
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/ppc405_virtex4_v1_00_a/data/ppc405_virtex4
+_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/jtagppc_cntlr_v2_00_a/data/jtagppc_cntlr_v
+2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_v34_v1_02_a/data/plb_v34_v2_1_0.tcl
+...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_uart16550_v1_00_c/data/plb_uart16550_v
+2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/plb_bram_if_cntlr_v1_00_b/data/plb_bram_if
+_cntlr_v2_1_0.tcl ...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/opb_ddr_v1_10_a/data/opb_ddr_v2_1_0.tcl
+...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/plb2opb_bridge_v1_01_a/data/plb2opb_bridge
+_v2_1_0.tcl ...
+Sourcing tcl file
+D:/Devel/Xfest_2005/my_temac/lab2/pcores/opb_v20_v1_10_b/data/opb_v20_v2_1_0.tcl
+...
+
+Overriding IP level properties ...
+dcm_module (dcm_0) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\dcm_module_v1_00_a\data\dcm_module_v2_1_0.
+mpd:55 - tool overriding c_family value virtex2 to virtex4
+dcm_module (dcm_1) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\dcm_module_v1_00_a\data\dcm_module_v2_1_0.
+mpd:55 - tool overriding c_family value virtex2 to virtex4
+dcm_module (dcm_2) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\dcm_module_v1_00_a\data\dcm_module_v2_1_0.
+mpd:55 - tool overriding c_family value virtex2 to virtex4
+jtagppc_cntlr (jtagppc_0) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\jtagppc_cntlr_v2_00_a\data\jtagppc_cntlr_v
+2_1_0.mpd:32 - tool overriding c_device value X2VP4 to 4vfx12
+plb_uart16550 (rs232) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_uart16550_v1_00_c\data\plb_uart16550_v
+2_1_0.mpd:44 - tool overriding c_family value virtex2p to virtex4
+bram_block (plb_bram_if_cntlr_1_bram) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1_0.
+mpd:38 - tool overriding c_family value virtex2 to virtex4
+opb_ddr (ddr_sdram_32mx16) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\opb_ddr_v1_10_a\data\opb_ddr_v2_1_0.mpd:39
+- tool overriding c_family value virtex2 to virtex4
+plb2opb_bridge (plb2opb_bridge_0) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_01_a\data\plb2opb_bridge
+_v2_1_0.mpd:35 - tool overriding c_family value virtex2p to virtex4
+
+Performing IP level DRCs on properties...
+
+Running DRC Tcl procedures for OPTION IPLEVEL_DRC_PROC...
+Address Map for Processor ppc405_0
+  (0b0000110000-0b0000110011) ll_temac_0	dcr_0
+  (0x7c000000-0x7c00ffff) RS232	plb
+  (0x94000000-0x97ffffff) DDR_SDRAM_32Mx16	plb->plb2opb_bridge_0->opb_v20_0
+  (0xa0100000-0xa01000ff) plb_ll_if_0	plb
+  (0xffff8000-0xffffffff) plb_bram_if_cntlr_1	plb
+
+Check platform configuration ...
+INFO:coreutil - License for feature <plb_uart16550_v1_00_c> found but the
+   generated design will become dysfunctional after operating for some period of
+   time in the target FPGA. This allows you to evaluate this feature in
+   hardware. You are encouraged to purchase this feature.
+   Contact Xilinx to obtain a full license for this LogiCORE. For more
+   information please refer to www.xilinx.com/ipcenter/ipevaluation/
+
+dcr_v29 (dcr_0) - D:\Devel\Xfest_2005\my_temac\lab2\system.mhs:83 - 1 master(s)
+: 1 slave(s)
+plb_v34 (plb) - D:\Devel\Xfest_2005\my_temac\lab2\system.mhs:186 - 2 master(s) :
+4 slave(s)
+opb_v20 (opb_v20_0) - D:\Devel\Xfest_2005\my_temac\lab2\system.mhs:287 - 1
+master(s) : 1 slave(s)
+
+Check port drivers...
+
+Check platform address map ...
+
+Overriding system level properties ...
+plb_ll_if (plb_ll_if_0) -
+D:\Devel\Xfest_2005\my_temac\lab2\pcores\plb_ll_if_v1_00_a\data\plb_ll_if_v2_1_0
+.mpd:16 - tool overriding c_num_masters value 8 to 2
+plb_ll_if (plb_ll_if_0) -
+D:\Devel\Xfest_2005\my_temac\lab2\pcores\plb_ll_if_v1_00_a\data\plb_ll_if_v2_1_0
+.mpd:21 - tool overriding c_plb_mid_width value 3 to 1
+dcr_v29 (dcr_0) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\dcr_v29_v1_00_a\data\dcr_v29_v2_1_0.mpd:35
+- tool overriding c_dcr_num_slaves value 4 to 1
+plb_v34 (plb) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_v34_v1_02_a\data\plb_v34_v2_1_0.mpd:38
+- tool overriding c_plb_num_masters value 4 to 2
+plb_v34 (plb) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_v34_v1_02_a\data\plb_v34_v2_1_0.mpd:40
+- tool overriding c_plb_mid_width value 2 to 1
+plb_uart16550 (rs232) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_uart16550_v1_00_c\data\plb_uart16550_v
+2_1_0.mpd:40 - tool overriding c_plb_num_masters value 8 to 2
+plb_uart16550 (rs232) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_uart16550_v1_00_c\data\plb_uart16550_v
+2_1_0.mpd:41 - tool overriding c_plb_mid_width value 3 to 1
+plb_bram_if_cntlr (plb_bram_if_cntlr_1) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_bram_if_cntlr_v1_00_b\data\plb_bram_if
+_cntlr_v2_1_0.mpd:39 - tool overriding c_num_masters value 8 to 2
+plb_bram_if_cntlr (plb_bram_if_cntlr_1) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb_bram_if_cntlr_v1_00_b\data\plb_bram_if
+_cntlr_v2_1_0.mpd:46 - tool overriding c_plb_mid_width value 3 to 1
+bram_block (plb_bram_if_cntlr_1_bram) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1_0.
+mpd:34 - tool overriding c_memsize value 2048 to 32768
+bram_block (plb_bram_if_cntlr_1_bram) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1_0.
+mpd:35 - tool overriding c_port_dwidth value 32 to 64
+bram_block (plb_bram_if_cntlr_1_bram) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\data\bram_block_v2_1_0.
+mpd:37 - tool overriding c_num_we value 4 to 8
+plb2opb_bridge (plb2opb_bridge_0) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_01_a\data\plb2opb_bridge
+_v2_1_0.mpd:47 - tool overriding c_plb_num_masters value 4 to 2
+plb2opb_bridge (plb2opb_bridge_0) -
+C:\EDK\hw\XilinxProcessorIPLib\pcores\plb2opb_bridge_v1_01_a\data\plb2opb_bridge
+_v2_1_0.mpd:48 - tool overriding c_plb_mid_width value 4 to 1
+opb_v20 (opb_v20_0) -
+D:\Devel\Xfest_2005\my_temac\lab2\pcores\opb_v20_v1_10_b\data\opb_v20_v2_1_0.mpd
+:39 - tool overriding c_num_masters value 4 to 1
+opb_v20 (opb_v20_0) -
+D:\Devel\Xfest_2005\my_temac\lab2\pcores\opb_v20_v1_10_b\data\opb_v20_v2_1_0.mpd
+:40 - tool overriding c_num_slaves value 4 to 1
+
+Running DRC Tcl procedures for OPTION SYSLEVEL_DRC_PROC...
+Sourcing tcl file
+C:/EDK/hw/XilinxProcessorIPLib/pcores/ddr_v1_10_a/data/ddr_v2_1_0.tcl ...
+
+WARNING: plb2opb_bridge_0 DCR bus interface is not set
+
+Performing System level DRCs on properties...
+WARNING:MDT - Peripheral dcm_0 is not connected to any of the processors in the
+   system. Check for the following reasons.
+   1. dcm_0 is not connected to any of the buses connected to a processor. 
+   2. dcm_0 does not have adresses set correctly. 
+   3. dcm_0's address is not within any of the bridge windows connected to a
+   processor.
+WARNING:MDT - Peripheral dcm_1 is not connected to any of the processors in the
+   system. Check for the following reasons.
+   1. dcm_1 is not connected to any of the buses connected to a processor. 
+   2. dcm_1 does not have adresses set correctly. 
+   3. dcm_1's address is not within any of the bridge windows connected to a
+   processor.
+WARNING:MDT - Peripheral dcm_2 is not connected to any of the processors in the
+   system. Check for the following reasons.
+   1. dcm_2 is not connected to any of the buses connected to a processor. 
+   2. dcm_2 does not have adresses set correctly. 
+   3. dcm_2's address is not within any of the bridge windows connected to a
+   processor.
+INFO:MDT - List of peripherals addressable from processor instance ppc405_0 : 
+  - ll_temac_0
+  - plb_ll_if_0
+  - RS232
+  - plb_bram_if_cntlr_1
+  - DDR_SDRAM_32Mx16
+
+Building Directory Structure for ppc405_0
+
+Generating platform libraries and device drivers ...
+
+Running CopyFiles ...
+
+Copying files for os standalone_v1_00_a from
+C:\EDK\sw\lib\bsp\standalone_v1_00_a\src\ to
+D:\Devel\Xfest_2005\my_temac\lab2\ppc405_0\libsrc\standalone_v1_00_a\ ...
+
+Copying files for driver uartns550_v1_00_b from
+C:\EDK\sw\XilinxProcessorIPLib\drivers\uartns550_v1_00_b\src\ to
+D:\Devel\Xfest_2005\my_temac\lab2\ppc405_0\libsrc\uartns550_v1_00_b\ ...
+
+Copying files for driver cpu_ppc405_v1_00_a from
+C:\EDK\sw\XilinxProcessorIPLib\drivers\cpu_ppc405_v1_00_a\src\ to
+D:\Devel\Xfest_2005\my_temac\lab2\ppc405_0\libsrc\cpu_ppc405_v1_00_a\ ...
+
+Copying files for library lwip_v1_01_a from
+D:\Devel\Xfest_2005\my_temac\lab2\sw_services\liblwip\contrib\ports\v2pro\sw_ser
+vices\lwip_v1_01_a\src\ to
+D:\Devel\Xfest_2005\my_temac\lab2\ppc405_0\libsrc\lwip_v1_01_a\ ...
+
+Running DRCs for OSes, Drivers and Libraries ... 
+
+Running generate for OS'es, Drivers and Libraries ... 
+
+Running post_generate for OS'es, Drivers and Libraries ... 
+
+Running make for Drivers and Libraries ... 
+
+Configuring make for target include using:
+
+make -s include "COMPILER=powerpc-eabi-gcc" "ARCHIVER=powerpc-eabi-ar"
+"COMPILER_FLAGS= -O2 -c" "EXTRA_COMPILER_FLAGS=-g" 
+
+Configuring make for target libs using:
+
+make -s libs "COMPILER=powerpc-eabi-gcc" "ARCHIVER=powerpc-eabi-ar"
+"COMPILER_FLAGS= -O2 -c" "EXTRA_COMPILER_FLAGS=-g" 
+Compiling commo
+powerpc-eabi-ar: creating ../../../lib/libxil.
+Compiling bs
+Compiling uartns55
+Compiling cpu_ppc40
+
+Libraries generated in D:\Devel\Xfest_2005\my_temac\lab2\ppc405_0\lib\
+directory
+
+Running execs_generate for OS'es, Drivers and Libraries ... 
+
+********************************
+ Building lwIP library
+********************************
+
+Using LWIP sources from directory D:/Devel/Xfest_2005/my_temac/lab2/sw_services/liblwip 
+
+LibGen Done. 
+Done.
+At Local date and time: Sun May 29 15:15:16 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/Xfest_2005/my_temac/lab2/; /usr/bin/make -f system.make program; exit;" Started...
+powerpc-eabi-gcc -O2 tcp_websrv/src/echo.c tcp_websrv/src/fs.c tcp_websrv/src/httpd.c tcp_websrv/src/ll_temac_driver.c tcp_websrv/src/websrv.c  -o tcp_websrv/executable.elf \
+       -Wl,-T -Wl,tcp_websrv/linker_script  -g   -I./ppc405_0/include/  -Itcp_websrv/src/  -L./ppc405_0/lib/  \
+  
+powerpc-eabi-size tcp_websrv/executable.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 102101	   3748	9268236	9374085	 8f0985	tcp_websrv/executable.elf
+Done.
+At Local date and time: Sun May 29 15:15:49 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/Xfest_2005/my_temac/lab2/; /usr/bin/make -f system.make download; exit;" Started...
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1.01i - iMPACT H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 03BCh.
+ ECP base address = FFFFFFFFh.
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT2).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT3).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT4).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Usb Port - USB21).
+Checking cable driver.
+ Driver xusbdfwu.sys version: 1018 (1018).
+ Driver windrvr6.sys version = 6.2.2.2.Calling setinterface num=0, alternate=0.
+DeviceAttach: received and accepted attach for:
+  vendor id 0x3fd, product id 0x8, device handle 0x1770038
+ Max current requested during enumeration is 280 mA.
+ Cable Type = 3, Revision = 0.
+ Setting cable speed to 6 MHz.
+Cable connection established.
+Firmware version = 1018.
+CPLD file version = 0006h.
+CPLD version = 0006h.
+// *** BATCH CMD : identify
+Identifying chain contents ....Version is 0000
+'1': : Manufacturer's ID =Xilinx xc4vfx12, Version : 0
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+INFO:iMPACT:501 - '1': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Version is 1111
+'2': : Manufacturer's ID =Xilinx xcf08p, Version : 15
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/xcfp/data/xcf08p.bsd...
+INFO:iMPACT:501 - '1': Added Device xcf08p successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+done.
+Validating chain...
+Boundary-scan chain validated successfully.
+Elapsed time =      0 sec.
+// *** BATCH CMD : identifyMPM
+Elapsed time =      0 sec.
+// *** BATCH CMD : setAttribute -position 2 -attr configFileName -value
+"implementation/download.bit"
+'2': Loading file 'implementation/download.bit' ...
+done.
+INFO:iMPACT:501 - '2': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : program -p 2 
+Validating chain...
+Boundary-scan chain validated successfully.
+'2':Programming  device...
+'2': Reading status register contents...
+CRC error                                         :         0
+Decryptor security set                            :         0
+DCM locked                                        :         1
+DCI matched                                       :         1
+End of startup signal from Startup block          :         1
+status of GTS_CFG_B                               :         1
+status of GWE                                     :         1
+status of GHIGH                                   :         1
+value of MODE pin M0                              :         0
+value of MODE pin M1                              :         0
+Value of MODE pin M2                              :         0
+Internal signal indicates when housecleanign is completed:         1
+Value driver in from INIT pad                     :         1
+Internal signal indicates that chip is configured :         1
+Value of DONE pin                                 :         1
+Indicates when ID value written does not match chip ID:         0
+Decryptor error Signal                            :         0
+System Monitor Over-Temperature Alarm             :         0
+INFO:iMPACT:2219 - Status register values:
+INFO:iMPACT - 0011 1111 0001 1110 0000 0000 0000 0000 
+done.
+INFO:iMPACT:579 - '2': Completed downloading bit file to device.
+INFO:iMPACT:580 - '2':Checking done pin ....done.
+'2': Programmed successfully.
+Elapsed time =      2 sec.
+// *** BATCH CMD : quit
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Done.
+At Local date and time: Sun May 29 15:17:49 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/Xfest_2005/my_temac/lab2/; /usr/bin/make -f system.make download; exit;" Started...
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1.01i - iMPACT H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 03BCh.
+ ECP base address = FFFFFFFFh.
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT2).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT3).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT4).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Usb Port - USB21).
+Checking cable driver.
+ Driver xusbdfwu.sys version: 1018 (1018).
+ Driver windrvr6.sys version = 6.2.2.2.Calling setinterface num=0, alternate=0.
+DeviceAttach: received and accepted attach for:
+  vendor id 0x3fd, product id 0x8, device handle 0x1770038
+ Max current requested during enumeration is 280 mA.
+ Cable Type = 3, Revision = 0.
+ Setting cable speed to 6 MHz.
+Cable connection established.
+Firmware version = 1018.
+CPLD file version = 0006h.
+CPLD version = 0006h.
+// *** BATCH CMD : identify
+Identifying chain contents ....Version is 0000
+'1': : Manufacturer's ID =Xilinx xc4vfx12, Version : 0
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+INFO:iMPACT:501 - '1': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Version is 1111
+'2': : Manufacturer's ID =Xilinx xcf08p, Version : 15
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/xcfp/data/xcf08p.bsd...
+INFO:iMPACT:501 - '1': Added Device xcf08p successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+done.
+Validating chain...
+Boundary-scan chain validated successfully.
+Elapsed time =      0 sec.
+// *** BATCH CMD : identifyMPM
+Elapsed time =      0 sec.
+// *** BATCH CMD : setAttribute -position 2 -attr configFileName -value
+"implementation/download.bit"
+'2': Loading file 'implementation/download.bit' ...
+done.
+INFO:iMPACT:501 - '2': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : program -p 2 
+Validating chain...
+Boundary-scan chain validated successfully.
+'2':Programming  device...
+'2': Reading status register contents...
+CRC error                                         :         0
+Decryptor security set                            :         0
+DCM locked                                        :         1
+DCI matched                                       :         1
+End of startup signal from Startup block          :         1
+status of GTS_CFG_B                               :         1
+status of GWE                                     :         1
+status of GHIGH                                   :         1
+value of MODE pin M0                              :         0
+value of MODE pin M1                              :         0
+Value of MODE pin M2                              :         0
+Internal signal indicates when housecleanign is completed:         1
+Value driver in from INIT pad                     :         1
+Internal signal indicates that chip is configured :         1
+Value of DONE pin                                 :         1
+Indicates when ID value written does not match chip ID:         0
+Decryptor error Signal                            :         0
+System Monitor Over-Temperature Alarm             :         0
+INFO:iMPACT:2219 - Status register values:
+INFO:iMPACT - 0011 1111 0001 1110 0000 0000 0000 0000 
+done.
+INFO:iMPACT:579 - '2': Completed downloading bit file to device.
+INFO:iMPACT:580 - '2':Checking done pin ....done.
+'2': Programmed successfully.
+Elapsed time =      2 sec.
+// *** BATCH CMD : quit
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Done.
+WARNING:Portability:111 - Message file "MDT.msg" wasn't found.
+Assigned Driver emac 1.00.f for instance plb_ethernet_0
+Assigned Driver emac 1.00.f for instance plb_ethernet_0
+No changes to be saved in XMP file
+Xilinx Platform Studio (XPS)
+Xilinx EDK 7.1.1 Build EDK_H.11.3
+
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+
+At Local date and time: Fri Jun 10 15:19:47 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/MEMEC_FX12LC/V4FX12_LC_WebServer/; /usr/bin/make -f system.make download; exit;" Started...
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1.01i - iMPACT H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 03BCh.
+ ECP base address = FFFFFFFFh.
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT2).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT3).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT4).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Usb Port - USB21).
+Checking cable driver.
+ Driver xusbdfwu.sys version: 1018 (1018).
+ Driver windrvr6.sys version = 6.2.2.2.Calling setinterface num=0, alternate=0.
+DeviceAttach: received and accepted attach for:
+  vendor id 0x3fd, product id 0x8, device handle 0x1770038
+ Max current requested during enumeration is 280 mA.
+ Cable Type = 3, Revision = 0.
+ Setting cable speed to 6 MHz.
+Cable connection established.
+Firmware version = 1018.
+CPLD file version = 0006h.
+CPLD version = 0006h.
+// *** BATCH CMD : identify
+Identifying chain contents ....Version is 0000
+'1': : Manufacturer's ID =Xilinx xc4vfx12, Version : 0
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+INFO:iMPACT:501 - '1': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Version is 1111
+'2': : Manufacturer's ID =Xilinx xcf08p, Version : 15
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/xcfp/data/xcf08p.bsd...
+INFO:iMPACT:501 - '1': Added Device xcf08p successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+done.
+Validating chain...
+Boundary-scan chain validated successfully.
+Elapsed time =      1 sec.
+// *** BATCH CMD : identifyMPM
+Elapsed time =      0 sec.
+// *** BATCH CMD : setAttribute -position 2 -attr configFileName -value
+"implementation/download.bit"
+'2': Loading file 'implementation/download.bit' ...
+done.
+INFO:iMPACT:501 - '2': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : program -p 2 
+Validating chain...
+Boundary-scan chain validated successfully.
+'2':Programming  device...
+'2': Reading status register contents...
+CRC error                                         :         0
+Decryptor security set                            :         0
+DCM locked                                        :         1
+DCI matched                                       :         1
+End of startup signal from Startup block          :         1
+status of GTS_CFG_B                               :         1
+status of GWE                                     :         1
+status of GHIGH                                   :         1
+value of MODE pin M0                              :         0
+value of MODE pin M1                              :         0
+Value of MODE pin M2                              :         0
+Internal signal indicates when housecleanign is completed:         1
+Value driver in from INIT pad                     :         1
+Internal signal indicates that chip is configured :         1
+Value of DONE pin                                 :         1
+Indicates when ID value written does not match chip ID:         0
+Decryptor error Signal                            :         0
+System Monitor Over-Temperature Alarm             :         0
+INFO:iMPACT:2219 - Status register values:
+INFO:iMPACT - 0011 1111 0001 1110 0000 0000 0000 0000 
+done.
+INFO:iMPACT:579 - '2': Completed downloading bit file to device.
+INFO:iMPACT:580 - '2':Checking done pin ....done.
+'2': Programmed successfully.
+Elapsed time =      2 sec.
+// *** BATCH CMD : quit
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Done.
+At Local date and time: Fri Jun 10 15:22:59 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/MEMEC_FX12LC/V4FX12_LC_WebServer/; /usr/bin/make -f system.make download; exit;" Started...
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1.01i - iMPACT H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 03BCh.
+ ECP base address = FFFFFFFFh.
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT2).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT3).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT4).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Usb Port - USB21).
+Checking cable driver.
+ Driver xusbdfwu.sys version: 1018 (1018).
+ Driver windrvr6.sys version = 6.2.2.2.Calling setinterface num=0, alternate=0.
+DeviceAttach: received and accepted attach for:
+  vendor id 0x3fd, product id 0x8, device handle 0x1770038
+ Max current requested during enumeration is 280 mA.
+ Cable Type = 3, Revision = 0.
+ Setting cable speed to 6 MHz.
+Cable connection established.
+Firmware version = 1018.
+CPLD file version = 0006h.
+CPLD version = 0006h.
+// *** BATCH CMD : identify
+Identifying chain contents ....Version is 0000
+'1': : Manufacturer's ID =Xilinx xc4vfx12, Version : 0
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+INFO:iMPACT:501 - '1': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Version is 1111
+'2': : Manufacturer's ID =Xilinx xcf08p, Version : 15
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/xcfp/data/xcf08p.bsd...
+INFO:iMPACT:501 - '1': Added Device xcf08p successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+done.
+Validating chain...
+Boundary-scan chain validated successfully.
+Elapsed time =      0 sec.
+// *** BATCH CMD : identifyMPM
+Elapsed time =      0 sec.
+// *** BATCH CMD : setAttribute -position 2 -attr configFileName -value
+"implementation/download.bit"
+'2': Loading file 'implementation/download.bit' ...
+done.
+INFO:iMPACT:501 - '2': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : program -p 2 
+Validating chain...
+Boundary-scan chain validated successfully.
+'2':Programming  device...
+'2': Reading status register contents...
+CRC error                                         :         0
+Decryptor security set                            :         0
+DCM locked                                        :         1
+DCI matched                                       :         1
+End of startup signal from Startup block          :         1
+status of GTS_CFG_B                               :         1
+status of GWE                                     :         1
+status of GHIGH                                   :         1
+value of MODE pin M0                              :         0
+value of MODE pin M1                              :         0
+Value of MODE pin M2                              :         0
+Internal signal indicates when housecleanign is completed:         1
+Value driver in from INIT pad                     :         1
+Internal signal indicates that chip is configured :         1
+Value of DONE pin                                 :         1
+Indicates when ID value written does not match chip ID:         0
+Decryptor error Signal                            :         0
+System Monitor Over-Temperature Alarm             :         0
+INFO:iMPACT:2219 - Status register values:
+INFO:iMPACT - 0011 1111 0001 1110 0000 0000 0000 0000 
+done.
+INFO:iMPACT:579 - '2': Completed downloading bit file to device.
+INFO:iMPACT:580 - '2':Checking done pin ....done.
+'2': Programmed successfully.
+Elapsed time =      2 sec.
+// *** BATCH CMD : quit
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Done.
+At Local date and time: Fri Jun 10 15:24:05 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/MEMEC_FX12LC/V4FX12_LC_WebServer/; powerpc-eabi-size D:/Devel/MEMEC_FX12LC/V4FX12_LC_WebServer/tcp_websrv/executable.elf; exit;" Started...
+   text	   data	    bss	    dec	    hex	filename
+ 102101	   3748	9268236	9374085	 8f0985	D:/Devel/MEMEC_FX12LC/V4FX12_LC_WebServer/tcp_websrv/executable.elf
+Done.
+No changes to be saved in XMP file
+Project Opened.
+At Local date and time: Mon Jun 20 13:56:47 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/MEMEC_FX12LC/V4FX12_LC_WebServer/; /usr/bin/make -f system.make download; exit;" Started...
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1.01i - iMPACT H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 03BCh.
+ ECP base address = FFFFFFFFh.
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT2).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT3).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT4).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Usb Port - USB21).
+Checking cable driver.
+ Driver xusbdfwu.sys version: 1018 (1018).
+ Driver windrvr6.sys version = 6.2.2.2.Calling setinterface num=0, alternate=0.
+DeviceAttach: received and accepted attach for:
+  vendor id 0x3fd, product id 0x8, device handle 0x1770038
+ Max current requested during enumeration is 280 mA.
+ Cable Type = 3, Revision = 0.
+ Setting cable speed to 6 MHz.
+Cable connection established.
+Firmware version = 1018.
+CPLD file version = 0006h.
+CPLD version = 0006h.
+// *** BATCH CMD : identify
+Identifying chain contents ....Version is 0000
+'1': : Manufacturer's ID =Xilinx xc4vfx12, Version : 0
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+INFO:iMPACT:501 - '1': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Version is 1111
+'2': : Manufacturer's ID =Xilinx xcf08p, Version : 15
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/xcfp/data/xcf08p.bsd...
+INFO:iMPACT:501 - '1': Added Device xcf08p successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+done.
+Validating chain...
+Boundary-scan chain validated successfully.
+Elapsed time =      0 sec.
+// *** BATCH CMD : identifyMPM
+Elapsed time =      0 sec.
+// *** BATCH CMD : setAttribute -position 2 -attr configFileName -value
+"implementation/download.bit"
+'2': Loading file 'implementation/download.bit' ...
+done.
+INFO:iMPACT:501 - '2': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : program -p 2 
+Validating chain...
+Boundary-scan chain validated successfully.
+'2':Programming  device...
+'2': Reading status register contents...
+CRC error                                         :         0
+Decryptor security set                            :         0
+DCM locked                                        :         1
+DCI matched                                       :         1
+End of startup signal from Startup block          :         1
+status of GTS_CFG_B                               :         1
+status of GWE                                     :         1
+status of GHIGH                                   :         1
+value of MODE pin M0                              :         0
+value of MODE pin M1                              :         0
+Value of MODE pin M2                              :         0
+Internal signal indicates when housecleanign is completed:         1
+Value driver in from INIT pad                     :         1
+Internal signal indicates that chip is configured :         1
+Value of DONE pin                                 :         1
+Indicates when ID value written does not match chip ID:         0
+Decryptor error Signal                            :         0
+System Monitor Over-Temperature Alarm             :         0
+INFO:iMPACT:2219 - Status register values:
+INFO:iMPACT - 0011 1111 0001 1110 0000 0000 0000 0000 
+done.
+INFO:iMPACT:579 - '2': Completed downloading bit file to device.
+INFO:iMPACT:580 - '2':Checking done pin ....done.
+'2': Programmed successfully.
+Elapsed time =      1 sec.
+// *** BATCH CMD : quit
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Done.
+No changes to be saved in XMP file
+Project Opened.
+At Local date and time: Mon Jun 20 20:09:37 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/MEMEC_FX12LC/V4FX12_LC_WebServer/; /usr/bin/make -f system.make download; exit;" Started...
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1.01i - iMPACT H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 03BCh.
+ ECP base address = FFFFFFFFh.
+Cable connection established.
+// *** BATCH CMD : identify
+Identifying chain contents ....Version is 0000
+'1': : Manufacturer's ID =Xilinx xc4vfx12, Version : 0
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+INFO:iMPACT:501 - '1': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Version is 1111
+'2': : Manufacturer's ID =Xilinx xcf08p, Version : 15
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/xcfp/data/xcf08p.bsd...
+INFO:iMPACT:501 - '1': Added Device xcf08p successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+done.
+Validating chain...
+Boundary-scan chain validated successfully.
+Elapsed time =      1 sec.
+// *** BATCH CMD : identifyMPM
+Elapsed time =      0 sec.
+// *** BATCH CMD : setAttribute -position 2 -attr configFileName -value
+"implementation/download.bit"
+'2': Loading file 'implementation/download.bit' ...
+done.
+INFO:iMPACT:501 - '2': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : program -p 2 
+Validating chain...
+Boundary-scan chain validated successfully.
+'2':Programming  device...
+'2': Reading status register contents...
+CRC error                                         :         0
+Decryptor security set                            :         0
+DCM locked                                        :         1
+DCI matched                                       :         1
+End of startup signal from Startup block          :         1
+status of GTS_CFG_B                               :         1
+status of GWE                                     :         1
+status of GHIGH                                   :         1
+value of MODE pin M0                              :         0
+value of MODE pin M1                              :         0
+Value of MODE pin M2                              :         0
+Internal signal indicates when housecleanign is completed:         1
+Value driver in from INIT pad                     :         1
+Internal signal indicates that chip is configured :         1
+Value of DONE pin                                 :         1
+Indicates when ID value written does not match chip ID:         0
+Decryptor error Signal                            :         0
+System Monitor Over-Temperature Alarm             :         0
+INFO:iMPACT:2219 - Status register values:
+INFO:iMPACT - 0011 1111 0001 1110 0000 0000 0000 0000 
+done.
+INFO:iMPACT:579 - '2': Completed downloading bit file to device.
+INFO:iMPACT:580 - '2':Checking done pin ....done.
+'2': Programmed successfully.
+Elapsed time =     25 sec.
+// *** BATCH CMD : quit
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Done.
+At Local date and time: Mon Jun 20 20:10:57 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/MEMEC_FX12LC/V4FX12_LC_WebServer/; /usr/bin/make -f system.make download; exit;" Started...
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1.01i - iMPACT H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 03BCh.
+ ECP base address = FFFFFFFFh.
+Cable connection established.
+// *** BATCH CMD : identify
+Identifying chain contents ....Version is 0000
+'1': : Manufacturer's ID =Xilinx xc4vfx12, Version : 0
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+INFO:iMPACT:501 - '1': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Version is 1111
+'2': : Manufacturer's ID =Xilinx xcf08p, Version : 15
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/xcfp/data/xcf08p.bsd...
+INFO:iMPACT:501 - '1': Added Device xcf08p successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+done.
+Validating chain...
+Boundary-scan chain validated successfully.
+Elapsed time =      0 sec.
+// *** BATCH CMD : identifyMPM
+Elapsed time =      0 sec.
+// *** BATCH CMD : setAttribute -position 2 -attr configFileName -value
+"implementation/download.bit"
+'2': Loading file 'implementation/download.bit' ...
+done.
+INFO:iMPACT:501 - '2': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : program -p 2 
+Validating chain...
+Boundary-scan chain validated successfully.
+'2':Programming  device...
+'2': Reading status register contents...
+CRC error                                         :         0
+Decryptor security set                            :         0
+DCM locked                                        :         1
+DCI matched                                       :         1
+End of startup signal from Startup block          :         1
+status of GTS_CFG_B                               :         1
+status of GWE                                     :         1
+status of GHIGH                                   :         1
+value of MODE pin M0                              :         0
+value of MODE pin M1                              :         0
+Value of MODE pin M2                              :         0
+Internal signal indicates when housecleanign is completed:         1
+Value driver in from INIT pad                     :         1
+Internal signal indicates that chip is configured :         1
+Value of DONE pin                                 :         1
+Indicates when ID value written does not match chip ID:         0
+Decryptor error Signal                            :         0
+System Monitor Over-Temperature Alarm             :         0
+INFO:iMPACT:2219 - Status register values:
+INFO:iMPACT - 0011 1111 0001 1110 0000 0000 0000 0000 
+done.
+INFO:iMPACT:579 - '2': Completed downloading bit file to device.
+INFO:iMPACT:580 - '2':Checking done pin ....done.
+'2': Programmed successfully.
+Elapsed time =     25 sec.
+// *** BATCH CMD : quit
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Done.
+No changes to be saved in XMP file
+Project Opened.
+At Local date and time: Mon Jun 20 20:16:46 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/MEMEC_FX12LC/V4FX12_LC_WebServer/; /usr/bin/make -f system.make download; exit;" Started...
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1.01i - iMPACT H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 03BCh.
+ ECP base address = FFFFFFFFh.
+Cable connection established.
+// *** BATCH CMD : identify
+Identifying chain contents ....Version is 0000
+'1': : Manufacturer's ID =Xilinx xc4vfx12, Version : 0
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+INFO:iMPACT:501 - '1': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Version is 1111
+'2': : Manufacturer's ID =Xilinx xcf08p, Version : 15
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/xcfp/data/xcf08p.bsd...
+INFO:iMPACT:501 - '1': Added Device xcf08p successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+done.
+Validating chain...
+Boundary-scan chain validated successfully.
+Elapsed time =      0 sec.
+// *** BATCH CMD : identifyMPM
+Elapsed time =      0 sec.
+// *** BATCH CMD : setAttribute -position 2 -attr configFileName -value
+"implementation/download.bit"
+'2': Loading file 'implementation/download.bit' ...
+done.
+INFO:iMPACT:501 - '2': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : program -p 2 
+Validating chain...
+Boundary-scan chain validated successfully.
+'2':Programming  device...
+'2': Reading status register contents...
+CRC error                                         :         0
+Decryptor security set                            :         0
+DCM locked                                        :         1
+DCI matched                                       :         1
+End of startup signal from Startup block          :         1
+status of GTS_CFG_B                               :         1
+status of GWE                                     :         1
+status of GHIGH                                   :         1
+value of MODE pin M0                              :         0
+value of MODE pin M1                              :         0
+Value of MODE pin M2                              :         0
+Internal signal indicates when housecleanign is completed:         1
+Value driver in from INIT pad                     :         1
+Internal signal indicates that chip is configured :         1
+Value of DONE pin                                 :         1
+Indicates when ID value written does not match chip ID:         0
+Decryptor error Signal                            :         0
+System Monitor Over-Temperature Alarm             :         0
+INFO:iMPACT:2219 - Status register values:
+INFO:iMPACT - 0011 1111 0001 1110 0000 0000 0000 0000 
+done.
+INFO:iMPACT:579 - '2': Completed downloading bit file to device.
+INFO:iMPACT:580 - '2':Checking done pin ....done.
+'2': Programmed successfully.
+Elapsed time =     25 sec.
+// *** BATCH CMD : quit
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Done.
+At Local date and time: Mon Jun 20 20:18:23 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/MEMEC_FX12LC/V4FX12_LC_WebServer/; /usr/bin/make -f system.make download; exit;" Started...
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1.01i - iMPACT H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 03BCh.
+ ECP base address = FFFFFFFFh.
+Cable connection established.
+// *** BATCH CMD : identify
+Identifying chain contents ....Version is 0000
+'1': : Manufacturer's ID =Xilinx xc4vfx12, Version : 0
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+INFO:iMPACT:501 - '1': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Version is 1111
+'2': : Manufacturer's ID =Xilinx xcf08p, Version : 15
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/xcfp/data/xcf08p.bsd...
+INFO:iMPACT:501 - '1': Added Device xcf08p successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+done.
+Validating chain...
+Boundary-scan chain validated successfully.
+Elapsed time =      0 sec.
+// *** BATCH CMD : identifyMPM
+Elapsed time =      0 sec.
+// *** BATCH CMD : setAttribute -position 2 -attr configFileName -value
+"implementation/download.bit"
+'2': Loading file 'implementation/download.bit' ...
+done.
+INFO:iMPACT:501 - '2': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : program -p 2 
+Validating chain...
+Boundary-scan chain validated successfully.
+'2':Programming  device...
+'2': Reading status register contents...
+CRC error                                         :         0
+Decryptor security set                            :         0
+DCM locked                                        :         1
+DCI matched                                       :         1
+End of startup signal from Startup block          :         1
+status of GTS_CFG_B                               :         1
+status of GWE                                     :         1
+status of GHIGH                                   :         1
+value of MODE pin M0                              :         0
+value of MODE pin M1                              :         0
+Value of MODE pin M2                              :         0
+Internal signal indicates when housecleanign is completed:         1
+Value driver in from INIT pad                     :         1
+Internal signal indicates that chip is configured :         1
+Value of DONE pin                                 :         1
+Indicates when ID value written does not match chip ID:         0
+Decryptor error Signal                            :         0
+System Monitor Over-Temperature Alarm             :         0
+INFO:iMPACT:2219 - Status register values:
+INFO:iMPACT - 0011 1111 0001 1110 0000 0000 0000 0000 
+done.
+INFO:iMPACT:579 - '2': Completed downloading bit file to device.
+INFO:iMPACT:580 - '2':Checking done pin ....done.
+'2': Programmed successfully.
+Elapsed time =     25 sec.
+// *** BATCH CMD : quit
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Done.
+No changes to be saved in XMP file
+Project Opened.
+At Local date and time: Mon Jun 20 21:56:53 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/MEMEC_FX12LC/V4FX12_LC_WebServer/; /usr/bin/make -f system.make download; exit;" Started...
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1.01i - iMPACT H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 03BCh.
+ ECP base address = FFFFFFFFh.
+Cable connection established.
+// *** BATCH CMD : identify
+Identifying chain contents ....Version is 0000
+'1': : Manufacturer's ID =Xilinx xc4vfx12, Version : 0
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+INFO:iMPACT:501 - '1': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Version is 1111
+'2': : Manufacturer's ID =Xilinx xcf08p, Version : 15
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/xcfp/data/xcf08p.bsd...
+INFO:iMPACT:501 - '1': Added Device xcf08p successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+done.
+Validating chain...
+Boundary-scan chain validated successfully.
+Elapsed time =      1 sec.
+// *** BATCH CMD : identifyMPM
+Elapsed time =      0 sec.
+// *** BATCH CMD : setAttribute -position 2 -attr configFileName -value
+"implementation/download.bit"
+'2': Loading file 'implementation/download.bit' ...
+done.
+INFO:iMPACT:501 - '2': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : program -p 2 
+Validating chain...
+Boundary-scan chain validated successfully.
+'2':Programming  device...
+'2': Reading status register contents...
+CRC error                                         :         0
+Decryptor security set                            :         0
+DCM locked                                        :         1
+DCI matched                                       :         1
+End of startup signal from Startup block          :         1
+status of GTS_CFG_B                               :         1
+status of GWE                                     :         1
+status of GHIGH                                   :         1
+value of MODE pin M0                              :         0
+value of MODE pin M1                              :         0
+Value of MODE pin M2                              :         0
+Internal signal indicates when housecleanign is completed:         1
+Value driver in from INIT pad                     :         1
+Internal signal indicates that chip is configured :         1
+Value of DONE pin                                 :         1
+Indicates when ID value written does not match chip ID:         0
+Decryptor error Signal                            :         0
+System Monitor Over-Temperature Alarm             :         0
+INFO:iMPACT:2219 - Status register values:
+INFO:iMPACT - 0011 1111 0001 1110 0000 0000 0000 0000 
+done.
+INFO:iMPACT:579 - '2': Completed downloading bit file to device.
+INFO:iMPACT:580 - '2':Checking done pin ....done.
+'2': Programmed successfully.
+Elapsed time =     25 sec.
+// *** BATCH CMD : quit
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Done.
+At Local date and time: Mon Jun 20 21:58:01 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/MEMEC_FX12LC/V4FX12_LC_WebServer/; /usr/bin/make -f system.make init_bram; exit;" Started...
+make: Nothing to be done for `init_bram'.
+Done.
+At Local date and time: Mon Jun 20 21:58:55 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/MEMEC_FX12LC/V4FX12_LC_WebServer/; /usr/bin/make -f system.make download; exit;" Started...
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1.01i - iMPACT H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 03BCh.
+ ECP base address = FFFFFFFFh.
+Cable connection established.
+// *** BATCH CMD : identify
+Identifying chain contents ....Version is 0000
+'1': : Manufacturer's ID =Xilinx xc4vfx12, Version : 0
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+INFO:iMPACT:501 - '1': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Version is 1111
+'2': : Manufacturer's ID =Xilinx xcf08p, Version : 15
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/xcfp/data/xcf08p.bsd...
+INFO:iMPACT:501 - '1': Added Device xcf08p successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+done.
+Validating chain...
+Boundary-scan chain validated successfully.
+Elapsed time =      0 sec.
+// *** BATCH CMD : identifyMPM
+Elapsed time =      0 sec.
+// *** BATCH CMD : setAttribute -position 2 -attr configFileName -value
+"implementation/download.bit"
+'2': Loading file 'implementation/download.bit' ...
+done.
+INFO:iMPACT:501 - '2': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : program -p 2 
+Validating chain...
+Boundary-scan chain validated successfully.
+'2':Programming  device...
+'2': Reading status register contents...
+CRC error                                         :         0
+Decryptor security set                            :         0
+DCM locked                                        :         1
+DCI matched                                       :         1
+End of startup signal from Startup block          :         1
+status of GTS_CFG_B                               :         1
+status of GWE                                     :         1
+status of GHIGH                                   :         1
+value of MODE pin M0                              :         0
+value of MODE pin M1                              :         0
+Value of MODE pin M2                              :         0
+Internal signal indicates when housecleanign is completed:         1
+Value driver in from INIT pad                     :         1
+Internal signal indicates that chip is configured :         1
+Value of DONE pin                                 :         1
+Indicates when ID value written does not match chip ID:         0
+Decryptor error Signal                            :         0
+System Monitor Over-Temperature Alarm             :         0
+INFO:iMPACT:2219 - Status register values:
+INFO:iMPACT - 0011 1111 0001 1110 0000 0000 0000 0000 
+done.
+INFO:iMPACT:579 - '2': Completed downloading bit file to device.
+INFO:iMPACT:580 - '2':Checking done pin ....done.
+'2': Programmed successfully.
+Elapsed time =     24 sec.
+// *** BATCH CMD : quit
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Done.
+No changes to be saved in XMP file
+Project Opened.
+At Local date and time: Tue Jun 21 11:28:32 2005
+Command xbash -q -c "cd /cygdrive/d/Devel/MEMEC_FX12LC/V4FX12_LC_WebServer/; /usr/bin/make -f system.make download; exit;" Started...
+
+*********************************************
+Downloading Bitstream onto the target board
+*********************************************
+impact -batch etc/download.cmd
+Release 7.1.01i - iMPACT H.40
+Copyright (c) 1995-2005 Xilinx, Inc.  All rights reserved.
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 03BCh.
+ ECP base address = FFFFFFFFh.
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT2).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT3).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT4).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Usb Port - USB21).
+Checking cable driver.
+ Driver xusbdfwu.sys version: 1018 (1018).
+ Driver windrvr6.sys version = 6.2.2.2.Calling setinterface num=0, alternate=0.
+DeviceAttach: received and accepted attach for:
+  vendor id 0x3fd, product id 0x8, device handle 0x1770038
+ Max current requested during enumeration is 280 mA.
+ Cable Type = 3, Revision = 0.
+ Setting cable speed to 6 MHz.
+Cable connection established.
+Firmware version = 1018.
+CPLD file version = 0006h.
+CPLD version = 0006h.
+// *** BATCH CMD : identify
+Identifying chain contents ....Version is 0000
+'1': : Manufacturer's ID =Xilinx xc4vfx12, Version : 0
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+INFO:iMPACT:501 - '1': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Version is 1111
+'2': : Manufacturer's ID =Xilinx xcf08p, Version : 15
+INFO:iMPACT:1777 - 
+   Reading C:/Xilinx7/xcfp/data/xcf08p.bsd...
+INFO:iMPACT:501 - '1': Added Device xcf08p successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+done.
+Validating chain...
+Boundary-scan chain validated successfully.
+Elapsed time =      1 sec.
+// *** BATCH CMD : identifyMPM
+Elapsed time =      0 sec.
+// *** BATCH CMD : setAttribute -position 2 -attr configFileName -value
+"implementation/download.bit"
+'2': Loading file 'implementation/download.bit' ...
+done.
+INFO:iMPACT:501 - '2': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : program -p 2 
+Validating chain...
+Boundary-scan chain validated successfully.
+'2':Programming  device...
+'2': Reading status register contents...
+CRC error                                         :         0
+Decryptor security set                            :         0
+DCM locked                                        :         1
+DCI matched                                       :         1
+End of startup signal from Startup block          :         1
+status of GTS_CFG_B                               :         1
+status of GWE                                     :         1
+status of GHIGH                                   :         1
+value of MODE pin M0                              :         0
+value of MODE pin M1                              :         0
+Value of MODE pin M2                              :         0
+Internal signal indicates when housecleanign is completed:         1
+Value driver in from INIT pad                     :         1
+Internal signal indicates that chip is configured :         1
+Value of DONE pin                                 :         1
+Indicates when ID value written does not match chip ID:         0
+Decryptor error Signal                            :         0
+System Monitor Over-Temperature Alarm             :         0
+INFO:iMPACT:2219 - Status register values:
+INFO:iMPACT - 0011 1111 0001 1110 0000 0000 0000 0000 
+done.
+INFO:iMPACT:579 - '2': Completed downloading bit file to device.
+INFO:iMPACT:580 - '2':Checking done pin ....done.
+'2': Programmed successfully.
+Elapsed time =      2 sec.
+// *** BATCH CMD : quit
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+Done.
+WARNING:Portability:111 - Message file "MDT.msg" wasn't found.
+No changes to be saved in XMP file
+Project Opened.
+No changes to be saved in XMP file
+Project Opened.
+No changes to be saved in XMP file
+Project Opened.
+No changes to be saved in XMP file
+Project Opened.
+No changes to be saved in XMP file

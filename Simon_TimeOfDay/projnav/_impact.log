@@ -1,0 +1,180 @@
+iMPACT Version: H.40
+iMPACT log file started on 2005/06/13 15:58:07
+// *** BATCH CMD : setPreference -pref UserLevel:EXPERT
+// *** BATCH CMD : setPreference -pref MessageLevel:DETAILED
+// *** BATCH CMD : setPreference -pref ConcurrentMode:FALSE
+// *** BATCH CMD : setPreference -pref UseHighz:FALSE
+// *** BATCH CMD : setPreference -pref ConfigOnFailure:STOP
+// *** BATCH CMD : setPreference -pref StartupCLock:AUTO_CORRECTION
+// *** BATCH CMD : setPreference -pref AutoSignature:FALSE
+// *** BATCH CMD : setPreference -pref KeepSVF:FALSE
+// *** BATCH CMD : setPreference -pref svfUseTime:FALSE
+// *** BATCH CMD : setPreference -pref UserLevel:EXPERT
+// *** BATCH CMD : setPreference -pref MessageLevel:DETAILED
+// *** BATCH CMD : setPreference -pref ConcurrentMode:FALSE
+// *** BATCH CMD : setPreference -pref UseHighz:FALSE
+// *** BATCH CMD : setPreference -pref ConfigOnFailure:STOP
+// *** BATCH CMD : setPreference -pref StartupCLock:AUTO_CORRECTION
+// *** BATCH CMD : setPreference -pref AutoSignature:FALSE
+// *** BATCH CMD : setPreference -pref KeepSVF:FALSE
+// *** BATCH CMD : setPreference -pref svfUseTime:FALSE
+// *** BATCH CMD : setMode -bs
+GUI --- Boundary-Scan Mode selected
+GUI --- Auto connect to cable...
+// *** BATCH CMD : setCable -port auto
+AutoDetecting cable. Please wait.
+CB_PROGRESS_START - Starting Operation.
+Connecting to cable (USB Port).
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT1).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2. LPT base address = 03BCh.
+ ECP base address = FFFFFFFFh.
+Cable connection failed.
+Connecting to cable (Parallel Port - LPT2).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT3).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Parallel Port - LPT4).
+Checking cable driver.
+ Driver windrvr6.sys version = 6.2.2.2.Cable connection failed.
+Connecting to cable (Usb Port - USB21).
+Checking cable driver.
+ Driver xusbdfwu.sys version: 1018 (1018).
+ Driver windrvr6.sys version = 6.2.2.2. Max current requested during enumeration is 280 mA.
+ Cable Type = 3, Revision = 0.
+ Setting cable speed to 6 MHz.
+Cable connection established.
+Firmware version = 1018.
+CPLD file version = 0006h.
+CPLD version = 0006h.
+CB_PROGRESS_END - End Operation.
+Elapsed time =      1 sec.
+// *** BATCH CMD : Identify
+PROGRESS_START - Starting Operation.
+Identifying chain contents ....'1': : Manufacturer's ID =Xilinx xc4vfx12, Version : 0
+INFO:iMPACT:1777 - 
+Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+Reading C:/Xilinx7/virtex4/data/xc4vfx12.bsd...
+INFO:iMPACT:501 - '1': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+'2': : Manufacturer's ID =Xilinx xcf08p, Version : 15
+INFO:iMPACT:1777 - 
+Reading C:/Xilinx7/xcfp/data/xcf08p.bsd...
+Reading C:/Xilinx7/xcfp/data/xcf08p.bsd...
+INFO:iMPACT:501 - '1': Added Device xcf08p successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+done.
+Validating chain...
+Boundary-scan chain validated successfully.
+PROGRESS_END - End Operation.
+Elapsed time =      1 sec.
+INFO:iMPACT:1835 - Loading CFI file BYPASS.cfi
+CFI file not found, proceed with device default setting.
+GUI --- Switch to File Mode
+GUI --- PROM Formatter selected
+// *** BATCH CMD : setMode -pff
+GUI --- Switch to Configuration Mode
+// *** BATCH CMD : setMode -bs
+// *** BATCH CMD : addDevice -position 2 -file "D:\Devel\MEMEC_FX12LC\Simon_TimeOfDay\implementation\download.bit"
+'2': Loading file 'D:\Devel\MEMEC_FX12LC\Simon_TimeOfDay\implementation\download.bit' ...
+done.
+INFO:iMPACT:501 - '2': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+// *** BATCH CMD : deleteDevice -position 3
+----------------------------------------------------------------------
+GUI --- Switch to File Mode
+// *** BATCH CMD : setMode -pff
+// *** BATCH CMD : setMode -pff
+// *** BATCH CMD : setMode -pff
+// *** BATCH CMD : addConfigDevice -size 1024 -name "xcf08p" -path "d:\devel\memec_fx12lc\simon_timeofday\projnav/"
+// *** BATCH CMD : setSubmode -pffserial
+// *** BATCH CMD : addPromDevice -position 1 -size -1 -name "xcf08p"
+'1': Added Device xcf08p successfully.
+----------------------------------------------------------------------
+// *** BATCH CMD : setMode -pff
+// *** BATCH CMD : setSubmode -pffserial
+// *** BATCH CMD : setAttribute -configdevice -attr size -value "0"
+// *** BATCH CMD : addCollection -name "Untitled"
+// *** BATCH CMD : setAttribute -collection -attr dir -value "UP"
+// *** BATCH CMD : addDesign -version 0 -name "0000"
+// *** BATCH CMD : addDeviceChain -index 0
+// *** BATCH CMD : addDevice -position 1 -file "D:\Devel\MEMEC_FX12LC\Simon_TimeOfDay\implementation\download.bit"
+'1': Loading file 'D:\Devel\MEMEC_FX12LC\Simon_TimeOfDay\implementation\download.bit' ...
+INFO:iMPACT - Elapsed time =      1 sec.
+done.
+WARNING:iMPACT:2257 - Startup Clock has been changed to 'Cclk' in the bitstream stored in memory,
+but the original bitstream file remains unchanged.
+but the original bitstream file remains unchanged.
+Dumping bit file D:\Devel\MEMEC_FX12LC\Simon_TimeOfDay\implementation\download_cclktemp.bit...
+INFO:iMPACT:501 - '1': Added Device xc4vfx12 successfully.
+----------------------------------------------------------------------
+----------------------------------------------------------------------
+GUI --- Add one device.
+// *** BATCH CMD : setCurrentDesign -version 0
+// *** BATCH CMD : setMode -pff
+Collection : Untitled
+Design : 0
+Device Chain : 0
+----------------------------------------------------------------------
+Position	PartName       	FileName            
+1       	xc4vfx12       	D:\Devel\MEMEC_FX12LC\Simon_TimeOfDay\implementation\download.bit
+----------------------------------------------------------------------
+// *** BATCH CMD : setAttribute -configdevice -attr fillValue -value "FF"
+// *** BATCH CMD : setAttribute -configdevice -attr fileFormat -value "mcs"
+// *** BATCH CMD : setAttribute -collection -attr dir -value "UP"
+// *** BATCH CMD : setAttribute -configdevice -attr path -value "d:\devel\memec_fx12lc\simon_timeofday\projnav/"
+// *** BATCH CMD : setAttribute -collection -attr name -value "Untitled"
+// *** BATCH CMD : generate
+0x916f0 (595696) bytes loaded up from 0x0
+Using user-specified prom size of 1024K
+Writing file "d:\devel\memec_fx12lc\simon_timeofday\projnav//Untitled.mcs".
+Writing file "d:\devel\memec_fx12lc\simon_timeofday\projnav//Untitled.prm".
+Writing file "d:\devel\memec_fx12lc\simon_timeofday\projnav//Untitled.sig".
+GUI --- Total configuration bit size = 4765568 bits.
+GUI --- Total configuration byte size = 595696 bytes.
+// *** BATCH CMD : setCurrentDesign -version 0
+// *** BATCH CMD : setCurrentDesign -version 0
+// *** BATCH CMD : setCurrentDesign -version 0
+// *** BATCH CMD : setCurrentDesign -version 0
+// *** BATCH CMD : setCurrentDesign -version 0
+GUI --- Switch to Configuration Mode
+// *** BATCH CMD : setMode -bs
+xcf08p_fs48
+xcf08p_vo48
+xcf16p_fs48
+xcf16p_vo48
+xcf32p_fs48
+xcf32p_vo48
+// *** BATCH CMD : setAttribute -position 1 -attr devicePartName -value "xcf08p"
+// *** BATCH CMD : setAttribute -position 1 -attr configFileName -value "D:\Devel\MEMEC_FX12LC\Simon_TimeOfDay\projnav\Untitled.mcs"
+'1': Loading file 'D:\Devel\MEMEC_FX12LC\Simon_TimeOfDay\projnav\Untitled.mcs' ...
+done.
+INFO:iMPACT:1835 - Loading CFI file D:\Devel\MEMEC_FX12LC\Simon_TimeOfDay\projnav\Untitled.cfi
+CFI file not found, proceed with device default setting.
+// *** BATCH CMD : Program -p 1 -e -v 
+PROGRESS_START - Starting Operation.
+Validating chain...
+Boundary-scan chain validated successfully.
+'1': Erasing device...
+Erasure completed successfully.
+done.
+done.
+done.
+done.
+done.
+'1': Putting device in ISP mode...done.
+'1': Verifying device...done.
+'1': Verification completed.
+'1': Putting device in ISP mode...done.
+'1': Programming completed successfully.
+PROGRESS_END - End Operation.
+Elapsed time =     49 sec.
+*****   Closing iMPACT program.   *****
+----------------------------------------------------------------------
+----------------------------------------------------------------------
