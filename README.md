@@ -1,0 +1,1 @@
+memec_v4fx12_board
